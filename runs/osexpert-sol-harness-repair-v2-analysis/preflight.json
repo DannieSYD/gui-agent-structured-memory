@@ -1,0 +1,433 @@
+{
+  "settings": {
+    "model": "gpt-6.1-sol",
+    "max_iterations": 75,
+    "max_output_tokens": 4096,
+    "request_timeout": 180,
+    "additional_retries": 10,
+    "reasoning_effort": "medium",
+    "service_tier": "default",
+    "task_wall_deadline": null,
+    "desktop_step_limit": null,
+    "maximum_parallel_tasks": 2,
+    "experience_library": null
+  },
+  "context_bounds": {
+    "max_text_tokens": 24000,
+    "max_text_bytes": 120000,
+    "max_images": 4,
+    "max_recent_groups": 2
+  },
+  "tasks": {
+    "libreoffice_calc/libreoffice_calc_T3": {
+      "type": [
+        "long_horizon"
+      ],
+      "State_Init_INST": [],
+      "State_Init_actions": [],
+      "instruction": "Could you summarize the total revenue for each promotion type in a new sheet (Sheet2) with the promotion names as the column headers using the Pivot Table feature? Then, please make a copy of Sheet1 and rename the copied sheet to Sheet3, and move Sheet3 so it is positioned immediately after Sheet1.",
+      "initialization": [],
+      "config": [
+        {
+          "type": "execute",
+          "parameters": {
+            "command": [
+              "bash",
+              "-c",
+              "rm -rf /home/user/Downloads/*  && rm -rf /home/user/Desktop/*"
+            ]
+          }
+        },
+        {
+          "type": "download",
+          "parameters": {
+            "files": [
+              {
+                "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_calc/1de60575-bb6e-4c3d-9e6a-2fa699f9f197/EntireSummerSales.xlsx",
+                "path": "/home/user/EntireSummerSales.xlsx"
+              }
+            ]
+          }
+        },
+        {
+          "type": "open",
+          "parameters": {
+            "path": "/home/user/EntireSummerSales.xlsx"
+          }
+        }
+      ],
+      "evaluator": {
+        "postconfig": [
+          {
+            "type": "activate_window",
+            "parameters": {
+              "window_name": "EntireSummerSales.xlsx - LibreOffice Calc",
+              "strict": true
+            }
+          },
+          {
+            "type": "sleep",
+            "parameters": {
+              "seconds": 0.5
+            }
+          },
+          {
+            "type": "execute",
+            "parameters": {
+              "command": [
+                "python",
+                "-c",
+                "import pyautogui; pyautogui.hotkey(\"ctrl\", \"s\");"
+              ]
+            }
+          },
+          {
+            "type": "sleep",
+            "parameters": {
+              "seconds": 3.0
+            }
+          }
+        ],
+        "postconfig_INST": [],
+        "postconfig_actions": [],
+        "func": "compare_table",
+        "expected": {
+          "type": "cloud_file",
+          "path": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_gold_gt/libreoffice_calcT3.xlsx",
+          "dest": "libreoffice_calcT3.xlsx"
+        },
+        "result": {
+          "type": "vm_file",
+          "path": "/home/user/EntireSummerSales.xlsx",
+          "dest": "EntireSummerSales.xlsx"
+        },
+        "options": {
+          "rules": [
+            {
+              "type": "pivot_table",
+              "sheet_idx0": "RNSheet2",
+              "sheet_idx1": "ENSheet2",
+              "pivot_props": [
+                "col_fields",
+                "filter",
+                "row_fields",
+                "data_fields"
+              ]
+            },
+            {
+              "type": "sheet_data",
+              "sheet_idx0": "RNSheet1",
+              "sheet_idx1": "RNSheet3",
+              "precision": 4
+            }
+          ]
+        }
+      },
+      "Human_Speed": [
+        21
+      ],
+      "id": "osexpert_libreoffice_calc_libreoffice_calc_T3",
+      "_preflight_errors": []
+    },
+    "libreoffice_writer/libreoffice_writer_T4": {
+      "type": [
+        "long_horizon"
+      ],
+      "State_Init_INST": [],
+      "State_Init_actions": [],
+      "instruction": "I'm formatting a document in LibreOffice Writer and need help with two changes. For each sentence, I want the first three words to stay left-aligned and the rest of the sentence to be right-aligned, leaving blank space in the middle for inserting photos (you can assume every sentence has at least three words). Could you set this up using tab stops, and then insert an empty 7-column * 5-row table at the end of the document after all the text?",
+      "initialization": [],
+      "config": [
+        {
+          "type": "execute",
+          "parameters": {
+            "command": [
+              "bash",
+              "-c",
+              "rm -rf /home/user/Downloads/*  && rm -rf /home/user/Desktop/*"
+            ]
+          }
+        },
+        {
+          "type": "download",
+          "parameters": {
+            "files": [
+              {
+                "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/0a0faba3-5580-44df-965d-f562a99b291c/04%20CHIN9505%20EBook%20Purchasing%20info%202021%20Jan.docx",
+                "path": "/home/user/Desktop/04 CHIN9505 EBook Purchasing info 2021 Jan.docx"
+              }
+            ]
+          }
+        },
+        {
+          "type": "open",
+          "parameters": {
+            "path": "/home/user/Desktop/04 CHIN9505 EBook Purchasing info 2021 Jan.docx"
+          }
+        }
+      ],
+      "evaluator": {
+        "postconfig": [
+          {
+            "type": "activate_window",
+            "parameters": {
+              "window_name": "04 CHIN9505 EBook Purchasing info 2021 Jan.docx - LibreOffice Writer",
+              "strict": true
+            }
+          },
+          {
+            "type": "sleep",
+            "parameters": {
+              "seconds": 0.5
+            }
+          },
+          {
+            "type": "execute",
+            "parameters": {
+              "command": [
+                "python",
+                "-c",
+                "import pyautogui; import time; pyautogui.hotkey('ctrl', 's'); time.sleep(0.5); "
+              ]
+            }
+          }
+        ],
+        "postconfig_INST": [],
+        "postconfig_actions": [],
+        "func": [
+          "check_tabstops",
+          "compare_docx_tables"
+        ],
+        "conj": "and",
+        "result": [
+          {
+            "type": "vm_file",
+            "path": "/home/user/Desktop/04 CHIN9505 EBook Purchasing info 2021 Jan.docx",
+            "dest": "04 CHIN9505 EBook Purchasing info 2021 Jan.docx"
+          },
+          {
+            "type": "vm_file",
+            "path": "/home/user/Desktop/04 CHIN9505 EBook Purchasing info 2021 Jan.docx",
+            "dest": "04 CHIN9505 EBook Purchasing info 2021 Jan.docx"
+          }
+        ],
+        "expected": [
+          {
+            "type": "cloud_file",
+            "path": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_writer_gold_gt/libreoffice_writerT4.docx",
+            "dest": "libreoffice_writerT4.docx"
+          },
+          {
+            "type": "cloud_file",
+            "path": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_writer_gold_gt/libreoffice_writerT4.docx",
+            "dest": "libreoffice_writerT4.docx"
+          }
+        ],
+        "options": [
+          {
+            "word_number_split_by_tabstop": 3,
+            "index": 0
+          },
+          {}
+        ]
+      },
+      "Human_Speed": [
+        35
+      ],
+      "id": "osexpert_libreoffice_writer_libreoffice_writer_T4",
+      "_preflight_errors": []
+    }
+  },
+  "setup_repairs": {
+    "libreoffice_calc/libreoffice_calc_T3": [
+      {
+        "field": "config[0].type",
+        "before": "launch",
+        "after": "execute",
+        "reason": "wait for cleanup before uploading task inputs"
+      }
+    ],
+    "libreoffice_writer/libreoffice_writer_T4": [
+      {
+        "field": "config[0].type",
+        "before": "launch",
+        "after": "execute",
+        "reason": "wait for cleanup before uploading task inputs"
+      }
+    ]
+  },
+  "input_assets": [
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T3",
+      "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_calc/1de60575-bb6e-4c3d-9e6a-2fa699f9f197/EntireSummerSales.xlsx",
+      "cache_name": "3da395f2-f495-5934-ad4d-ebbb9d960fbd_EntireSummerSales.xlsx",
+      "role": "input",
+      "sha256": "af5da0ac14d0ef8044becabba3392d1a06cb3f64cfba347ed84f862f44d0a93f"
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T3",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_gold_gt/libreoffice_calcT3.xlsx",
+      "cache_name": "libreoffice_calcT3.xlsx",
+      "role": "reference",
+      "sha256": "f44867a919f409b91be6d2996eb8b4df181554767b597f53a120264aef0fc9d7"
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T4",
+      "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/0a0faba3-5580-44df-965d-f562a99b291c/04%20CHIN9505%20EBook%20Purchasing%20info%202021%20Jan.docx",
+      "cache_name": "84737a5f-8863-59df-abd2-29430b657ef2_04 CHIN9505 EBook Purchasing info 2021 Jan.docx",
+      "role": "input",
+      "sha256": "efe354c69b84d33e87696922afb7b397a18167d19dbe8fabc64ff6931693f101"
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T4",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_writer_gold_gt/libreoffice_writerT4.docx",
+      "cache_name": "libreoffice_writerT4.docx",
+      "role": "reference",
+      "sha256": "97627302fc34eb1097e9203078740f2768ab07232880955bf840e2e13f0cd765"
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T4",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_writer_gold_gt/libreoffice_writerT4.docx",
+      "cache_name": "libreoffice_writerT4.docx",
+      "role": "reference",
+      "sha256": "97627302fc34eb1097e9203078740f2768ab07232880955bf840e2e13f0cd765"
+    }
+  ],
+  "schedule": [
+    [
+      "old",
+      1,
+      "libreoffice_calc/libreoffice_calc_T3"
+    ],
+    [
+      "new",
+      1,
+      "libreoffice_calc/libreoffice_calc_T3"
+    ],
+    [
+      "new",
+      3,
+      "libreoffice_calc/libreoffice_calc_T3"
+    ],
+    [
+      "old",
+      3,
+      "libreoffice_calc/libreoffice_calc_T3"
+    ],
+    [
+      "old",
+      3,
+      "libreoffice_writer/libreoffice_writer_T4"
+    ],
+    [
+      "new",
+      3,
+      "libreoffice_writer/libreoffice_writer_T4"
+    ],
+    [
+      "new",
+      2,
+      "libreoffice_writer/libreoffice_writer_T4"
+    ],
+    [
+      "old",
+      2,
+      "libreoffice_writer/libreoffice_writer_T4"
+    ],
+    [
+      "old",
+      1,
+      "libreoffice_writer/libreoffice_writer_T4"
+    ],
+    [
+      "new",
+      1,
+      "libreoffice_writer/libreoffice_writer_T4"
+    ],
+    [
+      "old",
+      2,
+      "libreoffice_calc/libreoffice_calc_T3"
+    ],
+    [
+      "new",
+      2,
+      "libreoffice_calc/libreoffice_calc_T3"
+    ]
+  ],
+  "arms": {
+    "old": [
+      "v7.2-evidence-views",
+      "baseline"
+    ],
+    "new": [
+      "v7.2-compact-repair",
+      "desktop-precision-v2"
+    ]
+  },
+  "experience": {
+    "prompt": "\nWriter operating rules, when the task calls for page numbers in a footer:\n- Scroll to the physical bottom of the page. Click in the footer and confirm its\n  label and caret are visible. Enable the relevant page-style footer if needed.\n- With the caret confirmed in the footer, use Insert > Field > Page Number to\n  insert the field. If it appears in the heading or body, undo that insertion\n  and establish footer focus before retrying.\n- Check each page's footer separately for field value and requested alignment;\n  zoom out or scroll as needed. Save the edited document and check the result.\n\nWhen editing text layout, preserve the original words, punctuation and paragraph\nboundaries. Prefer inserting separators and changing formatting in place. If\nretyping is necessary, check the original pixels and preserve every source token;\ndo not normalize addresses or invent punctuation during a formatting task.\nFor right-aligned tab stops, inspect the actual page width and margins in the GUI,\nderive the usable text width, enter explicit units and confirm the ruler position\nat the right text margin. A roughly estimated tab position is insufficient.\n",
+    "source_turns": {
+      "osexpert-sol-v7_2-evidence-views-writer-t2-v1": [
+        11,
+        12,
+        23,
+        25,
+        26,
+        35,
+        36,
+        37,
+        40,
+        65,
+        66
+      ],
+      "osexpert-sol-v7_2-evidence-compact-writer-t2-v1": [
+        18,
+        21,
+        68,
+        73
+      ],
+      "harness-reliability-v1/new/writer-T4/repeat-2": [
+        47,
+        67
+      ],
+      "harness-reliability-v1/new/writer-T4/repeat-3": [
+        34
+      ],
+      "harness-reliability-v1/new/calc-T3/repeat-1": [
+        44,
+        45,
+        46,
+        48,
+        49,
+        50,
+        51,
+        52,
+        61,
+        64,
+        66
+      ]
+    }
+  },
+  "development_retest": true,
+  "experience_source_exclusions": [
+    "gimp/gimp_T1",
+    "gimp/gimp_T2",
+    "libreoffice_calc/libreoffice_calc_T3",
+    "libreoffice_calc/libreoffice_calc_T4",
+    "libreoffice_calc/libreoffice_calc_T8",
+    "libreoffice_impress/libreoffice_impress_T2",
+    "libreoffice_impress/libreoffice_impress_T4",
+    "libreoffice_writer/libreoffice_writer_T1",
+    "libreoffice_writer/libreoffice_writer_T2",
+    "libreoffice_writer/libreoffice_writer_T4",
+    "libreoffice_writer/libreoffice_writer_T5"
+  ],
+  "selection": "explicit development retest",
+  "transfer_not_untouched_external_test": true,
+  "repeats": 3,
+  "prior_exposure_usd": 76.7782469,
+  "budget_limit_usd": 23.2217531,
+  "reliability_criteria": "Compare paired native passes, regressions and costs across all three tasks; no selection from these outcomes",
+  "local_gpu": false
+}

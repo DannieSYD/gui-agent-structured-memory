@@ -1,0 +1,441 @@
+{
+  "request_count": 69,
+  "method": "Rewrite captured wire inputs offline, same tool calls, evidence and full-resolution images. Text components estimated separately using cl100k_base.",
+  "provider_token_usage_measured": false,
+  "model_requests": 0,
+  "desktop_actions": 0,
+  "original_components": {
+    "tool_schemas": 266064,
+    "system_text": 109986,
+    "task_or_recent_text": 37280,
+    "working_view": 249468,
+    "call_or_ack": 31740
+  },
+  "compact_components": {
+    "tool_schemas": 215142,
+    "system_text": 39399,
+    "task_or_recent_text": 15020,
+    "working_view": 99520,
+    "call_or_ack": 31740
+  },
+  "original_estimated_text_tokens": 694538,
+  "compact_estimated_text_tokens": 400821,
+  "reduction_fraction": 0.42289550751722726,
+  "preserved_image_occurrences": 75,
+  "requests": [
+    {
+      "request": 1,
+      "old_estimated_text_tokens": 5994,
+      "compact_estimated_text_tokens": 4055,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 2,
+      "old_estimated_text_tokens": 7950,
+      "compact_estimated_text_tokens": 5144,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 3,
+      "old_estimated_text_tokens": 8770,
+      "compact_estimated_text_tokens": 5647,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 4,
+      "old_estimated_text_tokens": 8748,
+      "compact_estimated_text_tokens": 5625,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 5,
+      "old_estimated_text_tokens": 8980,
+      "compact_estimated_text_tokens": 5857,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 6,
+      "old_estimated_text_tokens": 9659,
+      "compact_estimated_text_tokens": 5838,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 7,
+      "old_estimated_text_tokens": 8994,
+      "compact_estimated_text_tokens": 5406,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 8,
+      "old_estimated_text_tokens": 8173,
+      "compact_estimated_text_tokens": 5204,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 9,
+      "old_estimated_text_tokens": 8469,
+      "compact_estimated_text_tokens": 5500,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 10,
+      "old_estimated_text_tokens": 9508,
+      "compact_estimated_text_tokens": 5785,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 11,
+      "old_estimated_text_tokens": 8861,
+      "compact_estimated_text_tokens": 5380,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 12,
+      "old_estimated_text_tokens": 8451,
+      "compact_estimated_text_tokens": 5252,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 13,
+      "old_estimated_text_tokens": 8972,
+      "compact_estimated_text_tokens": 5712,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 14,
+      "old_estimated_text_tokens": 9289,
+      "compact_estimated_text_tokens": 5837,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 15,
+      "old_estimated_text_tokens": 10124,
+      "compact_estimated_text_tokens": 5911,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 16,
+      "old_estimated_text_tokens": 9435,
+      "compact_estimated_text_tokens": 5508,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 17,
+      "old_estimated_text_tokens": 8597,
+      "compact_estimated_text_tokens": 5306,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 18,
+      "old_estimated_text_tokens": 8659,
+      "compact_estimated_text_tokens": 5322,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 19,
+      "old_estimated_text_tokens": 8705,
+      "compact_estimated_text_tokens": 5322,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 20,
+      "old_estimated_text_tokens": 8741,
+      "compact_estimated_text_tokens": 5325,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 21,
+      "old_estimated_text_tokens": 8785,
+      "compact_estimated_text_tokens": 5307,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 22,
+      "old_estimated_text_tokens": 8817,
+      "compact_estimated_text_tokens": 5298,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 23,
+      "old_estimated_text_tokens": 8877,
+      "compact_estimated_text_tokens": 5314,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 24,
+      "old_estimated_text_tokens": 9014,
+      "compact_estimated_text_tokens": 5352,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 25,
+      "old_estimated_text_tokens": 8986,
+      "compact_estimated_text_tokens": 5332,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 26,
+      "old_estimated_text_tokens": 9016,
+      "compact_estimated_text_tokens": 5317,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 27,
+      "old_estimated_text_tokens": 10174,
+      "compact_estimated_text_tokens": 5833,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 28,
+      "old_estimated_text_tokens": 10200,
+      "compact_estimated_text_tokens": 5820,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 29,
+      "old_estimated_text_tokens": 10262,
+      "compact_estimated_text_tokens": 5823,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 30,
+      "old_estimated_text_tokens": 10293,
+      "compact_estimated_text_tokens": 5823,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 31,
+      "old_estimated_text_tokens": 11089,
+      "compact_estimated_text_tokens": 6619,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 32,
+      "old_estimated_text_tokens": 11141,
+      "compact_estimated_text_tokens": 6617,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 33,
+      "old_estimated_text_tokens": 10776,
+      "compact_estimated_text_tokens": 5824,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 34,
+      "old_estimated_text_tokens": 10916,
+      "compact_estimated_text_tokens": 5964,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 35,
+      "old_estimated_text_tokens": 9393,
+      "compact_estimated_text_tokens": 5458,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 36,
+      "old_estimated_text_tokens": 9339,
+      "compact_estimated_text_tokens": 5333,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 37,
+      "old_estimated_text_tokens": 9344,
+      "compact_estimated_text_tokens": 5321,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 38,
+      "old_estimated_text_tokens": 10548,
+      "compact_estimated_text_tokens": 5835,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 39,
+      "old_estimated_text_tokens": 10579,
+      "compact_estimated_text_tokens": 5812,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 40,
+      "old_estimated_text_tokens": 10763,
+      "compact_estimated_text_tokens": 5996,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 41,
+      "old_estimated_text_tokens": 10892,
+      "compact_estimated_text_tokens": 6033,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 42,
+      "old_estimated_text_tokens": 11886,
+      "compact_estimated_text_tokens": 6194,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 43,
+      "old_estimated_text_tokens": 12491,
+      "compact_estimated_text_tokens": 6772,
+      "unchanged_image_count": 2
+    },
+    {
+      "request": 44,
+      "old_estimated_text_tokens": 11701,
+      "compact_estimated_text_tokens": 6667,
+      "unchanged_image_count": 2
+    },
+    {
+      "request": 45,
+      "old_estimated_text_tokens": 11345,
+      "compact_estimated_text_tokens": 6122,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 46,
+      "old_estimated_text_tokens": 11405,
+      "compact_estimated_text_tokens": 6067,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 47,
+      "old_estimated_text_tokens": 11406,
+      "compact_estimated_text_tokens": 6071,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 48,
+      "old_estimated_text_tokens": 11419,
+      "compact_estimated_text_tokens": 6043,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 49,
+      "old_estimated_text_tokens": 12360,
+      "compact_estimated_text_tokens": 6629,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 50,
+      "old_estimated_text_tokens": 12955,
+      "compact_estimated_text_tokens": 7211,
+      "unchanged_image_count": 2
+    },
+    {
+      "request": 51,
+      "old_estimated_text_tokens": 12251,
+      "compact_estimated_text_tokens": 7063,
+      "unchanged_image_count": 2
+    },
+    {
+      "request": 52,
+      "old_estimated_text_tokens": 11925,
+      "compact_estimated_text_tokens": 6540,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 53,
+      "old_estimated_text_tokens": 11928,
+      "compact_estimated_text_tokens": 6088,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 54,
+      "old_estimated_text_tokens": 12218,
+      "compact_estimated_text_tokens": 6378,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 55,
+      "old_estimated_text_tokens": 9442,
+      "compact_estimated_text_tokens": 5883,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 56,
+      "old_estimated_text_tokens": 10381,
+      "compact_estimated_text_tokens": 6285,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 57,
+      "old_estimated_text_tokens": 10504,
+      "compact_estimated_text_tokens": 6665,
+      "unchanged_image_count": 2
+    },
+    {
+      "request": 58,
+      "old_estimated_text_tokens": 9888,
+      "compact_estimated_text_tokens": 6083,
+      "unchanged_image_count": 2
+    },
+    {
+      "request": 59,
+      "old_estimated_text_tokens": 9445,
+      "compact_estimated_text_tokens": 5640,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 60,
+      "old_estimated_text_tokens": 8901,
+      "compact_estimated_text_tokens": 5586,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 61,
+      "old_estimated_text_tokens": 9262,
+      "compact_estimated_text_tokens": 5468,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 62,
+      "old_estimated_text_tokens": 9845,
+      "compact_estimated_text_tokens": 5466,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 63,
+      "old_estimated_text_tokens": 11019,
+      "compact_estimated_text_tokens": 5728,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 64,
+      "old_estimated_text_tokens": 12407,
+      "compact_estimated_text_tokens": 6145,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 65,
+      "old_estimated_text_tokens": 11194,
+      "compact_estimated_text_tokens": 5977,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 66,
+      "old_estimated_text_tokens": 10842,
+      "compact_estimated_text_tokens": 5775,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 67,
+      "old_estimated_text_tokens": 11135,
+      "compact_estimated_text_tokens": 5748,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 68,
+      "old_estimated_text_tokens": 11353,
+      "compact_estimated_text_tokens": 5819,
+      "unchanged_image_count": 1
+    },
+    {
+      "request": 69,
+      "old_estimated_text_tokens": 9347,
+      "compact_estimated_text_tokens": 5741,
+      "unchanged_image_count": 1
+    }
+  ]
+}

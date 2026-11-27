@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "checks": [
+    "All five tasks load offline",
+    "All planned tasks remain in the outcomes table",
+    "Accuracy, coverage and both cost bounds are visible",
+    "Task selector 0",
+    "Captured screenshot decodes 0",
+    "Last screenshot reachable 0",
+    "Task selector 1",
+    "Captured screenshot decodes 1",
+    "Last screenshot reachable 1",
+    "Task selector 2",
+    "Captured screenshot decodes 2",
+    "Last screenshot reachable 2",
+    "Task selector 3",
+    "Captured screenshot decodes 3",
+    "Last screenshot reachable 3",
+    "Task selector 4",
+    "Captured screenshot decodes 4",
+    "Last screenshot reachable 4",
+    "Mobile layout has no page overflow",
+    "No browser execution errors"
+  ],
+  "errors": [],
+  "local_GPU": false
+}

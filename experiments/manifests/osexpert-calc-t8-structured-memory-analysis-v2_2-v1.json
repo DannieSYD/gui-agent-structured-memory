@@ -1,0 +1,89 @@
+{
+  "source_directory": "runs/osexpert-calc-t8-structured-memory-analysis-v2_2-v1",
+  "files": [
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v2_2-v1/analyze.py",
+      "bytes": 508,
+      "sha256": "b1e878f0cc8e976d1787ed6f5dbc25702ed6be9cb1eef5b85c4ddd473c040732",
+      "source_sha256": "b1e878f0cc8e976d1787ed6f5dbc25702ed6be9cb1eef5b85c4ddd473c040732"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v2_2-v1/build_report.py",
+      "bytes": 611,
+      "sha256": "2eb67eecfd0a6ad4490165537431f53eaae3b3991c175b1d721b9620734da8ca",
+      "source_sha256": "2eb67eecfd0a6ad4490165537431f53eaae3b3991c175b1d721b9620734da8ca"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v2_2-v1/completion.json",
+      "bytes": 2983,
+      "sha256": "4029f00ea50d451a2a9554132fa68182dac7c08911bfd5949aa0849ffff2dc4a",
+      "source_sha256": "4029f00ea50d451a2a9554132fa68182dac7c08911bfd5949aa0849ffff2dc4a"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v2_2-v1/font-validation.json",
+      "bytes": 368,
+      "sha256": "ee26f1678174b40a258d7e058da7bfd700da6a83971d981d942aaeddf2bef847",
+      "source_sha256": "ee26f1678174b40a258d7e058da7bfd700da6a83971d981d942aaeddf2bef847"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v2_2-v1/post_inference_review.json",
+      "bytes": 2891,
+      "sha256": "840ed541093c488a07dc614af70ce9c43fedf2115020cd6d5c9a8ebe442bc34d",
+      "source_sha256": "840ed541093c488a07dc614af70ce9c43fedf2115020cd6d5c9a8ebe442bc34d"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v2_2-v1/qa-report.png",
+      "bytes": 237453,
+      "sha256": "d4f6606a4c300305d828532d848b8ba6433c542551a6ec81bd9ba594c13dae77",
+      "source_sha256": "d4f6606a4c300305d828532d848b8ba6433c542551a6ec81bd9ba594c13dae77"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v2_2-v1/qa.json",
+      "bytes": 694,
+      "sha256": "7904afa7cb357c076d7592814c3b90d343e2128ab4c73418caf42be7604099cc",
+      "source_sha256": "7904afa7cb357c076d7592814c3b90d343e2128ab4c73418caf42be7604099cc"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v2_2-v1/report-font-OFL.txt",
+      "bytes": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+      "source_sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v2_2-v1/report-font.otf",
+      "bytes": 201132,
+      "sha256": "55276227dfcd154239a0e30f32064e755274a6c114259d5006ce813c7f86613f",
+      "source_sha256": "55276227dfcd154239a0e30f32064e755274a6c114259d5006ce813c7f86613f"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v2_2-v1/report.html",
+      "bytes": 1677168,
+      "sha256": "ef433396623927397c40f7a40d6e1e1b066d36d1574445b00c33c02dd69a8fcb",
+      "source_sha256": "ef433396623927397c40f7a40d6e1e1b066d36d1574445b00c33c02dd69a8fcb"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v2_2-v1/report.json",
+      "bytes": 137494,
+      "sha256": "34ba8cb6fbe1045ddf88c0c46303ceae29783d835a8e531962c0ad71cfcac1a3",
+      "source_sha256": "34ba8cb6fbe1045ddf88c0c46303ceae29783d835a8e531962c0ad71cfcac1a3"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v2_2-v1/report.md",
+      "bytes": 8738,
+      "sha256": "0f2067b0c3c45947d4c10aa82319b81e8182d2b6a7f88910af1a27d6edce6206",
+      "source_sha256": "0f2067b0c3c45947d4c10aa82319b81e8182d2b6a7f88910af1a27d6edce6206"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v2_2-v1/validation.json",
+      "bytes": 579,
+      "sha256": "43d605955d3dbd4e50f3ee546e5e4bc3ec48b2a3ce2e67902021aaa284b7c1e7",
+      "source_sha256": "43d605955d3dbd4e50f3ee546e5e4bc3ec48b2a3ce2e67902021aaa284b7c1e7"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v2_2-v1/validation_sources/test_desktop_structured_memory_v2_2.py",
+      "bytes": 10406,
+      "sha256": "a8a4a0233791a57fdfdd24039b229a5e65e9612d3e6a4171ecbb96ed9550aac2",
+      "source_sha256": "a8a4a0233791a57fdfdd24039b229a5e65e9612d3e6a4171ecbb96ed9550aac2"
+    }
+  ]
+}

@@ -1,0 +1,1715 @@
+{
+  "source_directory": "runs/osexpert-sol-plain-control-v1",
+  "files": [
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/budget.json",
+      "bytes": 62200,
+      "sha256": "91f562c856e03abb38323b3152bcc75ef283f3eb52b743d13379c151dc02ddc6",
+      "source_sha256": "91f562c856e03abb38323b3152bcc75ef283f3eb52b743d13379c151dc02ddc6"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/budget.lock",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/environment.log",
+      "bytes": 85530,
+      "sha256": "0db2a946af6e0c9878a87d66da802bf35847894061c12897b1eec65fdb4b364e",
+      "source_sha256": "0db2a946af6e0c9878a87d66da802bf35847894061c12897b1eec65fdb4b364e"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/manifest.json",
+      "bytes": 10247,
+      "sha256": "668ade5bc52d78c32e1be53be761982020294d5b1bd99577799f2f82641a989e",
+      "source_sha256": "668ade5bc52d78c32e1be53be761982020294d5b1bd99577799f2f82641a989e"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/progress.json",
+      "bytes": 879,
+      "sha256": "a203afa2a1475dc4ef8b67a4df66a693d5549037013a93728a7a3c6c878bccf2",
+      "source_sha256": "a203afa2a1475dc4ef8b67a4df66a693d5549037013a93728a7a3c6c878bccf2"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/summary.json",
+      "bytes": 17502,
+      "sha256": "0ed068582d9ffc0e9fdd27befffbb1c428178a1e94b095c2f2beae6765a92913",
+      "source_sha256": "0ed068582d9ffc0e9fdd27befffbb1c428178a1e94b095c2f2beae6765a92913"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cache/osexpert_gimp_gimp_T2/2013eda7-cefd-5281-a3ec-0e1a924209e3_dog_with_background.xcf",
+      "bytes": 1914480,
+      "sha256": "b90c49fc2e01318c60c529df92fbbf6a79a96e24a9d9f2f3c79a35ef15f13a82",
+      "source_sha256": "b90c49fc2e01318c60c529df92fbbf6a79a96e24a9d9f2f3c79a35ef15f13a82"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cache/osexpert_gimp_gimp_T2/gimprc",
+      "bytes": 838,
+      "sha256": "8a9d8570f4501d543d8a7b5c2fe41d6faef57b30894d8b3b7e867a4e157161b0",
+      "source_sha256": "8a9d8570f4501d543d8a7b5c2fe41d6faef57b30894d8b3b7e867a4e157161b0"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cache/osexpert_libreoffice_calc_libreoffice_calc_T4/SmallBalanceSheet.xlsx",
+      "bytes": 8596,
+      "sha256": "5ea5419b3aeee9a04a34a447c7e865e174ac1527bcc787468dd8a103cacc1b27",
+      "source_sha256": "5ea5419b3aeee9a04a34a447c7e865e174ac1527bcc787468dd8a103cacc1b27"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cache/osexpert_libreoffice_calc_libreoffice_calc_T4/feabe989-3486-5876-ac6d-8a933ee71149_SmallBalanceSheet.xlsx",
+      "bytes": 11976,
+      "sha256": "4249084517378a0c24a0ff20b5e7b771942f2bf96dce95fbee22598d337fcc5a",
+      "source_sha256": "4249084517378a0c24a0ff20b5e7b771942f2bf96dce95fbee22598d337fcc5a"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cache/osexpert_libreoffice_calc_libreoffice_calc_T4/libreoffice_calcT4.xlsx",
+      "bytes": 8703,
+      "sha256": "39ec6c41b6d5323af2e16d44d043fe720408333df87b5b9d9e661d51ad995b55",
+      "source_sha256": "39ec6c41b6d5323af2e16d44d043fe720408333df87b5b9d9e661d51ad995b55"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cache/osexpert_libreoffice_calc_libreoffice_calc_T8/7a5fa42a-955e-5cf1-b561-0ceb80f3f239_Date_Budget_Variance_HideNA.xlsx",
+      "bytes": 12879,
+      "sha256": "a7620492c4de46012c92a06ea59ac1d6df4a2c49cb474cdb70dbae46f0675866",
+      "source_sha256": "a7620492c4de46012c92a06ea59ac1d6df4a2c49cb474cdb70dbae46f0675866"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cache/osexpert_libreoffice_calc_libreoffice_calc_T8/Date_Budget_Variance_HideNA.xlsx",
+      "bytes": 9003,
+      "sha256": "3559845bfcbcc2fc681ccbc8ce214479d27d9b37ba15bf188c055910be5b3bb8",
+      "source_sha256": "3559845bfcbcc2fc681ccbc8ce214479d27d9b37ba15bf188c055910be5b3bb8"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cache/osexpert_libreoffice_calc_libreoffice_calc_T8/libreoffice_calcT8.xlsx",
+      "bytes": 13246,
+      "sha256": "758f53e8e7f78707a064749370ad79f1b80cb5cf4c0b1ff5a790c8a2d96be3b1",
+      "source_sha256": "758f53e8e7f78707a064749370ad79f1b80cb5cf4c0b1ff5a790c8a2d96be3b1"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cache/osexpert_libreoffice_impress_libreoffice_impress_T2/13_0.pptx",
+      "bytes": 20738588,
+      "sha256": "1320e997e79f58f41f523124e1a55bc8d0bb463330a274b3dbf76c849b3c0075",
+      "source_sha256": "1320e997e79f58f41f523124e1a55bc8d0bb463330a274b3dbf76c849b3c0075"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cache/osexpert_libreoffice_impress_libreoffice_impress_T2/49d8a715-ff8f-5945-9d77-9a0129d362d6_13_0.pptx",
+      "bytes": 21578164,
+      "sha256": "ee71e0e479db834ca959f260c70e1058f3e47dce28b62a4b2faf8c42715c1958",
+      "source_sha256": "ee71e0e479db834ca959f260c70e1058f3e47dce28b62a4b2faf8c42715c1958"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cache/osexpert_libreoffice_impress_libreoffice_impress_T2/libreoffice_impressT2.pptx",
+      "bytes": 20738539,
+      "sha256": "420a343ca84fd905a002582effaff6ac343e2fe861c838548c7ce7ad35b9a25c",
+      "source_sha256": "420a343ca84fd905a002582effaff6ac343e2fe861c838548c7ce7ad35b9a25c"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cache/osexpert_libreoffice_writer_libreoffice_writer_T4/04 CHIN9505 EBook Purchasing info 2021 Jan.docx",
+      "bytes": 10599,
+      "sha256": "aecf4fcf782b4e35f6297d7673d354d2826bfa978d386a06a2e10e704fd04185",
+      "source_sha256": "aecf4fcf782b4e35f6297d7673d354d2826bfa978d386a06a2e10e704fd04185"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cache/osexpert_libreoffice_writer_libreoffice_writer_T4/84737a5f-8863-59df-abd2-29430b657ef2_04 CHIN9505 EBook Purchasing info 2021 Jan.docx",
+      "bytes": 13163,
+      "sha256": "efe354c69b84d33e87696922afb7b397a18167d19dbe8fabc64ff6931693f101",
+      "source_sha256": "efe354c69b84d33e87696922afb7b397a18167d19dbe8fabc64ff6931693f101"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cache/osexpert_libreoffice_writer_libreoffice_writer_T4/libreoffice_writerT4.docx",
+      "bytes": 10214,
+      "sha256": "97627302fc34eb1097e9203078740f2768ab07232880955bf840e2e13f0cd765",
+      "source_sha256": "97627302fc34eb1097e9203078740f2768ab07232880955bf840e2e13f0cd765"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/gimp/gimp_T2/0000.png",
+      "bytes": 6539,
+      "sha256": "262d36718ea038f52cf119cd58bd1a8ded97578b089ed8f8dd645f0c4e9273f6",
+      "source_sha256": "262d36718ea038f52cf119cd58bd1a8ded97578b089ed8f8dd645f0c4e9273f6"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/gimp/gimp_T2/0001.png",
+      "bytes": 1674296,
+      "sha256": "d107826639821222d573ff99ae15ef5e7b20b153b153d3a63fb237e7d1253fc6",
+      "source_sha256": "d107826639821222d573ff99ae15ef5e7b20b153b153d3a63fb237e7d1253fc6"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/gimp/gimp_T2/0002.png",
+      "bytes": 688600,
+      "sha256": "949667a72812ce2472ac69ebaf755b9a2dec205f538812110c2f5a45eca0c1e6",
+      "source_sha256": "949667a72812ce2472ac69ebaf755b9a2dec205f538812110c2f5a45eca0c1e6"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/gimp/gimp_T2/0003.png",
+      "bytes": 381385,
+      "sha256": "7ad67d9cdf3e0e906793a04f7e02655fca7caea540540759dfe12fb34c2645d5",
+      "source_sha256": "7ad67d9cdf3e0e906793a04f7e02655fca7caea540540759dfe12fb34c2645d5"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/gimp/gimp_T2/0004.png",
+      "bytes": 696705,
+      "sha256": "657e9df3c34f8f0d2d67effbb3946c08a6e7952780e0973f3c9d43113ad29cba",
+      "source_sha256": "657e9df3c34f8f0d2d67effbb3946c08a6e7952780e0973f3c9d43113ad29cba"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/gimp/gimp_T2/0005.png",
+      "bytes": 646287,
+      "sha256": "0fbd0fa88baea723bb04ae2c441fde8859228e5d93b73e9bcd498004c307fe70",
+      "source_sha256": "0fbd0fa88baea723bb04ae2c441fde8859228e5d93b73e9bcd498004c307fe70"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/gimp/gimp_T2/0006.png",
+      "bytes": 731389,
+      "sha256": "a8287a3525ce3c60a0810cb36a5287ba36473cf83b1a81cc67f1590556a259e0",
+      "source_sha256": "a8287a3525ce3c60a0810cb36a5287ba36473cf83b1a81cc67f1590556a259e0"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/gimp/gimp_T2/0007.png",
+      "bytes": 731389,
+      "sha256": "a8287a3525ce3c60a0810cb36a5287ba36473cf83b1a81cc67f1590556a259e0",
+      "source_sha256": "a8287a3525ce3c60a0810cb36a5287ba36473cf83b1a81cc67f1590556a259e0"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/gimp/gimp_T2/actions.jsonl",
+      "bytes": 2415,
+      "sha256": "9dc1e531ae1064665102228236f51b21d6f82ff877c18f5cad65a45e991243db",
+      "source_sha256": "9dc1e531ae1064665102228236f51b21d6f82ff877c18f5cad65a45e991243db"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/gimp/gimp_T2/agent_policy.json",
+      "bytes": 2969,
+      "sha256": "2b885462f375003ddf7ee5ff01d5bd3332ff478ff6e8f9ce45e3903dc6193e7e",
+      "source_sha256": "2b885462f375003ddf7ee5ff01d5bd3332ff478ff6e8f9ce45e3903dc6193e7e"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/gimp/gimp_T2/api_requests.jsonl",
+      "bytes": 10287,
+      "sha256": "8b5863b10e2004f9ec407598b895276f0f5f0fe1bd37e83ec2182e105726b209",
+      "source_sha256": "8b5863b10e2004f9ec407598b895276f0f5f0fe1bd37e83ec2182e105726b209"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/gimp/gimp_T2/grading_components.json",
+      "bytes": 134,
+      "sha256": "a71e753a53f352091fd0fb96ec7be0c9dca374d95c56a5350fddb1bec56c001a",
+      "source_sha256": "a71e753a53f352091fd0fb96ec7be0c9dca374d95c56a5350fddb1bec56c001a"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/gimp/gimp_T2/result.txt",
+      "bytes": 3,
+      "sha256": "d0ff5974b6aa52cf562bea5921840c032a860a91a3512f7fe8f768f6bbe005f6",
+      "source_sha256": "d0ff5974b6aa52cf562bea5921840c032a860a91a3512f7fe8f768f6bbe005f6"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/gimp/gimp_T2/summary.json",
+      "bytes": 1019,
+      "sha256": "9e3d2bae628f9c3b8007a5a8a54b0332edb832a88c609b0904cdc8d03f572520",
+      "source_sha256": "9e3d2bae628f9c3b8007a5a8a54b0332edb832a88c609b0904cdc8d03f572520"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/gimp/gimp_T2/task.json",
+      "bytes": 2701,
+      "sha256": "62bcda1e4e999f36b0a09e9e2e17225d294da987aae0a3b4cd47a18bf8540ed2",
+      "source_sha256": "62bcda1e4e999f36b0a09e9e2e17225d294da987aae0a3b4cd47a18bf8540ed2"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/gimp/gimp_T2/trajectory.json",
+      "bytes": 7486208,
+      "sha256": "ed3ebb18444a5e2f551b94f52ec6c527f34bc447d2e914e6174a755faeb66157",
+      "source_sha256": "ed3ebb18444a5e2f551b94f52ec6c527f34bc447d2e914e6174a755faeb66157"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/gimp/gimp_T2/payload_audit/45808317025dfd99a51931a38068de3a6ec5f3dd7d66dc691776500aede100fe.json.gz",
+      "bytes": 2386158,
+      "sha256": "63e0d1304c56d53f8b34a59df3949f374d79f4d9e194131a9a36da38cfd5b62f",
+      "source_sha256": "63e0d1304c56d53f8b34a59df3949f374d79f4d9e194131a9a36da38cfd5b62f"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/gimp/gimp_T2/payload_audit/5654a4c8aa9a21d850216c7f1df80829fde6bbd4f632c6dc3200f01ac36f307e.json.gz",
+      "bytes": 1693946,
+      "sha256": "fa178db6312922f7ae775674e52f5182f4e245b8e5f7604682de9efd2730077b",
+      "source_sha256": "fa178db6312922f7ae775674e52f5182f4e245b8e5f7604682de9efd2730077b"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/gimp/gimp_T2/payload_audit/8623599e67f3e3b6ff44b810ba0394b55c9a8e0ec769d4d60fffc8dc11cce06b.json.gz",
+      "bytes": 3468920,
+      "sha256": "b6fdc960accaed5be027004bdbc530894f6dd3fc12d10c087d8c2ebb09e7ceb6",
+      "source_sha256": "b6fdc960accaed5be027004bdbc530894f6dd3fc12d10c087d8c2ebb09e7ceb6"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/gimp/gimp_T2/payload_audit/b6a4f98de2df71047d068195e6d6480a8c625db8fce87234ebced711928ff349.json.gz",
+      "bytes": 5590690,
+      "sha256": "e7c4821997b55879f76375c716bc3018b21a7cd5f758f139868944c0ee5442e0",
+      "source_sha256": "e7c4821997b55879f76375c716bc3018b21a7cd5f758f139868944c0ee5442e0"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/gimp/gimp_T2/payload_audit/c4dc6cf50412bb92638ee0b096de4db26417f3c5a0a0a14aa7f5256cb9a38372.json.gz",
+      "bytes": 4118937,
+      "sha256": "69207d6f4aeb17d32e3ceee2e8a48d0dff17c97edccd7b33b3bd4b78e86f351f",
+      "source_sha256": "69207d6f4aeb17d32e3ceee2e8a48d0dff17c97edccd7b33b3bd4b78e86f351f"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/gimp/gimp_T2/payload_audit/d61a08b26a7194fc4ae0352a046e03d1f02d99ecd18aaa3b76cb538870ba4b06.json.gz",
+      "bytes": 4854827,
+      "sha256": "d0a58c128e58366f1f86735bc4f349d1236b85b06bce66c2295d13f24120781c",
+      "source_sha256": "d0a58c128e58366f1f86735bc4f349d1236b85b06bce66c2295d13f24120781c"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/gimp/gimp_T2/payload_audit/f0c3c0ae892391176cd08e34672bc7b11117e56a6ede648ce6c9bca74c651bb3.json.gz",
+      "bytes": 2767637,
+      "sha256": "50609c2d7a18295438f2e3c4d247c5ad441940432bb0a5a8bea7fa5ddc98db6e",
+      "source_sha256": "50609c2d7a18295438f2e3c4d247c5ad441940432bb0a5a8bea7fa5ddc98db6e"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/gimp/gimp_T2/payload_audit/fc0e308f2a7b81d35ffa1539f95fbe7a2c06ae87bb1a9979c446981de13c3f3a.json.gz",
+      "bytes": 2768,
+      "sha256": "b66e0c21b812b7b1163d5216d03ed731d1fa9aa74089c7362978a2e7e5c4c7d1",
+      "source_sha256": "b66e0c21b812b7b1163d5216d03ed731d1fa9aa74089c7362978a2e7e5c4c7d1"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/gimp/gimp_T2/payload_audit/response-0001-01.json.gz",
+      "bytes": 1537,
+      "sha256": "56a7f460243bafcc7d52f5447cab5078015b9a9e6b840cd4e6e1fca401ad1587",
+      "source_sha256": "56a7f460243bafcc7d52f5447cab5078015b9a9e6b840cd4e6e1fca401ad1587"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/gimp/gimp_T2/payload_audit/response-0002-01.json.gz",
+      "bytes": 1564,
+      "sha256": "7a9059922c7bae85a97830bbc08322bf1290d3d90bc6367feee43999e5504b8b",
+      "source_sha256": "7a9059922c7bae85a97830bbc08322bf1290d3d90bc6367feee43999e5504b8b"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/gimp/gimp_T2/payload_audit/response-0003-01.json.gz",
+      "bytes": 1571,
+      "sha256": "ef33310320a4d8c1a00fe35781007903b3e1b82a9dfbb5c840f8c9480886a77c",
+      "source_sha256": "ef33310320a4d8c1a00fe35781007903b3e1b82a9dfbb5c840f8c9480886a77c"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/gimp/gimp_T2/payload_audit/response-0004-01.json.gz",
+      "bytes": 1597,
+      "sha256": "c4cfe6f821c9c3899144c7e32a334e457a9831da0501a4732c5839c316503c2f",
+      "source_sha256": "c4cfe6f821c9c3899144c7e32a334e457a9831da0501a4732c5839c316503c2f"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/gimp/gimp_T2/payload_audit/response-0005-01.json.gz",
+      "bytes": 1570,
+      "sha256": "0fa6522abcbcf95fd20831cccb04b88cb2d2186a24a9b5dc530cda9e1cf0db69",
+      "source_sha256": "0fa6522abcbcf95fd20831cccb04b88cb2d2186a24a9b5dc530cda9e1cf0db69"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/gimp/gimp_T2/payload_audit/response-0006-01.json.gz",
+      "bytes": 1550,
+      "sha256": "5c5c7f3ceb7bd6ec5bf61b94c517a39760dae2eb6d44322b0a821f293acc4ccd",
+      "source_sha256": "5c5c7f3ceb7bd6ec5bf61b94c517a39760dae2eb6d44322b0a821f293acc4ccd"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/gimp/gimp_T2/payload_audit/response-0007-01.json.gz",
+      "bytes": 1517,
+      "sha256": "0212bc90c8a7989cc1d5669880eb60a4071137f5ea4fd96ff6bfdd1397f5e746",
+      "source_sha256": "0212bc90c8a7989cc1d5669880eb60a4071137f5ea4fd96ff6bfdd1397f5e746"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/gimp/gimp_T2/payload_audit/response-0008-01.json.gz",
+      "bytes": 1535,
+      "sha256": "6a86faa80979651f30904a351c006a6097f5cf731c60bf7a083c8128c5b61c81",
+      "source_sha256": "6a86faa80979651f30904a351c006a6097f5cf731c60bf7a083c8128c5b61c81"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T4/0000.png",
+      "bytes": 166060,
+      "sha256": "165103a0b0761a284ce31678a3226fb4263898e084c3b10f340feff4f63df869",
+      "source_sha256": "165103a0b0761a284ce31678a3226fb4263898e084c3b10f340feff4f63df869"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T4/0001.png",
+      "bytes": 181999,
+      "sha256": "a27857640d058c20fdf61021ab5a84bc53e8c955a7f6f78c02450506d2ca3d98",
+      "source_sha256": "a27857640d058c20fdf61021ab5a84bc53e8c955a7f6f78c02450506d2ca3d98"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T4/0002.png",
+      "bytes": 232249,
+      "sha256": "1a30f89c3f51309e973153bb68f5d15e6f000cb8890090977fc1890b18e34755",
+      "source_sha256": "1a30f89c3f51309e973153bb68f5d15e6f000cb8890090977fc1890b18e34755"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T4/0003.png",
+      "bytes": 149454,
+      "sha256": "a40d3c39f067776254e1495812d7d075151c3731d4df8ec109b0b5db14299a86",
+      "source_sha256": "a40d3c39f067776254e1495812d7d075151c3731d4df8ec109b0b5db14299a86"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T4/0004.png",
+      "bytes": 225655,
+      "sha256": "131ea1a7f2e661ffc193d985090480bad99732b140c83a15c601a4ebc8815ee8",
+      "source_sha256": "131ea1a7f2e661ffc193d985090480bad99732b140c83a15c601a4ebc8815ee8"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T4/0005.png",
+      "bytes": 166590,
+      "sha256": "bd39f4c0ca2f9b86cd39f95fd3cb01fb9878063c8b9fb27a59c8e50c009995d6",
+      "source_sha256": "bd39f4c0ca2f9b86cd39f95fd3cb01fb9878063c8b9fb27a59c8e50c009995d6"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T4/0006.png",
+      "bytes": 184746,
+      "sha256": "d5ed9fbd86688fe2a2bc471a5c07e6ce69f40371d3eb8b5c75186e198a33a2e7",
+      "source_sha256": "d5ed9fbd86688fe2a2bc471a5c07e6ce69f40371d3eb8b5c75186e198a33a2e7"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T4/0007.png",
+      "bytes": 166413,
+      "sha256": "8d425e0a2601ca58008900d22e07df20e382dd978a4511fdd12aedcfccddd8a3",
+      "source_sha256": "8d425e0a2601ca58008900d22e07df20e382dd978a4511fdd12aedcfccddd8a3"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T4/0008.png",
+      "bytes": 166413,
+      "sha256": "8d425e0a2601ca58008900d22e07df20e382dd978a4511fdd12aedcfccddd8a3",
+      "source_sha256": "8d425e0a2601ca58008900d22e07df20e382dd978a4511fdd12aedcfccddd8a3"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T4/actions.jsonl",
+      "bytes": 4517,
+      "sha256": "10e6a5466afbcfea5b6be22902edfab5849e3eea7fe430395fabb695aebeb724",
+      "source_sha256": "10e6a5466afbcfea5b6be22902edfab5849e3eea7fe430395fabb695aebeb724"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T4/agent_policy.json",
+      "bytes": 2969,
+      "sha256": "2b885462f375003ddf7ee5ff01d5bd3332ff478ff6e8f9ce45e3903dc6193e7e",
+      "source_sha256": "2b885462f375003ddf7ee5ff01d5bd3332ff478ff6e8f9ce45e3903dc6193e7e"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T4/api_requests.jsonl",
+      "bytes": 11609,
+      "sha256": "2808940e28939ac096f74a9ed4e33c1c48cd32a439170bd53054847af6c73198",
+      "source_sha256": "2808940e28939ac096f74a9ed4e33c1c48cd32a439170bd53054847af6c73198"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T4/grading_components.json",
+      "bytes": 61,
+      "sha256": "e3e5a01b4167790153fe7c1eaec1635fa02568d8c0582a64f1601c610afcb9ed",
+      "source_sha256": "e3e5a01b4167790153fe7c1eaec1635fa02568d8c0582a64f1601c610afcb9ed"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T4/result.txt",
+      "bytes": 3,
+      "sha256": "d0ff5974b6aa52cf562bea5921840c032a860a91a3512f7fe8f768f6bbe005f6",
+      "source_sha256": "d0ff5974b6aa52cf562bea5921840c032a860a91a3512f7fe8f768f6bbe005f6"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T4/summary.json",
+      "bytes": 1049,
+      "sha256": "3b586bc855adc9e2344243878cfab20e17a631ccc1a08cb6cf6253cd06a10426",
+      "source_sha256": "3b586bc855adc9e2344243878cfab20e17a631ccc1a08cb6cf6253cd06a10426"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T4/task.json",
+      "bytes": 2923,
+      "sha256": "76870721a0bad0208305b10c6e1d1128746e71f758f5c47ad68a3921a707d012",
+      "source_sha256": "76870721a0bad0208305b10c6e1d1128746e71f758f5c47ad68a3921a707d012"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T4/trajectory.json",
+      "bytes": 2587127,
+      "sha256": "ae7f8572b36d7a24b3f905420fb0a82b625bc2e654c3a887ccbf1d735c406a11",
+      "source_sha256": "ae7f8572b36d7a24b3f905420fb0a82b625bc2e654c3a887ccbf1d735c406a11"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T4/payload_audit/0840ee7821a6778aebb2e982af7219a41376770311a27a4d2ca82b3d674cbb31.json.gz",
+      "bytes": 1415258,
+      "sha256": "581d15a1ebce753e73b8f427f3542aaa2a2b7d54dfdb7972fe730039814cc96c",
+      "source_sha256": "581d15a1ebce753e73b8f427f3542aaa2a2b7d54dfdb7972fe730039814cc96c"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T4/payload_audit/1a4b7c6cb996f4a53afa9702acf1d85e350ce07fa8ae185141ad707eb4533a38.json.gz",
+      "bytes": 545642,
+      "sha256": "a09e87469a030d127129d6ffede97ef87072d6c7d3b4febcd79899d10fb69481",
+      "source_sha256": "a09e87469a030d127129d6ffede97ef87072d6c7d3b4febcd79899d10fb69481"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T4/payload_audit/38be63a7182d6e0fd8bb8db5b1d14ef68756fcebe8808141084b713a261e8230.json.gz",
+      "bytes": 1073740,
+      "sha256": "4bc929ce8942ed092ca7a50f813e9ac2073e5cb5431161b241b3abaab85af7a1",
+      "source_sha256": "4bc929ce8942ed092ca7a50f813e9ac2073e5cb5431161b241b3abaab85af7a1"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T4/payload_audit/451d43f454ef5b219afba8bbe0548bb08590f62c3adc9dd68dc6113c0d5b1277.json.gz",
+      "bytes": 912563,
+      "sha256": "6e96c6d3f36480d517a600c2f4a654d996fb8262b57e73fa1cdf25286cbdf25a",
+      "source_sha256": "6e96c6d3f36480d517a600c2f4a654d996fb8262b57e73fa1cdf25286cbdf25a"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T4/payload_audit/60718873cf0ccb56cb5a68bbbc49c9d7cbeebe1884899cd6ad19da40decae78a.json.gz",
+      "bytes": 139003,
+      "sha256": "74bfaf727b6e18a25f07a3c696321b1e9bfc2acd5bd22be3cacc71c88ea96e0f",
+      "source_sha256": "74bfaf727b6e18a25f07a3c696321b1e9bfc2acd5bd22be3cacc71c88ea96e0f"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T4/payload_audit/7ddb8f751bf276540d8c017cec8b4f1c45401f2e50e47aecd203cc30eaae271b.json.gz",
+      "bytes": 1575601,
+      "sha256": "92be20a568407b56954851d7149d9c90a5d3c6a1a7ed737c5ac15aa6f0707dfd",
+      "source_sha256": "92be20a568407b56954851d7149d9c90a5d3c6a1a7ed737c5ac15aa6f0707dfd"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T4/payload_audit/859ce94a32378e07aba3da5ac2562f08c12df5552945320a674abcb5a68d01fd.json.gz",
+      "bytes": 316347,
+      "sha256": "97fe599851f3269badde826ed8aa3f81ee4fca8addb478c2aa506e2489933670",
+      "source_sha256": "97fe599851f3269badde826ed8aa3f81ee4fca8addb478c2aa506e2489933670"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T4/payload_audit/f8023b4e5615b6d2d59943f727ee5f365c2ee16ba49f2d67eb532e194d17067a.json.gz",
+      "bytes": 1254820,
+      "sha256": "af52563f185401c50714749e1a89a978750f73b5c6eecf0ecad28d7b61868eeb",
+      "source_sha256": "af52563f185401c50714749e1a89a978750f73b5c6eecf0ecad28d7b61868eeb"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T4/payload_audit/ff157b8a2e197512a798712c0e2d6b9ebb1a707be96d66f9a42cf008b4422b6b.json.gz",
+      "bytes": 690205,
+      "sha256": "14a8376e8bd814ff19343298224ed8101c342e197f146804fda0d1d817845317",
+      "source_sha256": "14a8376e8bd814ff19343298224ed8101c342e197f146804fda0d1d817845317"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T4/payload_audit/response-0001-01.json.gz",
+      "bytes": 1636,
+      "sha256": "068b8b7d821d66af93d8dc22945248a4fa379529c5e50ed75c66afd11531f829",
+      "source_sha256": "068b8b7d821d66af93d8dc22945248a4fa379529c5e50ed75c66afd11531f829"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T4/payload_audit/response-0002-01.json.gz",
+      "bytes": 1613,
+      "sha256": "2d983c580c9834db834f4e3367af0dfef57a1f1ea51d165af41759c05cd00f82",
+      "source_sha256": "2d983c580c9834db834f4e3367af0dfef57a1f1ea51d165af41759c05cd00f82"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T4/payload_audit/response-0003-01.json.gz",
+      "bytes": 1602,
+      "sha256": "cd1df9fde43fc864f97437a473bc6d91e6803a0b9e0d3dbf4e8518acb019510b",
+      "source_sha256": "cd1df9fde43fc864f97437a473bc6d91e6803a0b9e0d3dbf4e8518acb019510b"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T4/payload_audit/response-0004-01.json.gz",
+      "bytes": 1740,
+      "sha256": "8688c310482b5d173b72d170ac1f2225b63cdeb05d9b9a347f14b3d306cae1d5",
+      "source_sha256": "8688c310482b5d173b72d170ac1f2225b63cdeb05d9b9a347f14b3d306cae1d5"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T4/payload_audit/response-0005-01.json.gz",
+      "bytes": 1684,
+      "sha256": "c88c50e905de3adc9c47c850536759181a24c9a9cdc76dd7a7ace22710604205",
+      "source_sha256": "c88c50e905de3adc9c47c850536759181a24c9a9cdc76dd7a7ace22710604205"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T4/payload_audit/response-0006-01.json.gz",
+      "bytes": 3161,
+      "sha256": "b9d00650d5594921f4c1c80888d24dc19be1f5a09bd0a4b5ad8d60ee4188afa0",
+      "source_sha256": "b9d00650d5594921f4c1c80888d24dc19be1f5a09bd0a4b5ad8d60ee4188afa0"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T4/payload_audit/response-0007-01.json.gz",
+      "bytes": 1571,
+      "sha256": "f9089611f18fa290ddb8312f9cd878ea896a311dab434977717012f52157abbf",
+      "source_sha256": "f9089611f18fa290ddb8312f9cd878ea896a311dab434977717012f52157abbf"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T4/payload_audit/response-0008-01.json.gz",
+      "bytes": 1523,
+      "sha256": "d787cddfc163cff508e34ab5958dab9e82ea135adc627788167555a6e022917e",
+      "source_sha256": "d787cddfc163cff508e34ab5958dab9e82ea135adc627788167555a6e022917e"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T4/payload_audit/response-0009-01.json.gz",
+      "bytes": 1414,
+      "sha256": "c5ecd98024f480afad33167fc5a50639e9d7d64cec691d43ade222ddbec9ff67",
+      "source_sha256": "c5ecd98024f480afad33167fc5a50639e9d7d64cec691d43ade222ddbec9ff67"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/0000.png",
+      "bytes": 207714,
+      "sha256": "b08a6efb7d5fb8b1b2a747dd30e5341796d8245b98bf3fae0b5f0370b24adc6c",
+      "source_sha256": "b08a6efb7d5fb8b1b2a747dd30e5341796d8245b98bf3fae0b5f0370b24adc6c"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/0001.png",
+      "bytes": 245997,
+      "sha256": "6016432571b7f69d440dc599fffeca53128e8f36b7617d103ba1a97a6ecbd436",
+      "source_sha256": "6016432571b7f69d440dc599fffeca53128e8f36b7617d103ba1a97a6ecbd436"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/0002.png",
+      "bytes": 256162,
+      "sha256": "0c3ea8e5899d5bb86003fe8e7d87682e5dcae5b1003301992ce30d8552baca8f",
+      "source_sha256": "0c3ea8e5899d5bb86003fe8e7d87682e5dcae5b1003301992ce30d8552baca8f"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/0003.png",
+      "bytes": 213267,
+      "sha256": "9831c02df169f8eacf5e66b2fc66c69b705d5f34760e5587b79be4f308fc021c",
+      "source_sha256": "9831c02df169f8eacf5e66b2fc66c69b705d5f34760e5587b79be4f308fc021c"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/0004.png",
+      "bytes": 232559,
+      "sha256": "775a048cd7e8f49335ad65e6a92655995db65196a35874b58655e6f2b7595e9a",
+      "source_sha256": "775a048cd7e8f49335ad65e6a92655995db65196a35874b58655e6f2b7595e9a"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/0005.png",
+      "bytes": 236291,
+      "sha256": "cb79509e591a527b8962344b1a1d1d43240beecd9bd876712e31afa3ef0080ed",
+      "source_sha256": "cb79509e591a527b8962344b1a1d1d43240beecd9bd876712e31afa3ef0080ed"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/0006.png",
+      "bytes": 236314,
+      "sha256": "e7a49ac733e466414264d93ef113dc6e975fefc76dd2ebb34b46d83151de8314",
+      "source_sha256": "e7a49ac733e466414264d93ef113dc6e975fefc76dd2ebb34b46d83151de8314"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/0007.png",
+      "bytes": 227905,
+      "sha256": "a81afde59bd6696a1050694b93bffb5c1adcdc14e18b82e201c5a9283975feac",
+      "source_sha256": "a81afde59bd6696a1050694b93bffb5c1adcdc14e18b82e201c5a9283975feac"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/0008.png",
+      "bytes": 233984,
+      "sha256": "1f5d69e21e8ae1198d58704ee28e2358339f5c5fa58100f30dc8b6bc02e95e0c",
+      "source_sha256": "1f5d69e21e8ae1198d58704ee28e2358339f5c5fa58100f30dc8b6bc02e95e0c"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/0009.png",
+      "bytes": 238473,
+      "sha256": "c6dc8a4e22f6e85bc816b277dd3801c4bf9ecf2d7113bdf679dd59ae5f5a20f7",
+      "source_sha256": "c6dc8a4e22f6e85bc816b277dd3801c4bf9ecf2d7113bdf679dd59ae5f5a20f7"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/0010.png",
+      "bytes": 248295,
+      "sha256": "3a23982095ade0bef0a3cb30007d709569c8b352fe22a8430bf26abd12dd85b1",
+      "source_sha256": "3a23982095ade0bef0a3cb30007d709569c8b352fe22a8430bf26abd12dd85b1"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/0011.png",
+      "bytes": 273925,
+      "sha256": "9e5c7211e0b8d8b0835a568ec278191a8c202b7780aa82ee8bb2638f5dbe97ae",
+      "source_sha256": "9e5c7211e0b8d8b0835a568ec278191a8c202b7780aa82ee8bb2638f5dbe97ae"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/0012.png",
+      "bytes": 234396,
+      "sha256": "73f314d30491c9e29bed80f279aa8c2218c966459db217fd8df6a383b65aa6b7",
+      "source_sha256": "73f314d30491c9e29bed80f279aa8c2218c966459db217fd8df6a383b65aa6b7"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/0013.png",
+      "bytes": 236069,
+      "sha256": "638848ea0de1316ab0e21504236402d9ca0ac217c9f51080bc352cb54bf43455",
+      "source_sha256": "638848ea0de1316ab0e21504236402d9ca0ac217c9f51080bc352cb54bf43455"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/0014.png",
+      "bytes": 242331,
+      "sha256": "bf1e4d53da24a7c3bc5d3cfcd58eb7ec4297e817505dcef97c78751fa92c89e0",
+      "source_sha256": "bf1e4d53da24a7c3bc5d3cfcd58eb7ec4297e817505dcef97c78751fa92c89e0"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/0015.png",
+      "bytes": 236029,
+      "sha256": "aab327046e8dc48f65bba783f77d4a62170111beba9ab5a1ddfc042ef36edbb0",
+      "source_sha256": "aab327046e8dc48f65bba783f77d4a62170111beba9ab5a1ddfc042ef36edbb0"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/0016.png",
+      "bytes": 236029,
+      "sha256": "aab327046e8dc48f65bba783f77d4a62170111beba9ab5a1ddfc042ef36edbb0",
+      "source_sha256": "aab327046e8dc48f65bba783f77d4a62170111beba9ab5a1ddfc042ef36edbb0"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/actions.jsonl",
+      "bytes": 9150,
+      "sha256": "1985649506b25ab2fea64bf52a6273c0da5cf319d7244f4081fd5c51c708042a",
+      "source_sha256": "1985649506b25ab2fea64bf52a6273c0da5cf319d7244f4081fd5c51c708042a"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/agent_policy.json",
+      "bytes": 2969,
+      "sha256": "2b885462f375003ddf7ee5ff01d5bd3332ff478ff6e8f9ce45e3903dc6193e7e",
+      "source_sha256": "2b885462f375003ddf7ee5ff01d5bd3332ff478ff6e8f9ce45e3903dc6193e7e"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/api_requests.jsonl",
+      "bytes": 22128,
+      "sha256": "e2c07742b3d93e29f8472286e23a88f629400e4734e172c65d1b4360b39711b4",
+      "source_sha256": "e2c07742b3d93e29f8472286e23a88f629400e4734e172c65d1b4360b39711b4"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/grading_components.json",
+      "bytes": 61,
+      "sha256": "115ae5ba6e1aced2e9f369c5a1a2b6ebefb305bb478b7540ea71d0f77033a9b0",
+      "source_sha256": "115ae5ba6e1aced2e9f369c5a1a2b6ebefb305bb478b7540ea71d0f77033a9b0"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/result.txt",
+      "bytes": 3,
+      "sha256": "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7",
+      "source_sha256": "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/summary.json",
+      "bytes": 1073,
+      "sha256": "a5d85a8b544a9914884f91b78b5602a279d185e31f5fe660f8d050ebc0789b9a",
+      "source_sha256": "a5d85a8b544a9914884f91b78b5602a279d185e31f5fe660f8d050ebc0789b9a"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/task.json",
+      "bytes": 3089,
+      "sha256": "ce6a1df7b0a0ae9d9baa9415e2f0852f830a5e411220911f157a78fd34b0e9ed",
+      "source_sha256": "ce6a1df7b0a0ae9d9baa9415e2f0852f830a5e411220911f157a78fd34b0e9ed"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/trajectory.json",
+      "bytes": 5849782,
+      "sha256": "39b693e225f0055b01c0dbe73580d60ddd233219f7c92379da2eda49bcb1103a",
+      "source_sha256": "39b693e225f0055b01c0dbe73580d60ddd233219f7c92379da2eda49bcb1103a"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/payload_audit/08ea1cae017cfc547c9ebce40d72acfc7c362c9c0d3116effed7d9da4ce845d2.json.gz",
+      "bytes": 2446229,
+      "sha256": "ddb0baf83fc2298c412fad2820b589ed9a1ede9c74fe9bdf0cb897d595624a1f",
+      "source_sha256": "ddb0baf83fc2298c412fad2820b589ed9a1ede9c74fe9bdf0cb897d595624a1f"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/payload_audit/225e509549915b91cc0f67922838342287cad275daeb04b50d9e58b0262073fa.json.gz",
+      "bytes": 1298471,
+      "sha256": "34bde27bce69539e5bca29ad404a8b9fd76b2d727b8e5dbad0e8b08bf97695ce",
+      "source_sha256": "34bde27bce69539e5bca29ad404a8b9fd76b2d727b8e5dbad0e8b08bf97695ce"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/payload_audit/3b7a95210ad1449a2845621cb8765f8fba13c8d85863494e9990edeed5a8955f.json.gz",
+      "bytes": 3858628,
+      "sha256": "365597f73a51e1471a69b7b790a3dcaa6481e0b5d1fd617fdac69a98efcd1c0f",
+      "source_sha256": "365597f73a51e1471a69b7b790a3dcaa6481e0b5d1fd617fdac69a98efcd1c0f"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/payload_audit/45b3fea15952a22aa8885891172d82d934537d337c45e4cf4c3f3eb9172fedd2.json.gz",
+      "bytes": 1527132,
+      "sha256": "13898a0dd124994aaadbe0189c3c114460c87f4287d405730f93186a0113313b",
+      "source_sha256": "13898a0dd124994aaadbe0189c3c114460c87f4287d405730f93186a0113313b"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/payload_audit/61952979d54acb984ef9cbf54b566aae35c03e9da9ad2e96b6caa1b89eda5986.json.gz",
+      "bytes": 3632255,
+      "sha256": "5f283a9f72ef9d62ac04044923cf2f6ea034fd955918bfe9c4fec1873e76a7b6",
+      "source_sha256": "5f283a9f72ef9d62ac04044923cf2f6ea034fd955918bfe9c4fec1873e76a7b6"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/payload_audit/8830c4ad9a0b585b0f738d98734db550e577ff792dfd92b8cb4b2dfeb13caa5d.json.gz",
+      "bytes": 387629,
+      "sha256": "364a769102d55dfe9920cfe75c4e7635b377bf6cd3a421156eebf5bae4e06d0a",
+      "source_sha256": "364a769102d55dfe9920cfe75c4e7635b377bf6cd3a421156eebf5bae4e06d0a"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/payload_audit/91f3357d2c56b41f150bd9be67ed43b76af0be42efd5d56f4e32b8c03f10c26f.json.gz",
+      "bytes": 3170445,
+      "sha256": "e274164a241a2970b78cdcf3cee34ff17172be2fade1fbf3e961ee753454131a",
+      "source_sha256": "e274164a241a2970b78cdcf3cee34ff17172be2fade1fbf3e961ee753454131a"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/payload_audit/92bd1d341aad5ea22f4d795499041d7c005c49d84569632771200df8a51b36b0.json.gz",
+      "bytes": 150589,
+      "sha256": "99e85eb3da52be3a4b263734f6550ab56b9c3e81775c5d04b7eb2243e1c9b1e0",
+      "source_sha256": "99e85eb3da52be3a4b263734f6550ab56b9c3e81775c5d04b7eb2243e1c9b1e0"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/payload_audit/949c070680579f1554144a5b45d59ec4bbb05068d5527d37f5db1d8f3a4f8461.json.gz",
+      "bytes": 843544,
+      "sha256": "f614bad0ffa64aeca2d85d7381fe234d601b23a04215caafadaf25713833a9e7",
+      "source_sha256": "f614bad0ffa64aeca2d85d7381fe234d601b23a04215caafadaf25713833a9e7"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/payload_audit/96bbd81f7b1d8ffc663189a63644bd29a0c81386dc27790c2e2ad004b0aecd99.json.gz",
+      "bytes": 2716761,
+      "sha256": "4aefcb87351bc94bbec386efb54769d5ced8970d050dc894fe84c2cf7f8c717e",
+      "source_sha256": "4aefcb87351bc94bbec386efb54769d5ced8970d050dc894fe84c2cf7f8c717e"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/payload_audit/a5db5b23e8ecaf31d9c3445de2d828872adb4c5edce7ad21ddc7cd01b3dfd5cb.json.gz",
+      "bytes": 638883,
+      "sha256": "3b07d1502c77f6af276701d91094c5b05d9f033c495329283ca0e288cbb5e059",
+      "source_sha256": "3b07d1502c77f6af276701d91094c5b05d9f033c495329283ca0e288cbb5e059"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/payload_audit/a92f0aca16f7502f42c09830513dbf1ca908485087397f1cad87efb47f47f24b.json.gz",
+      "bytes": 2942377,
+      "sha256": "8d8ededf703b851d6fd1e6afaa2ef35939d30b5e290c91dd74dcf77f3ac5a441",
+      "source_sha256": "8d8ededf703b851d6fd1e6afaa2ef35939d30b5e290c91dd74dcf77f3ac5a441"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/payload_audit/b05507ffa3601884a885d2e3c90389f868e18816743c471e390012c3914959bf.json.gz",
+      "bytes": 2204615,
+      "sha256": "82deaaa3902bc28ddc5678236cfa28e74d099473c076ba328bf5eaa33ec83b71",
+      "source_sha256": "82deaaa3902bc28ddc5678236cfa28e74d099473c076ba328bf5eaa33ec83b71"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/payload_audit/bd5bbb1b3d6b254769bdb5be2d43c5553d4bd0b07dbf6313782a45c9b7d95fce.json.gz",
+      "bytes": 3405780,
+      "sha256": "1674cf3134a1b8d9aa24d1625ca8e53023ea3e853c01a9c93bb85459edac1838",
+      "source_sha256": "1674cf3134a1b8d9aa24d1625ca8e53023ea3e853c01a9c93bb85459edac1838"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/payload_audit/d8da5e23932cc82288a4dc423797a685c7ee70771e457f3999be98ab98779654.json.gz",
+      "bytes": 1973094,
+      "sha256": "89d6f5ce9471660c2146d0f4767e802eee22a2c59190918812b6eb441f590e10",
+      "source_sha256": "89d6f5ce9471660c2146d0f4767e802eee22a2c59190918812b6eb441f590e10"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/payload_audit/f3291fd6d7167714173f77735548c95f2d5025917e397a85db357eb197fa4968.json.gz",
+      "bytes": 1068568,
+      "sha256": "8d31518bfe536c71c9a23ae521dfe9c7c952ddb72415a1193bfcdfb74ae58389",
+      "source_sha256": "8d31518bfe536c71c9a23ae521dfe9c7c952ddb72415a1193bfcdfb74ae58389"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/payload_audit/f5dc1bc4df71507ef7bb7ab632f38d68fa3b6667adf9802c27714e47ab47f8cb.json.gz",
+      "bytes": 1747121,
+      "sha256": "58d967fe64eadb2a07ae360c77974434274684f3d73a93fb6ccad75f5bb82293",
+      "source_sha256": "58d967fe64eadb2a07ae360c77974434274684f3d73a93fb6ccad75f5bb82293"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/payload_audit/response-0001-01.json.gz",
+      "bytes": 1554,
+      "sha256": "6a09467b120e7aa8303a3cff5ca02aa1c2107f205e2ea32d5d7006177bddf318",
+      "source_sha256": "6a09467b120e7aa8303a3cff5ca02aa1c2107f205e2ea32d5d7006177bddf318"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/payload_audit/response-0002-01.json.gz",
+      "bytes": 4650,
+      "sha256": "c869ff8b5c1e521cb0848b88961a68cdd9bea89fdab1de83f0f56c2d40cc910f",
+      "source_sha256": "c869ff8b5c1e521cb0848b88961a68cdd9bea89fdab1de83f0f56c2d40cc910f"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/payload_audit/response-0003-01.json.gz",
+      "bytes": 3242,
+      "sha256": "5199a05906828c40cd840dfabd8dd7583afabbb60c9c4135e35cee8e9cd72fb4",
+      "source_sha256": "5199a05906828c40cd840dfabd8dd7583afabbb60c9c4135e35cee8e9cd72fb4"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/payload_audit/response-0004-01.json.gz",
+      "bytes": 4637,
+      "sha256": "2855992e50d93c211c39de2ae1be9b011f36c876e21327d5985243c0811e64aa",
+      "source_sha256": "2855992e50d93c211c39de2ae1be9b011f36c876e21327d5985243c0811e64aa"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/payload_audit/response-0005-01.json.gz",
+      "bytes": 4444,
+      "sha256": "97fbbd6200f61d19c0a14a18b43a917a8f0a09b3d8a3504637780b117b9a2961",
+      "source_sha256": "97fbbd6200f61d19c0a14a18b43a917a8f0a09b3d8a3504637780b117b9a2961"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/payload_audit/response-0006-01.json.gz",
+      "bytes": 3308,
+      "sha256": "f81c8b1c57e39c6e499227c7ead6b2e7fa02d29d10b37ca7b3e397d840b09c70",
+      "source_sha256": "f81c8b1c57e39c6e499227c7ead6b2e7fa02d29d10b37ca7b3e397d840b09c70"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/payload_audit/response-0007-01.json.gz",
+      "bytes": 3712,
+      "sha256": "5fe2db6bb39dc46f5af396cf78fb96b710e80ee39eb674e0db446a27e57e5c95",
+      "source_sha256": "5fe2db6bb39dc46f5af396cf78fb96b710e80ee39eb674e0db446a27e57e5c95"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/payload_audit/response-0008-01.json.gz",
+      "bytes": 3838,
+      "sha256": "f9327aa73b62f778b3a6fac2729017759850a045db23b4c157325509e92a01b6",
+      "source_sha256": "f9327aa73b62f778b3a6fac2729017759850a045db23b4c157325509e92a01b6"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/payload_audit/response-0009-01.json.gz",
+      "bytes": 3852,
+      "sha256": "ee0a3ba08462f7bc82bbae4367f6cd56bf724a030e4834367a3c1438373d0198",
+      "source_sha256": "ee0a3ba08462f7bc82bbae4367f6cd56bf724a030e4834367a3c1438373d0198"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/payload_audit/response-0010-01.json.gz",
+      "bytes": 3142,
+      "sha256": "870cdf68f569d3d48c7a9757f2219149ef354719ef5a8daa40040a151eb3f546",
+      "source_sha256": "870cdf68f569d3d48c7a9757f2219149ef354719ef5a8daa40040a151eb3f546"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/payload_audit/response-0011-01.json.gz",
+      "bytes": 3205,
+      "sha256": "a9b89281ea8bbd0e826bca8b8ead4c15d2f3ab466ae9ec71f2fefd20b612727f",
+      "source_sha256": "a9b89281ea8bbd0e826bca8b8ead4c15d2f3ab466ae9ec71f2fefd20b612727f"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/payload_audit/response-0012-01.json.gz",
+      "bytes": 1600,
+      "sha256": "97acc6d6910580272b12027652a02413c337c24ba17e1fd27a895c89ba1a4df4",
+      "source_sha256": "97acc6d6910580272b12027652a02413c337c24ba17e1fd27a895c89ba1a4df4"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/payload_audit/response-0013-01.json.gz",
+      "bytes": 3136,
+      "sha256": "950675b28f5b03558f39eb9e63b62c356826c9c90d141ba357550ae5db74dd46",
+      "source_sha256": "950675b28f5b03558f39eb9e63b62c356826c9c90d141ba357550ae5db74dd46"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/payload_audit/response-0014-01.json.gz",
+      "bytes": 3309,
+      "sha256": "6cc921fa0f6447465434df757b26caa17ad2876c2af8484cc6a90361324730c5",
+      "source_sha256": "6cc921fa0f6447465434df757b26caa17ad2876c2af8484cc6a90361324730c5"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/payload_audit/response-0015-01.json.gz",
+      "bytes": 1584,
+      "sha256": "8c6dadc1c304f2029040910d8ecad6604beb4e434fb35cf2bd7a1d0c148ea417",
+      "source_sha256": "8c6dadc1c304f2029040910d8ecad6604beb4e434fb35cf2bd7a1d0c148ea417"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/payload_audit/response-0016-01.json.gz",
+      "bytes": 1519,
+      "sha256": "2d7ccc1ef701483ae8a98188a868e42e0acea35d656055879fdf9e7f0ca89734",
+      "source_sha256": "2d7ccc1ef701483ae8a98188a868e42e0acea35d656055879fdf9e7f0ca89734"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_calc/libreoffice_calc_T8/payload_audit/response-0017-01.json.gz",
+      "bytes": 1539,
+      "sha256": "75346258808e34a3f6e17aded7bb63ac1950c3b1f9ca6628f9094a7cef635557",
+      "source_sha256": "75346258808e34a3f6e17aded7bb63ac1950c3b1f9ca6628f9094a7cef635557"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/0000.png",
+      "bytes": 72895,
+      "sha256": "a1c13e14010fd453826ca12b10f0bd438a8d8b8116f535bc6b01a81a8367c146",
+      "source_sha256": "a1c13e14010fd453826ca12b10f0bd438a8d8b8116f535bc6b01a81a8367c146"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/0001.png",
+      "bytes": 1072021,
+      "sha256": "d22c547a00b370fe0d84cde618bd3dbf612dcf6c1a04436e35fe26eab4f7665c",
+      "source_sha256": "d22c547a00b370fe0d84cde618bd3dbf612dcf6c1a04436e35fe26eab4f7665c"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/0002.png",
+      "bytes": 918078,
+      "sha256": "bd7b2531bc5cd1761786040b8b96262a5ea8216ac4ea74e7ced85f37fea19b7b",
+      "source_sha256": "bd7b2531bc5cd1761786040b8b96262a5ea8216ac4ea74e7ced85f37fea19b7b"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/0003.png",
+      "bytes": 925610,
+      "sha256": "9de94a3ce603c4ac9b3d6468744b8242d4f993c45857b3c0434196b930dbde27",
+      "source_sha256": "9de94a3ce603c4ac9b3d6468744b8242d4f993c45857b3c0434196b930dbde27"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/0004.png",
+      "bytes": 928786,
+      "sha256": "8621b496248df35ef579a027920b390d97b401b6c93c822dd8a3716b10e28b13",
+      "source_sha256": "8621b496248df35ef579a027920b390d97b401b6c93c822dd8a3716b10e28b13"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/0005.png",
+      "bytes": 592992,
+      "sha256": "88069e944a8ed35356ae9e6d3a78ca9ffb2f29e2f9f6dfdeff2e2ada5beec030",
+      "source_sha256": "88069e944a8ed35356ae9e6d3a78ca9ffb2f29e2f9f6dfdeff2e2ada5beec030"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/0006.png",
+      "bytes": 838535,
+      "sha256": "8fac92aeb6b00f0e11f315ebbff61ce7cc3d2a68e6d5c788f9fef3c44076b743",
+      "source_sha256": "8fac92aeb6b00f0e11f315ebbff61ce7cc3d2a68e6d5c788f9fef3c44076b743"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/0007.png",
+      "bytes": 508444,
+      "sha256": "0c1387e4a979f68d124039a4ea446ea1886bdb23e5e099b042439ab641883c12",
+      "source_sha256": "0c1387e4a979f68d124039a4ea446ea1886bdb23e5e099b042439ab641883c12"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/0008.png",
+      "bytes": 712476,
+      "sha256": "bbc5016b856b55b4191f37438609faf0912833eba15659ab875925c9d0de0283",
+      "source_sha256": "bbc5016b856b55b4191f37438609faf0912833eba15659ab875925c9d0de0283"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/0009.png",
+      "bytes": 855890,
+      "sha256": "3e7f2163e777981931ed71b154bc2411d2bb7e79a108a350168bef4c395e8639",
+      "source_sha256": "3e7f2163e777981931ed71b154bc2411d2bb7e79a108a350168bef4c395e8639"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/0010.png",
+      "bytes": 855890,
+      "sha256": "3e7f2163e777981931ed71b154bc2411d2bb7e79a108a350168bef4c395e8639",
+      "source_sha256": "3e7f2163e777981931ed71b154bc2411d2bb7e79a108a350168bef4c395e8639"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/actions.jsonl",
+      "bytes": 4025,
+      "sha256": "23496492726f414a0bc2d9b390e0ffe3f8d7f125e7026da0e707fefced2d6bd8",
+      "source_sha256": "23496492726f414a0bc2d9b390e0ffe3f8d7f125e7026da0e707fefced2d6bd8"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/agent_policy.json",
+      "bytes": 2969,
+      "sha256": "2b885462f375003ddf7ee5ff01d5bd3332ff478ff6e8f9ce45e3903dc6193e7e",
+      "source_sha256": "2b885462f375003ddf7ee5ff01d5bd3332ff478ff6e8f9ce45e3903dc6193e7e"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/api_requests.jsonl",
+      "bytes": 14205,
+      "sha256": "564b3427c1a4f0f845bb923e39efd76e02afe8d701e47bd0ad18ef7fab1cf601",
+      "source_sha256": "564b3427c1a4f0f845bb923e39efd76e02afe8d701e47bd0ad18ef7fab1cf601"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/grading_components.json",
+      "bytes": 66,
+      "sha256": "f282ee30dfa8d0c0d2ea98af84dc76fc008403f0fb830beebd749a0d8c9e8be6",
+      "source_sha256": "f282ee30dfa8d0c0d2ea98af84dc76fc008403f0fb830beebd749a0d8c9e8be6"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/result.txt",
+      "bytes": 3,
+      "sha256": "d0ff5974b6aa52cf562bea5921840c032a860a91a3512f7fe8f768f6bbe005f6",
+      "source_sha256": "d0ff5974b6aa52cf562bea5921840c032a860a91a3512f7fe8f768f6bbe005f6"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/summary.json",
+      "bytes": 1078,
+      "sha256": "d050a0d9dd04d04573968b5b2c315a2d7ad00e53751627659ffe8baa616cdba4",
+      "source_sha256": "d050a0d9dd04d04573968b5b2c315a2d7ad00e53751627659ffe8baa616cdba4"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/task.json",
+      "bytes": 2341,
+      "sha256": "b9bb133949091668090ffcf6ec54f28a045394ee2727950bad6fb31978efadb8",
+      "source_sha256": "b9bb133949091668090ffcf6ec54f28a045394ee2727950bad6fb31978efadb8"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/trajectory.json",
+      "bytes": 11169452,
+      "sha256": "42403e03e49a64d15ecc34ec7ffa3d9d2caa946a448a180cbba270e8829234ca",
+      "source_sha256": "42403e03e49a64d15ecc34ec7ffa3d9d2caa946a448a180cbba270e8829234ca"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/payload_audit/2f98ccc62a742adb4c86dd36657c493c32e89b049595cb4d6518be8133b2f811.json.gz",
+      "bytes": 8283293,
+      "sha256": "dac9e489a8abcdffe8966d88069762cdf891cc8d33c30f9c698e360d417f6a81",
+      "source_sha256": "dac9e489a8abcdffe8966d88069762cdf891cc8d33c30f9c698e360d417f6a81"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/payload_audit/49d93c17f1ee55a680c994884db5460ba6dc7402dcb643fb9e5ad987b2cf53ba.json.gz",
+      "bytes": 7419808,
+      "sha256": "26be955ee358bdf35a3b8b37acfdb3871f27855a8969d37efce2e54b610ddb1d",
+      "source_sha256": "26be955ee358bdf35a3b8b37acfdb3871f27855a8969d37efce2e54b610ddb1d"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/payload_audit/735f7b32d60130142c72b313bf67a8f9655dd7c51679f650a16854f77cf81c84.json.gz",
+      "bytes": 21813,
+      "sha256": "aa5e5aa5cbcea7e2358c3300a811e1bf6c74e15a9b3d241a21650454f220bf23",
+      "source_sha256": "aa5e5aa5cbcea7e2358c3300a811e1bf6c74e15a9b3d241a21650454f220bf23"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/payload_audit/7ba411f5d747e77068eb5e33da28de90e0d011fccb17f46f7794bcbc5c9e768c.json.gz",
+      "bytes": 1102265,
+      "sha256": "554253b31a24cd8cc25044e02717186cce837fba725228dbd06f34f28c1a45fa",
+      "source_sha256": "554253b31a24cd8cc25044e02717186cce837fba725228dbd06f34f28c1a45fa"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/payload_audit/99fc5f6dd7c60dfd9f30f9af52f8eee79aef255181ec20c5ac72f96ce937dea7.json.gz",
+      "bytes": 2956929,
+      "sha256": "85b5742e9550341b90f052a0105953e82a1645e6c4b8a69b42dd6c75927547c3",
+      "source_sha256": "85b5742e9550341b90f052a0105953e82a1645e6c4b8a69b42dd6c75927547c3"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/payload_audit/ab416f4e11f4fda5a99b8b977ae528c6d5ffb0158897fc2d504b1a8234be4906.json.gz",
+      "bytes": 6556248,
+      "sha256": "22d5af3c79ff56f55bd95c448def0768c7d8bf268d6e2f5381337255dcc02b7e",
+      "source_sha256": "22d5af3c79ff56f55bd95c448def0768c7d8bf268d6e2f5381337255dcc02b7e"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/payload_audit/bee7729555940682780c74c3a3ded99d2e1cc2f23136e422672623b1ca43378a.json.gz",
+      "bytes": 4486219,
+      "sha256": "f2fee755f6dfbcf3e132290deb17b647bf7f0576eec15c77df2a542fb26ff9c8",
+      "source_sha256": "f2fee755f6dfbcf3e132290deb17b647bf7f0576eec15c77df2a542fb26ff9c8"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/payload_audit/c2962721c3bc3ba7a17f427220d349d457c2d4ca1771b5e94b80c8d14a9bf5b0.json.gz",
+      "bytes": 3891016,
+      "sha256": "3dcae612532b13c9e0dae87a4be6f02cd8c0930c6453b88d2865bc996adb9fb4",
+      "source_sha256": "3dcae612532b13c9e0dae87a4be6f02cd8c0930c6453b88d2865bc996adb9fb4"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/payload_audit/c5cfd537319deb2592e3e2bb5da83b271e6a87a126bbd8bc4d2eea113857b7e1.json.gz",
+      "bytes": 2025730,
+      "sha256": "d05032a0674185ed1e35c8d039300c7652f0ca72e044644f3f81f69dd1db3f0a",
+      "source_sha256": "d05032a0674185ed1e35c8d039300c7652f0ca72e044644f3f81f69dd1db3f0a"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/payload_audit/d9a2bfa57ce3b203589ae67f110629bedb4032c348d73674ad3ab9c1e9108db7.json.gz",
+      "bytes": 5840014,
+      "sha256": "cc11ff68247e35b879e0b597031053ef2889e32b6016e5e4d1331874f9470f6f",
+      "source_sha256": "cc11ff68247e35b879e0b597031053ef2889e32b6016e5e4d1331874f9470f6f"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/payload_audit/e35778d27fc447570de514f90408c547970c405c5229a954ba3bd1b6d7e6f52c.json.gz",
+      "bytes": 5330897,
+      "sha256": "c30a4bfe90de7905cead83f93a469046e03db8774eb89c931db8f5fde3f46e76",
+      "source_sha256": "c30a4bfe90de7905cead83f93a469046e03db8774eb89c931db8f5fde3f46e76"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/payload_audit/response-0001-01.json.gz",
+      "bytes": 1519,
+      "sha256": "ed02163ae3bdf578671838416dc14915d9db4e8625a9227c3c2ff7330307de38",
+      "source_sha256": "ed02163ae3bdf578671838416dc14915d9db4e8625a9227c3c2ff7330307de38"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/payload_audit/response-0002-01.json.gz",
+      "bytes": 1557,
+      "sha256": "7e77c0bd23248bdca47a3f4e40c6ec1bfe2650eb62e7e248b59c5c7e67f6d49e",
+      "source_sha256": "7e77c0bd23248bdca47a3f4e40c6ec1bfe2650eb62e7e248b59c5c7e67f6d49e"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/payload_audit/response-0003-01.json.gz",
+      "bytes": 1586,
+      "sha256": "98b9dada162f67fe5ed199bcc066e7d9c4b3782a927f3126d76ac05d303d0e0c",
+      "source_sha256": "98b9dada162f67fe5ed199bcc066e7d9c4b3782a927f3126d76ac05d303d0e0c"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/payload_audit/response-0004-01.json.gz",
+      "bytes": 1539,
+      "sha256": "ac5738ad634535480e9794895b4d088c4c099f5f202d33c79207b2a00e5fc1ad",
+      "source_sha256": "ac5738ad634535480e9794895b4d088c4c099f5f202d33c79207b2a00e5fc1ad"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/payload_audit/response-0005-01.json.gz",
+      "bytes": 1572,
+      "sha256": "44159ff45e2bd171748fae12dc85e5c7f02d9aa4ac687c7d6626553cb8a7061c",
+      "source_sha256": "44159ff45e2bd171748fae12dc85e5c7f02d9aa4ac687c7d6626553cb8a7061c"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/payload_audit/response-0006-01.json.gz",
+      "bytes": 1590,
+      "sha256": "f98d22b080b8fd8f992b5ab514a59f143802569f40f448be588b081930a27bf8",
+      "source_sha256": "f98d22b080b8fd8f992b5ab514a59f143802569f40f448be588b081930a27bf8"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/payload_audit/response-0007-01.json.gz",
+      "bytes": 1614,
+      "sha256": "f92265583b9dde8f71ef28ff0186cef38683ff764be74e0ad888a2d842688f49",
+      "source_sha256": "f92265583b9dde8f71ef28ff0186cef38683ff764be74e0ad888a2d842688f49"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/payload_audit/response-0008-01.json.gz",
+      "bytes": 1616,
+      "sha256": "7f2c042399816a68d69f0fc362c26c8554f88bd56691445ad78c005cafdcef87",
+      "source_sha256": "7f2c042399816a68d69f0fc362c26c8554f88bd56691445ad78c005cafdcef87"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/payload_audit/response-0009-01.json.gz",
+      "bytes": 3143,
+      "sha256": "81466568691be6d69a9ae49de15f110c58b10b253dac22aeb1e93493b774be4c",
+      "source_sha256": "81466568691be6d69a9ae49de15f110c58b10b253dac22aeb1e93493b774be4c"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/payload_audit/response-0010-01.json.gz",
+      "bytes": 3067,
+      "sha256": "4246400cf85d67145da71f1f064b048c4584910019962c94873b54a48b8baab8",
+      "source_sha256": "4246400cf85d67145da71f1f064b048c4584910019962c94873b54a48b8baab8"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_impress/libreoffice_impress_T2/payload_audit/response-0011-01.json.gz",
+      "bytes": 1539,
+      "sha256": "27223fd2bb307397751a6a1da9eaf94ddd19a8a8acc40414c16585a3998eb80d",
+      "source_sha256": "27223fd2bb307397751a6a1da9eaf94ddd19a8a8acc40414c16585a3998eb80d"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/0000.png",
+      "bytes": 122967,
+      "sha256": "cb69866f123215450f611dff0f1fc33fa12c459e1c3c0d35a6d75a8625da076a",
+      "source_sha256": "cb69866f123215450f611dff0f1fc33fa12c459e1c3c0d35a6d75a8625da076a"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/0001.png",
+      "bytes": 227676,
+      "sha256": "9fb733f15706f32c30044e2e746ad8e9affa33fe39886cb6bd2bb865232eeb26",
+      "source_sha256": "9fb733f15706f32c30044e2e746ad8e9affa33fe39886cb6bd2bb865232eeb26"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/0002.png",
+      "bytes": 209047,
+      "sha256": "1cbd8aedf8705fc8e6dd0dfa67495e361da28d573a8d55fc130aee77cc708852",
+      "source_sha256": "1cbd8aedf8705fc8e6dd0dfa67495e361da28d573a8d55fc130aee77cc708852"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/0003.png",
+      "bytes": 194804,
+      "sha256": "cc213fe05428f24fb03dd59980747ea6c5269a5b7fbd462c560115752022f0bc",
+      "source_sha256": "cc213fe05428f24fb03dd59980747ea6c5269a5b7fbd462c560115752022f0bc"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/0004.png",
+      "bytes": 202277,
+      "sha256": "e276473abea3f2a4b9f75158d7e4ef9fb71fccf282503d50854e228c686ee56c",
+      "source_sha256": "e276473abea3f2a4b9f75158d7e4ef9fb71fccf282503d50854e228c686ee56c"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/0005.png",
+      "bytes": 220421,
+      "sha256": "38675dbe18047faee4b3ce282b83ae15bf56cd69bf9de78c979a89152575ff4b",
+      "source_sha256": "38675dbe18047faee4b3ce282b83ae15bf56cd69bf9de78c979a89152575ff4b"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/0006.png",
+      "bytes": 219542,
+      "sha256": "bb187f9b754604cbf126841d3246353c79010b0a330bc849f7ab2dc8c66b2669",
+      "source_sha256": "bb187f9b754604cbf126841d3246353c79010b0a330bc849f7ab2dc8c66b2669"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/0007.png",
+      "bytes": 194624,
+      "sha256": "8de53bde052f7bfe33edeba9a7be67863c9d410f194709ef422a61a13eea1a4a",
+      "source_sha256": "8de53bde052f7bfe33edeba9a7be67863c9d410f194709ef422a61a13eea1a4a"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/0008.png",
+      "bytes": 161084,
+      "sha256": "5fce89ece6c581e7367201a15d9776043bc5de2388f6a95a094cc3feb9d62749",
+      "source_sha256": "5fce89ece6c581e7367201a15d9776043bc5de2388f6a95a094cc3feb9d62749"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/0009.png",
+      "bytes": 161084,
+      "sha256": "5fce89ece6c581e7367201a15d9776043bc5de2388f6a95a094cc3feb9d62749",
+      "source_sha256": "5fce89ece6c581e7367201a15d9776043bc5de2388f6a95a094cc3feb9d62749"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/0010.png",
+      "bytes": 161105,
+      "sha256": "da23eed81eb38c1c3c9a77f09287f5f205acbe83022d45adda0186f01e488f01",
+      "source_sha256": "da23eed81eb38c1c3c9a77f09287f5f205acbe83022d45adda0186f01e488f01"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/actions.jsonl",
+      "bytes": 4028,
+      "sha256": "e623701b102191d39fe4863dd4747d42692b741b5a243706d469c1d72477a087",
+      "source_sha256": "e623701b102191d39fe4863dd4747d42692b741b5a243706d469c1d72477a087"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/agent_policy.json",
+      "bytes": 2969,
+      "sha256": "2b885462f375003ddf7ee5ff01d5bd3332ff478ff6e8f9ce45e3903dc6193e7e",
+      "source_sha256": "2b885462f375003ddf7ee5ff01d5bd3332ff478ff6e8f9ce45e3903dc6193e7e"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/api_requests.jsonl",
+      "bytes": 14320,
+      "sha256": "19611049ec2102116c19b61cf1f520d0026b318b848e7fe2c1b05b42d3d8f4e5",
+      "source_sha256": "19611049ec2102116c19b61cf1f520d0026b318b848e7fe2c1b05b42d3d8f4e5"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/grading_components.json",
+      "bytes": 142,
+      "sha256": "d5a49f12f24b662282270243b2ed5cb134023946d8c57ae507d45e31754b1e39",
+      "source_sha256": "d5a49f12f24b662282270243b2ed5cb134023946d8c57ae507d45e31754b1e39"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/result.txt",
+      "bytes": 18,
+      "sha256": "60d986dbee80cadbbc03bff0c4ece9a04f233857a0b7161dc7984c114ad2b74c",
+      "source_sha256": "60d986dbee80cadbbc03bff0c4ece9a04f233857a0b7161dc7984c114ad2b74c"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/summary.json",
+      "bytes": 1092,
+      "sha256": "1b95a76ab186bf3f40be9ddcd2b1d2d865bf851c3ca8baf5b9cf833f2422a08f",
+      "source_sha256": "1b95a76ab186bf3f40be9ddcd2b1d2d865bf851c3ca8baf5b9cf833f2422a08f"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/task.json",
+      "bytes": 3281,
+      "sha256": "cb816b9e05235394e51f6968ecf5d8b51188fd4a96ad00f1eef0adadcf514c74",
+      "source_sha256": "cb816b9e05235394e51f6968ecf5d8b51188fd4a96ad00f1eef0adadcf514c74"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/trajectory.json",
+      "bytes": 2956879,
+      "sha256": "927e565dd6e0c80f644922e8dad650467f44af703a6b8a2cba2b10450575f5ba",
+      "source_sha256": "927e565dd6e0c80f644922e8dad650467f44af703a6b8a2cba2b10450575f5ba"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/payload_audit/013f72478c595b791057b916228e8d44d0fe7ff6e02e8ddc5466285ef9bc9cc3.json.gz",
+      "bytes": 696682,
+      "sha256": "194ddcf23e1b2278fa014414985d22b9b8410db1fad22ce57b8adfd10ffe389f",
+      "source_sha256": "194ddcf23e1b2278fa014414985d22b9b8410db1fad22ce57b8adfd10ffe389f"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/payload_audit/3dc8e8d13f0f8916741bcf913704aea3ef1e8f37905613320edc146438acad65.json.gz",
+      "bytes": 1119577,
+      "sha256": "48aaee8d5d226b427be63be1ab4f39de72aac00a3d42c24cd91fa6fc231c124f",
+      "source_sha256": "48aaee8d5d226b427be63be1ab4f39de72aac00a3d42c24cd91fa6fc231c124f"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/payload_audit/7c906c278cd3e66448152efa17427f3d476871524d5288f8f3f869cdfaa6619f.json.gz",
+      "bytes": 1850228,
+      "sha256": "3dd9fc3e23a6ca759f0fcac2057b7f8066dcb9182391c1cb7bbdd4f86a666d82",
+      "source_sha256": "3dd9fc3e23a6ca759f0fcac2057b7f8066dcb9182391c1cb7bbdd4f86a666d82"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/payload_audit/7fb15f4ccb5ce78ac0f732528dc4a2559e3a5182c512a3c0c82812a789e7a152.json.gz",
+      "bytes": 1531639,
+      "sha256": "0988c523b9c0c1ecbedbcfbbf269f96c872fcaf687fb9580694a08846ed70d6e",
+      "source_sha256": "0988c523b9c0c1ecbedbcfbbf269f96c872fcaf687fb9580694a08846ed70d6e"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/payload_audit/8a7e8a60bd8409155ec03f55e58b742d4c6fe12833a0a24073cce6d415b63b7b.json.gz",
+      "bytes": 293480,
+      "sha256": "ca909c19b01ac388f933bc9cd87c850208165fbddd17dd07710d3f5e2e00feed",
+      "source_sha256": "ca909c19b01ac388f933bc9cd87c850208165fbddd17dd07710d3f5e2e00feed"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/payload_audit/8e83e05ff8fac7c602d2c12e6ec49f87a5c1205f19f0a287bd8fd645461dad0e.json.gz",
+      "bytes": 1338703,
+      "sha256": "8ebafde241fa670533983d5981430f0df5862ade3b7f3a84e5959cef1f6ec3a4",
+      "source_sha256": "8ebafde241fa670533983d5981430f0df5862ade3b7f3a84e5959cef1f6ec3a4"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/payload_audit/96319508af2525bb946a558ee8fcf44198cf5531f9e8fbff72b85a4e05d92542.json.gz",
+      "bytes": 1691015,
+      "sha256": "857949610f3065bd7567dfc59a8ab0e30d948f5793f6de64bb0ec19be2b7bf88",
+      "source_sha256": "857949610f3065bd7567dfc59a8ab0e30d948f5793f6de64bb0ec19be2b7bf88"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/payload_audit/c85a7b7b37079ae70a2e80652815c36b7dcb232c600414d954a40107533cef26.json.gz",
+      "bytes": 502365,
+      "sha256": "bc362cc3d34f1c66cef8fcdb48e4f004b5236bffa7a05a65fb19aa1bda070aa3",
+      "source_sha256": "bc362cc3d34f1c66cef8fcdb48e4f004b5236bffa7a05a65fb19aa1bda070aa3"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/payload_audit/df9abbad6d004bf2281e832a6b62823754415a6c6e240be5f9eec7d6df500c6c.json.gz",
+      "bytes": 899256,
+      "sha256": "de8135d71279252989fb21112223d67b2d7795577886b494846e9a126706bbf7",
+      "source_sha256": "de8135d71279252989fb21112223d67b2d7795577886b494846e9a126706bbf7"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/payload_audit/f4287207b0fd23cda65fbb2a9791eca83ec4a2f200dfdeb4bbedefe86abbe9d1.json.gz",
+      "bytes": 66978,
+      "sha256": "35a463797baf187aca4f8d45408942b2ab66ba8cd09cf1df9fc0b40f171aeb83",
+      "source_sha256": "35a463797baf187aca4f8d45408942b2ab66ba8cd09cf1df9fc0b40f171aeb83"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/payload_audit/fc2451fe7dd8da8e72aaf55ba75c308a9edb111c56386d2c3f1aa325a0aaa009.json.gz",
+      "bytes": 2007869,
+      "sha256": "5b876b3751b9b65603a37ed82c730f77c4df8a7ad957ba05fdb9fb194256f8f1",
+      "source_sha256": "5b876b3751b9b65603a37ed82c730f77c4df8a7ad957ba05fdb9fb194256f8f1"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/payload_audit/response-0001-01.json.gz",
+      "bytes": 3816,
+      "sha256": "5bbcac3393ee64e7c339c63b14d7031f4d08e1ba04c30eedc58125f08aa26519",
+      "source_sha256": "5bbcac3393ee64e7c339c63b14d7031f4d08e1ba04c30eedc58125f08aa26519"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/payload_audit/response-0002-01.json.gz",
+      "bytes": 3859,
+      "sha256": "ad036476b0f9d87833d7bd633dc1460a81c6a623b5ce05ececd7f9fe40f84b28",
+      "source_sha256": "ad036476b0f9d87833d7bd633dc1460a81c6a623b5ce05ececd7f9fe40f84b28"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/payload_audit/response-0003-01.json.gz",
+      "bytes": 3812,
+      "sha256": "ed22cb931aba3e18aaa5b49ace1219eec56e3cb81e5d099709c8ae4725fea1f7",
+      "source_sha256": "ed22cb931aba3e18aaa5b49ace1219eec56e3cb81e5d099709c8ae4725fea1f7"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/payload_audit/response-0004-01.json.gz",
+      "bytes": 4501,
+      "sha256": "a94da70011bffbe6ef3314eb71fa8da8f24295a4ff9d6f7ea5ffba158235c77b",
+      "source_sha256": "a94da70011bffbe6ef3314eb71fa8da8f24295a4ff9d6f7ea5ffba158235c77b"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/payload_audit/response-0005-01.json.gz",
+      "bytes": 3540,
+      "sha256": "c917acd55f8af8372d5cc142b56132c81676a95983f1d59d5a565917c1d51f33",
+      "source_sha256": "c917acd55f8af8372d5cc142b56132c81676a95983f1d59d5a565917c1d51f33"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/payload_audit/response-0006-01.json.gz",
+      "bytes": 3102,
+      "sha256": "e5f816ef59d5af801dd23120305658c2d109c7d0121a8d54d92fe249e2cd26d2",
+      "source_sha256": "e5f816ef59d5af801dd23120305658c2d109c7d0121a8d54d92fe249e2cd26d2"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/payload_audit/response-0007-01.json.gz",
+      "bytes": 3278,
+      "sha256": "86744b9b72ad6db9190384e993478c7e2c946d3ecd8990a272b4ddbaa88aa7fe",
+      "source_sha256": "86744b9b72ad6db9190384e993478c7e2c946d3ecd8990a272b4ddbaa88aa7fe"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/payload_audit/response-0008-01.json.gz",
+      "bytes": 3235,
+      "sha256": "27d3c1e6a6a15860024459cd4b061a536151051e7f76816f46a3eb1c544aa5d8",
+      "source_sha256": "27d3c1e6a6a15860024459cd4b061a536151051e7f76816f46a3eb1c544aa5d8"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/payload_audit/response-0009-01.json.gz",
+      "bytes": 3186,
+      "sha256": "26a5d7e9d98647aa4993fed87f3ed4b9c40d6cd396f00d6cdd64bba3b9e3b10f",
+      "source_sha256": "26a5d7e9d98647aa4993fed87f3ed4b9c40d6cd396f00d6cdd64bba3b9e3b10f"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/payload_audit/response-0010-01.json.gz",
+      "bytes": 1522,
+      "sha256": "5b5dbbae320fd45f3eab16ecd7abe7c1a54982f71eb76598179d0484e342680a",
+      "source_sha256": "5b5dbbae320fd45f3eab16ecd7abe7c1a54982f71eb76598179d0484e342680a"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/cases/libreoffice_writer/libreoffice_writer_T4/payload_audit/response-0011-01.json.gz",
+      "bytes": 1537,
+      "sha256": "bd3cc3edb971f4a9b53e399c20baf395d7ad92b3ec38d4b8fea6133802c73e33",
+      "source_sha256": "bd3cc3edb971f4a9b53e399c20baf395d7ad92b3ec38d4b8fea6133802c73e33"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/prepared_tasks/gimp/gimp_T2.json",
+      "bytes": 3136,
+      "sha256": "8311750259350036bbe710397b0f7ff4097b80bef927fbcd6e2af05be2b9b839",
+      "source_sha256": "8311750259350036bbe710397b0f7ff4097b80bef927fbcd6e2af05be2b9b839"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/prepared_tasks/libreoffice_calc/libreoffice_calc_T4.json",
+      "bytes": 3328,
+      "sha256": "57b4ed0b4514fc9ad6e82d983d42df38364b6d85e6d9e49b5193ebccec2df601",
+      "source_sha256": "57b4ed0b4514fc9ad6e82d983d42df38364b6d85e6d9e49b5193ebccec2df601"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/prepared_tasks/libreoffice_calc/libreoffice_calc_T8.json",
+      "bytes": 3526,
+      "sha256": "d9f9e2b415e00b479cfbd183a67b301b266f56d2f3d3efdf934c8aefa95e7346",
+      "source_sha256": "d9f9e2b415e00b479cfbd183a67b301b266f56d2f3d3efdf934c8aefa95e7346"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/prepared_tasks/libreoffice_impress/libreoffice_impress_T2.json",
+      "bytes": 2730,
+      "sha256": "1a3fe8aef73a47e51bfe99d97e60d4f3d56126ad277fbbff63de5af729d2544c",
+      "source_sha256": "1a3fe8aef73a47e51bfe99d97e60d4f3d56126ad277fbbff63de5af729d2544c"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/prepared_tasks/libreoffice_writer/libreoffice_writer_T4.json",
+      "bytes": 3696,
+      "sha256": "820eccd7a86d9a874bef4090f171e70a2d30264f85fb354385ceee5a4ff9871e",
+      "source_sha256": "820eccd7a86d9a874bef4090f171e70a2d30264f85fb354385ceee5a4ff9871e"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/core_agent.py",
+      "bytes": 14118,
+      "sha256": "9390d026ac70b992d6118b1803f3cc675d674a2ae21049d7f582aa6b477119c0",
+      "source_sha256": "9390d026ac70b992d6118b1803f3cc675d674a2ae21049d7f582aa6b477119c0"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/core_models.py",
+      "bytes": 44877,
+      "sha256": "244308b263f2da873f3ecc4910b49b579f6b66654c9b41962fc42ff9d480a5f5",
+      "source_sha256": "244308b263f2da873f3ecc4910b49b579f6b66654c9b41962fc42ff9d480a5f5"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_actions.py",
+      "bytes": 6251,
+      "sha256": "8a1c4317e19a3ccd486de5eb7b1b9e4398cf244819ed44d06c7647b49f0d6107",
+      "source_sha256": "8a1c4317e19a3ccd486de5eb7b1b9e4398cf244819ed44d06c7647b49f0d6107"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_analysis.py",
+      "bytes": 5949,
+      "sha256": "8631ce572e2d52e1ec43565f9e2ff4c4caea446819c0c378f69a933199ad6622",
+      "source_sha256": "8631ce572e2d52e1ec43565f9e2ff4c4caea446819c0c378f69a933199ad6622"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_color_compat.py",
+      "bytes": 4797,
+      "sha256": "183e0c294cf6e758ca9bd680d52de89a735d299ce873dd80f70fe1e3c8935976",
+      "source_sha256": "183e0c294cf6e758ca9bd680d52de89a735d299ce873dd80f70fe1e3c8935976"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_compare.py",
+      "bytes": 11720,
+      "sha256": "12efce2c8235c1b4d2c5dbfc0c59370d6f8d0fa6246338c4efb9edc6069ab41b",
+      "source_sha256": "12efce2c8235c1b4d2c5dbfc0c59370d6f8d0fa6246338c4efb9edc6069ab41b"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_context_eval.py",
+      "bytes": 10192,
+      "sha256": "46056cd82237154157cdcf119456f4f93187dfaa1148bcc73e758af090b5d377",
+      "source_sha256": "46056cd82237154157cdcf119456f4f93187dfaa1148bcc73e758af090b5d377"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_eval.py",
+      "bytes": 3832,
+      "sha256": "dc3ae46d11f08d1e9375b0ebd4d4d57c9fad62b9238c685b4b80876f3f1b3905",
+      "source_sha256": "dc3ae46d11f08d1e9375b0ebd4d4d57c9fad62b9238c685b4b80876f3f1b3905"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_event_log.py",
+      "bytes": 9117,
+      "sha256": "5aa39d4144cf4b396747898690325f8256c58da6abe196b365a976f10bd67c44",
+      "source_sha256": "5aa39d4144cf4b396747898690325f8256c58da6abe196b365a976f10bd67c44"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_evidence_recovery.py",
+      "bytes": 7577,
+      "sha256": "eb5c85218ffaac445ef3e6b596a35777eef5d95554017a64ce4df336d289cc11",
+      "source_sha256": "eb5c85218ffaac445ef3e6b596a35777eef5d95554017a64ce4df336d289cc11"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_evolve.py",
+      "bytes": 10359,
+      "sha256": "ae869a6839b6f5c84fcf06f58f86238cd896453b99949444024fa891f853ea9e",
+      "source_sha256": "ae869a6839b6f5c84fcf06f58f86238cd896453b99949444024fa891f853ea9e"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_experiment.py",
+      "bytes": 16362,
+      "sha256": "48ac85b85603d7e72576a58182d2edeaff31e5772f1995308f8ace22477ce833",
+      "source_sha256": "48ac85b85603d7e72576a58182d2edeaff31e5772f1995308f8ace22477ce833"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_grading_repairs.py",
+      "bytes": 8375,
+      "sha256": "6f41a56cd65e075edf605d018bc4da2ba7e03125c0ae5e58404777d09c91af06",
+      "source_sha256": "6f41a56cd65e075edf605d018bc4da2ba7e03125c0ae5e58404777d09c91af06"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_graph_context.py",
+      "bytes": 6978,
+      "sha256": "92804b1ed835ba3662a1658ce5d36688141a9f4120e3042a326e6d44c05aa595",
+      "source_sha256": "92804b1ed835ba3662a1658ce5d36688141a9f4120e3042a326e6d44c05aa595"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_graph_context_v6.py",
+      "bytes": 1496,
+      "sha256": "c9b589884f5609ddaead96ff1ce75c0b6fedaeedf0be3d87c38d00ff0898b05c",
+      "source_sha256": "c9b589884f5609ddaead96ff1ce75c0b6fedaeedf0be3d87c38d00ff0898b05c"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_graph_eval.py",
+      "bytes": 8017,
+      "sha256": "1882e4ad0a2d0fe05a85392146e16147a1749a091e6cfe4009ad07863d239c4b",
+      "source_sha256": "1882e4ad0a2d0fe05a85392146e16147a1749a091e6cfe4009ad07863d239c4b"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_graph_v6_eval.py",
+      "bytes": 8875,
+      "sha256": "8023f8e67effe7bb4de21d0e942425efe74975b6a499cfe3ecf2eba07d0ac110",
+      "source_sha256": "8023f8e67effe7bb4de21d0e942425efe74975b6a499cfe3ecf2eba07d0ac110"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_graph_v7_1_context.py",
+      "bytes": 783,
+      "sha256": "f00980f5bd47e9d65e2c9532ba4cd034bc5e7969aefbfba8d4138ab6e97d2bb5",
+      "source_sha256": "f00980f5bd47e9d65e2c9532ba4cd034bc5e7969aefbfba8d4138ab6e97d2bb5"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_graph_v7_context.py",
+      "bytes": 5368,
+      "sha256": "d60ea498ff2543911bb9d446eb06d29ebceac93bdd51bbf42f5df55ba3557167",
+      "source_sha256": "d60ea498ff2543911bb9d446eb06d29ebceac93bdd51bbf42f5df55ba3557167"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_graph_v7_eval.py",
+      "bytes": 7684,
+      "sha256": "76c9ef01ea2f975aac74f9de6576c8b84d12322b7d75618e23c5da91be926c20",
+      "source_sha256": "76c9ef01ea2f975aac74f9de6576c8b84d12322b7d75618e23c5da91be926c20"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_memory_eval.py",
+      "bytes": 17442,
+      "sha256": "adf67616d9c63d47fcca68ee20cbacc95ebe5a1cfd15c030167c1aad93f34971",
+      "source_sha256": "adf67616d9c63d47fcca68ee20cbacc95ebe5a1cfd15c030167c1aad93f34971"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_memory_eval_v2.py",
+      "bytes": 12880,
+      "sha256": "d9bff62d025f76c9712c6818d949411217525e4061101a73898d8a3b0cbd1a1c",
+      "source_sha256": "d9bff62d025f76c9712c6818d949411217525e4061101a73898d8a3b0cbd1a1c"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_missing_graders.py",
+      "bytes": 8601,
+      "sha256": "b55b21911405d94e47dec59d5a68bccd7e602cda3ba60085822a0ee8b2f17f2a",
+      "source_sha256": "b55b21911405d94e47dec59d5a68bccd7e602cda3ba60085822a0ee8b2f17f2a"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_monitor.py",
+      "bytes": 10350,
+      "sha256": "8b21cc3a9bf931fc2d156fd4291d66d5508eb2f348e0381df05b527650fdd807",
+      "source_sha256": "8b21cc3a9bf931fc2d156fd4291d66d5508eb2f348e0381df05b527650fdd807"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_openai_budget.py",
+      "bytes": 6294,
+      "sha256": "7fee2b638d149452717440a42511d0d85eb14a028ac67c3ad5975a9f40614a61",
+      "source_sha256": "7fee2b638d149452717440a42511d0d85eb14a028ac67c3ad5975a9f40614a61"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_parallel_recovery.py",
+      "bytes": 13335,
+      "sha256": "0aec903d1629d6a035ef9baa74a7d0a92186fa5f146c830e735ff63fb2ea82b9",
+      "source_sha256": "0aec903d1629d6a035ef9baa74a7d0a92186fa5f146c830e735ff63fb2ea82b9"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_payload_audit.py",
+      "bytes": 11692,
+      "sha256": "cd954752c99d395e9d26676061788a5646b64d074499ad4b0bf9fa026efdd577",
+      "source_sha256": "cd954752c99d395e9d26676061788a5646b64d074499ad4b0bf9fa026efdd577"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_photopea_export.py",
+      "bytes": 2645,
+      "sha256": "3eb7e672ade0b60dfb2e72c5f394ba994706139935f6a197eda60ac3545c8ba7",
+      "source_sha256": "3eb7e672ade0b60dfb2e72c5f394ba994706139935f6a197eda60ac3545c8ba7"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_quota_queue.py",
+      "bytes": 1801,
+      "sha256": "76add1f4ea5fad17e06e7724d3effe8d8c58687c9072ad36eac0612b5cf6fea7",
+      "source_sha256": "76add1f4ea5fad17e06e7724d3effe8d8c58687c9072ad36eac0612b5cf6fea7"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_rate_limit.py",
+      "bytes": 8544,
+      "sha256": "520828130b39df079e7cb6bc8d1fc7b93e2f7b40d99b09efa654f53ab5453df1",
+      "source_sha256": "520828130b39df079e7cb6bc8d1fc7b93e2f7b40d99b09efa654f53ab5453df1"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_recovery.py",
+      "bytes": 15533,
+      "sha256": "991328f8a51f7871662264b6016c7f6aa5b6401e2942ca250f8a3d5398d53370",
+      "source_sha256": "991328f8a51f7871662264b6016c7f6aa5b6401e2942ca250f8a3d5398d53370"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_regrade.py",
+      "bytes": 3585,
+      "sha256": "0fa8f8b837fb048fb37cba7c2439e62945fbf0687db9109acc362495c3fe278f",
+      "source_sha256": "0fa8f8b837fb048fb37cba7c2439e62945fbf0687db9109acc362495c3fe278f"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_report.py",
+      "bytes": 4056,
+      "sha256": "a374b8a0bc552ceb73dc60825cce1b9e9b77603a0b8370def4e7bf7c318ec7c2",
+      "source_sha256": "a374b8a0bc552ceb73dc60825cce1b9e9b77603a0b8370def4e7bf7c318ec7c2"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_sol_pilot.py",
+      "bytes": 16675,
+      "sha256": "ca7d60a987daf9fc5028032b6e1b19602c7affc3e3203142fdbc3551ab51aaff",
+      "source_sha256": "ca7d60a987daf9fc5028032b6e1b19602c7affc3e3203142fdbc3551ab51aaff"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_sol_responses.py",
+      "bytes": 11248,
+      "sha256": "b4632c9e42e58f7ed28c0c74e0ab35b6f99a0cc3a836fba020d7f1f9e635bef8",
+      "source_sha256": "b4632c9e42e58f7ed28c0c74e0ab35b6f99a0cc3a836fba020d7f1f9e635bef8"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_structured_memory.py",
+      "bytes": 21803,
+      "sha256": "6beb1472a02da3f7157adf95fc0d410caa01ff76f305b3e93f813d5d6a8f95fa",
+      "source_sha256": "6beb1472a02da3f7157adf95fc0d410caa01ff76f305b3e93f813d5d6a8f95fa"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_structured_memory_v2.py",
+      "bytes": 34894,
+      "sha256": "da876f61e3836229836833df7c91c717c2d1668bcb2271f4f69e8ed3eb4f7270",
+      "source_sha256": "da876f61e3836229836833df7c91c717c2d1668bcb2271f4f69e8ed3eb4f7270"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_structured_memory_v2_1.py",
+      "bytes": 1748,
+      "sha256": "c2a9cd769e8e1f44ce3c129f4c0bca5d5075d06998ae0f14025c8bd32ce2d39d",
+      "source_sha256": "c2a9cd769e8e1f44ce3c129f4c0bca5d5075d06998ae0f14025c8bd32ce2d39d"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_structured_memory_v2_2.py",
+      "bytes": 10832,
+      "sha256": "d63a3834d6692f7ec4f60b7cfb1c4ec0b9cdd7678a8035947584651a77b8035a",
+      "source_sha256": "d63a3834d6692f7ec4f60b7cfb1c4ec0b9cdd7678a8035947584651a77b8035a"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_structured_memory_v3.py",
+      "bytes": 23049,
+      "sha256": "7f2551b2b82634061de4b73526d84e573147754661569969ef95b432d9474924",
+      "source_sha256": "7f2551b2b82634061de4b73526d84e573147754661569969ef95b432d9474924"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_structured_memory_v4.py",
+      "bytes": 38261,
+      "sha256": "f171f2d86d06373c168eb8c3617204f86078bd03be2b2e1dce272de0ea023fdb",
+      "source_sha256": "f171f2d86d06373c168eb8c3617204f86078bd03be2b2e1dce272de0ea023fdb"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_task_graph.py",
+      "bytes": 27985,
+      "sha256": "5573add22ff70d5300b7d4303f0838007ed527d2b324836726aa6797eaa02448",
+      "source_sha256": "5573add22ff70d5300b7d4303f0838007ed527d2b324836726aa6797eaa02448"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_task_graph_v6.py",
+      "bytes": 45604,
+      "sha256": "721052adf6e67e7fc8676588563ee7b4a8f2ecb0e250d990e2617caccb315dcd",
+      "source_sha256": "721052adf6e67e7fc8676588563ee7b4a8f2ecb0e250d990e2617caccb315dcd"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_task_graph_v7.py",
+      "bytes": 31559,
+      "sha256": "21bed91a952ebfce7a021d238b98542e2ea7a3695e710c3d70f732fc52676948",
+      "source_sha256": "21bed91a952ebfce7a021d238b98542e2ea7a3695e710c3d70f732fc52676948"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_task_graph_v7_1.py",
+      "bytes": 8650,
+      "sha256": "438f74976b07e1c47645c1d45f76f205b6da7a7c14d64f6ce454d48ff14ec4c9",
+      "source_sha256": "438f74976b07e1c47645c1d45f76f205b6da7a7c14d64f6ce454d48ff14ec4c9"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/desktop_working_context.py",
+      "bytes": 16302,
+      "sha256": "89f090925b8a11ccab2635ea8b8b5caad46cef309c614967f839b3983d3ab1c2",
+      "source_sha256": "89f090925b8a11ccab2635ea8b8b5caad46cef309c614967f839b3983d3ab1c2"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/model_registry.yaml",
+      "bytes": 4507,
+      "sha256": "a7fdd8f2edbf5c90a58d9a15afe57f322ba81b695e5b9986ba4799ce74ca548a",
+      "source_sha256": "a7fdd8f2edbf5c90a58d9a15afe57f322ba81b695e5b9986ba4799ce74ca548a"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/osexpert.py",
+      "bytes": 7036,
+      "sha256": "309085fb622b47fc6e48d7f8a16c833d09ea1070072bd82863a18b8ff764b567",
+      "source_sha256": "309085fb622b47fc6e48d7f8a16c833d09ea1070072bd82863a18b8ff764b567"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1/source_snapshot/osworld.py",
+      "bytes": 23130,
+      "sha256": "92104a65064cde5f9d711f6443a69b3133bcb391df519b066fabc51d2a628752",
+      "source_sha256": "92104a65064cde5f9d711f6443a69b3133bcb391df519b066fabc51d2a628752"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1.job.json",
+      "bytes": 1169,
+      "sha256": "18268d55189c60310c3d4b3b36be5f9cf750dfa07e4e3d5e69b7c704156a4dde",
+      "source_sha256": "18268d55189c60310c3d4b3b36be5f9cf750dfa07e4e3d5e69b7c704156a4dde"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1.log",
+      "bytes": 80364,
+      "sha256": "c39e8bcace3487733ef8e9f38fdb2b131ea76f751dc289df226eeedec90de052",
+      "source_sha256": "c39e8bcace3487733ef8e9f38fdb2b131ea76f751dc289df226eeedec90de052"
+    },
+    {
+      "path": "runs/osexpert-sol-plain-control-v1.launch.py",
+      "bytes": 3345,
+      "sha256": "2ac26aa09ff873d12e8cbffb372d8dfb09e0c088851f7056f402ca255cdf43ce",
+      "source_sha256": "2ac26aa09ff873d12e8cbffb372d8dfb09e0c088851f7056f402ca255cdf43ce"
+    }
+  ]
+}

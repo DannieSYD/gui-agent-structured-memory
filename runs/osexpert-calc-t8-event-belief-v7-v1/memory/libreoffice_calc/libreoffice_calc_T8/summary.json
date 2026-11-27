@@ -1,0 +1,188 @@
+{
+  "arm": "memory",
+  "task": "libreoffice_calc/libreoffice_calc_T8",
+  "score": 0.0,
+  "status": "budget_exhausted",
+  "settings": {
+    "max_iterations": 75,
+    "max_tokens": 4096,
+    "api_retries": 10,
+    "request_timeout": 180,
+    "task_timeout": null,
+    "max_steps": null,
+    "pause": 2,
+    "strict_turn_limit": true,
+    "minimum_request_start_interval_seconds": 60
+  },
+  "fresh_inference": true,
+  "native_grader_changed": false,
+  "system_prompt_sha256": "99d8c48c66997558943cb6c89e4d45816afae7133fc7d67a1462a3258cca49e6",
+  "prediction": "Native evaluation after inference: 0.0. Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: r1: Rows in Sheet1 containing #N/A values are hidden; no cells deleted; no filter applied. [unassessed or invalidated requirement]; r2: All cells corresponding to Saturday/Sunday dates in Sheet2 calendar have background color #ff0000; no other cells colored. [unassessed or invalidated requirement]; r3: File saved with the edits; irrelevant regions unmodified. [unassessed or invalidated requirement]; goal: Hide all rows in Sheet1 containing #N/A values by hiding entire rows (no deletion, no filter). [proof invalidated: desktop action: *, sheet1, proof invalidated: desktop action: sheet1, sheet2, proof invalidated: desktop action: sheet1, workbook]; goal: Highlight all Saturday/Sunday cells in Sheet2 calendar with red #ff0000 background. [unassessed or invalidated requirement]",
+  "agent_error": "Reached max_iterations (75) without a final answer.",
+  "steps": 29,
+  "api": {
+    "requests": 75,
+    "attempts": 75,
+    "seconds": 5103.1142,
+    "http_seconds": 2704.5643,
+    "retry_wait_seconds": 2398.5499,
+    "client_wait_seconds": 2397.92,
+    "http429": 0,
+    "non_http_time_includes": "project pacing, retry backoff and minor client overhead"
+  },
+  "usage": {
+    "total": {
+      "prompt_tokens": 1068660,
+      "completion_tokens": 88391,
+      "total_tokens": 1157051,
+      "completion_tokens_details": {
+        "reasoning_tokens": 69949
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 327168
+      },
+      "cached_tokens": 327168
+    }
+  },
+  "raw_model_prediction": "Error: Reached the iteration limit without a final answer.",
+  "user_visible_conclusion": {
+    "status": "ended_with_unverified_requirements",
+    "requirements": [
+      {
+        "node_id": "task",
+        "requirement_id": "r1",
+        "proposition": "Rows in Sheet1 containing #N/A values are hidden; no cells deleted; no filter applied.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "r2",
+        "proposition": "All cells corresponding to Saturday/Sunday dates in Sheet2 calendar have background color #ff0000; no other cells colored.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "r3",
+        "proposition": "File saved with the edits; irrelevant regions unmodified.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "hide_na_rows",
+        "requirement_id": "goal",
+        "proposition": "Hide all rows in Sheet1 containing #N/A values by hiding entire rows (no deletion, no filter).",
+        "verified": false,
+        "level": "M",
+        "issues": [
+          "proof invalidated: desktop action: *, sheet1",
+          "proof invalidated: desktop action: sheet1, sheet2",
+          "proof invalidated: desktop action: sheet1, workbook"
+        ]
+      },
+      {
+        "node_id": "highlight_weekends",
+        "requirement_id": "goal",
+        "proposition": "Highlight all Saturday/Sunday cells in Sheet2 calendar with red #ff0000 background.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      }
+    ],
+    "unverified_requirements": [
+      {
+        "node_id": "task",
+        "requirement_id": "r1",
+        "proposition": "Rows in Sheet1 containing #N/A values are hidden; no cells deleted; no filter applied.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "r2",
+        "proposition": "All cells corresponding to Saturday/Sunday dates in Sheet2 calendar have background color #ff0000; no other cells colored.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "r3",
+        "proposition": "File saved with the edits; irrelevant regions unmodified.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "hide_na_rows",
+        "requirement_id": "goal",
+        "proposition": "Hide all rows in Sheet1 containing #N/A values by hiding entire rows (no deletion, no filter).",
+        "verified": false,
+        "level": "M",
+        "issues": [
+          "proof invalidated: desktop action: *, sheet1",
+          "proof invalidated: desktop action: sheet1, sheet2",
+          "proof invalidated: desktop action: sheet1, workbook"
+        ]
+      },
+      {
+        "node_id": "highlight_weekends",
+        "requirement_id": "goal",
+        "proposition": "Highlight all Saturday/Sunday cells in Sheet2 calendar with red #ff0000 background.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      }
+    ],
+    "unresolved_reviews": [],
+    "user_visible_text": "Native evaluation after inference: 0.0. Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: r1: Rows in Sheet1 containing #N/A values are hidden; no cells deleted; no filter applied. [unassessed or invalidated requirement]; r2: All cells corresponding to Saturday/Sunday dates in Sheet2 calendar have background color #ff0000; no other cells colored. [unassessed or invalidated requirement]; r3: File saved with the edits; irrelevant regions unmodified. [unassessed or invalidated requirement]; goal: Hide all rows in Sheet1 containing #N/A values by hiding entire rows (no deletion, no filter). [proof invalidated: desktop action: *, sheet1, proof invalidated: desktop action: sheet1, sheet2, proof invalidated: desktop action: sheet1, workbook]; goal: Highlight all Saturday/Sunday cells in Sheet2 calendar with red #ff0000 background. [unassessed or invalidated requirement]",
+    "external_verification": false,
+    "open_repair_nodes": [],
+    "pending_goal_review_nodes": [],
+    "environment_restoration_claimed": false,
+    "raw_model_prediction": "Error: Reached the iteration limit without a final answer.",
+    "native_score_after_inference": 0.0,
+    "agent_error": "Reached max_iterations (75) without a final answer.",
+    "rendering_policy": "always disclose unresolved items; raw trajectory answer retained separately"
+  },
+  "memory_evidence": {
+    "snapshots": 406,
+    "records": 126,
+    "model_requests_with_memory_input": 75,
+    "reference_read_operations": 0,
+    "reference_kinds_actually_read": [],
+    "crop_files": 0,
+    "actual_reference_usage_verified": false,
+    "subtask_completion_is_model_verified": false,
+    "model_assessments_are_independent_validation": false,
+    "logical_parallelism_only": true,
+    "desktop_operations_serial": true,
+    "claim_assurance_counts": {
+      "M": 0,
+      "P": 0
+    },
+    "unconfirmed_claims": 5
+  },
+  "seconds": 5304.64
+}

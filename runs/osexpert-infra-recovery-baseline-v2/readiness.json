@@ -1,0 +1,100 @@
+{
+  "ready": true,
+  "model": "kimi-k3",
+  "base_url": "https://api-staging.flashflame.ai/v1",
+  "credential_fingerprint": "382b7cbfd8e3d94cdfeb4ab6eba4885172a8d6fbcdf2ce710664b6b5a46bea13",
+  "validated_min_interval_seconds": 20,
+  "max_tokens": 4096,
+  "largest_prompt_tokens": 93326,
+  "logical_checks": [
+    {
+      "check": 1,
+      "success": true,
+      "started_at_epoch": 1793041030.9212127,
+      "finished_at_epoch": 1793041048.318336,
+      "usage": {
+        "prompt_tokens": 93326,
+        "completion_tokens": 658,
+        "total_tokens": 93984,
+        "prompt_tokens_details": {
+          "cached_tokens": 93184
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 517
+        },
+        "cached_tokens": 93184
+      },
+      "transport": {
+        "requests": 1,
+        "attempts": 1,
+        "seconds": 17.3937,
+        "http_seconds": 17.3873,
+        "retry_wait_seconds": 0.0064,
+        "client_wait_seconds": 0.0,
+        "http429": 0,
+        "non_http_time_includes": "project pacing, retry backoff and minor client overhead"
+      }
+    },
+    {
+      "check": 2,
+      "success": true,
+      "started_at_epoch": 1793041048.3412678,
+      "finished_at_epoch": 1793041082.9987907,
+      "usage": {
+        "prompt_tokens": 93326,
+        "completion_tokens": 220,
+        "total_tokens": 93546,
+        "prompt_tokens_details": {
+          "cached_tokens": 93184
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 215
+        },
+        "cached_tokens": 93184
+      },
+      "transport": {
+        "requests": 1,
+        "attempts": 2,
+        "seconds": 34.6506,
+        "http_seconds": 12.6321,
+        "retry_wait_seconds": 22.0185,
+        "client_wait_seconds": 22.0048,
+        "http429": 1,
+        "non_http_time_includes": "project pacing, retry backoff and minor client overhead"
+      }
+    },
+    {
+      "check": 3,
+      "success": true,
+      "started_at_epoch": 1793041083.021334,
+      "finished_at_epoch": 1793041104.3553014,
+      "usage": {
+        "prompt_tokens": 93326,
+        "completion_tokens": 309,
+        "total_tokens": 93635,
+        "prompt_tokens_details": {
+          "cached_tokens": 93184
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 282
+        },
+        "cached_tokens": 93184
+      },
+      "transport": {
+        "requests": 1,
+        "attempts": 1,
+        "seconds": 21.3269,
+        "http_seconds": 13.3891,
+        "retry_wait_seconds": 7.9378,
+        "client_wait_seconds": 7.9289,
+        "http429": 0,
+        "non_http_time_includes": "project pacing, retry backoff and minor client overhead"
+      }
+    }
+  ],
+  "benchmarks_started": false,
+  "policy": "same PacedTransport and shared ProjectPacer as the requested recovery batch",
+  "validated_at_epoch": 1793041104.3585277,
+  "last_probe_finished_at_epoch": 1793041104.358528,
+  "validated_at": "2026-10-26T18:58:24.358533+00:00"
+}

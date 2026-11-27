@@ -1,0 +1,65 @@
+{
+  "generated_at": "2026-10-23T19:27:19.671189+00:00",
+  "scope": "Analyst-only original input/reference inspection; no measured episode result or model prompt is changed.",
+  "source": {
+    "path": "runs/osexpert-self-evolve-paired-v1/cache/evolved/osexpert_libreoffice_calc_libreoffice_calc_T3/3da395f2-f495-5934-ad4d-ebbb9d960fbd_EntireSummerSales.xlsx",
+    "sha256": "af5da0ac14d0ef8044becabba3392d1a06cb3f64cfba347ed84f862f44d0a93f",
+    "data_rows": 2000,
+    "headers": [
+      "Date",
+      "Month",
+      "Week",
+      "Promotion",
+      "Sales Channel",
+      "Product",
+      "Revenue"
+    ],
+    "revenue_by_promotion": {
+      "Fall Kite Event": "46190.74",
+      "Festival of Flight": "49433.40",
+      "None": "82215.01"
+    },
+    "total_revenue": "177839.15"
+  },
+  "gold": {
+    "path": "runs/osexpert-self-evolve-paired-v1/cache/evolved/osexpert_libreoffice_calc_libreoffice_calc_T3/libreoffice_calcT3.xlsx",
+    "sha256": "f44867a919f409b91be6d2996eb8b4df181554767b597f53a120264aef0fc9d7",
+    "sheet_order": [
+      "Sheet2",
+      "Sheet1",
+      "Sheet3"
+    ],
+    "sheet3_immediately_after_sheet1": true,
+    "sheet2_preview": [
+      [
+        "Promotion",
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "Fall Kite Event",
+        "Festival of Flight",
+        "None",
+        "Total Result",
+        null
+      ],
+      [
+        46190.74,
+        49433.4000000001,
+        82215.0099999999,
+        177839.15,
+        null
+      ]
+    ]
+  },
+  "independent_candidate_checks": [
+    "Sheet3 is immediately after Sheet1; no fixed position for Sheet2.",
+    "Sheet1 and Sheet3 preserve original data.",
+    "Sheet2 has a real pivot table with promotion column fields and SUM of Revenue.",
+    "Saved pivot totals agree with independently grouped original revenue."
+  ],
+  "native_rule_scope": "Configured pivot properties and Sheet1-vs-Sheet3 values; sheet adjacency and displayed revenue totals are diagnosed separately.",
+  "raw_scoring_and_predeclared_exclusions_changed": false
+}

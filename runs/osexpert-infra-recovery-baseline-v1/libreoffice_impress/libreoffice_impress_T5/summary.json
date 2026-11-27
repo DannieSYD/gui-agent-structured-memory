@@ -1,0 +1,27 @@
+{
+  "task": "libreoffice_impress/libreoffice_impress_T5",
+  "original_task": "libreoffice_impress/libreoffice_impress_T5",
+  "variant": "baseline_recovery",
+  "fold": "transfer",
+  "audit_exclusion": null,
+  "instruction": "In the first slide, insert a 5-row, 2-column table inside the main text textbox (not the title textbox). Also, make the background color of slide 2 the same as the color of its title.",
+  "score": 0.0,
+  "setup_seconds": 35.9968,
+  "lesson_ids": [],
+  "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+  "prediction": "Error: Unable to get response from the server.",
+  "steps": 0,
+  "usage": {},
+  "agent_error": "Model request failed: 429 rate limit exceeded: project prj_01M4S8JZDDQAAD431JRYSB8G2Y's limit on input tokens per minute",
+  "api": {
+    "requests": 1,
+    "attempts": 6,
+    "seconds": 105.1922,
+    "http_seconds": 3.658,
+    "retry_wait_seconds": 101.5342
+  },
+  "desktop_seconds": 0,
+  "status": "inference_error",
+  "grading_seconds": 2.2252,
+  "seconds": 143.51
+}

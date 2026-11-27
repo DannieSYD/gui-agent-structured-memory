@@ -1,0 +1,18 @@
+{
+  "checked_at_epoch": 1793143464.2948058,
+  "offline_tests": {
+    "command": "python -m pytest tests/test_desktop_structured_memory.py tests/test_desktop_structured_memory_v2.py -q",
+    "passed": 30,
+    "v2_synthetic_tests": 18,
+    "v1_regression_tests": 12,
+    "network_requests": 0,
+    "source_sha256": "836450c672b658f1e31b842989102923135a4adf4817038f4e778ac4bcc0b484"
+  },
+  "ruff": {
+    "select": "E9,F63,F7,F82",
+    "isolated": true,
+    "passed": true
+  },
+  "runtime_sources_frozen_at_launch": true,
+  "no_midrun_changes": true
+}

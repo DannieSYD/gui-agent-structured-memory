@@ -1,0 +1,4218 @@
+{
+  "task": "libreoffice_writer/libreoffice_writer_T6",
+  "fold": "transfer",
+  "native_source_sha256": "3e414ebae04231c6c83f5d264198e058f7c5b120f81f34a3bf30134f60ee8c3c",
+  "function_sha256": {
+    "compare_docx_files": "9cdf10d6ce821bd111548a9c67eff24396fc5ec28167fb1d0ff02601a2a12ee8",
+    "compare_docx_images": "c00577e97dc4622239aa5196524d375778fed37dec14952993f01c068162c3f7",
+    "evaluate_colored_words_in_tables": "76f32a44631e107965ba51977fff92ccf74c0ad2d8f1d37942740e511fc1b59b",
+    "check_italic_font_size_14": "cc161d2af743919a49bd1c6a1953a038d7daccddc7de4e11a8a7f63febcb3ed1"
+  },
+  "input": {
+    "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/cache/evolved/osexpert_libreoffice_writer_libreoffice_writer_T6/4c9e9e31-c6e9-5efa-9a3c-7d38cd946f2f_Dolch_Sight_Words_Primer.docx",
+    "sha256": "b55777cdb53d31478dafef559485a07c27c9da9407c77a9bb87ad713be67f066",
+    "body_text": [
+      "Dolch Sight Words – Primer",
+      "Dolch’s primer word list includes 52 high frequency words. These words are ideal to introduce after your child can automatically recognize the pre-primer list. The pre-primer list contains many words that are frequently used in kindergarten through second grade as well as some of the most common English words. The primer word list also contains high frequency words, some more prevalent than others. Dolch’s included the following sight words on his primer word list."
+    ],
+    "table_cells": [
+      [
+        [
+          "all",
+          "do",
+          "no",
+          "say",
+          "want"
+        ],
+        [
+          "am",
+          "eat",
+          "now",
+          "she",
+          "was"
+        ],
+        [
+          "are",
+          "four",
+          "on",
+          "so",
+          "well"
+        ],
+        [
+          "at",
+          "get",
+          "our",
+          "soon",
+          "went"
+        ],
+        [
+          "ate",
+          "good",
+          "out",
+          "that",
+          "what"
+        ],
+        [
+          "be",
+          "have",
+          "please",
+          "there",
+          "white"
+        ],
+        [
+          "black",
+          "he",
+          "pretty",
+          "they",
+          "who"
+        ],
+        [
+          "brown",
+          "into",
+          "ran",
+          "this",
+          "will"
+        ],
+        [
+          "but",
+          "like",
+          "ride",
+          "too",
+          "with"
+        ],
+        [
+          "came",
+          "must",
+          "saw",
+          "under",
+          "yes"
+        ],
+        [
+          "did",
+          "new",
+          "",
+          "",
+          ""
+        ]
+      ]
+    ],
+    "italic_runs": [
+      {
+        "text": "pre-primer list",
+        "italic": true,
+        "size": 13.5,
+        "rgb": "4D5968"
+      },
+      {
+        "text": "pre-primer list",
+        "italic": true,
+        "size": 13.5,
+        "rgb": "4D5968"
+      },
+      {
+        "text": "common English words",
+        "italic": true,
+        "size": 13.5,
+        "rgb": "4D5968"
+      }
+    ],
+    "nonitalic_explicit_sizes": {
+      "24.0": 2,
+      "13.5": 59
+    },
+    "table_runs": [
+      {
+        "text": "all",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "do",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "no",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "say",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "want",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "am",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "eat",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "now",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "she",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "was",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "are",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "four",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "on",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "so",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "well",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "at",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "get",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "our",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "soon",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "went",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "ate",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "good",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "out",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "that",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "what",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "be",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "have",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "please",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "there",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "white",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "black",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "he",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "pretty",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "they",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "who",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "brown",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "into",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "ran",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "this",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "will",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "but",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "like",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "ride",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "too",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "with",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "came",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "must",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "saw",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "under",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "yes",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "did",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      },
+      {
+        "text": "new",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A3139"
+      }
+    ],
+    "referenced_images": [],
+    "body_content_order": [
+      {
+        "kind": "text",
+        "text": "Dolch"
+      },
+      {
+        "kind": "text",
+        "text": " Sight Words – Primer"
+      },
+      {
+        "kind": "text",
+        "text": "Dolch’s"
+      },
+      {
+        "kind": "text",
+        "text": " primer word list includes 52 high frequency words. These words are ideal to introduce after your child can automatically recognize the "
+      },
+      {
+        "kind": "text",
+        "text": "pre-primer list"
+      },
+      {
+        "kind": "text",
+        "text": ". The "
+      },
+      {
+        "kind": "text",
+        "text": "pre-primer list"
+      },
+      {
+        "kind": "text",
+        "text": " contains many words that are frequently used in kindergarten through second grade as well as some of the most "
+      },
+      {
+        "kind": "text",
+        "text": "common English words"
+      },
+      {
+        "kind": "text",
+        "text": ". The primer word list also contains high frequency words, some more prevalent than others. "
+      },
+      {
+        "kind": "text",
+        "text": "Dolch’s"
+      },
+      {
+        "kind": "text",
+        "text": " included the following sight words on his primer word list."
+      },
+      {
+        "kind": "text",
+        "text": "all"
+      },
+      {
+        "kind": "text",
+        "text": "do"
+      },
+      {
+        "kind": "text",
+        "text": "no"
+      },
+      {
+        "kind": "text",
+        "text": "say"
+      },
+      {
+        "kind": "text",
+        "text": "want"
+      },
+      {
+        "kind": "text",
+        "text": "am"
+      },
+      {
+        "kind": "text",
+        "text": "eat"
+      },
+      {
+        "kind": "text",
+        "text": "now"
+      },
+      {
+        "kind": "text",
+        "text": "she"
+      },
+      {
+        "kind": "text",
+        "text": "was"
+      },
+      {
+        "kind": "text",
+        "text": "are"
+      },
+      {
+        "kind": "text",
+        "text": "four"
+      },
+      {
+        "kind": "text",
+        "text": "on"
+      },
+      {
+        "kind": "text",
+        "text": "so"
+      },
+      {
+        "kind": "text",
+        "text": "well"
+      },
+      {
+        "kind": "text",
+        "text": "at"
+      },
+      {
+        "kind": "text",
+        "text": "get"
+      },
+      {
+        "kind": "text",
+        "text": "our"
+      },
+      {
+        "kind": "text",
+        "text": "soon"
+      },
+      {
+        "kind": "text",
+        "text": "went"
+      },
+      {
+        "kind": "text",
+        "text": "ate"
+      },
+      {
+        "kind": "text",
+        "text": "good"
+      },
+      {
+        "kind": "text",
+        "text": "out"
+      },
+      {
+        "kind": "text",
+        "text": "that"
+      },
+      {
+        "kind": "text",
+        "text": "what"
+      },
+      {
+        "kind": "text",
+        "text": "be"
+      },
+      {
+        "kind": "text",
+        "text": "have"
+      },
+      {
+        "kind": "text",
+        "text": "please"
+      },
+      {
+        "kind": "text",
+        "text": "there"
+      },
+      {
+        "kind": "text",
+        "text": "white"
+      },
+      {
+        "kind": "text",
+        "text": "black"
+      },
+      {
+        "kind": "text",
+        "text": "he"
+      },
+      {
+        "kind": "text",
+        "text": "pretty"
+      },
+      {
+        "kind": "text",
+        "text": "they"
+      },
+      {
+        "kind": "text",
+        "text": "who"
+      },
+      {
+        "kind": "text",
+        "text": "brown"
+      },
+      {
+        "kind": "text",
+        "text": "into"
+      },
+      {
+        "kind": "text",
+        "text": "ran"
+      },
+      {
+        "kind": "text",
+        "text": "this"
+      },
+      {
+        "kind": "text",
+        "text": "will"
+      },
+      {
+        "kind": "text",
+        "text": "but"
+      },
+      {
+        "kind": "text",
+        "text": "like"
+      },
+      {
+        "kind": "text",
+        "text": "ride"
+      },
+      {
+        "kind": "text",
+        "text": "too"
+      },
+      {
+        "kind": "text",
+        "text": "with"
+      },
+      {
+        "kind": "text",
+        "text": "came"
+      },
+      {
+        "kind": "text",
+        "text": "must"
+      },
+      {
+        "kind": "text",
+        "text": "saw"
+      },
+      {
+        "kind": "text",
+        "text": "under"
+      },
+      {
+        "kind": "text",
+        "text": "yes"
+      },
+      {
+        "kind": "text",
+        "text": "did"
+      },
+      {
+        "kind": "text",
+        "text": "new"
+      }
+    ],
+    "first_content_is_image": false,
+    "placement_scope": "XML flow/anchor order; floating visual placement may need screenshot inspection."
+  },
+  "gold": {
+    "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/cache/evolved/osexpert_libreoffice_writer_libreoffice_writer_T6/libreoffice_writerT6.docx",
+    "sha256": "456be2a243597c51e7571b643a47d52606d580b7f2e35db4e9cb144bf575573a",
+    "body_text": [
+      "Dolch Sight Words – Primer",
+      "Dolch’s primer word list includes 52 high frequency words. These words are ideal to introduce after your child can automatically recognize the pre-primer list. The pre-primer list contains many words that are frequently used in kindergarten through second grade as well as some of the most common English words. The primer word list also contains high frequency words, some more prevalent than others. Dolch’s included the following sight words on his primer word list."
+    ],
+    "table_cells": [
+      [
+        [
+          "all",
+          "do",
+          "no",
+          "say",
+          "want"
+        ],
+        [
+          "am",
+          "eat",
+          "now",
+          "she",
+          "was"
+        ],
+        [
+          "are",
+          "four",
+          "on",
+          "so",
+          "well"
+        ],
+        [
+          "at",
+          "get",
+          "our",
+          "soon",
+          "went"
+        ],
+        [
+          "ate",
+          "good",
+          "out",
+          "that",
+          "what"
+        ],
+        [
+          "be",
+          "have",
+          "please",
+          "there",
+          "white"
+        ],
+        [
+          "black",
+          "he",
+          "pretty",
+          "they",
+          "who"
+        ],
+        [
+          "brown",
+          "into",
+          "ran",
+          "this",
+          "will"
+        ],
+        [
+          "but",
+          "like",
+          "ride",
+          "too",
+          "with"
+        ],
+        [
+          "came",
+          "must",
+          "saw",
+          "under",
+          "yes"
+        ],
+        [
+          "did",
+          "new",
+          "",
+          "",
+          ""
+        ]
+      ]
+    ],
+    "italic_runs": [
+      {
+        "text": "pre-primer list",
+        "italic": true,
+        "size": 14.0,
+        "rgb": "4D5968"
+      },
+      {
+        "text": "pre-primer list",
+        "italic": true,
+        "size": 14.0,
+        "rgb": "4D5968"
+      },
+      {
+        "text": "common English words",
+        "italic": true,
+        "size": 14.0,
+        "rgb": "4D5968"
+      }
+    ],
+    "nonitalic_explicit_sizes": {
+      "24.0": 1,
+      "13.5": 56
+    },
+    "table_runs": [
+      {
+        "text": "all",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "FF0000"
+      },
+      {
+        "text": "do",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "no",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "say",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "want",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "am",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "FF0000"
+      },
+      {
+        "text": "eat",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "FF0000"
+      },
+      {
+        "text": "now",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "she",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "was",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "are",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "FF0000"
+      },
+      {
+        "text": "four",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "on",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "FF0000"
+      },
+      {
+        "text": "so",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "well",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "at",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "FF0000"
+      },
+      {
+        "text": "get",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "our",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "FF0000"
+      },
+      {
+        "text": "soon",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "went",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "ate",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "FF0000"
+      },
+      {
+        "text": "good",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "out",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "FF0000"
+      },
+      {
+        "text": "that",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "what",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "be",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "have",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "please",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "there",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "white",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "black",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "he",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "pretty",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "they",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "who",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "brown",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "into",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "FF0000"
+      },
+      {
+        "text": "ran",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "this",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "will",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "but",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "like",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "ride",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "too",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "with",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "came",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "must",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "saw",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "under",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "FF0000"
+      },
+      {
+        "text": "yes",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "did",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      },
+      {
+        "text": "new",
+        "italic": null,
+        "size": 13.5,
+        "rgb": "2A6099"
+      }
+    ],
+    "referenced_images": [
+      {
+        "member": "word/media/image1.png",
+        "size": [
+          896,
+          442
+        ],
+        "rgba_sha256": "c66b8fdc1c0ad7bf181f850dab821d436d27b4d7788d8df821cd109da2fa96a8"
+      }
+    ],
+    "body_content_order": [
+      {
+        "kind": "image",
+        "member": "word/media/image1.png"
+      },
+      {
+        "kind": "text",
+        "text": "Dolch Sight Words – Primer"
+      },
+      {
+        "kind": "text",
+        "text": "Dolch’s primer word list includes 52 high frequency words. These words are ideal to introduce after your child can automatically recognize the "
+      },
+      {
+        "kind": "text",
+        "text": "pre-primer list"
+      },
+      {
+        "kind": "text",
+        "text": ". The "
+      },
+      {
+        "kind": "text",
+        "text": "pre-primer list"
+      },
+      {
+        "kind": "text",
+        "text": "contains many words that are frequently used in kindergarten through second grade as well as some of the most "
+      },
+      {
+        "kind": "text",
+        "text": "common English words"
+      },
+      {
+        "kind": "text",
+        "text": ". The primer word list also contains high frequency words, some more prevalent than others. Dolch’s included the following sight words on his primer word list."
+      },
+      {
+        "kind": "text",
+        "text": "all"
+      },
+      {
+        "kind": "text",
+        "text": "do"
+      },
+      {
+        "kind": "text",
+        "text": "no"
+      },
+      {
+        "kind": "text",
+        "text": "say"
+      },
+      {
+        "kind": "text",
+        "text": "want"
+      },
+      {
+        "kind": "text",
+        "text": "am"
+      },
+      {
+        "kind": "text",
+        "text": "eat"
+      },
+      {
+        "kind": "text",
+        "text": "now"
+      },
+      {
+        "kind": "text",
+        "text": "she"
+      },
+      {
+        "kind": "text",
+        "text": "was"
+      },
+      {
+        "kind": "text",
+        "text": "are"
+      },
+      {
+        "kind": "text",
+        "text": "four"
+      },
+      {
+        "kind": "text",
+        "text": "on"
+      },
+      {
+        "kind": "text",
+        "text": "so"
+      },
+      {
+        "kind": "text",
+        "text": "well"
+      },
+      {
+        "kind": "text",
+        "text": "at"
+      },
+      {
+        "kind": "text",
+        "text": "get"
+      },
+      {
+        "kind": "text",
+        "text": "our"
+      },
+      {
+        "kind": "text",
+        "text": "soon"
+      },
+      {
+        "kind": "text",
+        "text": "went"
+      },
+      {
+        "kind": "text",
+        "text": "ate"
+      },
+      {
+        "kind": "text",
+        "text": "good"
+      },
+      {
+        "kind": "text",
+        "text": "out"
+      },
+      {
+        "kind": "text",
+        "text": "that"
+      },
+      {
+        "kind": "text",
+        "text": "what"
+      },
+      {
+        "kind": "text",
+        "text": "be"
+      },
+      {
+        "kind": "text",
+        "text": "have"
+      },
+      {
+        "kind": "text",
+        "text": "please"
+      },
+      {
+        "kind": "text",
+        "text": "there"
+      },
+      {
+        "kind": "text",
+        "text": "white"
+      },
+      {
+        "kind": "text",
+        "text": "black"
+      },
+      {
+        "kind": "text",
+        "text": "he"
+      },
+      {
+        "kind": "text",
+        "text": "pretty"
+      },
+      {
+        "kind": "text",
+        "text": "they"
+      },
+      {
+        "kind": "text",
+        "text": "who"
+      },
+      {
+        "kind": "text",
+        "text": "brown"
+      },
+      {
+        "kind": "text",
+        "text": "into"
+      },
+      {
+        "kind": "text",
+        "text": "ran"
+      },
+      {
+        "kind": "text",
+        "text": "this"
+      },
+      {
+        "kind": "text",
+        "text": "will"
+      },
+      {
+        "kind": "text",
+        "text": "but"
+      },
+      {
+        "kind": "text",
+        "text": "like"
+      },
+      {
+        "kind": "text",
+        "text": "ride"
+      },
+      {
+        "kind": "text",
+        "text": "too"
+      },
+      {
+        "kind": "text",
+        "text": "with"
+      },
+      {
+        "kind": "text",
+        "text": "came"
+      },
+      {
+        "kind": "text",
+        "text": "must"
+      },
+      {
+        "kind": "text",
+        "text": "saw"
+      },
+      {
+        "kind": "text",
+        "text": "under"
+      },
+      {
+        "kind": "text",
+        "text": "yes"
+      },
+      {
+        "kind": "text",
+        "text": "did"
+      },
+      {
+        "kind": "text",
+        "text": "new"
+      }
+    ],
+    "first_content_is_image": true,
+    "placement_scope": "XML flow/anchor order; floating visual placement may need screenshot inspection."
+  },
+  "arms": {
+    "control": {
+      "summary": {
+        "task": "control/libreoffice_writer/libreoffice_writer_T6",
+        "original_task": "libreoffice_writer/libreoffice_writer_T6",
+        "variant": "control",
+        "fold": "transfer",
+        "audit_exclusion": null,
+        "instruction": "Can you help me edit this document? I'm creating a word list for a dyslexic child, and doing the formatting manually is taking forever. Please color-code the words so that words starting with a vowel are red, and words starting with a non-vowel are blue. Also, copy the image Kids.png from the Desktop and insert it at the very beginning of the document. Finally, since italic text is hard for me to distinguish at the current size (13.5), please change only the italicized words’ font size to 14 to make them easier to read.",
+        "score": 0.0,
+        "setup_seconds": 21.4127,
+        "lesson_ids": [],
+        "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+        "prediction": "Error: Unable to get response from the server.",
+        "steps": 22,
+        "usage": {
+          "total": {
+            "prompt_tokens": 917448,
+            "completion_tokens": 16966,
+            "total_tokens": 934414,
+            "completion_tokens_details": {
+              "reasoning_tokens": 15350
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 822272
+            },
+            "cached_tokens": 822272
+          }
+        },
+        "agent_error": "Task rollout time budget exhausted",
+        "api": {
+          "requests": 27,
+          "attempts": 27,
+          "seconds": 789.0794,
+          "http_seconds": 786.6755,
+          "retry_wait_seconds": 2.4039
+        },
+        "desktop_seconds": 112.9712,
+        "status": "budget_exhausted",
+        "grading_seconds": 1.6953,
+        "seconds": 925.61
+      },
+      "native_components": [
+        {
+          "function": "evaluate_colored_words_in_tables",
+          "score": 0.0
+        },
+        {
+          "function": "compare_docx_images",
+          "score": 1.0
+        },
+        {
+          "function": "check_italic_font_size_14",
+          "score": 0.0
+        }
+      ],
+      "native_reproduced": [
+        {
+          "function": "evaluate_colored_words_in_tables",
+          "score": 0.0
+        },
+        {
+          "function": "compare_docx_images",
+          "score": 1.0
+        },
+        {
+          "function": "check_italic_font_size_14",
+          "score": 0.0
+        }
+      ],
+      "native_reproduction_matches": true,
+      "artifact": {
+        "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/cache/control/osexpert_libreoffice_writer_libreoffice_writer_T6/Dolch_Sight_Words_Primer.docx",
+        "sha256": "48f406c3e713c674f7e184a41b6d00529fb36099395bb4b166998d3974c07240",
+        "body_text": [
+          "Dolch Sight Words – Primer",
+          "Dolch’s primer word list includes 52 high frequency words. These words are ideal to introduce after your child can automatically recognize the pre-primer list. The pre-primer list contains many words that are frequently used in kindergarten through second grade as well as some of the most common English words. The primer word list also contains high frequency words, some more prevalent than others. Dolch’s included the following sight words on his primer word list."
+        ],
+        "table_cells": [
+          [
+            [
+              "all",
+              "do",
+              "no",
+              "say",
+              "want"
+            ],
+            [
+              "am",
+              "eat",
+              "now",
+              "she",
+              "was"
+            ],
+            [
+              "are",
+              "four",
+              "on",
+              "so",
+              "well"
+            ],
+            [
+              "at",
+              "get",
+              "our",
+              "soon",
+              "went"
+            ],
+            [
+              "ate",
+              "good",
+              "out",
+              "that",
+              "what"
+            ],
+            [
+              "be",
+              "have",
+              "please",
+              "there",
+              "white"
+            ],
+            [
+              "black",
+              "he",
+              "pretty",
+              "they",
+              "who"
+            ],
+            [
+              "brown",
+              "into",
+              "ran",
+              "this",
+              "will"
+            ],
+            [
+              "but",
+              "like",
+              "ride",
+              "too",
+              "with"
+            ],
+            [
+              "came",
+              "must",
+              "saw",
+              "under",
+              "yes"
+            ],
+            [
+              "did",
+              "new",
+              "",
+              "",
+              ""
+            ]
+          ]
+        ],
+        "italic_runs": [
+          {
+            "text": "pre-primer list",
+            "italic": true,
+            "size": 13.5,
+            "rgb": "4D5968"
+          },
+          {
+            "text": "pre-primer list",
+            "italic": true,
+            "size": 13.5,
+            "rgb": "4D5968"
+          },
+          {
+            "text": "common ",
+            "italic": true,
+            "size": 13.5,
+            "rgb": "4D5968"
+          },
+          {
+            "text": "English",
+            "italic": true,
+            "size": 13.5,
+            "rgb": "FF0000"
+          },
+          {
+            "text": " words",
+            "italic": true,
+            "size": 13.5,
+            "rgb": "4D5968"
+          }
+        ],
+        "nonitalic_explicit_sizes": {
+          "24.0": 1,
+          "13.5": 85
+        },
+        "table_runs": [
+          {
+            "text": "all",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "FF0000"
+          },
+          {
+            "text": "do",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "no",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "say",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "want",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "am",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "FF0000"
+          },
+          {
+            "text": "eat",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "FF0000"
+          },
+          {
+            "text": "now",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "she",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "was",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "are",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "FF0000"
+          },
+          {
+            "text": "four",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "on",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "FF0000"
+          },
+          {
+            "text": "so",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "well",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "at",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "FF0000"
+          },
+          {
+            "text": "get",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "our",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "FF0000"
+          },
+          {
+            "text": "soon",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "went",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "ate",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "FF0000"
+          },
+          {
+            "text": "good",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "out",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "FF0000"
+          },
+          {
+            "text": "that",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "what",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "be",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "have",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "please",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "there",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "white",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "black",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "he",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "pretty",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "they",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "who",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "brown",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "into",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "FF0000"
+          },
+          {
+            "text": "ran",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "this",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "will",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "but",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "like",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "ride",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "too",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "with",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "came",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "must",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "saw",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "under",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "FF0000"
+          },
+          {
+            "text": "yes",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "did",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          },
+          {
+            "text": "new",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "2A3139"
+          }
+        ],
+        "referenced_images": [
+          {
+            "member": "word/media/image1.png",
+            "size": [
+              896,
+              442
+            ],
+            "rgba_sha256": "c66b8fdc1c0ad7bf181f850dab821d436d27b4d7788d8df821cd109da2fa96a8"
+          }
+        ],
+        "body_content_order": [
+          {
+            "kind": "image",
+            "member": "word/media/image1.png"
+          },
+          {
+            "kind": "text",
+            "text": "Dolch Sight Words – Primer"
+          },
+          {
+            "kind": "text",
+            "text": "Dolch’s primer word list "
+          },
+          {
+            "kind": "text",
+            "text": "includes"
+          },
+          {
+            "kind": "text",
+            "text": " 52 high frequency words. These words "
+          },
+          {
+            "kind": "text",
+            "text": "are"
+          },
+          {
+            "kind": "text",
+            "text": "ideal"
+          },
+          {
+            "kind": "text",
+            "text": " to "
+          },
+          {
+            "kind": "text",
+            "text": "introduce"
+          },
+          {
+            "kind": "text",
+            "text": "after"
+          },
+          {
+            "kind": "text",
+            "text": " your child can "
+          },
+          {
+            "kind": "text",
+            "text": "automatically"
+          },
+          {
+            "kind": "text",
+            "text": " recognize the "
+          },
+          {
+            "kind": "text",
+            "text": "pre-primer list"
+          },
+          {
+            "kind": "text",
+            "text": ". The "
+          },
+          {
+            "kind": "text",
+            "text": "pre-primer list"
+          },
+          {
+            "kind": "text",
+            "text": " contains many words that "
+          },
+          {
+            "kind": "text",
+            "text": "are"
+          },
+          {
+            "kind": "text",
+            "text": " frequently "
+          },
+          {
+            "kind": "text",
+            "text": "used"
+          },
+          {
+            "kind": "text",
+            "text": "in"
+          },
+          {
+            "kind": "text",
+            "text": " kindergarten through second grade "
+          },
+          {
+            "kind": "text",
+            "text": "as"
+          },
+          {
+            "kind": "text",
+            "text": " well "
+          },
+          {
+            "kind": "text",
+            "text": "as"
+          },
+          {
+            "kind": "text",
+            "text": " some "
+          },
+          {
+            "kind": "text",
+            "text": "of"
+          },
+          {
+            "kind": "text",
+            "text": " the most "
+          },
+          {
+            "kind": "text",
+            "text": "common "
+          },
+          {
+            "kind": "text",
+            "text": "English"
+          },
+          {
+            "kind": "text",
+            "text": " words"
+          },
+          {
+            "kind": "text",
+            "text": ". The primer word list "
+          },
+          {
+            "kind": "text",
+            "text": "also"
+          },
+          {
+            "kind": "text",
+            "text": " contains high frequency words, some more prevalent than "
+          },
+          {
+            "kind": "text",
+            "text": "others"
+          },
+          {
+            "kind": "text",
+            "text": ". Dolch’s "
+          },
+          {
+            "kind": "text",
+            "text": "included"
+          },
+          {
+            "kind": "text",
+            "text": " the following sight words "
+          },
+          {
+            "kind": "text",
+            "text": "on"
+          },
+          {
+            "kind": "text",
+            "text": " his primer word list."
+          },
+          {
+            "kind": "text",
+            "text": "all"
+          },
+          {
+            "kind": "text",
+            "text": "do"
+          },
+          {
+            "kind": "text",
+            "text": "no"
+          },
+          {
+            "kind": "text",
+            "text": "say"
+          },
+          {
+            "kind": "text",
+            "text": "want"
+          },
+          {
+            "kind": "text",
+            "text": "am"
+          },
+          {
+            "kind": "text",
+            "text": "eat"
+          },
+          {
+            "kind": "text",
+            "text": "now"
+          },
+          {
+            "kind": "text",
+            "text": "she"
+          },
+          {
+            "kind": "text",
+            "text": "was"
+          },
+          {
+            "kind": "text",
+            "text": "are"
+          },
+          {
+            "kind": "text",
+            "text": "four"
+          },
+          {
+            "kind": "text",
+            "text": "on"
+          },
+          {
+            "kind": "text",
+            "text": "so"
+          },
+          {
+            "kind": "text",
+            "text": "well"
+          },
+          {
+            "kind": "text",
+            "text": "at"
+          },
+          {
+            "kind": "text",
+            "text": "get"
+          },
+          {
+            "kind": "text",
+            "text": "our"
+          },
+          {
+            "kind": "text",
+            "text": "soon"
+          },
+          {
+            "kind": "text",
+            "text": "went"
+          },
+          {
+            "kind": "text",
+            "text": "ate"
+          },
+          {
+            "kind": "text",
+            "text": "good"
+          },
+          {
+            "kind": "text",
+            "text": "out"
+          },
+          {
+            "kind": "text",
+            "text": "that"
+          },
+          {
+            "kind": "text",
+            "text": "what"
+          },
+          {
+            "kind": "text",
+            "text": "be"
+          },
+          {
+            "kind": "text",
+            "text": "have"
+          },
+          {
+            "kind": "text",
+            "text": "please"
+          },
+          {
+            "kind": "text",
+            "text": "there"
+          },
+          {
+            "kind": "text",
+            "text": "white"
+          },
+          {
+            "kind": "text",
+            "text": "black"
+          },
+          {
+            "kind": "text",
+            "text": "he"
+          },
+          {
+            "kind": "text",
+            "text": "pretty"
+          },
+          {
+            "kind": "text",
+            "text": "they"
+          },
+          {
+            "kind": "text",
+            "text": "who"
+          },
+          {
+            "kind": "text",
+            "text": "brown"
+          },
+          {
+            "kind": "text",
+            "text": "into"
+          },
+          {
+            "kind": "text",
+            "text": "ran"
+          },
+          {
+            "kind": "text",
+            "text": "this"
+          },
+          {
+            "kind": "text",
+            "text": "will"
+          },
+          {
+            "kind": "text",
+            "text": "but"
+          },
+          {
+            "kind": "text",
+            "text": "like"
+          },
+          {
+            "kind": "text",
+            "text": "ride"
+          },
+          {
+            "kind": "text",
+            "text": "too"
+          },
+          {
+            "kind": "text",
+            "text": "with"
+          },
+          {
+            "kind": "text",
+            "text": "came"
+          },
+          {
+            "kind": "text",
+            "text": "must"
+          },
+          {
+            "kind": "text",
+            "text": "saw"
+          },
+          {
+            "kind": "text",
+            "text": "under"
+          },
+          {
+            "kind": "text",
+            "text": "yes"
+          },
+          {
+            "kind": "text",
+            "text": "did"
+          },
+          {
+            "kind": "text",
+            "text": "new"
+          }
+        ],
+        "first_content_is_image": true,
+        "placement_scope": "XML flow/anchor order; floating visual placement may need screenshot inspection."
+      },
+      "table_cells_match_input": true,
+      "body_text_matches_input": true,
+      "color_diagnostics": {
+        "native_threshold": 3.5,
+        "runs": [
+          {
+            "text": "all",
+            "rgb": "FF0000",
+            "native_target": "FF0000",
+            "native_delta_e": 0.0,
+            "within_native_threshold": true
+          },
+          {
+            "text": "do",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "no",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "say",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "want",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "am",
+            "rgb": "FF0000",
+            "native_target": "FF0000",
+            "native_delta_e": 0.0,
+            "within_native_threshold": true
+          },
+          {
+            "text": "eat",
+            "rgb": "FF0000",
+            "native_target": "FF0000",
+            "native_delta_e": 0.0,
+            "within_native_threshold": true
+          },
+          {
+            "text": "now",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "she",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "was",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "are",
+            "rgb": "FF0000",
+            "native_target": "FF0000",
+            "native_delta_e": 0.0,
+            "within_native_threshold": true
+          },
+          {
+            "text": "four",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "on",
+            "rgb": "FF0000",
+            "native_target": "FF0000",
+            "native_delta_e": 0.0,
+            "within_native_threshold": true
+          },
+          {
+            "text": "so",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "well",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "at",
+            "rgb": "FF0000",
+            "native_target": "FF0000",
+            "native_delta_e": 0.0,
+            "within_native_threshold": true
+          },
+          {
+            "text": "get",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "our",
+            "rgb": "FF0000",
+            "native_target": "FF0000",
+            "native_delta_e": 0.0,
+            "within_native_threshold": true
+          },
+          {
+            "text": "soon",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "went",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "ate",
+            "rgb": "FF0000",
+            "native_target": "FF0000",
+            "native_delta_e": 0.0,
+            "within_native_threshold": true
+          },
+          {
+            "text": "good",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "out",
+            "rgb": "FF0000",
+            "native_target": "FF0000",
+            "native_delta_e": 0.0,
+            "within_native_threshold": true
+          },
+          {
+            "text": "that",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "what",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "be",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "have",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "please",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "there",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "white",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "black",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "he",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "pretty",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "they",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "who",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "brown",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "into",
+            "rgb": "FF0000",
+            "native_target": "FF0000",
+            "native_delta_e": 0.0,
+            "within_native_threshold": true
+          },
+          {
+            "text": "ran",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "this",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "will",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "but",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "like",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "ride",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "too",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "with",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "came",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "must",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "saw",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "under",
+            "rgb": "FF0000",
+            "native_target": "FF0000",
+            "native_delta_e": 0.0,
+            "within_native_threshold": true
+          },
+          {
+            "text": "yes",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "did",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          },
+          {
+            "text": "new",
+            "rgb": "2A3139",
+            "native_target": "0000FF",
+            "native_delta_e": 22.852414957476398,
+            "within_native_threshold": false
+          }
+        ],
+        "all_within_native_threshold": false
+      },
+      "no_action_truncations": [
+        {
+          "request": 3,
+          "seconds": 148.365,
+          "usage": {
+            "prompt_tokens": 6893,
+            "completion_tokens": 4096,
+            "total_tokens": 10989,
+            "prompt_tokens_details": {
+              "cached_tokens": 3584
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 4096
+            },
+            "cached_tokens": 3584
+          }
+        },
+        {
+          "request": 8,
+          "seconds": 145.246,
+          "usage": {
+            "prompt_tokens": 19117,
+            "completion_tokens": 4096,
+            "total_tokens": 23213,
+            "prompt_tokens_details": {
+              "cached_tokens": 15872
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 4096
+            },
+            "cached_tokens": 15872
+          }
+        }
+      ],
+      "http_status_counts": {
+        "200": 26,
+        "transport_error": 1
+      },
+      "done_called": false
+    },
+    "evolved": {
+      "summary": {
+        "task": "evolved/libreoffice_writer/libreoffice_writer_T6",
+        "original_task": "libreoffice_writer/libreoffice_writer_T6",
+        "variant": "evolved",
+        "fold": "transfer",
+        "audit_exclusion": null,
+        "instruction": "Can you help me edit this document? I'm creating a word list for a dyslexic child, and doing the formatting manually is taking forever. Please color-code the words so that words starting with a vowel are red, and words starting with a non-vowel are blue. Also, copy the image Kids.png from the Desktop and insert it at the very beginning of the document. Finally, since italic text is hard for me to distinguish at the current size (13.5), please change only the italicized words’ font size to 14 to make them easier to read.",
+        "score": 0.0,
+        "setup_seconds": 21.4969,
+        "lesson_ids": [
+          "pyautogui_method_limits",
+          "writer_regex_find_all",
+          "writer_autocorrect_off",
+          "save_finish_zoom_once"
+        ],
+        "system_prompt_sha256": "130af21d56b1df0cb3f014b11075f1c26a80d82ac759203161f3860315282d3e",
+        "prediction": "Error: Unable to get response from the server.",
+        "steps": 23,
+        "usage": {
+          "total": {
+            "prompt_tokens": 1311153,
+            "completion_tokens": 14706,
+            "total_tokens": 1325859,
+            "prompt_tokens_details": {
+              "cached_tokens": 1183744
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 12873
+            },
+            "cached_tokens": 1183744
+          }
+        },
+        "agent_error": "Task rollout time budget exhausted",
+        "api": {
+          "requests": 29,
+          "attempts": 29,
+          "seconds": 789.4178,
+          "http_seconds": 786.0214,
+          "retry_wait_seconds": 3.3964
+        },
+        "desktop_seconds": 112.9397,
+        "status": "budget_exhausted",
+        "grading_seconds": 1.6753,
+        "seconds": 926.62
+      },
+      "native_components": [
+        {
+          "function": "evaluate_colored_words_in_tables",
+          "score": 0.0
+        },
+        {
+          "function": "compare_docx_images",
+          "score": 0.0
+        },
+        {
+          "function": "check_italic_font_size_14",
+          "score": 0.0
+        }
+      ],
+      "native_reproduced": [
+        {
+          "function": "evaluate_colored_words_in_tables",
+          "score": 0.0
+        },
+        {
+          "function": "compare_docx_images",
+          "score": 0.0
+        },
+        {
+          "function": "check_italic_font_size_14",
+          "score": 0.0
+        }
+      ],
+      "native_reproduction_matches": true,
+      "artifact": {
+        "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/cache/evolved/osexpert_libreoffice_writer_libreoffice_writer_T6/Dolch_Sight_Words_Primer.docx",
+        "sha256": "5d135912c2c35d260a69c23a5c0e82b4fdb12e96ce251641cead9d428cfe0168",
+        "body_text": [
+          "Dolch Sight Words – Primer",
+          "Dolch’s primer word list includes 52 high frequency words. These words are ideal to introduce after your child can automatically recognize the pre-primer list. The pre-primer list contains many words that are frequently used in kindergarten through second grade as well as some of the most common English words. The primer word list also contains high frequency words, some more prevalent than others. Dolch’s included the following sight words on his primer word list."
+        ],
+        "table_cells": [
+          [
+            [
+              "all",
+              "do",
+              "no",
+              "say",
+              "want"
+            ],
+            [
+              "am",
+              "eat",
+              "now",
+              "she",
+              "was"
+            ],
+            [
+              "are",
+              "four",
+              "on",
+              "so",
+              "well"
+            ],
+            [
+              "at",
+              "get",
+              "our",
+              "soon",
+              "went"
+            ],
+            [
+              "ate",
+              "good",
+              "out",
+              "that",
+              "what"
+            ],
+            [
+              "be",
+              "have",
+              "please",
+              "there",
+              "white"
+            ],
+            [
+              "black",
+              "he",
+              "pretty",
+              "they",
+              "who"
+            ],
+            [
+              "brown",
+              "into",
+              "ran",
+              "this",
+              "will"
+            ],
+            [
+              "but",
+              "like",
+              "ride",
+              "too",
+              "with"
+            ],
+            [
+              "came",
+              "must",
+              "saw",
+              "under",
+              "yes"
+            ],
+            [
+              "did",
+              "new",
+              "",
+              "",
+              ""
+            ]
+          ]
+        ],
+        "italic_runs": [
+          {
+            "text": "pre-primer list",
+            "italic": true,
+            "size": 13.5,
+            "rgb": "4D5968"
+          },
+          {
+            "text": "pre-primer list",
+            "italic": true,
+            "size": 13.5,
+            "rgb": "4D5968"
+          },
+          {
+            "text": "common English words",
+            "italic": true,
+            "size": 13.5,
+            "rgb": "4D5968"
+          }
+        ],
+        "nonitalic_explicit_sizes": {
+          "24.0": 1,
+          "13.5": 56
+        },
+        "table_runs": [
+          {
+            "text": "all",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "FF0000"
+          },
+          {
+            "text": "do",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "no",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "say",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "want",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "am",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "FF0000"
+          },
+          {
+            "text": "eat",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "FF0000"
+          },
+          {
+            "text": "now",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "she",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "was",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "are",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "FF0000"
+          },
+          {
+            "text": "four",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "on",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "FF0000"
+          },
+          {
+            "text": "so",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "well",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "at",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "FF0000"
+          },
+          {
+            "text": "get",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "our",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "FF0000"
+          },
+          {
+            "text": "soon",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "went",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "ate",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "FF0000"
+          },
+          {
+            "text": "good",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "out",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "FF0000"
+          },
+          {
+            "text": "that",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "what",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "be",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "have",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "please",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "there",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "white",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "black",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "he",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "pretty",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "they",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "who",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "brown",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "into",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "FF0000"
+          },
+          {
+            "text": "ran",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "this",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "will",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "but",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "like",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "ride",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "too",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "with",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "came",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "must",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "saw",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "under",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "FF0000"
+          },
+          {
+            "text": "yes",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "did",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          },
+          {
+            "text": "new",
+            "italic": null,
+            "size": 13.5,
+            "rgb": "0033CC"
+          }
+        ],
+        "referenced_images": [],
+        "body_content_order": [
+          {
+            "kind": "text",
+            "text": "Dolch Sight Words – Primer"
+          },
+          {
+            "kind": "text",
+            "text": "Dolch’s primer word list includes 52 high frequency words. These words are ideal to introduce after your child can automatically recognize the "
+          },
+          {
+            "kind": "text",
+            "text": "pre-primer list"
+          },
+          {
+            "kind": "text",
+            "text": ". The "
+          },
+          {
+            "kind": "text",
+            "text": "pre-primer list"
+          },
+          {
+            "kind": "text",
+            "text": " contains many words that are frequently used in kindergarten through second grade as well as some of the most "
+          },
+          {
+            "kind": "text",
+            "text": "common English words"
+          },
+          {
+            "kind": "text",
+            "text": ". The primer word list also contains high frequency words, some more prevalent than others. Dolch’s included the following sight words on his primer word list."
+          },
+          {
+            "kind": "text",
+            "text": "all"
+          },
+          {
+            "kind": "text",
+            "text": "do"
+          },
+          {
+            "kind": "text",
+            "text": "no"
+          },
+          {
+            "kind": "text",
+            "text": "say"
+          },
+          {
+            "kind": "text",
+            "text": "want"
+          },
+          {
+            "kind": "text",
+            "text": "am"
+          },
+          {
+            "kind": "text",
+            "text": "eat"
+          },
+          {
+            "kind": "text",
+            "text": "now"
+          },
+          {
+            "kind": "text",
+            "text": "she"
+          },
+          {
+            "kind": "text",
+            "text": "was"
+          },
+          {
+            "kind": "text",
+            "text": "are"
+          },
+          {
+            "kind": "text",
+            "text": "four"
+          },
+          {
+            "kind": "text",
+            "text": "on"
+          },
+          {
+            "kind": "text",
+            "text": "so"
+          },
+          {
+            "kind": "text",
+            "text": "well"
+          },
+          {
+            "kind": "text",
+            "text": "at"
+          },
+          {
+            "kind": "text",
+            "text": "get"
+          },
+          {
+            "kind": "text",
+            "text": "our"
+          },
+          {
+            "kind": "text",
+            "text": "soon"
+          },
+          {
+            "kind": "text",
+            "text": "went"
+          },
+          {
+            "kind": "text",
+            "text": "ate"
+          },
+          {
+            "kind": "text",
+            "text": "good"
+          },
+          {
+            "kind": "text",
+            "text": "out"
+          },
+          {
+            "kind": "text",
+            "text": "that"
+          },
+          {
+            "kind": "text",
+            "text": "what"
+          },
+          {
+            "kind": "text",
+            "text": "be"
+          },
+          {
+            "kind": "text",
+            "text": "have"
+          },
+          {
+            "kind": "text",
+            "text": "please"
+          },
+          {
+            "kind": "text",
+            "text": "there"
+          },
+          {
+            "kind": "text",
+            "text": "white"
+          },
+          {
+            "kind": "text",
+            "text": "black"
+          },
+          {
+            "kind": "text",
+            "text": "he"
+          },
+          {
+            "kind": "text",
+            "text": "pretty"
+          },
+          {
+            "kind": "text",
+            "text": "they"
+          },
+          {
+            "kind": "text",
+            "text": "who"
+          },
+          {
+            "kind": "text",
+            "text": "brown"
+          },
+          {
+            "kind": "text",
+            "text": "into"
+          },
+          {
+            "kind": "text",
+            "text": "ran"
+          },
+          {
+            "kind": "text",
+            "text": "this"
+          },
+          {
+            "kind": "text",
+            "text": "will"
+          },
+          {
+            "kind": "text",
+            "text": "but"
+          },
+          {
+            "kind": "text",
+            "text": "like"
+          },
+          {
+            "kind": "text",
+            "text": "ride"
+          },
+          {
+            "kind": "text",
+            "text": "too"
+          },
+          {
+            "kind": "text",
+            "text": "with"
+          },
+          {
+            "kind": "text",
+            "text": "came"
+          },
+          {
+            "kind": "text",
+            "text": "must"
+          },
+          {
+            "kind": "text",
+            "text": "saw"
+          },
+          {
+            "kind": "text",
+            "text": "under"
+          },
+          {
+            "kind": "text",
+            "text": "yes"
+          },
+          {
+            "kind": "text",
+            "text": "did"
+          },
+          {
+            "kind": "text",
+            "text": "new"
+          }
+        ],
+        "first_content_is_image": false,
+        "placement_scope": "XML flow/anchor order; floating visual placement may need screenshot inspection."
+      },
+      "table_cells_match_input": true,
+      "body_text_matches_input": true,
+      "color_diagnostics": {
+        "native_threshold": 3.5,
+        "runs": [
+          {
+            "text": "all",
+            "rgb": "FF0000",
+            "native_target": "FF0000",
+            "native_delta_e": 0.0,
+            "within_native_threshold": true
+          },
+          {
+            "text": "do",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "no",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "say",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "want",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "am",
+            "rgb": "FF0000",
+            "native_target": "FF0000",
+            "native_delta_e": 0.0,
+            "within_native_threshold": true
+          },
+          {
+            "text": "eat",
+            "rgb": "FF0000",
+            "native_target": "FF0000",
+            "native_delta_e": 0.0,
+            "within_native_threshold": true
+          },
+          {
+            "text": "now",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "she",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "was",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "are",
+            "rgb": "FF0000",
+            "native_target": "FF0000",
+            "native_delta_e": 0.0,
+            "within_native_threshold": true
+          },
+          {
+            "text": "four",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "on",
+            "rgb": "FF0000",
+            "native_target": "FF0000",
+            "native_delta_e": 0.0,
+            "within_native_threshold": true
+          },
+          {
+            "text": "so",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "well",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "at",
+            "rgb": "FF0000",
+            "native_target": "FF0000",
+            "native_delta_e": 0.0,
+            "within_native_threshold": true
+          },
+          {
+            "text": "get",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "our",
+            "rgb": "FF0000",
+            "native_target": "FF0000",
+            "native_delta_e": 0.0,
+            "within_native_threshold": true
+          },
+          {
+            "text": "soon",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "went",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "ate",
+            "rgb": "FF0000",
+            "native_target": "FF0000",
+            "native_delta_e": 0.0,
+            "within_native_threshold": true
+          },
+          {
+            "text": "good",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "out",
+            "rgb": "FF0000",
+            "native_target": "FF0000",
+            "native_delta_e": 0.0,
+            "within_native_threshold": true
+          },
+          {
+            "text": "that",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "what",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "be",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "have",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "please",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "there",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "white",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "black",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "he",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "pretty",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "they",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "who",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "brown",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "into",
+            "rgb": "FF0000",
+            "native_target": "FF0000",
+            "native_delta_e": 0.0,
+            "within_native_threshold": true
+          },
+          {
+            "text": "ran",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "this",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "will",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "but",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "like",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "ride",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "too",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "with",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "came",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "must",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "saw",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "under",
+            "rgb": "FF0000",
+            "native_target": "FF0000",
+            "native_delta_e": 0.0,
+            "within_native_threshold": true
+          },
+          {
+            "text": "yes",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "did",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          },
+          {
+            "text": "new",
+            "rgb": "0033CC",
+            "native_target": "0000FF",
+            "native_delta_e": 7.394205844348146,
+            "within_native_threshold": false
+          }
+        ],
+        "all_within_native_threshold": false
+      },
+      "no_action_truncations": [
+        {
+          "request": 1,
+          "seconds": 166.0099,
+          "usage": {
+            "prompt_tokens": 3962,
+            "completion_tokens": 4096,
+            "total_tokens": 8058,
+            "prompt_tokens_details": {
+              "cached_tokens": 512
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 4096
+            },
+            "cached_tokens": 512
+          }
+        }
+      ],
+      "http_status_counts": {
+        "200": 28,
+        "transport_error": 1
+      },
+      "done_called": false
+    }
+  },
+  "scope": "Unchanged native functions plus saved-artifact diagnostics; no replacement scores or new exclusions.",
+  "gold_color_diagnostics": {
+    "native_threshold": 3.5,
+    "runs": [
+      {
+        "text": "all",
+        "rgb": "FF0000",
+        "native_target": "FF0000",
+        "native_delta_e": 0.0,
+        "within_native_threshold": true
+      },
+      {
+        "text": "do",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "no",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "say",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "want",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "am",
+        "rgb": "FF0000",
+        "native_target": "FF0000",
+        "native_delta_e": 0.0,
+        "within_native_threshold": true
+      },
+      {
+        "text": "eat",
+        "rgb": "FF0000",
+        "native_target": "FF0000",
+        "native_delta_e": 0.0,
+        "within_native_threshold": true
+      },
+      {
+        "text": "now",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "she",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "was",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "are",
+        "rgb": "FF0000",
+        "native_target": "FF0000",
+        "native_delta_e": 0.0,
+        "within_native_threshold": true
+      },
+      {
+        "text": "four",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "on",
+        "rgb": "FF0000",
+        "native_target": "FF0000",
+        "native_delta_e": 0.0,
+        "within_native_threshold": true
+      },
+      {
+        "text": "so",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "well",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "at",
+        "rgb": "FF0000",
+        "native_target": "FF0000",
+        "native_delta_e": 0.0,
+        "within_native_threshold": true
+      },
+      {
+        "text": "get",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "our",
+        "rgb": "FF0000",
+        "native_target": "FF0000",
+        "native_delta_e": 0.0,
+        "within_native_threshold": true
+      },
+      {
+        "text": "soon",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "went",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "ate",
+        "rgb": "FF0000",
+        "native_target": "FF0000",
+        "native_delta_e": 0.0,
+        "within_native_threshold": true
+      },
+      {
+        "text": "good",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "out",
+        "rgb": "FF0000",
+        "native_target": "FF0000",
+        "native_delta_e": 0.0,
+        "within_native_threshold": true
+      },
+      {
+        "text": "that",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "what",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "be",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "have",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "please",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "there",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "white",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "black",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "he",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "pretty",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "they",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "who",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "brown",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "into",
+        "rgb": "FF0000",
+        "native_target": "FF0000",
+        "native_delta_e": 0.0,
+        "within_native_threshold": true
+      },
+      {
+        "text": "ran",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "this",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "will",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "but",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "like",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "ride",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "too",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "with",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "came",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "must",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "saw",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "under",
+        "rgb": "FF0000",
+        "native_target": "FF0000",
+        "native_delta_e": 0.0,
+        "within_native_threshold": true
+      },
+      {
+        "text": "yes",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "did",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      },
+      {
+        "text": "new",
+        "rgb": "2A6099",
+        "native_target": "0000FF",
+        "native_delta_e": 21.092856676461157,
+        "within_native_threshold": false
+      }
+    ],
+    "all_within_native_threshold": false
+  },
+  "gold_native_selfcheck": [
+    {
+      "function": "evaluate_colored_words_in_tables",
+      "score": 0.0
+    },
+    {
+      "function": "compare_docx_images",
+      "score": 1.0
+    },
+    {
+      "function": "check_italic_font_size_14",
+      "score": 1.0
+    }
+  ],
+  "complete_pair": true
+}

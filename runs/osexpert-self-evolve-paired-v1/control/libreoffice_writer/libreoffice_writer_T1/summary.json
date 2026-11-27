@@ -1,0 +1,40 @@
+{
+  "task": "control/libreoffice_writer/libreoffice_writer_T1",
+  "original_task": "libreoffice_writer/libreoffice_writer_T1",
+  "variant": "control",
+  "fold": "development",
+  "audit_exclusion": null,
+  "instruction": "I am editing a small essay for me, and I need to make some changes to make it better. Could you please change the \"2\" in \"H2O\" to a subscript, set all paragraphs to double line spacing, and then insert the image 1.png from my Desktop on a new line right below the end of the article?",
+  "score": 0.0,
+  "setup_seconds": 31.9803,
+  "lesson_ids": [],
+  "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+  "prediction": "Error: Unable to get response from the server.",
+  "steps": 8,
+  "usage": {
+    "total": {
+      "prompt_tokens": 217529,
+      "completion_tokens": 12186,
+      "total_tokens": 229715,
+      "completion_tokens_details": {
+        "reasoning_tokens": 10924
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 181760
+      },
+      "cached_tokens": 181760
+    }
+  },
+  "agent_error": "Task rollout time budget exhausted",
+  "api": {
+    "requests": 11,
+    "attempts": 26,
+    "seconds": 861.6157,
+    "http_seconds": 711.1146,
+    "retry_wait_seconds": 150.5011
+  },
+  "desktop_seconds": 40.5352,
+  "status": "budget_exhausted",
+  "grading_seconds": 4.1706,
+  "seconds": 938.95
+}

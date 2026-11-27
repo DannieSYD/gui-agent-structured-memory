@@ -1,0 +1,13 @@
+{
+  "offline_capacity_replay_only": true,
+  "model_requests": 0,
+  "not_an_actual_A_B_result": true,
+  "source": "Archived v3 history with frozen v4 schema and current v4 memory view, only for input-size validation",
+  "full_text_estimate": 252863,
+  "bounded_text_estimate": 7060,
+  "bounded_images": 2,
+  "bounded_snapshots": [
+    "snapshot_0011"
+  ],
+  "budget_satisfied": true
+}

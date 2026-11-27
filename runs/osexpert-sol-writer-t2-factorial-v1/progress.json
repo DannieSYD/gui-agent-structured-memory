@@ -1,0 +1,46 @@
+{
+  "state": "finished",
+  "processed": 4,
+  "planned": 4,
+  "arms": {
+    "H0P0": {
+      "state": "finished",
+      "round": 71,
+      "event": null,
+      "age_s": 11.8,
+      "score": 1.0,
+      "case_status": "completed",
+      "wall_seconds": 601.139
+    },
+    "H0P1": {
+      "state": "finished",
+      "round": 73,
+      "event": null,
+      "age_s": 22.1,
+      "score": 1.0,
+      "case_status": "completed",
+      "wall_seconds": 590.87
+    },
+    "H1P0": {
+      "state": "finished",
+      "round": 73,
+      "event": null,
+      "age_s": 4.7,
+      "score": 1.0,
+      "case_status": "completed",
+      "wall_seconds": 637.884
+    },
+    "H1P1": {
+      "state": "finished",
+      "round": 72,
+      "event": null,
+      "age_s": 56.6,
+      "score": 1.0,
+      "case_status": "completed",
+      "wall_seconds": 586.018
+    }
+  },
+  "cost_exposure_upper_usd": 4.8549483,
+  "physical_attempts": 289,
+  "time": 1794213667.8035583
+}

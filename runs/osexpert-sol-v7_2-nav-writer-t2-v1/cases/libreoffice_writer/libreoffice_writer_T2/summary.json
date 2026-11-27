@@ -1,0 +1,298 @@
+{
+  "task": "libreoffice_writer/libreoffice_writer_T2",
+  "status": "completed",
+  "score": 1.0,
+  "model": "gpt-6.1-sol",
+  "native_grader_changed": false,
+  "settings": {
+    "model": "gpt-6.1-sol",
+    "max_iterations": 75,
+    "max_output_tokens": 4096,
+    "request_timeout": 180,
+    "additional_retries": 10,
+    "reasoning_effort": "medium",
+    "service_tier": "default",
+    "task_wall_deadline": null,
+    "desktop_step_limit": null,
+    "maximum_parallel_tasks": 1,
+    "experience_library": null
+  },
+  "inference_status": "completed",
+  "agent_error": null,
+  "model_requests": 71,
+  "physical_attempts": 71,
+  "desktop_batches": 35,
+  "fatal_api_error": null,
+  "prediction": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Center the main heading paragraph [proof invalidated: desktop action: *, document.footers]; font: All document text including footer uses Times New Roman. [unassessed or invalidated requirement]; heading: The main heading paragraph is centered. [unassessed or invalidated requirement]; numbers: Every page has a left-aligned page number in its footer. [unassessed or invalidated requirement]",
+  "model_verification": {
+    "status": "ended_with_unverified_requirements",
+    "requirements": [
+      {
+        "node_id": "font",
+        "requirement_id": "goal",
+        "proposition": "Set entire document to Times New Roman",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "heading",
+        "requirement_id": "goal",
+        "proposition": "Center the main heading paragraph",
+        "verified": false,
+        "level": "M",
+        "issues": [
+          "proof invalidated: desktop action: *, document.footers"
+        ]
+      },
+      {
+        "node_id": "numbers",
+        "requirement_id": "goal",
+        "proposition": "Add bottom-left page numbers to all pages",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "font",
+        "proposition": "All document text including footer uses Times New Roman.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "heading",
+        "proposition": "The main heading paragraph is centered.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "numbers",
+        "proposition": "Every page has a left-aligned page number in its footer.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "repair_numbers",
+        "requirement_id": "goal",
+        "proposition": "Use actual footer controls after page number dialog did not open",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "repair_zoom",
+        "requirement_id": "goal",
+        "proposition": "Restore useful zoom and verify both page footers",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      }
+    ],
+    "unverified_requirements": [
+      {
+        "node_id": "heading",
+        "requirement_id": "goal",
+        "proposition": "Center the main heading paragraph",
+        "verified": false,
+        "level": "M",
+        "issues": [
+          "proof invalidated: desktop action: *, document.footers"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "font",
+        "proposition": "All document text including footer uses Times New Roman.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "heading",
+        "proposition": "The main heading paragraph is centered.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "numbers",
+        "proposition": "Every page has a left-aligned page number in its footer.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      }
+    ],
+    "unresolved_reviews": [],
+    "user_visible_text": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Center the main heading paragraph [proof invalidated: desktop action: *, document.footers]; font: All document text including footer uses Times New Roman. [unassessed or invalidated requirement]; heading: The main heading paragraph is centered. [unassessed or invalidated requirement]; numbers: Every page has a left-aligned page number in its footer. [unassessed or invalidated requirement]",
+    "external_verification": false,
+    "open_repair_nodes": [],
+    "pending_goal_review_nodes": [],
+    "environment_restoration_claimed": false
+  },
+  "terminal_executed": true,
+  "finish_receipt": {
+    "summary": "Saved the document with Times New Roman formatting, a centered main heading, and bottom-left page numbers 1 and 2 on its two pages. Font and numbering child checks were verified. The refreshed heading check and root-level verification were not completed within the remaining review budget.",
+    "state_version": 21,
+    "facts_digest": "abf2c3803cbc99cf7e08fbeaaa20659c10e27fa17acea4fbc18ed5cd5927d35e",
+    "status": "ended_with_unverified_requirements",
+    "requirements": [
+      {
+        "node_id": "font",
+        "requirement_id": "goal",
+        "proposition": "Set entire document to Times New Roman",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "heading",
+        "requirement_id": "goal",
+        "proposition": "Center the main heading paragraph",
+        "verified": false,
+        "level": "M",
+        "issues": [
+          "proof invalidated: desktop action: *, document.footers"
+        ]
+      },
+      {
+        "node_id": "numbers",
+        "requirement_id": "goal",
+        "proposition": "Add bottom-left page numbers to all pages",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "font",
+        "proposition": "All document text including footer uses Times New Roman.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "heading",
+        "proposition": "The main heading paragraph is centered.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "numbers",
+        "proposition": "Every page has a left-aligned page number in its footer.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "repair_numbers",
+        "requirement_id": "goal",
+        "proposition": "Use actual footer controls after page number dialog did not open",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "repair_zoom",
+        "requirement_id": "goal",
+        "proposition": "Restore useful zoom and verify both page footers",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      }
+    ],
+    "unverified_requirements": [
+      {
+        "node_id": "heading",
+        "requirement_id": "goal",
+        "proposition": "Center the main heading paragraph",
+        "verified": false,
+        "level": "M",
+        "issues": [
+          "proof invalidated: desktop action: *, document.footers"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "font",
+        "proposition": "All document text including footer uses Times New Roman.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "heading",
+        "proposition": "The main heading paragraph is centered.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "numbers",
+        "proposition": "Every page has a left-aligned page number in its footer.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      }
+    ],
+    "unresolved_reviews": [],
+    "user_visible_text": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Center the main heading paragraph [proof invalidated: desktop action: *, document.footers]; font: All document text including footer uses Times New Roman. [unassessed or invalidated requirement]; heading: The main heading paragraph is centered. [unassessed or invalidated requirement]; numbers: Every page has a left-aligned page number in its footer. [unassessed or invalidated requirement]",
+    "external_verification": false,
+    "open_repair_nodes": [],
+    "pending_goal_review_nodes": [],
+    "environment_restoration_claimed": false,
+    "meaning": "ending does not certify unresolved requirements"
+  },
+  "claim_assurance_counts": {
+    "M": 4,
+    "P": 0
+  },
+  "model_stop_reason": "budget_limit",
+  "terminal_control": "DONE",
+  "wall_seconds": 439.034,
+  "budget_delta": {
+    "physical_attempts": 71,
+    "known_usage_cost_upper_usd": 1.369462,
+    "unknown_usage_attempts": 0,
+    "inflight_reservations": 0,
+    "cost_exposure_upper_usd": 1.369462,
+    "input_tokens_known": 785713,
+    "output_tokens_known": 9459
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "task": "control/libreoffice_calc/libreoffice_calc_T4",
+  "observed_at_epoch": 1792763080.3696153,
+  "desktop_actions_at_observation": 0,
+  "initial_screenshot": {
+    "path": "runs/osexpert-self-evolve-paired-v1/control/libreoffice_calc/libreoffice_calc_T4/0000.png",
+    "sha256": "1f8b6ad807c565521dbcb3f21625bab66d5e2ba4fde469c76076e3dd363c4025",
+    "visually_verified": "SmallBalanceSheet.xlsx is open with a readable header and 2014-2019 data; not a blank/unloaded application frame."
+  },
+  "truncated_no_action_responses": [
+    {
+      "response": {
+        "event": "model_response",
+        "request": 1,
+        "finish_reason": "length",
+        "content_characters": 0,
+        "tool_calls": 0,
+        "usage": {
+          "prompt_tokens": 3560,
+          "completion_tokens": 4096,
+          "total_tokens": 7656,
+          "completion_tokens_details": {
+            "reasoning_tokens": 4096
+          }
+        }
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "status_code": 503,
+          "seconds": 0.2498
+        },
+        {
+          "attempt": 2,
+          "status_code": 200,
+          "seconds": 201.909
+        }
+      ],
+      "request_timing": [
+        {
+          "event": "model_request",
+          "request": 1,
+          "attempts": 2,
+          "seconds": 205.3616
+        }
+      ]
+    },
+    {
+      "response": {
+        "event": "model_response",
+        "request": 2,
+        "finish_reason": "length",
+        "content_characters": 0,
+        "tool_calls": 0,
+        "usage": {
+          "prompt_tokens": 3583,
+          "completion_tokens": 4096,
+          "total_tokens": 7679,
+          "prompt_tokens_details": {
+            "cached_tokens": 512
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 4096
+          },
+          "cached_tokens": 512
+        }
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "status_code": 200,
+          "seconds": 200.8937
+        }
+      ],
+      "request_timing": [
+        {
+          "event": "model_request",
+          "request": 2,
+          "attempts": 1,
+          "seconds": 200.8984
+        }
+      ]
+    }
+  ],
+  "interpretation": [
+    "The current episode directly demonstrates output-token-limit stalls without actions.",
+    "The old baseline lacked finish_reason; do not retroactively assign this cause to all its empty turns.",
+    "Both arms retain the frozen 4096-token cap; episode and pair results are still pending."
+  ]
+}

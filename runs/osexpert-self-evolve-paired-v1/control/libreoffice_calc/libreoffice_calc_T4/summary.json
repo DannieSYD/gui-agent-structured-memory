@@ -1,0 +1,40 @@
+{
+  "task": "control/libreoffice_calc/libreoffice_calc_T4",
+  "original_task": "libreoffice_calc/libreoffice_calc_T4",
+  "variant": "control",
+  "fold": "development",
+  "audit_exclusion": null,
+  "instruction": "In a new sheet(Sheet2) with 4 headers \"Year\", \"CA changes\", \"FA changes\", and \"OA changes\", calculate the percentage annual changes compared to last year in 2015 to 2019 for the Current Assets, Fixed Assets, and Other Assets columns. Then also help me write “SUM” (right-aligned) at \"Year\" column which under year 2019, and calculate the total for Current Assets, Fixed Assets, Other Assets, Current Liabilities, Long-term Liabilities, and Owner’s Equity under each column, without the “$” symbol, but keeping two decimals and the thousands separator",
+  "score": 0.0,
+  "setup_seconds": 22.5143,
+  "lesson_ids": [],
+  "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+  "prediction": "Error: Unable to get response from the server.",
+  "steps": 5,
+  "usage": {
+    "total": {
+      "prompt_tokens": 69299,
+      "completion_tokens": 19122,
+      "total_tokens": 88421,
+      "completion_tokens_details": {
+        "reasoning_tokens": 18115
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 50176
+      },
+      "cached_tokens": 50176
+    }
+  },
+  "agent_error": "Task rollout time budget exhausted",
+  "api": {
+    "requests": 9,
+    "attempts": 11,
+    "seconds": 853.6032,
+    "http_seconds": 845.0333,
+    "retry_wait_seconds": 8.5699
+  },
+  "desktop_seconds": 48.6714,
+  "status": "budget_exhausted",
+  "grading_seconds": 1.6886,
+  "seconds": 926.63
+}

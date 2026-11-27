@@ -1,0 +1,47 @@
+[
+  {
+    "action": "file menu",
+    "observed": "unchanged",
+    "expected": "unchanged"
+  },
+  {
+    "action": "cancel",
+    "observed": "unchanged",
+    "expected": "unchanged"
+  },
+  {
+    "action": "data menu",
+    "observed": "unchanged",
+    "expected": "unchanged"
+  },
+  {
+    "action": "cancel data menu",
+    "observed": "unchanged",
+    "expected": "unchanged"
+  },
+  {
+    "action": "scroll view",
+    "observed": "unchanged",
+    "expected": "unchanged"
+  },
+  {
+    "action": "edit and commit header",
+    "observed": "changed",
+    "expected": "changed"
+  },
+  {
+    "action": "menu with unsaved data",
+    "observed": "unchanged",
+    "expected": "unchanged"
+  },
+  {
+    "action": "cancel with unsaved data",
+    "observed": "unchanged",
+    "expected": "unchanged"
+  },
+  {
+    "action": "undo edit",
+    "observed": "changed",
+    "expected": "changed"
+  }
+]

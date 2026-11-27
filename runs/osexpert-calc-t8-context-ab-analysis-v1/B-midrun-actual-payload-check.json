@@ -1,0 +1,12 @@
+{
+  "actual_prepared_body_verified": true,
+  "request": 9,
+  "source_messages": 34,
+  "actual_messages": 8,
+  "actual_history_groups": 2,
+  "actual_image_count": 1,
+  "actual_snapshot_count": 1,
+  "actual_estimated_text_tokens": 11115,
+  "maximum_observed_images": 1,
+  "maximum_observed_snapshots": 1
+}

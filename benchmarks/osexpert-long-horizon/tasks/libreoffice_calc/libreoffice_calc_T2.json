@@ -1,0 +1,119 @@
+{
+  "type": [
+    "long_horizon"
+  ],
+  "State_Init_INST": [],
+  "State_Init_actions": [],
+  "instruction": "Work out the monthly total sales in a new row called “Total” and then create a line chart to show the results (x-axis be Months). At the same time, format the newly calculated “Total” values to 2 decimal places in the original value cells without adding a thousands separator. And highlight the highest calculated result with green (#00ff00) font.",
+  "initialization": [],
+  "config": [
+    {
+      "type": "launch",
+      "parameters": {
+        "command": [
+          "bash",
+          "-c",
+          "rm -rf /home/user/Downloads/*  && rm -rf /home/user/Desktop/*"
+        ]
+      }
+    },
+    {
+      "type": "download",
+      "parameters": {
+        "files": [
+          {
+            "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_calc/0326d92d-d218-48a8-9ca1-981cd6d064c7/SalesRep.xlsx",
+            "path": "/home/user/SalesRep.xlsx"
+          }
+        ]
+      }
+    },
+    {
+      "type": "open",
+      "parameters": {
+        "path": "/home/user/SalesRep.xlsx"
+      }
+    }
+  ],
+  "evaluator": {
+    "postconfig": [
+      {
+        "type": "activate_window",
+        "parameters": {
+          "window_name": "SalesRep.xlsx - LibreOffice Calc",
+          "strict": true
+        }
+      },
+      {
+        "type": "sleep",
+        "parameters": {
+          "seconds": 0.5
+        }
+      },
+      {
+        "type": "execute",
+        "parameters": {
+          "command": [
+            "python",
+            "-c",
+            "import pyautogui; pyautogui.hotkey(\"ctrl\", \"s\");"
+          ]
+        }
+      },
+      {
+        "type": "sleep",
+        "parameters": {
+          "seconds": 0.5
+        }
+      }
+    ],
+    "postconfig_INST": [],
+    "postconfig_actions": [],
+    "func": "compare_table",
+    "expected": {
+      "type": "cloud_file",
+      "path": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_gold_gt/libreoffice_calcT2.xlsx",
+      "dest": "libreoffice_calcT2.xlsx"
+    },
+    "result": {
+      "type": "vm_file",
+      "path": "/home/user/SalesRep.xlsx",
+      "dest": "SalesRep.xlsx"
+    },
+    "options": {
+      "rules": [
+        {
+          "type": "sheet_data",
+          "sheet_idx0": 0,
+          "sheet_idx1": "EI0"
+        },
+        {
+          "type": "chart",
+          "sheet_idx0": 0,
+          "sheet_idx1": "EI0",
+          "chart_props": [
+            "type"
+          ]
+        },
+        {
+          "type": "sheet_print",
+          "sheet_idx0": "RNSheet1",
+          "sheet_idx1": "ENSheet1"
+        },
+        {
+          "type": "style",
+          "sheet_idx0": 0,
+          "sheet_idx1": "EI0",
+          "props": [
+            "font_color"
+          ]
+        }
+      ]
+    }
+  },
+  "Human_Speed": [
+    20
+  ],
+  "id": "osexpert_libreoffice_calc_libreoffice_calc_T2",
+  "_preflight_errors": []
+}

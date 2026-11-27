@@ -1,0 +1,1998 @@
+{
+  "text_estimator": "cl100k_base per component; API token usage is reported separately; no image-token attribution",
+  "bare-sol": {
+    "directory": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-full-v1/bare-sol/cases/libreoffice_writer/libreoffice_writer_T2",
+    "rows": [
+      {
+        "request": 1,
+        "tool": "computer_or_final",
+        "op": null,
+        "input": 3340,
+        "output": 19,
+        "cached": 0,
+        "reasoning": 0,
+        "estimated_text": {
+          "tool_schemas": 7,
+          "system_text": 28,
+          "task_or_recent_text": 43
+        },
+        "images": [
+          "609ee9ffc53355ef4e7e3dd00e24aa89cab897819b8b7f16219bcd52a11dea15"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 2,
+        "tool": "computer_or_final",
+        "op": null,
+        "input": 5805,
+        "output": 110,
+        "cached": 3337,
+        "reasoning": 0,
+        "estimated_text": {
+          "tool_schemas": 7,
+          "system_text": 28,
+          "task_or_recent_text": 43,
+          "call_or_ack": 72
+        },
+        "images": [
+          "609ee9ffc53355ef4e7e3dd00e24aa89cab897819b8b7f16219bcd52a11dea15",
+          "7cb14c0f1a05b8a10b9bdaf576e1750922eafe700966976ce64543cd44504ab5"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 3,
+        "tool": "computer_or_final",
+        "op": null,
+        "input": 8420,
+        "output": 31,
+        "cached": 5802,
+        "reasoning": 0,
+        "estimated_text": {
+          "tool_schemas": 7,
+          "system_text": 28,
+          "task_or_recent_text": 43,
+          "call_or_ack": 244
+        },
+        "images": [
+          "609ee9ffc53355ef4e7e3dd00e24aa89cab897819b8b7f16219bcd52a11dea15",
+          "7cb14c0f1a05b8a10b9bdaf576e1750922eafe700966976ce64543cd44504ab5",
+          "286b780713a503950b151c68fa9fee4355b03f1d15909d9fec39007f857d82a3"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 4,
+        "tool": "computer_or_final",
+        "op": null,
+        "input": 10924,
+        "output": 54,
+        "cached": 8417,
+        "reasoning": 0,
+        "estimated_text": {
+          "tool_schemas": 7,
+          "system_text": 28,
+          "task_or_recent_text": 43,
+          "call_or_ack": 333
+        },
+        "images": [
+          "609ee9ffc53355ef4e7e3dd00e24aa89cab897819b8b7f16219bcd52a11dea15",
+          "7cb14c0f1a05b8a10b9bdaf576e1750922eafe700966976ce64543cd44504ab5",
+          "286b780713a503950b151c68fa9fee4355b03f1d15909d9fec39007f857d82a3",
+          "dbf236a17605ccc72b47369500ee1fcd981f2debcfbf93f7e47737c818e4535d"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 5,
+        "tool": "computer_or_final",
+        "op": null,
+        "input": 13463,
+        "output": 27,
+        "cached": 10921,
+        "reasoning": 0,
+        "estimated_text": {
+          "tool_schemas": 7,
+          "system_text": 28,
+          "task_or_recent_text": 43,
+          "call_or_ack": 446
+        },
+        "images": [
+          "609ee9ffc53355ef4e7e3dd00e24aa89cab897819b8b7f16219bcd52a11dea15",
+          "7cb14c0f1a05b8a10b9bdaf576e1750922eafe700966976ce64543cd44504ab5",
+          "286b780713a503950b151c68fa9fee4355b03f1d15909d9fec39007f857d82a3",
+          "dbf236a17605ccc72b47369500ee1fcd981f2debcfbf93f7e47737c818e4535d",
+          "9fc4ada472fca174efb3b1d99aa2ccee5cbbea9a56b50364b53d1d385757923e"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 6,
+        "tool": "computer_or_final",
+        "op": null,
+        "input": 15963,
+        "output": 111,
+        "cached": 13460,
+        "reasoning": 13,
+        "estimated_text": {
+          "tool_schemas": 7,
+          "system_text": 28,
+          "task_or_recent_text": 43,
+          "call_or_ack": 533
+        },
+        "images": [
+          "609ee9ffc53355ef4e7e3dd00e24aa89cab897819b8b7f16219bcd52a11dea15",
+          "7cb14c0f1a05b8a10b9bdaf576e1750922eafe700966976ce64543cd44504ab5",
+          "286b780713a503950b151c68fa9fee4355b03f1d15909d9fec39007f857d82a3",
+          "dbf236a17605ccc72b47369500ee1fcd981f2debcfbf93f7e47737c818e4535d",
+          "9fc4ada472fca174efb3b1d99aa2ccee5cbbea9a56b50364b53d1d385757923e",
+          "ac3c9dad728a021f83e2d7485143a8da4e3428f01b21abb2fefb01c4bfe16fe3"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 7,
+        "tool": "computer_or_final",
+        "op": null,
+        "input": 18575,
+        "output": 31,
+        "cached": 15960,
+        "reasoning": 0,
+        "estimated_text": {
+          "tool_schemas": 7,
+          "system_text": 28,
+          "task_or_recent_text": 43,
+          "call_or_ack": 692
+        },
+        "images": [
+          "609ee9ffc53355ef4e7e3dd00e24aa89cab897819b8b7f16219bcd52a11dea15",
+          "7cb14c0f1a05b8a10b9bdaf576e1750922eafe700966976ce64543cd44504ab5",
+          "286b780713a503950b151c68fa9fee4355b03f1d15909d9fec39007f857d82a3",
+          "dbf236a17605ccc72b47369500ee1fcd981f2debcfbf93f7e47737c818e4535d",
+          "9fc4ada472fca174efb3b1d99aa2ccee5cbbea9a56b50364b53d1d385757923e",
+          "ac3c9dad728a021f83e2d7485143a8da4e3428f01b21abb2fefb01c4bfe16fe3",
+          "2bbfb78d017da1f6453bf4cbab046509b11b86f61b0247015838d5730e881fea"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 8,
+        "tool": "computer_or_final",
+        "op": null,
+        "input": 21079,
+        "output": 58,
+        "cached": 18572,
+        "reasoning": 0,
+        "estimated_text": {
+          "tool_schemas": 7,
+          "system_text": 28,
+          "task_or_recent_text": 43,
+          "call_or_ack": 777
+        },
+        "images": [
+          "609ee9ffc53355ef4e7e3dd00e24aa89cab897819b8b7f16219bcd52a11dea15",
+          "7cb14c0f1a05b8a10b9bdaf576e1750922eafe700966976ce64543cd44504ab5",
+          "286b780713a503950b151c68fa9fee4355b03f1d15909d9fec39007f857d82a3",
+          "dbf236a17605ccc72b47369500ee1fcd981f2debcfbf93f7e47737c818e4535d",
+          "9fc4ada472fca174efb3b1d99aa2ccee5cbbea9a56b50364b53d1d385757923e",
+          "ac3c9dad728a021f83e2d7485143a8da4e3428f01b21abb2fefb01c4bfe16fe3",
+          "2bbfb78d017da1f6453bf4cbab046509b11b86f61b0247015838d5730e881fea",
+          "b2d46c894bbacdb1c2f3f7be8988abd95aecf12237512a7f730a078f45a969ee"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 9,
+        "tool": "computer_or_final",
+        "op": null,
+        "input": 23622,
+        "output": 38,
+        "cached": 21076,
+        "reasoning": 0,
+        "estimated_text": {
+          "tool_schemas": 7,
+          "system_text": 28,
+          "task_or_recent_text": 43,
+          "call_or_ack": 900
+        },
+        "images": [
+          "609ee9ffc53355ef4e7e3dd00e24aa89cab897819b8b7f16219bcd52a11dea15",
+          "7cb14c0f1a05b8a10b9bdaf576e1750922eafe700966976ce64543cd44504ab5",
+          "286b780713a503950b151c68fa9fee4355b03f1d15909d9fec39007f857d82a3",
+          "dbf236a17605ccc72b47369500ee1fcd981f2debcfbf93f7e47737c818e4535d",
+          "9fc4ada472fca174efb3b1d99aa2ccee5cbbea9a56b50364b53d1d385757923e",
+          "ac3c9dad728a021f83e2d7485143a8da4e3428f01b21abb2fefb01c4bfe16fe3",
+          "2bbfb78d017da1f6453bf4cbab046509b11b86f61b0247015838d5730e881fea",
+          "b2d46c894bbacdb1c2f3f7be8988abd95aecf12237512a7f730a078f45a969ee",
+          "f30bd0e5b49eb8c8f659f3fa6305e70243eaccf1bea2ec4ea85a01a1b2e613aa"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 10,
+        "tool": "computer_or_final",
+        "op": null,
+        "input": 26133,
+        "output": 38,
+        "cached": 23619,
+        "reasoning": 0,
+        "estimated_text": {
+          "tool_schemas": 7,
+          "system_text": 28,
+          "task_or_recent_text": 43,
+          "call_or_ack": 993
+        },
+        "images": [
+          "609ee9ffc53355ef4e7e3dd00e24aa89cab897819b8b7f16219bcd52a11dea15",
+          "7cb14c0f1a05b8a10b9bdaf576e1750922eafe700966976ce64543cd44504ab5",
+          "286b780713a503950b151c68fa9fee4355b03f1d15909d9fec39007f857d82a3",
+          "dbf236a17605ccc72b47369500ee1fcd981f2debcfbf93f7e47737c818e4535d",
+          "9fc4ada472fca174efb3b1d99aa2ccee5cbbea9a56b50364b53d1d385757923e",
+          "ac3c9dad728a021f83e2d7485143a8da4e3428f01b21abb2fefb01c4bfe16fe3",
+          "2bbfb78d017da1f6453bf4cbab046509b11b86f61b0247015838d5730e881fea",
+          "b2d46c894bbacdb1c2f3f7be8988abd95aecf12237512a7f730a078f45a969ee",
+          "f30bd0e5b49eb8c8f659f3fa6305e70243eaccf1bea2ec4ea85a01a1b2e613aa",
+          "a9eeb834b00d6f6cc06f69f199217caaeb6ec55754beb34e0ea34bb88ad645d9"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 11,
+        "tool": "computer_or_final",
+        "op": null,
+        "input": 28644,
+        "output": 38,
+        "cached": 26130,
+        "reasoning": 0,
+        "estimated_text": {
+          "tool_schemas": 7,
+          "system_text": 28,
+          "task_or_recent_text": 43,
+          "call_or_ack": 1087
+        },
+        "images": [
+          "609ee9ffc53355ef4e7e3dd00e24aa89cab897819b8b7f16219bcd52a11dea15",
+          "7cb14c0f1a05b8a10b9bdaf576e1750922eafe700966976ce64543cd44504ab5",
+          "286b780713a503950b151c68fa9fee4355b03f1d15909d9fec39007f857d82a3",
+          "dbf236a17605ccc72b47369500ee1fcd981f2debcfbf93f7e47737c818e4535d",
+          "9fc4ada472fca174efb3b1d99aa2ccee5cbbea9a56b50364b53d1d385757923e",
+          "ac3c9dad728a021f83e2d7485143a8da4e3428f01b21abb2fefb01c4bfe16fe3",
+          "2bbfb78d017da1f6453bf4cbab046509b11b86f61b0247015838d5730e881fea",
+          "b2d46c894bbacdb1c2f3f7be8988abd95aecf12237512a7f730a078f45a969ee",
+          "f30bd0e5b49eb8c8f659f3fa6305e70243eaccf1bea2ec4ea85a01a1b2e613aa",
+          "a9eeb834b00d6f6cc06f69f199217caaeb6ec55754beb34e0ea34bb88ad645d9",
+          "f4c94bbb79c856a7bbd082560551fa61fb6f06937a90c587863276185443ad5c"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 12,
+        "tool": "computer_or_final",
+        "op": null,
+        "input": 31155,
+        "output": 38,
+        "cached": 28641,
+        "reasoning": 0,
+        "estimated_text": {
+          "tool_schemas": 7,
+          "system_text": 28,
+          "task_or_recent_text": 43,
+          "call_or_ack": 1183
+        },
+        "images": [
+          "609ee9ffc53355ef4e7e3dd00e24aa89cab897819b8b7f16219bcd52a11dea15",
+          "7cb14c0f1a05b8a10b9bdaf576e1750922eafe700966976ce64543cd44504ab5",
+          "286b780713a503950b151c68fa9fee4355b03f1d15909d9fec39007f857d82a3",
+          "dbf236a17605ccc72b47369500ee1fcd981f2debcfbf93f7e47737c818e4535d",
+          "9fc4ada472fca174efb3b1d99aa2ccee5cbbea9a56b50364b53d1d385757923e",
+          "ac3c9dad728a021f83e2d7485143a8da4e3428f01b21abb2fefb01c4bfe16fe3",
+          "2bbfb78d017da1f6453bf4cbab046509b11b86f61b0247015838d5730e881fea",
+          "b2d46c894bbacdb1c2f3f7be8988abd95aecf12237512a7f730a078f45a969ee",
+          "f30bd0e5b49eb8c8f659f3fa6305e70243eaccf1bea2ec4ea85a01a1b2e613aa",
+          "a9eeb834b00d6f6cc06f69f199217caaeb6ec55754beb34e0ea34bb88ad645d9",
+          "f4c94bbb79c856a7bbd082560551fa61fb6f06937a90c587863276185443ad5c",
+          "81d8b0e0392b574e97a6608e7b200aa63c51542a4e02bbfaf419c45677c2be3e"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 13,
+        "tool": "computer_or_final",
+        "op": null,
+        "input": 33666,
+        "output": 132,
+        "cached": 31152,
+        "reasoning": 0,
+        "estimated_text": {
+          "tool_schemas": 7,
+          "system_text": 28,
+          "task_or_recent_text": 43,
+          "call_or_ack": 1281
+        },
+        "images": [
+          "609ee9ffc53355ef4e7e3dd00e24aa89cab897819b8b7f16219bcd52a11dea15",
+          "7cb14c0f1a05b8a10b9bdaf576e1750922eafe700966976ce64543cd44504ab5",
+          "286b780713a503950b151c68fa9fee4355b03f1d15909d9fec39007f857d82a3",
+          "dbf236a17605ccc72b47369500ee1fcd981f2debcfbf93f7e47737c818e4535d",
+          "9fc4ada472fca174efb3b1d99aa2ccee5cbbea9a56b50364b53d1d385757923e",
+          "ac3c9dad728a021f83e2d7485143a8da4e3428f01b21abb2fefb01c4bfe16fe3",
+          "2bbfb78d017da1f6453bf4cbab046509b11b86f61b0247015838d5730e881fea",
+          "b2d46c894bbacdb1c2f3f7be8988abd95aecf12237512a7f730a078f45a969ee",
+          "f30bd0e5b49eb8c8f659f3fa6305e70243eaccf1bea2ec4ea85a01a1b2e613aa",
+          "a9eeb834b00d6f6cc06f69f199217caaeb6ec55754beb34e0ea34bb88ad645d9",
+          "f4c94bbb79c856a7bbd082560551fa61fb6f06937a90c587863276185443ad5c",
+          "81d8b0e0392b574e97a6608e7b200aa63c51542a4e02bbfaf419c45677c2be3e",
+          "6c27c40b0b37fc51b649089c9aa6de041e2b798467f5bc6bbdc0856fc41593e7"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 14,
+        "tool": "computer_or_final",
+        "op": null,
+        "input": 36315,
+        "output": 18,
+        "cached": 33663,
+        "reasoning": 0,
+        "estimated_text": {
+          "tool_schemas": 7,
+          "system_text": 28,
+          "task_or_recent_text": 43,
+          "call_or_ack": 1482
+        },
+        "images": [
+          "609ee9ffc53355ef4e7e3dd00e24aa89cab897819b8b7f16219bcd52a11dea15",
+          "7cb14c0f1a05b8a10b9bdaf576e1750922eafe700966976ce64543cd44504ab5",
+          "286b780713a503950b151c68fa9fee4355b03f1d15909d9fec39007f857d82a3",
+          "dbf236a17605ccc72b47369500ee1fcd981f2debcfbf93f7e47737c818e4535d",
+          "9fc4ada472fca174efb3b1d99aa2ccee5cbbea9a56b50364b53d1d385757923e",
+          "ac3c9dad728a021f83e2d7485143a8da4e3428f01b21abb2fefb01c4bfe16fe3",
+          "2bbfb78d017da1f6453bf4cbab046509b11b86f61b0247015838d5730e881fea",
+          "b2d46c894bbacdb1c2f3f7be8988abd95aecf12237512a7f730a078f45a969ee",
+          "f30bd0e5b49eb8c8f659f3fa6305e70243eaccf1bea2ec4ea85a01a1b2e613aa",
+          "a9eeb834b00d6f6cc06f69f199217caaeb6ec55754beb34e0ea34bb88ad645d9",
+          "f4c94bbb79c856a7bbd082560551fa61fb6f06937a90c587863276185443ad5c",
+          "81d8b0e0392b574e97a6608e7b200aa63c51542a4e02bbfaf419c45677c2be3e",
+          "6c27c40b0b37fc51b649089c9aa6de041e2b798467f5bc6bbdc0856fc41593e7",
+          "7186e27409b18c42a299831180a122079928fa933942786930513947e13b1d0b"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 15,
+        "tool": "computer_or_final",
+        "op": null,
+        "input": 38791,
+        "output": 41,
+        "cached": 36312,
+        "reasoning": 0,
+        "estimated_text": {
+          "tool_schemas": 7,
+          "system_text": 28,
+          "task_or_recent_text": 43,
+          "call_or_ack": 1550
+        },
+        "images": [
+          "609ee9ffc53355ef4e7e3dd00e24aa89cab897819b8b7f16219bcd52a11dea15",
+          "7cb14c0f1a05b8a10b9bdaf576e1750922eafe700966976ce64543cd44504ab5",
+          "286b780713a503950b151c68fa9fee4355b03f1d15909d9fec39007f857d82a3",
+          "dbf236a17605ccc72b47369500ee1fcd981f2debcfbf93f7e47737c818e4535d",
+          "9fc4ada472fca174efb3b1d99aa2ccee5cbbea9a56b50364b53d1d385757923e",
+          "ac3c9dad728a021f83e2d7485143a8da4e3428f01b21abb2fefb01c4bfe16fe3",
+          "2bbfb78d017da1f6453bf4cbab046509b11b86f61b0247015838d5730e881fea",
+          "b2d46c894bbacdb1c2f3f7be8988abd95aecf12237512a7f730a078f45a969ee",
+          "f30bd0e5b49eb8c8f659f3fa6305e70243eaccf1bea2ec4ea85a01a1b2e613aa",
+          "a9eeb834b00d6f6cc06f69f199217caaeb6ec55754beb34e0ea34bb88ad645d9",
+          "f4c94bbb79c856a7bbd082560551fa61fb6f06937a90c587863276185443ad5c",
+          "81d8b0e0392b574e97a6608e7b200aa63c51542a4e02bbfaf419c45677c2be3e",
+          "6c27c40b0b37fc51b649089c9aa6de041e2b798467f5bc6bbdc0856fc41593e7",
+          "7186e27409b18c42a299831180a122079928fa933942786930513947e13b1d0b",
+          "a44db07fa5da51805ef0f4e324ae15be44bdbee22f5023b87ee8c604e08aefcf"
+        ],
+        "tool_rejection": null
+      }
+    ],
+    "per_tool": {
+      "computer_or_final": {
+        "rounds": 15,
+        "input": 315895,
+        "output": 784,
+        "cached": 277062,
+        "reasoning": 13
+      }
+    },
+    "summed_estimated_text": {
+      "tool_schemas": 105,
+      "system_text": 420,
+      "task_or_recent_text": 645,
+      "call_or_ack": 11573
+    },
+    "image_occurrences": 120,
+    "distinct_images": 15,
+    "image_dimensions": {
+      "(1920, 1080)": 120
+    },
+    "consecutive_equal_current_screens": 0,
+    "input_first_last": [
+      3340,
+      38791
+    ],
+    "median_input": 21079,
+    "median_working_view": 0
+  },
+  "v7.2-evidence-views": {
+    "directory": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+    "rows": [
+      {
+        "request": 1,
+        "tool": "Task_Memory",
+        "op": "decompose",
+        "input": 7485,
+        "output": 353,
+        "cached": 0,
+        "reasoning": 0,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 68,
+          "working_view": 476
+        },
+        "images": [
+          "21a517304c7c9d0aad9563dfbd5f1f8caaa177019941971de8f2349fc39ec46b"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 2,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 9403,
+        "output": 103,
+        "cached": 4464,
+        "reasoning": 0,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 94,
+          "working_view": 1918,
+          "call_or_ack": 488
+        },
+        "images": [
+          "21a517304c7c9d0aad9563dfbd5f1f8caaa177019941971de8f2349fc39ec46b"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 3,
+        "tool": "Task_Memory",
+        "op": "verify",
+        "input": 10155,
+        "output": 287,
+        "cached": 4464,
+        "reasoning": 51,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 121,
+          "working_view": 2497,
+          "call_or_ack": 702
+        },
+        "images": [
+          "3ba6ac2db6e0315ab069e0375e63ab8a87ddca339c48dccc4c92489213a03c68"
+        ],
+        "tool_rejection": "graph_consistency_rejected"
+      },
+      {
+        "request": 4,
+        "tool": "Task_Memory",
+        "op": "verify",
+        "input": 10209,
+        "output": 216,
+        "cached": 4464,
+        "reasoning": 0,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 95,
+          "working_view": 2497,
+          "call_or_ack": 706
+        },
+        "images": [
+          "3ba6ac2db6e0315ab069e0375e63ab8a87ddca339c48dccc4c92489213a03c68"
+        ],
+        "tool_rejection": "graph_consistency_rejected"
+      },
+      {
+        "request": 5,
+        "tool": "Task_Memory",
+        "op": "verify",
+        "input": 10433,
+        "output": 206,
+        "cached": 4464,
+        "reasoning": 0,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 68,
+          "working_view": 2497,
+          "call_or_ack": 965
+        },
+        "images": [
+          "3ba6ac2db6e0315ab069e0375e63ab8a87ddca339c48dccc4c92489213a03c68"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 6,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 11069,
+        "output": 49,
+        "cached": 4464,
+        "reasoning": 0,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 805,
+          "working_view": 2618,
+          "call_or_ack": 786
+        },
+        "images": [
+          "3ba6ac2db6e0315ab069e0375e63ab8a87ddca339c48dccc4c92489213a03c68"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 7,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 10414,
+        "output": 73,
+        "cached": 4464,
+        "reasoning": 16,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 832,
+          "working_view": 2246,
+          "call_or_ack": 466
+        },
+        "images": [
+          "85e43acaf5dd856b97db900704bc7ddc6dee9a0a1f0acb77ab9701a499b7f72f"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 8,
+        "tool": "Task_Memory",
+        "op": "verify",
+        "input": 9587,
+        "output": 224,
+        "cached": 4464,
+        "reasoning": 15,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 122,
+          "working_view": 2292,
+          "call_or_ack": 309
+        },
+        "images": [
+          "00fb764a6509c615d675fea35f19128a1a54513af5c2549018fbca7728305dac"
+        ],
+        "tool_rejection": "graph_consistency_rejected"
+      },
+      {
+        "request": 9,
+        "tool": "Task_Memory",
+        "op": "verify",
+        "input": 9883,
+        "output": 208,
+        "cached": 4464,
+        "reasoning": 12,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 95,
+          "working_view": 2292,
+          "call_or_ack": 632
+        },
+        "images": [
+          "00fb764a6509c615d675fea35f19128a1a54513af5c2549018fbca7728305dac"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 10,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 10900,
+        "output": 82,
+        "cached": 4464,
+        "reasoning": 24,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 796,
+          "working_view": 2476,
+          "call_or_ack": 786
+        },
+        "images": [
+          "00fb764a6509c615d675fea35f19128a1a54513af5c2549018fbca7728305dac"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 11,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 10279,
+        "output": 75,
+        "cached": 4464,
+        "reasoning": 18,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 823,
+          "working_view": 2132,
+          "call_or_ack": 456
+        },
+        "images": [
+          "a5d4b5b6d704a2d6a46cc8bee88fc91903d718a9d3cb65f7b576bac232ba01c0"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 12,
+        "tool": "Task_Memory",
+        "op": "inspect",
+        "input": 9898,
+        "output": 153,
+        "cached": 4464,
+        "reasoning": 25,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 122,
+          "working_view": 2585,
+          "call_or_ack": 294
+        },
+        "images": [
+          "e236dc92887317c201701458c4c9a9fa1a86c27b1b8940a796fe1e2d1e8efa9a"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 13,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 10419,
+        "output": 75,
+        "cached": 4464,
+        "reasoning": 12,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 397,
+          "working_view": 2742,
+          "call_or_ack": 383
+        },
+        "images": [
+          "e236dc92887317c201701458c4c9a9fa1a86c27b1b8940a796fe1e2d1e8efa9a"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 14,
+        "tool": "Task_Memory",
+        "op": "verify",
+        "input": 10742,
+        "output": 232,
+        "cached": 4464,
+        "reasoning": 25,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 397,
+          "working_view": 3049,
+          "call_or_ack": 393
+        },
+        "images": [
+          "e1f1230271b3a3212d16dee4f3442f4013e88ff8a91765800ee0551a4fdc83a1"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 15,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 11592,
+        "output": 72,
+        "cached": 4464,
+        "reasoning": 14,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 846,
+          "working_view": 3361,
+          "call_or_ack": 467
+        },
+        "images": [
+          "e1f1230271b3a3212d16dee4f3442f4013e88ff8a91765800ee0551a4fdc83a1"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 16,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 10881,
+        "output": 81,
+        "cached": 4464,
+        "reasoning": 15,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 846,
+          "working_view": 2680,
+          "call_or_ack": 459
+        },
+        "images": [
+          "42294bfd610251ea9fa8a55f78579164df65ee190ed799b208d57d4a4674e044"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 17,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 10038,
+        "output": 68,
+        "cached": 4464,
+        "reasoning": 0,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 122,
+          "working_view": 2716,
+          "call_or_ack": 309
+        },
+        "images": [
+          "a162f30e975365f56c65532957dfc7fc7f8048a91d3882c3b00b9af9a89d6b94"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 18,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 10104,
+        "output": 96,
+        "cached": 4464,
+        "reasoning": 28,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 122,
+          "working_view": 2770,
+          "call_or_ack": 317
+        },
+        "images": [
+          "b556e36a76dfe2f8297d19f42809d7a407cb579119f148e566373138db496117"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 19,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 10150,
+        "output": 83,
+        "cached": 4464,
+        "reasoning": 23,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 122,
+          "working_view": 2812,
+          "call_or_ack": 321
+        },
+        "images": [
+          "c301d479c967f6cf910acdb2e0ef0bf3b34912375ae5c4cb3f36ffcf3030f75b"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 20,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 10181,
+        "output": 90,
+        "cached": 4464,
+        "reasoning": 29,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 122,
+          "working_view": 2857,
+          "call_or_ack": 312
+        },
+        "images": [
+          "879894c7b2f58be53f0844a5fe7748d939ec248079dd444a8bf46f7d70da21f3"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 21,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 10232,
+        "output": 76,
+        "cached": 4464,
+        "reasoning": 11,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 122,
+          "working_view": 2913,
+          "call_or_ack": 300
+        },
+        "images": [
+          "7d0ac7cd103f0e623b7472f48bc04dc824fcbb5a6d5d82fb46431431a95047ca"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 22,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 10265,
+        "output": 80,
+        "cached": 4464,
+        "reasoning": 12,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 122,
+          "working_view": 2942,
+          "call_or_ack": 303
+        },
+        "images": [
+          "f165e28997ccfa33dccaeef9af55a724bb26cf9f693bc457cce98aed058c9074"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 23,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 10322,
+        "output": 121,
+        "cached": 4464,
+        "reasoning": 36,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 122,
+          "working_view": 2992,
+          "call_or_ack": 313
+        },
+        "images": [
+          "cfba6af62fa3843e3f5f7295492dfc2cdf85a34183a7452537f8957fe77994d4"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 24,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 10450,
+        "output": 88,
+        "cached": 4464,
+        "reasoning": 31,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 122,
+          "working_view": 3099,
+          "call_or_ack": 343
+        },
+        "images": [
+          "c2a47000b131686a2ceb0c6c69974954eba39c76461c94d9b074af7468158553"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 25,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 10420,
+        "output": 107,
+        "cached": 4464,
+        "reasoning": 38,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 122,
+          "working_view": 3081,
+          "call_or_ack": 333
+        },
+        "images": [
+          "4bbf0dd7247a7763bc39aefeb1de90902f7e671e82ecce02670852b46d3ce7b9"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 26,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 10452,
+        "output": 78,
+        "cached": 4464,
+        "reasoning": 14,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 122,
+          "working_view": 3130,
+          "call_or_ack": 314
+        },
+        "images": [
+          "f3075e97872cb24f9f0f1899642a8d0b5a46f67964155729800fb867f6607bf3"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 27,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 11648,
+        "output": 85,
+        "cached": 4464,
+        "reasoning": 25,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 122,
+          "working_view": 4278,
+          "call_or_ack": 324
+        },
+        "images": [
+          "0298f779b63ef728301bfc3b8f9f18bbfe584b9824f2514176269da6a8c5c393"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 28,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 11675,
+        "output": 95,
+        "cached": 4464,
+        "reasoning": 24,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 122,
+          "working_view": 4314,
+          "call_or_ack": 314
+        },
+        "images": [
+          "22fcc7fe38ceecc0fb9b4ffbf8ae522f7d9efc142bca98fc641566234831c86c"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 29,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 11743,
+        "output": 79,
+        "cached": 4464,
+        "reasoning": 19,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 122,
+          "working_view": 4373,
+          "call_or_ack": 317
+        },
+        "images": [
+          "ec36d7e0f2c2053f8a4444f6bcb104f0c5cd8f0640614cd63a19868c5c587ed1"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 30,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 11776,
+        "output": 139,
+        "cached": 4464,
+        "reasoning": 46,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 122,
+          "working_view": 4408,
+          "call_or_ack": 313
+        },
+        "images": [
+          "ae0c5c1af8d0a44baf0713f0103e6dbc68a5c545c9f22bae4ca23b9f065710ef"
+        ],
+        "tool_rejection": "graph_consistency_rejected"
+      },
+      {
+        "request": 31,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 12590,
+        "output": 69,
+        "cached": 4464,
+        "reasoning": 13,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 95,
+          "working_view": 4408,
+          "call_or_ack": 1136
+        },
+        "images": [
+          "ae0c5c1af8d0a44baf0713f0103e6dbc68a5c545c9f22bae4ca23b9f065710ef"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 32,
+        "tool": "Task_Memory",
+        "op": "verify",
+        "input": 12592,
+        "output": 131,
+        "cached": 4464,
+        "reasoning": 0,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 95,
+          "working_view": 4462,
+          "call_or_ack": 1134
+        },
+        "images": [
+          "e0192db2a5464cf46b7595f3ec351f131607c96d0b42164acb6313bc849745a7"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 33,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 12252,
+        "output": 111,
+        "cached": 4464,
+        "reasoning": 44,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 847,
+          "working_view": 4098,
+          "call_or_ack": 381
+        },
+        "images": [
+          "e0192db2a5464cf46b7595f3ec351f131607c96d0b42164acb6313bc849745a7"
+        ],
+        "tool_rejection": "invalid_tool_arguments"
+      },
+      {
+        "request": 34,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 12427,
+        "output": 67,
+        "cached": 4464,
+        "reasoning": 0,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 820,
+          "working_view": 4098,
+          "call_or_ack": 548
+        },
+        "images": [
+          "e0192db2a5464cf46b7595f3ec351f131607c96d0b42164acb6313bc849745a7"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 35,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 10821,
+        "output": 104,
+        "cached": 4464,
+        "reasoning": 33,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 95,
+          "working_view": 3368,
+          "call_or_ack": 480
+        },
+        "images": [
+          "66425f649c2bf94ad666753d9d59722156e82066a255cf8f676d922c643a74bf"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 36,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 10776,
+        "output": 81,
+        "cached": 4464,
+        "reasoning": 16,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 122,
+          "working_view": 3437,
+          "call_or_ack": 330
+        },
+        "images": [
+          "e1b7121da099dc7672e6feb30a63d8c1ae4516bee2ed5cf28a040a7178de151e"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 37,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 10779,
+        "output": 79,
+        "cached": 4464,
+        "reasoning": 13,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 122,
+          "working_view": 3446,
+          "call_or_ack": 326
+        },
+        "images": [
+          "9e9e1a49123765ebf07ae17ae8e624630a7459a0ac39644e0b7b21483fc4acaf"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 38,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 12023,
+        "output": 153,
+        "cached": 4464,
+        "reasoning": 93,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 122,
+          "working_view": 4652,
+          "call_or_ack": 324
+        },
+        "images": [
+          "56fc69747862c9b298a92a25243c02f41aefe18971d32f8e3194f898bf888ef6"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 39,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 12059,
+        "output": 162,
+        "cached": 4464,
+        "reasoning": 38,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 122,
+          "working_view": 4693,
+          "call_or_ack": 314
+        },
+        "images": [
+          "7bdc71feda1152611232a769e3311b5086e1046b0ef4ec6f22982f3c65b7e83a"
+        ],
+        "tool_rejection": "invalid_tool_arguments"
+      },
+      {
+        "request": 40,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 12273,
+        "output": 111,
+        "cached": 4464,
+        "reasoning": 24,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 95,
+          "working_view": 4693,
+          "call_or_ack": 525
+        },
+        "images": [
+          "7bdc71feda1152611232a769e3311b5086e1046b0ef4ec6f22982f3c65b7e83a"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 41,
+        "tool": "Task_Memory",
+        "op": "verify",
+        "input": 12360,
+        "output": 272,
+        "cached": 4464,
+        "reasoning": 40,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 95,
+          "working_view": 4791,
+          "call_or_ack": 556
+        },
+        "images": [
+          "1e2ed36d3c9a4eb9a7e2d80f82a35d4f444441ebffea5705a68e56d9a755ab62"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 42,
+        "tool": "Task_Memory",
+        "op": "recall",
+        "input": 13374,
+        "output": 167,
+        "cached": 4464,
+        "reasoning": 61,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 855,
+          "working_view": 5060,
+          "call_or_ack": 521
+        },
+        "images": [
+          "1e2ed36d3c9a4eb9a7e2d80f82a35d4f444441ebffea5705a68e56d9a755ab62"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 43,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 16438,
+        "output": 92,
+        "cached": 4464,
+        "reasoning": 24,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 1402,
+          "working_view": 5100,
+          "call_or_ack": 539
+        },
+        "images": [
+          "1e2ed36d3c9a4eb9a7e2d80f82a35d4f444441ebffea5705a68e56d9a755ab62",
+          "e0192db2a5464cf46b7595f3ec351f131607c96d0b42164acb6313bc849745a7"
+        ],
+        "tool_rejection": "invalid_tool_arguments"
+      },
+      {
+        "request": 44,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 15668,
+        "output": 65,
+        "cached": 4464,
+        "reasoning": 6,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 642,
+          "working_view": 5100,
+          "call_or_ack": 509
+        },
+        "images": [
+          "1e2ed36d3c9a4eb9a7e2d80f82a35d4f444441ebffea5705a68e56d9a755ab62",
+          "e0192db2a5464cf46b7595f3ec351f131607c96d0b42164acb6313bc849745a7"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 45,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 12840,
+        "output": 121,
+        "cached": 4464,
+        "reasoning": 15,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 95,
+          "working_view": 5342,
+          "call_or_ack": 458
+        },
+        "images": [
+          "2a3c97678f1bfc85338d07264de8480188ff6869bd49096a7c2c2ff80b704476"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 46,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 12901,
+        "output": 108,
+        "cached": 4464,
+        "reasoning": 35,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 122,
+          "working_view": 5479,
+          "call_or_ack": 354
+        },
+        "images": [
+          "c30b2276f61a3179ed2b768c830360ad40c5e97aa4f04981848f8f0a7d734865"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 47,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 12894,
+        "output": 99,
+        "cached": 4464,
+        "reasoning": 19,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 122,
+          "working_view": 5460,
+          "call_or_ack": 374
+        },
+        "images": [
+          "cededf51a2725165cc0b6c6a3dd040235adf741c2e2b4d705803a86224a1cab4"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 48,
+        "tool": "Task_Memory",
+        "op": "verify",
+        "input": 12905,
+        "output": 156,
+        "cached": 4464,
+        "reasoning": 23,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 122,
+          "working_view": 5499,
+          "call_or_ack": 348
+        },
+        "images": [
+          "96eb782342ecd64e9f8b124e530ca7456a7096213bfe11f241a940f305618e46"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 49,
+        "tool": "Task_Memory",
+        "op": "recall",
+        "input": 13845,
+        "output": 116,
+        "cached": 4464,
+        "reasoning": 21,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 1069,
+          "working_view": 5428,
+          "call_or_ack": 413
+        },
+        "images": [
+          "96eb782342ecd64e9f8b124e530ca7456a7096213bfe11f241a940f305618e46"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 50,
+        "tool": "Task_Memory",
+        "op": "add_tracking_anchors",
+        "input": 16891,
+        "output": 89,
+        "cached": 4464,
+        "reasoning": 0,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 1623,
+          "working_view": 5455,
+          "call_or_ack": 427
+        },
+        "images": [
+          "96eb782342ecd64e9f8b124e530ca7456a7096213bfe11f241a940f305618e46",
+          "e1f1230271b3a3212d16dee4f3442f4013e88ff8a91765800ee0551a4fdc83a1"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 51,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 16185,
+        "output": 72,
+        "cached": 4464,
+        "reasoning": 14,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 837,
+          "working_view": 5587,
+          "call_or_ack": 377
+        },
+        "images": [
+          "96eb782342ecd64e9f8b124e530ca7456a7096213bfe11f241a940f305618e46",
+          "e1f1230271b3a3212d16dee4f3442f4013e88ff8a91765800ee0551a4fdc83a1"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 52,
+        "tool": "Task_Memory",
+        "op": "verify",
+        "input": 13416,
+        "output": 153,
+        "cached": 4464,
+        "reasoning": 18,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 283,
+          "working_view": 5855,
+          "call_or_ack": 337
+        },
+        "images": [
+          "203e4ef8824810dc1dbb4539d6592cae5769ad6ebc4e0ba7f64251cfdca54d35"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 53,
+        "tool": "Task_Memory",
+        "op": "verify",
+        "input": 13405,
+        "output": 236,
+        "cached": 4464,
+        "reasoning": 27,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 870,
+          "working_view": 5217,
+          "call_or_ack": 391
+        },
+        "images": [
+          "203e4ef8824810dc1dbb4539d6592cae5769ad6ebc4e0ba7f64251cfdca54d35"
+        ],
+        "tool_rejection": "graph_consistency_rejected"
+      },
+      {
+        "request": 54,
+        "tool": "Task_Memory",
+        "op": "inspect",
+        "input": 13707,
+        "output": 42,
+        "cached": 4464,
+        "reasoning": 0,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 843,
+          "working_view": 5217,
+          "call_or_ack": 708
+        },
+        "images": [
+          "203e4ef8824810dc1dbb4539d6592cae5769ad6ebc4e0ba7f64251cfdca54d35"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 55,
+        "tool": "Task_Memory",
+        "op": "verify",
+        "input": 10879,
+        "output": 128,
+        "cached": 4464,
+        "reasoning": 0,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 586,
+          "working_view": 2804,
+          "call_or_ack": 602
+        },
+        "images": [
+          "203e4ef8824810dc1dbb4539d6592cae5769ad6ebc4e0ba7f64251cfdca54d35"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 56,
+        "tool": "Task_Memory",
+        "op": "recall",
+        "input": 11839,
+        "output": 98,
+        "cached": 4464,
+        "reasoning": 11,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 1567,
+          "working_view": 2989,
+          "call_or_ack": 375
+        },
+        "images": [
+          "203e4ef8824810dc1dbb4539d6592cae5769ad6ebc4e0ba7f64251cfdca54d35"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 57,
+        "tool": "Task_Memory",
+        "op": "recover",
+        "input": 11994,
+        "output": 164,
+        "cached": 4464,
+        "reasoning": 0,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 1609,
+          "working_view": 3015,
+          "call_or_ack": 430
+        },
+        "images": [
+          "203e4ef8824810dc1dbb4539d6592cae5769ad6ebc4e0ba7f64251cfdca54d35",
+          "eeb9080dbdf974641648e277567fc20f6061731e156ba1ad5703ad44c5dc073f"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 58,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 11368,
+        "output": 81,
+        "cached": 4464,
+        "reasoning": 23,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 1398,
+          "working_view": 2588,
+          "call_or_ack": 452
+        },
+        "images": [
+          "203e4ef8824810dc1dbb4539d6592cae5769ad6ebc4e0ba7f64251cfdca54d35",
+          "eeb9080dbdf974641648e277567fc20f6061731e156ba1ad5703ad44c5dc073f"
+        ],
+        "tool_rejection": "invalid_tool_arguments"
+      },
+      {
+        "request": 59,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 10898,
+        "output": 58,
+        "cached": 4464,
+        "reasoning": 0,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 838,
+          "working_view": 2588,
+          "call_or_ack": 569
+        },
+        "images": [
+          "203e4ef8824810dc1dbb4539d6592cae5769ad6ebc4e0ba7f64251cfdca54d35"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 60,
+        "tool": "Task_Memory",
+        "op": "verify",
+        "input": 10334,
+        "output": 151,
+        "cached": 4464,
+        "reasoning": 14,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 95,
+          "working_view": 2896,
+          "call_or_ack": 460
+        },
+        "images": [
+          "c32e57b97015fdfb0623693e4fdbbca889924ee4cd3be38763fbabc4b31b84d2"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 61,
+        "tool": "Task_Memory",
+        "op": "verify",
+        "input": 10687,
+        "output": 244,
+        "cached": 4464,
+        "reasoning": 32,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 839,
+          "working_view": 2572,
+          "call_or_ack": 401
+        },
+        "images": [
+          "c32e57b97015fdfb0623693e4fdbbca889924ee4cd3be38763fbabc4b31b84d2"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 62,
+        "tool": "Task_Memory",
+        "op": "verify",
+        "input": 11258,
+        "output": 233,
+        "cached": 4464,
+        "reasoning": 17,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 1663,
+          "working_view": 2170,
+          "call_or_ack": 562
+        },
+        "images": [
+          "c32e57b97015fdfb0623693e4fdbbca889924ee4cd3be38763fbabc4b31b84d2"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 63,
+        "tool": "Task_Memory",
+        "op": "inspect",
+        "input": 12448,
+        "output": 60,
+        "cached": 4464,
+        "reasoning": 16,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 2264,
+          "working_view": 2662,
+          "call_or_ack": 643
+        },
+        "images": [
+          "c32e57b97015fdfb0623693e4fdbbca889924ee4cd3be38763fbabc4b31b84d2"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 64,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 13867,
+        "output": 89,
+        "cached": 4464,
+        "reasoning": 28,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 1930,
+          "working_view": 4563,
+          "call_or_ack": 464
+        },
+        "images": [
+          "c32e57b97015fdfb0623693e4fdbbca889924ee4cd3be38763fbabc4b31b84d2"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 65,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 12650,
+        "output": 100,
+        "cached": 4464,
+        "reasoning": 15,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 612,
+          "working_view": 4836,
+          "call_or_ack": 296
+        },
+        "images": [
+          "76d9f08a6975bcf6f0d020df30c7899179ceb545c0ae5a176d961a8ae6a0c539"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 66,
+        "tool": "Task_Memory",
+        "op": "verify",
+        "input": 12289,
+        "output": 274,
+        "cached": 4464,
+        "reasoning": 23,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 122,
+          "working_view": 4930,
+          "call_or_ack": 340
+        },
+        "images": [
+          "76cdb2bc0ce77d473bb416153c305cf423d49c2c6a6c0e997154c61794eba347"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 67,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 12572,
+        "output": 48,
+        "cached": 4464,
+        "reasoning": 0,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 1956,
+          "working_view": 3192,
+          "call_or_ack": 537
+        },
+        "images": [
+          "76cdb2bc0ce77d473bb416153c305cf423d49c2c6a6c0e997154c61794eba347"
+        ],
+        "tool_rejection": null
+      },
+      {
+        "request": 68,
+        "tool": "Task_Memory",
+        "op": "finish_review",
+        "input": 12796,
+        "output": 161,
+        "cached": 4464,
+        "reasoning": 15,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 1956,
+          "working_view": 3443,
+          "call_or_ack": 504
+        },
+        "images": [
+          "a7d0577ef11a969d855ab2bfff276b146c6f1382fbb669c1a126a4e02cbe39a9"
+        ],
+        "tool_rejection": "evidence_setup_rejected"
+      },
+      {
+        "request": 69,
+        "tool": "Desktop_Action",
+        "op": null,
+        "input": 10769,
+        "output": 146,
+        "cached": 4464,
+        "reasoning": 33,
+        "estimated_text": {
+          "tool_schemas": 3856,
+          "system_text": 1594,
+          "task_or_recent_text": 95,
+          "working_view": 3232,
+          "call_or_ack": 570
+        },
+        "images": [
+          "a7d0577ef11a969d855ab2bfff276b146c6f1382fbb669c1a126a4e02cbe39a9"
+        ],
+        "tool_rejection": null
+      }
+    ],
+    "per_tool": {
+      "Task_Memory": {
+        "rounds": 26,
+        "input": 305411,
+        "output": 4754,
+        "cached": 111600,
+        "reasoning": 446
+      },
+      "Desktop_Action": {
+        "rounds": 43,
+        "input": 499463,
+        "output": 3911,
+        "cached": 191952,
+        "reasoning": 921
+      }
+    },
+    "summed_estimated_text": {
+      "tool_schemas": 266064,
+      "system_text": 109986,
+      "task_or_recent_text": 37280,
+      "working_view": 249468,
+      "call_or_ack": 31740
+    },
+    "image_occurrences": 75,
+    "distinct_images": 39,
+    "image_dimensions": {
+      "(1920, 1080)": 73,
+      "(577, 38)": 2
+    },
+    "consecutive_equal_current_screens": 31,
+    "input_first_last": [
+      7485,
+      10769
+    ],
+    "median_input": 11368,
+    "median_working_view": 3192,
+    "consecutive_repeated_current_frame_requests": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        14,
+        15
+      ],
+      [
+        30,
+        31
+      ],
+      [
+        32,
+        33
+      ],
+      [
+        33,
+        34
+      ],
+      [
+        39,
+        40
+      ],
+      [
+        41,
+        42
+      ],
+      [
+        42,
+        43
+      ],
+      [
+        43,
+        44
+      ],
+      [
+        48,
+        49
+      ],
+      [
+        49,
+        50
+      ],
+      [
+        50,
+        51
+      ],
+      [
+        52,
+        53
+      ],
+      [
+        53,
+        54
+      ],
+      [
+        54,
+        55
+      ],
+      [
+        55,
+        56
+      ],
+      [
+        56,
+        57
+      ],
+      [
+        57,
+        58
+      ],
+      [
+        58,
+        59
+      ],
+      [
+        60,
+        61
+      ],
+      [
+        61,
+        62
+      ],
+      [
+        62,
+        63
+      ],
+      [
+        63,
+        64
+      ],
+      [
+        66,
+        67
+      ],
+      [
+        68,
+        69
+      ]
+    ],
+    "verification_examples": {
+      "repeat_repair_verification": [
+        14,
+        32,
+        52
+      ],
+      "root_verification_after_child_work": [
+        61,
+        62,
+        66
+      ],
+      "existing_heading_binding_rejected": [
+        53
+      ],
+      "recall_rounds": [
+        42,
+        49,
+        56
+      ],
+      "first_both_footers_visible": 40,
+      "second_footer_field_inserted": 37
+    }
+  }
+}

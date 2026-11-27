@@ -1,0 +1,14 @@
+{
+  "raw_file": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory_evidence.json",
+  "raw_value": {
+    "subtask_completion_is_model_verified": true
+  },
+  "derived_correct_value": {
+    "subtask_completion_is_model_verified": false,
+    "semantic_verifications_during_inference": 0
+  },
+  "reason": "Legacy shared reporting helper wrote a constant true flag. Actual v3 snapshots/claim proofs never set semantic verification true. Frozen raw files retained; future reporting helper corrected after inference only.",
+  "inference_or_grade_changed": false,
+  "actual_run_sources": "source_snapshot/",
+  "raw_run_files_changed": false
+}

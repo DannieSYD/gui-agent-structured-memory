@@ -1,0 +1,10 @@
+{
+  "bundle": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-event-belief-v7-audit-v1.tar.gz",
+  "bytes": 38578095,
+  "sha256": "5bc67ef4a250c022633086b2e61bf755d6c8955214f71926e59a782626f73187",
+  "raw_files_verified_in_archive": 618,
+  "preserved_roots_verified": 10,
+  "validated_sources_verified": 9,
+  "offline_browser_checks": 12,
+  "files_scanned": 664
+}

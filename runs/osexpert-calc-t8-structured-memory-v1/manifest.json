@@ -1,0 +1,61 @@
+{
+  "task": "libreoffice_calc/libreoffice_calc_T8",
+  "model": "kimi-k3",
+  "base_url": "https://api-staging.flashflame.ai/v1",
+  "host": "scai6",
+  "settings": {
+    "max_iterations": 75,
+    "max_tokens": 4096,
+    "api_retries": 10,
+    "request_timeout": 180,
+    "task_timeout": null,
+    "max_steps": null,
+    "pause": 2,
+    "strict_turn_limit": true,
+    "minimum_request_start_interval_seconds": 20
+  },
+  "tasks": [],
+  "arms": [
+    "memory",
+    "control"
+  ],
+  "input_assets": [
+    {
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_raw_data/Date_Budget_Variance_HideNA.xlsx",
+      "cache_name": "7a5fa42a-955e-5cf1-b561-0ceb80f3f239_Date_Budget_Variance_HideNA.xlsx",
+      "role": "input",
+      "sha256": "a7620492c4de46012c92a06ea59ac1d6df4a2c49cb474cdb70dbae46f0675866"
+    },
+    {
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_gold_gt/libreoffice_calcT8.xlsx",
+      "cache_name": "libreoffice_calcT8.xlsx",
+      "role": "reference",
+      "sha256": "758f53e8e7f78707a064749370ad79f1b80cb5cf4c0b1ff5a790c8a2d96be3b1"
+    }
+  ],
+  "source_sha256": {
+    "desktop_memory_eval.py": "575efe32997ba098e6fb960314402b25a34c32eb95e7b80c4c89e7605f759f7d",
+    "desktop_structured_memory.py": "6beb1472a02da3f7157adf95fc0d410caa01ff76f305b3e93f813d5d6a8f95fa",
+    "osworld.py": "b8d4b1da0b57e02aa23a657d02e8293de0ab38587ec15380e83ab83c44571b17",
+    "desktop_eval.py": "dc3ae46d11f08d1e9375b0ebd4d4d57c9fad62b9238c685b4b80876f3f1b3905",
+    "desktop_rate_limit.py": "520828130b39df079e7cb6bc8d1fc7b93e2f7b40d99b09efa654f53ab5453df1",
+    "desktop_parallel_recovery.py": "0aec903d1629d6a035ef9baa74a7d0a92186fa5f146c830e735ff63fb2ea82b9",
+    "desktop_recovery.py": "991328f8a51f7871662264b6016c7f6aa5b6401e2942ca250f8a3d5398d53370",
+    "desktop_experiment.py": "48ac85b85603d7e72576a58182d2edeaff31e5772f1995308f8ace22477ce833",
+    "desktop_grading_repairs.py": "6f41a56cd65e075edf605d018bc4da2ba7e03125c0ae5e58404777d09c91af06",
+    "desktop_missing_graders.py": "b55b21911405d94e47dec59d5a68bccd7e602cda3ba60085822a0ee8b2f17f2a",
+    "desktop_evolve.py": "ae869a6839b6f5c84fcf06f58f86238cd896453b99949444024fa891f853ea9e"
+  },
+  "setup_repairs": [
+    {
+      "field": "config[0].type",
+      "before": "launch",
+      "after": "execute",
+      "reason": "wait for cleanup before uploading task inputs"
+    }
+  ],
+  "memory_scope": "experimental recursive DAG and exact multimodal refs; not a generic lesson; model-verified subtasks, native full-task grader after inference",
+  "runtime_git_commit": "abd465d1b7271b024d94ff0f0ce8ee7c4242a79a",
+  "osworld_git_commit": "b138d348256078fa634fc3b73567a7337c793e6b",
+  "task_sha256": "ce6a1df7b0a0ae9d9baa9415e2f0852f830a5e411220911f157a78fd34b0e9ed"
+}

@@ -1,0 +1,28 @@
+{
+  "run": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-graph-usability-b-v1",
+  "reason": "Generic post-commit legacy unchanged flag contradicted the committed graph plan; stopped transparently before the next HTTP request",
+  "valid_responses": 13,
+  "HTTP": {
+    "200": 13
+  },
+  "known_input_tokens": 166953,
+  "known_output_tokens": 13377,
+  "known_total_tokens": 180330,
+  "usage_unknown_attempts": 0,
+  "next_context_compiled_but_unsent": 14,
+  "native_score": null,
+  "inference_outcome_defined": false,
+  "not_a_model_zero_score": true,
+  "trajectory_reconstructed_from_exact_archived_input": true,
+  "successful_desktop_operations": 0,
+  "all_usage_included_in_combined_report": true,
+  "failed_responses": 9,
+  "independent_failed_turns": 9,
+  "error_code_counts": {
+    "invalid_tool_arguments": 3,
+    "graph_consistency_rejected": 4,
+    "retryable_desktop_protocol": 1,
+    "evidence_setup_rejected": 1
+  },
+  "error_payload_limit": "Full generate did not return; original encoded model-visible error texts and recorded preflight metadata retained, not invented full payloads."
+}

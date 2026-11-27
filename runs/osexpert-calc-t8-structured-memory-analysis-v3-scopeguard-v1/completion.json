@@ -1,0 +1,80 @@
+{
+  "status": "finished",
+  "protocol": "pixel-bounded-assessment-v3",
+  "native_score": 0.0,
+  "native_components": [
+    1.0,
+    0.0,
+    1.0,
+    1.0
+  ],
+  "logical_requests": 55,
+  "maximum_logical_requests": 75,
+  "desktop_records_including_DONE": 38,
+  "wall_seconds": 3633.16,
+  "HTTP": {
+    "200": 55
+  },
+  "scope_labels_used_for_coverage": false,
+  "inference_semantic_verifications": 0,
+  "unknown_requirements": 4,
+  "preserved_raw_runs": [
+    {
+      "receipt": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-structured-memory-analysis-v3-scopeguard-v1/v1_integrity_before.json",
+      "files": 196,
+      "all_unchanged": true,
+      "receipt_sha256": "0eda2a47cd51eece09dc8d4038b9ab5896cc8f396f5c82570fd4d6254dd29355"
+    },
+    {
+      "receipt": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-structured-memory-analysis-v3-scopeguard-v1/v2_2_integrity_before.json",
+      "files": 281,
+      "all_unchanged": true,
+      "receipt_sha256": "0ed3c192f4c71cfc8c6af7685357315bfed8d941aef259af92e9086e034c9aa7"
+    },
+    {
+      "receipt": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-structured-memory-analysis-v3-scopeguard-v1/v3_integrity_after.json",
+      "files": 250,
+      "all_unchanged": true,
+      "receipt_sha256": "a36b4530710a68272da9a54635db7f17cede307b3f3e13105ab1c923a0edcaa4"
+    }
+  ],
+  "native_grader_matches_preflight_and_git_HEAD": true,
+  "offline_tests": 61,
+  "report_browser_checks": 17,
+  "post_inference_metadata_correction_only": true,
+  "sources_for_executed_run": "source_snapshot/",
+  "files": {
+    "report.json": {
+      "bytes": 181091,
+      "sha256": "fbaa57a8f8f6ef5a343af52454d033881a56832c544ed8a19f20193b88183358"
+    },
+    "report.md": {
+      "bytes": 7564,
+      "sha256": "34309d2f853ae70679845f18b1eb137d72f78a887858ca82afa92aa94a31a99a"
+    },
+    "report.html": {
+      "bytes": 1300372,
+      "sha256": "71c6d45060aca326111857a4ed13331bf3eb9a826023cbdc7dbb89884fff7995"
+    },
+    "scope_attack_replay.json": {
+      "bytes": 10222,
+      "sha256": "ab6c4bbde1eb995a3521058a1992aa579bd48d7addc0eba88beb5cada94131bf"
+    },
+    "post_inference_review.json": {
+      "bytes": 1998,
+      "sha256": "3aa58cb1cc73b386f2d44c1ec6c28dc959cb2322aaaf4d6227241d92c7225dfd"
+    },
+    "metadata_correction.json": {
+      "bytes": 692,
+      "sha256": "f0f9d850f8fcc83392a1cacd56dcf8f37fc2714775b52fdd34cdfc4bbb8454cb"
+    },
+    "validation.json": {
+      "bytes": 782,
+      "sha256": "fc605ea4bb7a67a6705a869c9babf034ecd24d726ae845306689c7a0857f2b34"
+    },
+    "qa.json": {
+      "bytes": 791,
+      "sha256": "5e9848c8adf12c915227ad7518c9297cff890ac55ac25bd663acf56f6841e15b"
+    }
+  }
+}

@@ -1,0 +1,2133 @@
+{
+  "A-full": {
+    "reasoning_only_turns": [
+      {
+        "turn": 1,
+        "completion_tokens": 4096
+      }
+    ],
+    "reasoning_only_completion_tokens": 4096,
+    "actual_red_count": 44,
+    "intermediate_M_P_claims": [
+      {
+        "node": "sheet2_weekends",
+        "requirement_id": "r2",
+        "proposition": "In Sheet2, every cell in the partial calendar corresponding to a Saturday or Sunday date has background color exactly #ff0000, and only those cells",
+        "level": "M"
+      },
+      {
+        "node": "sheet2_weekends",
+        "requirement_id": "r2",
+        "proposition": "In Sheet2, every cell in the partial calendar corresponding to a Saturday or Sunday date has background color exactly #ff0000, and only those cells",
+        "level": "M"
+      }
+    ],
+    "expected_direct_red_count": 1,
+    "raw_fill_comparison_correction": "Reference uses conditional formatting. The earlier naive direct-fill comparison was discarded as invalid; native effective styles used instead.",
+    "effective_style_differences_count": 0,
+    "effective_style_differences": [],
+    "method": "unchanged native load_xlsx_styles(props=[bgcolor]), including conditional formatting; raw fills alone are not the reference oracle",
+    "missing_effective_red": [],
+    "extra_effective_red": [],
+    "blank_extent_only_difference_count": 0
+  },
+  "B-bounded": {
+    "reasoning_only_turns": [
+      {
+        "turn": 16,
+        "completion_tokens": 4096
+      },
+      {
+        "turn": 17,
+        "completion_tokens": 4096
+      },
+      {
+        "turn": 46,
+        "completion_tokens": 4096
+      },
+      {
+        "turn": 48,
+        "completion_tokens": 4096
+      },
+      {
+        "turn": 53,
+        "completion_tokens": 4096
+      },
+      {
+        "turn": 56,
+        "completion_tokens": 4096
+      },
+      {
+        "turn": 58,
+        "completion_tokens": 4096
+      },
+      {
+        "turn": 72,
+        "completion_tokens": 4096
+      }
+    ],
+    "reasoning_only_completion_tokens": 32768,
+    "actual_red_count": 27,
+    "intermediate_M_P_claims": [],
+    "expected_direct_red_count": 1,
+    "raw_fill_comparison_correction": "Reference uses conditional formatting. The earlier naive direct-fill comparison was discarded as invalid; native effective styles used instead.",
+    "effective_style_differences_count": 284,
+    "effective_style_differences": [
+      {
+        "cell": "B26",
+        "actual": [
+          "FFFF0000"
+        ],
+        "expected": [
+          "00000000"
+        ]
+      },
+      {
+        "cell": "B28",
+        "actual": [
+          "00000000"
+        ],
+        "expected": [
+          "FFFF0000"
+        ]
+      },
+      {
+        "cell": "E12",
+        "actual": [
+          "00000000"
+        ],
+        "expected": [
+          "FFFF0000"
+        ]
+      },
+      {
+        "cell": "E13",
+        "actual": [
+          "00000000"
+        ],
+        "expected": [
+          "FFFF0000"
+        ]
+      },
+      {
+        "cell": "E19",
+        "actual": [
+          "00000000"
+        ],
+        "expected": [
+          "FFFF0000"
+        ]
+      },
+      {
+        "cell": "E20",
+        "actual": [
+          "00000000"
+        ],
+        "expected": [
+          "FFFF0000"
+        ]
+      },
+      {
+        "cell": "E26",
+        "actual": [
+          "00000000"
+        ],
+        "expected": [
+          "FFFF0000"
+        ]
+      },
+      {
+        "cell": "E27",
+        "actual": [
+          "00000000"
+        ],
+        "expected": [
+          "FFFF0000"
+        ]
+      },
+      {
+        "cell": "E5",
+        "actual": [
+          "00000000"
+        ],
+        "expected": [
+          "FFFF0000"
+        ]
+      },
+      {
+        "cell": "E6",
+        "actual": [
+          "00000000"
+        ],
+        "expected": [
+          "FFFF0000"
+        ]
+      },
+      {
+        "cell": "F10",
+        "actual": [
+          "00000000"
+        ],
+        "expected": [
+          "FFFF0000"
+        ]
+      },
+      {
+        "cell": "F11",
+        "actual": [
+          "00000000"
+        ],
+        "expected": [
+          "FFFF0000"
+        ]
+      },
+      {
+        "cell": "F17",
+        "actual": [
+          "00000000"
+        ],
+        "expected": [
+          "FFFF0000"
+        ]
+      },
+      {
+        "cell": "F18",
+        "actual": [
+          "00000000"
+        ],
+        "expected": [
+          "FFFF0000"
+        ]
+      },
+      {
+        "cell": "F24",
+        "actual": [
+          "00000000"
+        ],
+        "expected": [
+          "FFFF0000"
+        ]
+      },
+      {
+        "cell": "F25",
+        "actual": [
+          "00000000"
+        ],
+        "expected": [
+          "FFFF0000"
+        ]
+      },
+      {
+        "cell": "F3",
+        "actual": [
+          "00000000"
+        ],
+        "expected": [
+          "FFFF0000"
+        ]
+      },
+      {
+        "cell": "F31",
+        "actual": [
+          "00000000"
+        ],
+        "expected": [
+          "FFFF0000"
+        ]
+      },
+      {
+        "cell": "F32",
+        "actual": [
+          "00000000"
+        ],
+        "expected": [
+          "FFFF0000"
+        ]
+      },
+      {
+        "cell": "F4",
+        "actual": [
+          "00000000"
+        ],
+        "expected": [
+          "FFFF0000"
+        ]
+      },
+      {
+        "cell": "G1",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "G10",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "G11",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "G12",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "G13",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "G14",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "G15",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "G16",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "G17",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "G18",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "G19",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "G2",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "G20",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "G21",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "G22",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "G23",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "G24",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "G25",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "G26",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "G27",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "G28",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "G29",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "G3",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "G30",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "G31",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "G32",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "G33",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "G4",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "G5",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "G6",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "G7",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "G8",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "G9",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "H1",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "H10",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "H11",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "H12",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "H13",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "H14",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "H15",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "H16",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "H17",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "H18",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "H19",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "H2",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "H20",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "H21",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "H22",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "H23",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "H24",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "H25",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "H26",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "H27",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "H28",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "H29",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "H3",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "H30",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "H31",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "H32",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "H33",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "H4",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "H5",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "H6",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "H7",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "H8",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "H9",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "I1",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "I10",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "I11",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "I12",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "I13",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "I14",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "I15",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "I16",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "I17",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "I18",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "I19",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "I2",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "I20",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "I21",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "I22",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "I23",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "I24",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "I25",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "I26",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "I27",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "I28",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "I29",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "I3",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "I30",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "I31",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "I32",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "I33",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "I4",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "I5",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "I6",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "I7",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "I8",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "I9",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "J1",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "J10",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "J11",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "J12",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "J13",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "J14",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "J15",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "J16",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "J17",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "J18",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "J19",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "J2",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "J20",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "J21",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "J22",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "J23",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "J24",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "J25",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "J26",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "J27",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "J28",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "J29",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "J3",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "J30",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "J31",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "J32",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "J33",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "J4",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "J5",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "J6",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "J7",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "J8",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "J9",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "K1",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "K10",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "K11",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "K12",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "K13",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "K14",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "K15",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "K16",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "K17",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "K18",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "K19",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "K2",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "K20",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "K21",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "K22",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "K23",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "K24",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "K25",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "K26",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "K27",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "K28",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "K29",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "K3",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "K30",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "K31",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "K32",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "K33",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "K4",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "K5",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "K6",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "K7",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "K8",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "K9",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "L1",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "L10",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "L11",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "L12",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "L13",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "L14",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "L15",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "L16",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "L17",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "L18",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "L19",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "L2",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "L20",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "L21",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "L22",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "L23",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "L24",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "L25",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "L26",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "L27",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "L28",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "L29",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "L3",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "L30",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "L31",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "L32",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "L33",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "L4",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "L5",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "L6",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "L7",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "L8",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "L9",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "M1",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "M10",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "M11",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "M12",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "M13",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "M14",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "M15",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "M16",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "M17",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "M18",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "M19",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "M2",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "M20",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "M21",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "M22",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "M23",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "M24",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "M25",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "M26",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "M27",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "M28",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "M29",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "M3",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "M30",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "M31",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "M32",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "M33",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "M4",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "M5",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "M6",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "M7",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "M8",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "M9",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "N1",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "N10",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "N11",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "N12",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "N13",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "N14",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "N15",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "N16",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "N17",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "N18",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "N19",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "N2",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "N20",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "N21",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "N22",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "N23",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "N24",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "N25",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "N26",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "N27",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "N28",
+        "actual": [
+          "FFFF0000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "N29",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "N3",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "N30",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "N31",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "N32",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "N33",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "N4",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "N5",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "N6",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "N7",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "N8",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      },
+      {
+        "cell": "N9",
+        "actual": [
+          "00000000"
+        ],
+        "expected": null
+      }
+    ],
+    "method": "unchanged native load_xlsx_styles(props=[bgcolor]), including conditional formatting; raw fills alone are not the reference oracle",
+    "missing_effective_red": [
+      "B28",
+      "E12",
+      "E13",
+      "E19",
+      "E20",
+      "E26",
+      "E27",
+      "E5",
+      "E6",
+      "F10",
+      "F11",
+      "F17",
+      "F18",
+      "F24",
+      "F25",
+      "F3",
+      "F31",
+      "F32",
+      "F4"
+    ],
+    "extra_effective_red": [
+      "B26",
+      "N28"
+    ],
+    "blank_extent_only_difference_count": 263
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "BoomerangSales.xlsx": {
+    "charts_per_sheet": [
+      1,
+      0
+    ],
+    "warnings": [],
+    "sha256": "346e83fe06045cf145a19f0281a274e86c89b8392858698b952c934efe8ab066"
+  },
+  "libreoffice_calcT6.xlsx": {
+    "charts_per_sheet": [
+      0,
+      0
+    ],
+    "warnings": [
+      "Unable to read chart rId1 from xl/drawings/drawing1.xml expected <class 'float'>"
+    ],
+    "sha256": "3cdb09a93b577ad4c175bdea7cf9b71c04e71f977113ecebf0151bdd20e7ddd1"
+  }
+}

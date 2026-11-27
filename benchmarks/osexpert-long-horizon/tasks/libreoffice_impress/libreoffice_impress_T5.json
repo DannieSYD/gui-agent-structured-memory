@@ -1,0 +1,95 @@
+{
+  "type": [
+    "long_horizon"
+  ],
+  "State_Init_INST": [],
+  "State_Init_actions": [],
+  "instruction": "In the first slide, insert a 5-row, 2-column table inside the main text textbox (not the title textbox). Also, make the background color of slide 2 the same as the color of its title.",
+  "initialization": [],
+  "config": [
+    {
+      "type": "launch",
+      "parameters": {
+        "command": [
+          "bash",
+          "-c",
+          "rm -rf /home/user/Downloads/*  && rm -rf /home/user/Desktop/*"
+        ]
+      }
+    },
+    {
+      "type": "download",
+      "parameters": {
+        "files": [
+          {
+            "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_impress/70bca0cc-c117-427e-b0be-4df7299ebeb6/71_6.pptx",
+            "path": "/home/user/Desktop/71_6.pptx"
+          }
+        ]
+      }
+    },
+    {
+      "type": "open",
+      "parameters": {
+        "path": "/home/user/Desktop/71_6.pptx"
+      }
+    }
+  ],
+  "evaluator": {
+    "postconfig": [
+      {
+        "type": "activate_window",
+        "parameters": {
+          "window_name": "71_6.pptx - LibreOffice Impress",
+          "strict": true
+        }
+      },
+      {
+        "type": "sleep",
+        "parameters": {
+          "seconds": 0.5
+        }
+      },
+      {
+        "type": "execute",
+        "parameters": {
+          "command": [
+            "python",
+            "-c",
+            "import pyautogui; import time; pyautogui.hotkey('ctrl', 's'); time.sleep(0.5);"
+          ]
+        }
+      },
+      {
+        "type": "sleep",
+        "parameters": {
+          "seconds": 0.5
+        }
+      }
+    ],
+    "postconfig_INST": [],
+    "postconfig_actions": [],
+    "func": [
+      "compare_pptx_files"
+    ],
+    "result": [
+      {
+        "type": "vm_file",
+        "path": "/home/user/Desktop/71_6.pptx",
+        "dest": "71_6.pptx"
+      }
+    ],
+    "expected": [
+      {
+        "type": "cloud_file",
+        "path": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_impress_gold_gt/libreoffice_impressT5.pptx",
+        "dest": "libreoffice_impressT5.pptx"
+      }
+    ]
+  },
+  "Human_Speed": [
+    16
+  ],
+  "id": "osexpert_libreoffice_impress_libreoffice_impress_T5",
+  "_preflight_errors": []
+}

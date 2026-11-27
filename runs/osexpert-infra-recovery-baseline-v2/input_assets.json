@@ -1,0 +1,116 @@
+[
+  {
+    "task": "gimp/gimp_T3",
+    "role": "input",
+    "file": "4ea2009a-0b28-56fb-93cd-87e0614158a5_dog_with_background.png",
+    "sha256": "e08ef7f647e9394682f3ee4858137c69cc931d2ace8b7bc618e25da83618d581"
+  },
+  {
+    "task": "gimp/gimp_T3",
+    "role": "reference",
+    "file": "gimpT3.png",
+    "sha256": "cea859b261660a01737f9886b9da62627ef9c57cceaac79d54ee0ebf9f635753"
+  },
+  {
+    "task": "gimp/gimp_T3",
+    "role": "reference",
+    "file": "gimpT3.png",
+    "sha256": "cea859b261660a01737f9886b9da62627ef9c57cceaac79d54ee0ebf9f635753"
+  },
+  {
+    "task": "gimp/gimp_T3",
+    "role": "reference",
+    "file": "gimpT3.png",
+    "sha256": "cea859b261660a01737f9886b9da62627ef9c57cceaac79d54ee0ebf9f635753"
+  },
+  {
+    "task": "gimp/gimp_T4",
+    "role": "input",
+    "file": "af3d9c15-90de-5310-9a25-7c326e6395cb_The_Lost_River_Of_Dreams.jpg",
+    "sha256": "884c9747c1e21ccdfc6663121758f1dbe358a1852483868fd76b6401ba349496"
+  },
+  {
+    "task": "gimp/gimp_T4",
+    "role": "reference",
+    "file": "The_Lost_River_Of_Dreams.jpg",
+    "sha256": "884c9747c1e21ccdfc6663121758f1dbe358a1852483868fd76b6401ba349496"
+  },
+  {
+    "task": "gimp/gimp_T4",
+    "role": "reference",
+    "file": "The_Lost_River_Of_Dreams.jpg",
+    "sha256": "884c9747c1e21ccdfc6663121758f1dbe358a1852483868fd76b6401ba349496"
+  },
+  {
+    "task": "libreoffice_calc/libreoffice_calc_T1",
+    "role": "input",
+    "file": "a56b8ba4-5f85-50ab-a52e-06504bca08e7_Quarterly_Product_Sales_by_Zone.xlsx",
+    "sha256": "5d9a9c34481ff340a0193311f7c4d0997a7f9cc76e679134086a23e559a376f8"
+  },
+  {
+    "task": "libreoffice_calc/libreoffice_calc_T1",
+    "role": "reference",
+    "file": "Quarterly_Product_Sales_by_Zone_gold.xlsx",
+    "sha256": "14bfa146f541d07809894ee19c02d192d4c5c2092a41397e47b580be47091031"
+  },
+  {
+    "task": "libreoffice_impress/libreoffice_impress_T5",
+    "role": "input",
+    "file": "38ac6847-953d-5001-8d3c-0b3b746e0c72_71_6.pptx",
+    "sha256": "9a7345e1fa80d38659414aed0fc3b4d488fdd944d607a66c44a4b78d5bcbd684"
+  },
+  {
+    "task": "libreoffice_impress/libreoffice_impress_T5",
+    "role": "reference",
+    "file": "libreoffice_impressT5.pptx",
+    "sha256": "1d5d3e08b108f9d62ebedc28edd6871022d7e8ea4cd3d2eed8a80592a282b664"
+  },
+  {
+    "task": "libreoffice_impress/libreoffice_impress_T6",
+    "role": "input",
+    "file": "a5930dc0-3217-5a8f-910a-6dd99726b460_New_Club_Spring_2018_Training.pptx",
+    "sha256": "88355998b185700438671757b3ad61e4626f65b86b138caf1cb42f449ce68ee2"
+  },
+  {
+    "task": "libreoffice_impress/libreoffice_impress_T6",
+    "role": "reference",
+    "file": "libreoffice_impressT6.pptx",
+    "sha256": "c8c30e23a0102a23b423b63141dff3346037356a73bc7628f42853a20f40455d"
+  },
+  {
+    "task": "libreoffice_writer/libreoffice_writer_T2",
+    "role": "input",
+    "file": "ba728a03-7def-537f-acc1-25b15552a3a0_Constitution_Template_With_Guidelines.docx",
+    "sha256": "29c478b49fbc9f460ad4a9c4d1b23b71513167c118f0ed5fec3de98c28ba5251"
+  },
+  {
+    "task": "libreoffice_writer/libreoffice_writer_T3",
+    "role": "input",
+    "file": "ba728a03-7def-537f-acc1-25b15552a3a0_Constitution_Template_With_Guidelines.docx",
+    "sha256": "29c478b49fbc9f460ad4a9c4d1b23b71513167c118f0ed5fec3de98c28ba5251"
+  },
+  {
+    "task": "libreoffice_writer/libreoffice_writer_T7",
+    "role": "input",
+    "file": "670ed1aa-e9ae-5c01-a2bf-250c5d16d465_presentation_instruction_2023_Feb.docx",
+    "sha256": "b477c8141c54f96035451bdfaac3fa87091d5578128a56e6cb525271cf7e0527"
+  },
+  {
+    "task": "libreoffice_writer/libreoffice_writer_T7",
+    "role": "reference",
+    "file": "libreoffice_writerT7.docx",
+    "sha256": "1487ce2152485baac42da2479ff1d61c0aad4bafccd9034da029bb9f29237507"
+  },
+  {
+    "task": "libreoffice_writer/libreoffice_writer_T7",
+    "role": "reference",
+    "file": "libreoffice_writerT7.docx",
+    "sha256": "1487ce2152485baac42da2479ff1d61c0aad4bafccd9034da029bb9f29237507"
+  },
+  {
+    "task": "libreoffice_writer/libreoffice_writer_T7",
+    "role": "reference",
+    "file": "libreoffice_writerT7.docx",
+    "sha256": "1487ce2152485baac42da2479ff1d61c0aad4bafccd9034da029bb9f29237507"
+  }
+]

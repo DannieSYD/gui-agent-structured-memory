@@ -1,0 +1,40 @@
+{
+  "task": "control/libreoffice_writer/libreoffice_writer_T7",
+  "original_task": "libreoffice_writer/libreoffice_writer_T7",
+  "variant": "control",
+  "fold": "transfer",
+  "audit_exclusion": null,
+  "instruction": "I'm doing some text processing and need to convert all-uppercase text to lowercase so the document looks consistent and polished. Also, please convert the comma-separated text at the end of the document into a table and add borders to the table. Finally, change the line spacing of all the other text to double spacing, leaving the table unchanged.",
+  "score": 0.0,
+  "setup_seconds": 21.913,
+  "lesson_ids": [],
+  "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+  "prediction": "Error: Unable to get response from the server.",
+  "steps": 25,
+  "usage": {
+    "total": {
+      "prompt_tokens": 1408662,
+      "completion_tokens": 11226,
+      "total_tokens": 1419888,
+      "completion_tokens_details": {
+        "reasoning_tokens": 8990
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 1320448
+      },
+      "cached_tokens": 1320448
+    }
+  },
+  "agent_error": "Task rollout time budget exhausted",
+  "api": {
+    "requests": 30,
+    "attempts": 32,
+    "seconds": 808.9187,
+    "http_seconds": 800.3089,
+    "retry_wait_seconds": 8.6098
+  },
+  "desktop_seconds": 93.7823,
+  "status": "budget_exhausted",
+  "grading_seconds": 1.6651,
+  "seconds": 927.07
+}

@@ -1,0 +1,43 @@
+{
+  "task": "libreoffice_impress/libreoffice_impress_T6",
+  "original_task": "libreoffice_impress/libreoffice_impress_T6",
+  "variant": "baseline_recovery",
+  "fold": "transfer",
+  "audit_exclusion": null,
+  "instruction": "Then, add a new blank slide at the end, delete any text boxes, and type “Additional Page” in the title textbox using the same formatting and Position as the previous slide’s title—no other changes on this new slide. I also want to change the color of the first slide’s title by adjusting its current color Hue from 45 to 20, without making any other edits.",
+  "score": 0.0,
+  "setup_seconds": 40.6648,
+  "lesson_ids": [],
+  "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+  "prediction": "Error: Unable to get response from the server.",
+  "steps": 31,
+  "usage": {
+    "total": {
+      "prompt_tokens": 2048645,
+      "completion_tokens": 15963,
+      "total_tokens": 2064608,
+      "completion_tokens_details": {
+        "reasoning_tokens": 13762
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 1940480
+      },
+      "cached_tokens": 1940480
+    }
+  },
+  "agent_error": "Task rollout time budget exhausted",
+  "api": {
+    "requests": 35,
+    "attempts": 40,
+    "seconds": 755.4432,
+    "http_seconds": 506.4322,
+    "retry_wait_seconds": 249.011,
+    "client_wait_seconds": 248.7244,
+    "http429": 5,
+    "non_http_time_includes": "project pacing, retry backoff and minor client overhead"
+  },
+  "desktop_seconds": 145.8854,
+  "status": "budget_exhausted",
+  "grading_seconds": 2.1434,
+  "seconds": 944.89
+}

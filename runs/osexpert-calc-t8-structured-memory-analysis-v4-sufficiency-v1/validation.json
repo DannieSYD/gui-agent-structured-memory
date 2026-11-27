@@ -1,0 +1,32 @@
+{
+  "checked_epoch": 1793211145.4955375,
+  "offline_tests": 89,
+  "v4_tests": 28,
+  "offline_real_agent_requests": 9,
+  "offline_real_desktop_records": 2,
+  "network_requests_in_tests": 0,
+  "ruff_passed": true,
+  "native_metric_matches_HEAD": true,
+  "native_metric_sha256": "f41cf46df90a764705bb85727b3a0a612e9ff7bfa2629cdf40d6feab76d6e5fe",
+  "source_sha256": {
+    "OpenVLHarness/examples/desktop_structured_memory_v4.py": "f171f2d86d06373c168eb8c3617204f86078bd03be2b2e1dce272de0ea023fdb",
+    "OpenVLHarness/tests/test_desktop_structured_memory_v4.py": "70cf3da479434e5935d8e1e385d3b4b1cfbc469af5097d0e5390382e77ac974a",
+    "OpenVLHarness/docs/desktop_structured_memory_v4.md": "9f86abe280e41547d8440a79fee3deaaa8d00dacdf4cc06cc7e08c1cdc846061"
+  },
+  "positive_controls": {
+    "insufficient_area_passed": false,
+    "relabel_passed": false,
+    "new_observation_passed_M": true,
+    "legal_final_levels": [
+      "M",
+      "P"
+    ],
+    "qualified_root_verified": true
+  },
+  "scope_replay": {
+    "old_T62_verified": false,
+    "old_T64_verified": false,
+    "new_model_requests": 0
+  },
+  "no_local_GPU": true
+}

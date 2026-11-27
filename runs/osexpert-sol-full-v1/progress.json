@@ -1,0 +1,85 @@
+{
+  "state": "finished",
+  "stop_reason": "planned_tasks_finished",
+  "wall_seconds": 4444.4,
+  "processed": 60,
+  "planned": 60,
+  "active": [],
+  "queued": 0,
+  "four_way_ready": true,
+  "budget": {
+    "limit_usd": 91.9052786,
+    "physical_attempts": 2250,
+    "known_usage_cost_upper_usd": 40.2475203,
+    "exact_priced_attempts": 2250,
+    "unknown_usage_attempts": 0,
+    "inflight_reservations": 0,
+    "cost_exposure_upper_usd": 40.2475203,
+    "unreserved_remaining_usd": 51.6577583,
+    "input_tokens_known": 30701669,
+    "output_tokens_known": 282175,
+    "pricing_note": "Default Standard, explicit 30m caching; missing cache writes are conservatively priced. Unknown usage retains a full-context reservation."
+  },
+  "combined_budget_limit_usd": 100,
+  "prior_exposure_usd": 8.0947214,
+  "combined_exposure_usd": 48.342241699999995,
+  "arms": {
+    "bare-sol": {
+      "processed": 30,
+      "planned": 30,
+      "valid_native_tasks": 20,
+      "passed": 12,
+      "success_rate": 0.6,
+      "infrastructure_or_api_errors": 0,
+      "api_error_tasks": 0,
+      "unprocessed": 0,
+      "cost_truncated": 0,
+      "known_grading_limitations": 10,
+      "compatibility": {
+        "gimp/gimp_T5": {
+          "score": 1.0,
+          "grader": "osexpert-author-supplement-v1/check_palette_only",
+          "status": "completed"
+        },
+        "gimp/gimp_T6": {
+          "score": 0.0,
+          "grader": "osexpert-goal-compat-v2/check_rect_overlay_position_and_size",
+          "status": "completed"
+        }
+      }
+    },
+    "v7.2": {
+      "processed": 30,
+      "planned": 30,
+      "valid_native_tasks": 20,
+      "passed": 11,
+      "success_rate": 0.55,
+      "infrastructure_or_api_errors": 0,
+      "api_error_tasks": 0,
+      "unprocessed": 0,
+      "cost_truncated": 0,
+      "known_grading_limitations": 10,
+      "compatibility": {
+        "gimp/gimp_T5": {
+          "score": 1.0,
+          "grader": "osexpert-author-supplement-v1/check_palette_only",
+          "status": "completed"
+        },
+        "gimp/gimp_T6": {
+          "score": 0.0,
+          "grader": "osexpert-goal-compat-v2/check_rect_overlay_position_and_size",
+          "status": "completed"
+        }
+      }
+    }
+  },
+  "paired": {
+    "valid_native_pairs": 20,
+    "bare_sol_passed": 12,
+    "v7_2_passed": 11,
+    "v7_2_new_passes": [],
+    "v7_2_regressions": [
+      "libreoffice_writer/libreoffice_writer_T2"
+    ]
+  }
+}

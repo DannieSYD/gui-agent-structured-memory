@@ -1,0 +1,37 @@
+[
+  {
+    "sheet": "Sheet1",
+    "cell": "B1",
+    "property": "font",
+    "original": "<openpyxl.styles.fonts.Font object>\nParameters:\nname='S\u00f6hne', charset=1, family=None, b=True, i=False, strike=None, outline=None, shadow=None, condense=None, color=<openpyxl.styles.colors.Color object>\nParameters:\nrgb='FF374151', indexed=None, auto=None, theme=None, tint=0.0, type='rgb', extend=None, sz=11.0, u=None, vertAlign=None, scheme=None",
+    "actual": "<openpyxl.styles.fonts.Font object>\nParameters:\nname='S\u00f6hne', charset=1, family=0.0, b=True, i=False, strike=None, outline=None, shadow=None, condense=None, color=<openpyxl.styles.colors.Color object>\nParameters:\nrgb='FF374151', indexed=None, auto=None, theme=None, tint=0.0, type='rgb', extend=None, sz=11.0, u=None, vertAlign=None, scheme=None"
+  },
+  {
+    "sheet": "Sheet1",
+    "cell": "B1",
+    "property": "alignment",
+    "original": "<openpyxl.styles.alignment.Alignment object>\nParameters:\nhorizontal='center', vertical=None, textRotation=0, wrapText=None, shrinkToFit=None, indent=0.0, relativeIndent=0.0, justifyLastLine=None, readingOrder=0.0",
+    "actual": "<openpyxl.styles.alignment.Alignment object>\nParameters:\nhorizontal='center', vertical='bottom', textRotation=0, wrapText=False, shrinkToFit=False, indent=0.0, relativeIndent=0.0, justifyLastLine=None, readingOrder=0.0"
+  },
+  {
+    "sheet": "Sheet1",
+    "cell": "E1",
+    "property": "font",
+    "original": "<openpyxl.styles.fonts.Font object>\nParameters:\nname='S\u00f6hne', charset=1, family=None, b=True, i=False, strike=None, outline=None, shadow=None, condense=None, color=<openpyxl.styles.colors.Color object>\nParameters:\nrgb='FF374151', indexed=None, auto=None, theme=None, tint=0.0, type='rgb', extend=None, sz=11.0, u=None, vertAlign=None, scheme=None",
+    "actual": "<openpyxl.styles.fonts.Font object>\nParameters:\nname='S\u00f6hne', charset=1, family=0.0, b=True, i=False, strike=None, outline=None, shadow=None, condense=None, color=<openpyxl.styles.colors.Color object>\nParameters:\nrgb='FF374151', indexed=None, auto=None, theme=None, tint=0.0, type='rgb', extend=None, sz=11.0, u=None, vertAlign=None, scheme=None"
+  },
+  {
+    "sheet": "Sheet1",
+    "cell": "E1",
+    "property": "alignment",
+    "original": "<openpyxl.styles.alignment.Alignment object>\nParameters:\nhorizontal='center', vertical=None, textRotation=0, wrapText=None, shrinkToFit=None, indent=0.0, relativeIndent=0.0, justifyLastLine=None, readingOrder=0.0",
+    "actual": "<openpyxl.styles.alignment.Alignment object>\nParameters:\nhorizontal='center', vertical='bottom', textRotation=0, wrapText=False, shrinkToFit=False, indent=0.0, relativeIndent=0.0, justifyLastLine=None, readingOrder=0.0"
+  },
+  {
+    "sheet": "Sheet1",
+    "cell": "E1",
+    "property": "border",
+    "original": "<openpyxl.styles.borders.Border object>\nParameters:\noutline=True, diagonalUp=False, diagonalDown=False, start=None, end=None, left=<openpyxl.styles.borders.Side object>\nParameters:\nstyle=None, color=None, right=<openpyxl.styles.borders.Side object>\nParameters:\nstyle=None, color=None, top=<openpyxl.styles.borders.Side object>\nParameters:\nstyle=None, color=None, bottom=<openpyxl.styles.borders.Side object>\nParameters:\nstyle='thin', color=<openpyxl.styles.colors.Color object>\nParameters:\nrgb=None, indexed=None, auto=True, theme=None, tint=0.0, type='auto', diagonal=<openpyxl.styles.borders.Side object>\nParameters:\nstyle=None, color=None, vertical=None, horizontal=None",
+    "actual": "<openpyxl.styles.borders.Border object>\nParameters:\noutline=True, diagonalUp=False, diagonalDown=False, start=None, end=None, left=<openpyxl.styles.borders.Side object>\nParameters:\nstyle=None, color=None, right=<openpyxl.styles.borders.Side object>\nParameters:\nstyle=None, color=None, top=<openpyxl.styles.borders.Side object>\nParameters:\nstyle=None, color=None, bottom=<openpyxl.styles.borders.Side object>\nParameters:\nstyle='thin', color=None, diagonal=<openpyxl.styles.borders.Side object>\nParameters:\nstyle=None, color=None, vertical=None, horizontal=None"
+  }
+]

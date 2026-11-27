@@ -1,0 +1,64 @@
+{
+  "arm": "memory",
+  "task": "libreoffice_calc/libreoffice_calc_T8",
+  "score": 0.0,
+  "status": "completed",
+  "settings": {
+    "max_iterations": 75,
+    "max_tokens": 4096,
+    "api_retries": 10,
+    "request_timeout": 180,
+    "task_timeout": null,
+    "max_steps": null,
+    "pause": 2,
+    "strict_turn_limit": true,
+    "minimum_request_start_interval_seconds": 20
+  },
+  "fresh_inference": true,
+  "native_grader_changed": false,
+  "prediction": "Done",
+  "agent_error": null,
+  "steps": 26,
+  "api": {
+    "requests": 61,
+    "attempts": 62,
+    "seconds": 2107.9259,
+    "http_seconds": 1925.5692,
+    "retry_wait_seconds": 182.3567,
+    "client_wait_seconds": 181.7464,
+    "http429": 0,
+    "non_http_time_includes": "project pacing, retry backoff and minor client overhead"
+  },
+  "system_prompt_sha256": "f6873cb78ae012624ed1e96d3bcca8ac5d14bf8770c775222c98d470e13063d0",
+  "usage": {
+    "total": {
+      "prompt_tokens": 6876095,
+      "completion_tokens": 37729,
+      "total_tokens": 6913824,
+      "completion_tokens_details": {
+        "reasoning_tokens": 29150
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 6624768
+      },
+      "cached_tokens": 6624768
+    }
+  },
+  "memory_evidence": {
+    "snapshots": 59,
+    "records": 59,
+    "model_requests_with_memory_input": 61,
+    "reference_read_operations": 4,
+    "reference_kinds_actually_read": [
+      "image",
+      "mermaid",
+      "text"
+    ],
+    "crop_files": 4,
+    "actual_reference_usage_verified": true,
+    "subtask_completion_is_model_verified": true,
+    "logical_parallelism_only": true,
+    "desktop_operations_serial": true
+  },
+  "seconds": 2263.04
+}

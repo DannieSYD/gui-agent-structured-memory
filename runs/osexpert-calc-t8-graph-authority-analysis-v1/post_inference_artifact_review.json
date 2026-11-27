@@ -1,0 +1,10 @@
+{
+  "available": true,
+  "after_inference_only": true,
+  "effective_style_differences_count": 0,
+  "effective_style_differences": [],
+  "missing_effective_red": [],
+  "extra_effective_red": [],
+  "actual_effective_red_count": 44,
+  "method": "unchanged native load_xlsx_styles, including conditional formats; strict scope remains unchanged"
+}

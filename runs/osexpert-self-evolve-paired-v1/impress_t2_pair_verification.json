@@ -1,0 +1,123 @@
+{
+  "task": "libreoffice_impress/libreoffice_impress_T2",
+  "fold": "development",
+  "arms": {
+    "control": {
+      "summary": {
+        "score": 1.0,
+        "status": "completed",
+        "seconds": 685.92,
+        "steps": 27,
+        "api": {
+          "requests": 31,
+          "attempts": 31,
+          "seconds": 546.1463,
+          "http_seconds": 546.005,
+          "retry_wait_seconds": 0.1413
+        },
+        "usage": {
+          "total": {
+            "prompt_tokens": 1547093,
+            "completion_tokens": 8211,
+            "total_tokens": 1555304,
+            "prompt_tokens_details": {
+              "cached_tokens": 1454080
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 6165
+            },
+            "cached_tokens": 1454080
+          }
+        },
+        "lesson_ids": []
+      },
+      "native_components": [
+        {
+          "function": "compare_pptx_files",
+          "score": 1.0
+        }
+      ],
+      "trajectory_sha256": "b61d2a310a2d2f8d48fbc6698f271abfa9c44c0c8786324d0e9fee20be82c327",
+      "tool_errors": [
+        {
+          "turn": 11,
+          "error": {
+            "code": "invalid_tool_arguments",
+            "message": "Use only pyautogui calls with literal arguments and time.sleep"
+          }
+        }
+      ],
+      "done_called": true,
+      "http_status_counts": {
+        "200": 31
+      }
+    },
+    "evolved": {
+      "summary": {
+        "score": 1.0,
+        "status": "completed",
+        "seconds": 893.83,
+        "steps": 31,
+        "api": {
+          "requests": 36,
+          "attempts": 36,
+          "seconds": 712.6025,
+          "http_seconds": 712.3685,
+          "retry_wait_seconds": 0.234
+        },
+        "usage": {
+          "total": {
+            "prompt_tokens": 2057435,
+            "completion_tokens": 12352,
+            "total_tokens": 2069787,
+            "completion_tokens_details": {
+              "reasoning_tokens": 10052
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 1943552
+            },
+            "cached_tokens": 1943552
+          }
+        },
+        "lesson_ids": [
+          "pyautogui_method_limits",
+          "impress_tab_select_objects",
+          "save_finish_zoom_once"
+        ]
+      },
+      "native_components": [
+        {
+          "function": "compare_pptx_files",
+          "score": 1.0
+        }
+      ],
+      "trajectory_sha256": "b97facf26288dde11f9a0e054cbc1ccf66af1886370d82f335671b9ec8508cbc",
+      "tool_errors": [
+        {
+          "turn": 1,
+          "error": {
+            "code": "invalid_tool_arguments",
+            "message": "Use only pyautogui calls with literal arguments and time.sleep"
+          }
+        }
+      ],
+      "done_called": true,
+      "http_status_counts": {
+        "200": 36
+      }
+    }
+  },
+  "evolved_minus_control": {
+    "wall_seconds": 207.91,
+    "desktop_steps": 4,
+    "logical_requests": 5,
+    "reasoning_tokens": 3887
+  },
+  "interpretation": [
+    "Native tie: 1 vs 1 on a development task.",
+    "Evolved uses 207.91 more wall seconds, 4 more desktop steps and 5 more logical requests.",
+    "Both arms have one recovered tool-contract rejection and zero HTTP 503 events in this episode.",
+    "Do not credit the historical baseline zero to current one as self-evolve improvement: the current control also passes.",
+    "This single pair does not prove an overall efficiency regression."
+  ]
+}

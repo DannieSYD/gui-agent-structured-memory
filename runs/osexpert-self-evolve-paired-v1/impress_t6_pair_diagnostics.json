@@ -1,0 +1,261 @@
+{
+  "task": "libreoffice_impress/libreoffice_impress_T6",
+  "native_outcome": "0 vs 0; unchanged",
+  "arms": {
+    "control": {
+      "summary": {
+        "score": 0.0,
+        "status": "budget_exhausted",
+        "seconds": 942.57,
+        "steps": 20,
+        "api": {
+          "requests": 21,
+          "attempts": 29,
+          "seconds": 826.1585,
+          "http_seconds": 787.3356,
+          "retry_wait_seconds": 38.823
+        }
+      },
+      "saved_file_sha256": "61d5a9c204c4efb3120349c6e5fdf3dc4c3658f484523f7c27cf0ae947099b2f",
+      "saved_slide_count": 8,
+      "first_title": {
+        "text": "New Club and Organization Training",
+        "position": [
+          {
+            "off": {
+              "x": "2340000",
+              "y": "1816920"
+            }
+          },
+          {
+            "ext": {
+              "cx": "7491240",
+              "cy": "3042360"
+            }
+          }
+        ],
+        "runs": [
+          {
+            "text": "New Club and Organization",
+            "properties": {
+              "b": "1",
+              "lang": "en-US",
+              "sz": "7200",
+              "spc": "-1",
+              "strike": "noStrike"
+            },
+            "rgb": [
+              "ff5500"
+            ],
+            "latin": [
+              {
+                "typeface": "Oswald"
+              }
+            ]
+          },
+          {
+            "text": " Training",
+            "properties": {
+              "b": "1",
+              "lang": "en-US",
+              "sz": "7200",
+              "spc": "-1",
+              "strike": "noStrike"
+            },
+            "rgb": [
+              "ff5500"
+            ],
+            "latin": [
+              {
+                "typeface": "Oswald"
+              }
+            ]
+          }
+        ]
+      },
+      "last_title": {
+        "text": "Additional Page",
+        "position": [
+          {
+            "off": {
+              "x": "540360",
+              "y": "298440"
+            }
+          },
+          {
+            "ext": {
+              "cx": "11359080",
+              "cy": "1542960"
+            }
+          }
+        ],
+        "runs": [
+          {
+            "text": "Additional Page",
+            "properties": {
+              "b": "1",
+              "lang": "en-US",
+              "sz": "3600",
+              "spc": "-1",
+              "strike": "noStrike"
+            },
+            "rgb": [
+              "ef6c00"
+            ],
+            "latin": [
+              {
+                "typeface": "Oswald"
+              }
+            ]
+          }
+        ]
+      },
+      "http_status_counts": {
+        "200": 20,
+        "503": 8,
+        "transport_error": 1
+      },
+      "done_called": false
+    },
+    "evolved": {
+      "summary": {
+        "score": 0.0,
+        "status": "budget_exhausted",
+        "seconds": 941.39,
+        "steps": 29,
+        "api": {
+          "requests": 32,
+          "attempts": 32,
+          "seconds": 767.1691,
+          "http_seconds": 764.5204,
+          "retry_wait_seconds": 2.6487
+        }
+      },
+      "saved_file_sha256": "88355998b185700438671757b3ad61e4626f65b86b138caf1cb42f449ce68ee2",
+      "saved_slide_count": 7,
+      "first_title": {
+        "text": "New Club and Organization Training",
+        "position": [
+          {
+            "off": {
+              "x": "2340000",
+              "y": "1816920"
+            }
+          },
+          {
+            "ext": {
+              "cx": "7491600",
+              "cy": "3042720"
+            }
+          }
+        ],
+        "runs": [
+          {
+            "text": "New Club and Organization",
+            "properties": {
+              "b": "1",
+              "lang": "en-US",
+              "sz": "7200",
+              "spc": "-1",
+              "strike": "noStrike"
+            },
+            "rgb": [
+              "ffc000"
+            ],
+            "latin": [
+              {
+                "typeface": "Oswald"
+              }
+            ]
+          },
+          {
+            "text": " Training",
+            "properties": {
+              "b": "1",
+              "lang": "en-US",
+              "sz": "7200",
+              "spc": "-1",
+              "strike": "noStrike"
+            },
+            "rgb": [
+              "ffc000"
+            ],
+            "latin": [
+              {
+                "typeface": "Oswald"
+              }
+            ]
+          }
+        ]
+      },
+      "last_title": {
+        "text": "Clubs and Organizations Have the Right to… ",
+        "position": [
+          {
+            "off": {
+              "x": "540000",
+              "y": "298440"
+            }
+          },
+          {
+            "ext": {
+              "cx": "11359440",
+              "cy": "1543320"
+            }
+          }
+        ],
+        "runs": [
+          {
+            "text": "Clubs and Organizations Have the Right to… ",
+            "properties": {
+              "b": "1",
+              "lang": "en-US",
+              "sz": "3600",
+              "spc": "-1",
+              "strike": "noStrike"
+            },
+            "rgb": [
+              "ef6c00"
+            ],
+            "latin": [
+              {
+                "typeface": "Oswald"
+              }
+            ]
+          }
+        ]
+      },
+      "http_status_counts": {
+        "200": 31,
+        "transport_error": 1
+      },
+      "done_called": false
+    }
+  },
+  "control_first_native_failure": {
+    "slide": 2,
+    "shape": 2,
+    "paragraph": 1,
+    "control_runs": [
+      "Introduct",
+      "ions"
+    ],
+    "reference_runs": [
+      "Introductions"
+    ],
+    "concatenated_text_equal": true,
+    "native_log_evidence": "MISMATCH: Slide 2, Shape 2, Para 1 - Different number of runs: 2 vs 1"
+  },
+  "control_checked_properties": {
+    "slide_count_matches_reference": true,
+    "first_title_matches_reference": true,
+    "last_title_text_style_position_matches_reference": true
+  },
+  "interpretation": [
+    "Native tie remains 0/0; predefined exclusions unchanged.",
+    "Control saves 8 slides and matches checked requested title properties, but native comparison first rejects run segmentation in untouched slide 2. This is not a complete visual-equivalence proof.",
+    "Evolved ends with unsaved UI progress: its saved file is byte-identical to input and has 7 slides; the screenshot shows an eighth slide and an open color modal.",
+    "Control endured eight 503 responses; evolved had no 503. Both ultimately hit the rollout deadline.",
+    "No claim of model equivalence follows from two native zeros with different failure mechanisms."
+  ]
+}

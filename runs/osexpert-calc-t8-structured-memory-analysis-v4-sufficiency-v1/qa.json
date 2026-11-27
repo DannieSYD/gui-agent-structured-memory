@@ -1,0 +1,18 @@
+{
+  "checks": [
+    "Report initialized offline",
+    "All snapshots available",
+    "All I/O records available",
+    "Native result explicit",
+    "Original pre-grade state remains separate",
+    "Final post-inference grade present",
+    "Evidence limits rendered",
+    "Actual captured images decode",
+    "Embedded Chinese font loads offline",
+    "Mobile layout without horizontal overflow",
+    "No browser execution errors"
+  ],
+  "errors": [],
+  "passed": true,
+  "local_GPU": false
+}

@@ -1,0 +1,148 @@
+{
+  "state": "passed",
+  "settings": {
+    "model": "gpt-6.1-sol",
+    "max_iterations": 75,
+    "max_output_tokens": 4096,
+    "request_timeout": 180,
+    "additional_retries": 10,
+    "reasoning_effort": "medium",
+    "service_tier": "default",
+    "task_wall_deadline": null,
+    "desktop_step_limit": null,
+    "maximum_parallel_tasks": 1,
+    "experience_library": null
+  },
+  "tasks": [
+    "libreoffice_writer/libreoffice_writer_T2"
+  ],
+  "task_definitions": {
+    "libreoffice_writer/libreoffice_writer_T2": {
+      "type": [
+        "long_horizon"
+      ],
+      "State_Init_INST": [],
+      "State_Init_actions": [],
+      "instruction": "Can you help me edit this document in LibreOffice Writer? Please add page numbers to every page in the bottom-left footer, change the entire document's font to Times New Roman, and center-align the main heading.",
+      "initialization": [],
+      "config": [
+        {
+          "type": "execute",
+          "parameters": {
+            "command": [
+              "bash",
+              "-c",
+              "rm -rf /home/user/Downloads/*  && rm -rf /home/user/Desktop/*"
+            ]
+          }
+        },
+        {
+          "type": "download",
+          "parameters": {
+            "files": [
+              {
+                "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/3ef2b351-8a84-4ff2-8724-d86eae9b842e/Constitution_Template_With_Guidelines.docx",
+                "path": "/home/user/Desktop/Constitution_Template_With_Guidelines.docx"
+              }
+            ]
+          }
+        },
+        {
+          "type": "open",
+          "parameters": {
+            "path": "/home/user/Desktop/Constitution_Template_With_Guidelines.docx"
+          }
+        }
+      ],
+      "evaluator": {
+        "postconfig": [
+          {
+            "type": "activate_window",
+            "parameters": {
+              "window_name": "Constitution_Template_With_Guidelines.docx - LibreOffice Writer",
+              "strict": true
+            }
+          },
+          {
+            "type": "sleep",
+            "parameters": {
+              "seconds": 0.5
+            }
+          },
+          {
+            "type": "execute",
+            "parameters": {
+              "command": [
+                "python",
+                "-c",
+                "import pyautogui; import time; pyautogui.hotkey('ctrl', 's'); time.sleep(0.5); "
+              ]
+            }
+          }
+        ],
+        "postconfig_INST": [],
+        "postconfig_actions": [],
+        "func": [
+          "has_page_numbers_in_footers",
+          "compare_font_names",
+          "is_first_line_centered"
+        ],
+        "conj": "and",
+        "result": [
+          {
+            "type": "vm_file",
+            "path": "/home/user/Desktop/Constitution_Template_With_Guidelines.docx",
+            "dest": "Constitution_Template_With_Guidelines.docx"
+          },
+          {
+            "type": "vm_file",
+            "path": "/home/user/Desktop/Constitution_Template_With_Guidelines.docx",
+            "dest": "Constitution_Template_With_Guidelines.docx"
+          },
+          {
+            "type": "vm_file",
+            "path": "/home/user/Desktop/Constitution_Template_With_Guidelines.docx",
+            "dest": "Constitution_Template_With_Guidelines.docx"
+          }
+        ],
+        "expected": [
+          null,
+          {
+            "type": "rule",
+            "rules": {
+              "font_name": "Times New Roman"
+            }
+          },
+          null
+        ]
+      },
+      "Human_Speed": [
+        25
+      ],
+      "id": "osexpert_libreoffice_writer_libreoffice_writer_T2",
+      "_preflight_errors": []
+    }
+  },
+  "assets": [
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T2",
+      "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/3ef2b351-8a84-4ff2-8724-d86eae9b842e/Constitution_Template_With_Guidelines.docx",
+      "cache_name": "ba728a03-7def-537f-acc1-25b15552a3a0_Constitution_Template_With_Guidelines.docx",
+      "role": "input",
+      "sha256": "29c478b49fbc9f460ad4a9c4d1b23b71513167c118f0ed5fec3de98c28ba5251"
+    }
+  ],
+  "setup_repairs": {
+    "libreoffice_writer/libreoffice_writer_T2": [
+      {
+        "field": "config[0].type",
+        "before": "launch",
+        "after": "execute",
+        "reason": "wait for cleanup before uploading task inputs"
+      }
+    ]
+  },
+  "native_graders_unchanged": true,
+  "inference_requests": 0,
+  "runtime_devices_and_network_require_host_approval": true
+}

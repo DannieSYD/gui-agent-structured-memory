@@ -1,0 +1,13 @@
+{
+  "completed_epoch": 1793215199.6506252,
+  "evaluation_ended": true,
+  "rollout_ended_cleanly": false,
+  "native_artifact_score": 1,
+  "private_report": "report.html",
+  "browser_checks": 11,
+  "M": 0,
+  "P": 0,
+  "unknown": 5,
+  "raw_run_preserved": true,
+  "AB_followup_separate": true
+}

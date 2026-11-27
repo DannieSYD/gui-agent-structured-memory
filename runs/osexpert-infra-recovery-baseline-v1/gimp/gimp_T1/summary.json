@@ -1,0 +1,36 @@
+{
+  "task": "gimp/gimp_T1",
+  "original_task": "gimp/gimp_T1",
+  "variant": "baseline_recovery",
+  "fold": "transfer",
+  "audit_exclusion": null,
+  "instruction": "I'm customizing GIMP to better fit my workflow. Could you help me set the minimum number of undo steps to 100, help change GIMP’s theme from dark to light, and remove the dock on the left side of the screen in GIMP?",
+  "score": 0.0,
+  "setup_seconds": 0.9161,
+  "lesson_ids": [],
+  "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+  "prediction": "Error: Unable to get response from the server.",
+  "steps": 0,
+  "usage": {
+    "total": {
+      "prompt_tokens": 3479,
+      "completion_tokens": 48,
+      "total_tokens": 3527,
+      "completion_tokens_details": {
+        "reasoning_tokens": 24
+      }
+    }
+  },
+  "agent_error": "Model request failed: 429 rate limit exceeded: project prj_01M4S8JZDDQAAD431JRYSB8G2Y's limit on input tokens per minute",
+  "api": {
+    "requests": 2,
+    "attempts": 9,
+    "seconds": 113.6072,
+    "http_seconds": 8.6005,
+    "retry_wait_seconds": 105.0067
+  },
+  "desktop_seconds": 0,
+  "status": "inference_error",
+  "grading_seconds": 33.9456,
+  "seconds": 148.57
+}

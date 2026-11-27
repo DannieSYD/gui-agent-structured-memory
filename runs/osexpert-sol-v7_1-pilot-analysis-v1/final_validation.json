@@ -1,0 +1,101 @@
+{
+  "passed": true,
+  "physical_attempts": 282,
+  "http": {
+    "200": 282
+  },
+  "response_models": {
+    "gpt-6.1-sol": 282
+  },
+  "service_tiers": {
+    "default": 282
+  },
+  "cost_usd_from_complete_usage": 6.4786765,
+  "wall_seconds": 1791.4722683338914,
+  "median_api_seconds": 3.3397,
+  "api_seconds": 1056.9238999999998,
+  "max_input_images": 4,
+  "max_retained_native_function_calls": 2,
+  "prior_experiment_roots_unchanged": 11,
+  "native_sources_unchanged_since_environment_snapshot": true,
+  "credential_scan_passed": true,
+  "terminals": [
+    {
+      "task": "gimp/gimp_T2",
+      "control": "DONE",
+      "reason": "complete",
+      "native_score": 1.0,
+      "artifact_metrics_skipped_by_native_FAIL": false
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T8",
+      "control": "FAIL",
+      "reason": "budget_limit",
+      "native_score": 0.0,
+      "artifact_metrics_skipped_by_native_FAIL": true
+    },
+    {
+      "task": "libreoffice_impress/libreoffice_impress_T2",
+      "control": "DONE",
+      "reason": "complete",
+      "native_score": 1.0,
+      "artifact_metrics_skipped_by_native_FAIL": false
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T4",
+      "control": "DONE",
+      "reason": "complete",
+      "native_score": 0.9996794871794872,
+      "artifact_metrics_skipped_by_native_FAIL": false
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T4",
+      "control": "FAIL",
+      "reason": "budget_limit",
+      "native_score": 0.0,
+      "artifact_metrics_skipped_by_native_FAIL": true
+    }
+  ],
+  "action_owners": {
+    "gimp/gimp_T2": {
+      "square": 3,
+      "search_repair": 2,
+      "task": 1
+    },
+    "libreoffice_calc/libreoffice_calc_T8": {
+      "sheet1": 7,
+      "repair_focus": 2,
+      "repair_header": 3,
+      "sheet2": 2,
+      "repair_weekend_selection": 2,
+      "repair_exact_ranges": 3,
+      "repair_date_alignment": 2,
+      "repair_july_rows": 2,
+      "repair_august": 1,
+      "repair_missing_aug14": 4,
+      "save": 6,
+      "task": 1
+    },
+    "libreoffice_impress/libreoffice_impress_T2": {
+      "backgrounds": 6,
+      "title2": 2,
+      "format": 12,
+      "task": 2
+    },
+    "libreoffice_writer/libreoffice_writer_T4": {
+      "layout": 14,
+      "table": 3,
+      "task": 2
+    },
+    "libreoffice_calc/libreoffice_calc_T4": {
+      "annual": 11,
+      "sums": 2,
+      "totals_alignment": 2,
+      "review_navigation": 1,
+      "save_workbook": 2,
+      "task": 1
+    }
+  },
+  "final_request_terminal_only_schema_live_exercised": false,
+  "final_request_terminal_only_schema_offline_tests_passed": true
+}

@@ -1,0 +1,82 @@
+{
+  "state": "complete",
+  "version": "event-belief-graph-v7",
+  "pid": 2363576,
+  "model": "kimi-k3",
+  "task": "libreoffice_calc/libreoffice_calc_T8",
+  "max_primary_requests": 75,
+  "additional_retries": 10,
+  "task_wall_deadline": null,
+  "report_interval_wall_minutes": 30,
+  "prior_results_preserved": true,
+  "local_GPU": false,
+  "native_artifact_score": 0.0,
+  "agent_status": "budget_exhausted",
+  "workflow_correctly_ended": false,
+  "valid_responses": 75,
+  "http_attempts": 75,
+  "HTTP": {
+    "200": 75
+  },
+  "unknown_usage_attempts": 0,
+  "known_input_tokens": 1068660,
+  "known_output_tokens": 88391,
+  "known_all_attempts_tokens": 1157051,
+  "monitor_stopped": true,
+  "offline_browser_checks": 12,
+  "offline_tests": "33 passed in 2.70s",
+  "old_results_unchanged": true,
+  "files_scanned_for_key_prefix": 664,
+  "raw_integrity_checks": [
+    {
+      "root": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-context-ab-analysis-v1",
+      "files_verified": 29,
+      "all_unchanged": true
+    },
+    {
+      "root": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-context-ab-v1",
+      "files_verified": 1560,
+      "all_unchanged": true
+    },
+    {
+      "root": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-graph-authority-analysis-v1",
+      "files_verified": 38,
+      "all_unchanged": true
+    },
+    {
+      "root": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-graph-authority-b-v1",
+      "files_verified": 959,
+      "all_unchanged": true
+    },
+    {
+      "root": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-graph-usability-analysis-v1",
+      "files_verified": 87,
+      "all_unchanged": true
+    },
+    {
+      "root": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-graph-usability-b-v1",
+      "files_verified": 196,
+      "all_unchanged": true
+    },
+    {
+      "root": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-graph-usability-b-v2",
+      "files_verified": 786,
+      "all_unchanged": true
+    },
+    {
+      "root": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-structured-memory-analysis-v4-sufficiency-v1",
+      "files_verified": 25,
+      "all_unchanged": true
+    },
+    {
+      "root": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-structured-memory-v4-sufficiency-v1",
+      "files_verified": 207,
+      "all_unchanged": true
+    },
+    {
+      "root": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-event-belief-v7-v1",
+      "files_verified": 618,
+      "all_unchanged": true
+    }
+  ]
+}

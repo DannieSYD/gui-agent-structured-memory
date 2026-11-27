@@ -1,0 +1,201 @@
+{
+  "task": "libreoffice_calc/libreoffice_calc_T8",
+  "model": "kimi-k3",
+  "host": "scai6",
+  "base_url": "https://api-staging.flashflame.ai/v1",
+  "settings": {
+    "max_iterations": 75,
+    "max_tokens": 4096,
+    "api_retries": 10,
+    "request_timeout": 180,
+    "task_timeout": null,
+    "max_steps": null,
+    "pause": 2,
+    "strict_turn_limit": true,
+    "minimum_request_start_interval_seconds": 60
+  },
+  "tasks": [
+    {
+      "arm": "memory",
+      "task": "libreoffice_calc/libreoffice_calc_T8",
+      "score": 1.0,
+      "status": "completed",
+      "settings": {
+        "max_iterations": 75,
+        "max_tokens": 4096,
+        "api_retries": 10,
+        "request_timeout": 180,
+        "task_timeout": null,
+        "max_steps": null,
+        "pause": 2,
+        "strict_turn_limit": true,
+        "minimum_request_start_interval_seconds": 60
+      },
+      "fresh_inference": true,
+      "native_grader_changed": false,
+      "system_prompt_sha256": "9a5318264bbdddc45c1ef328481de9717776f678fb883d1e2074a723d0afadaa",
+      "prediction": "Done",
+      "agent_error": null,
+      "steps": 31,
+      "api": {
+        "requests": 66,
+        "attempts": 70,
+        "seconds": 4732.2995,
+        "http_seconds": 3070.2855,
+        "retry_wait_seconds": 1662.014,
+        "client_wait_seconds": 1661.1972,
+        "http429": 1,
+        "non_http_time_includes": "project pacing, retry backoff and minor client overhead"
+      },
+      "usage": {
+        "total": {
+          "prompt_tokens": 16735957,
+          "completion_tokens": 55299,
+          "total_tokens": 16791256,
+          "completion_tokens_details": {
+            "reasoning_tokens": 35380
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 15860736
+          },
+          "cached_tokens": 15860736
+        }
+      },
+      "memory_evidence": {
+        "snapshots": 66,
+        "records": 66,
+        "model_requests_with_memory_input": 66,
+        "reference_read_operations": 7,
+        "reference_kinds_actually_read": [
+          "image",
+          "mermaid",
+          "text"
+        ],
+        "crop_files": 10,
+        "actual_reference_usage_verified": true,
+        "subtask_completion_is_model_verified": true,
+        "logical_parallelism_only": true,
+        "desktop_operations_serial": true
+      },
+      "seconds": 4962.25
+    }
+  ],
+  "arms": [
+    "memory"
+  ],
+  "protocol": "goal-claim-evidence-v2.2",
+  "source_sha256": {
+    "desktop_memory_eval_v2.py": "039a2537112fa1de891a74f1910444950ceaee41d5e21132cb3b4bc1e61bc526",
+    "desktop_structured_memory_v2.py": "da876f61e3836229836833df7c91c717c2d1668bcb2271f4f69e8ed3eb4f7270",
+    "desktop_structured_memory_v2_1.py": "c2a9cd769e8e1f44ce3c129f4c0bca5d5075d06998ae0f14025c8bd32ce2d39d",
+    "desktop_structured_memory_v2_2.py": "d63a3834d6692f7ec4f60b7cfb1c4ec0b9cdd7678a8035947584651a77b8035a",
+    "desktop_quota_queue.py": "76add1f4ea5fad17e06e7724d3effe8d8c58687c9072ad36eac0612b5cf6fea7",
+    "desktop_memory_eval.py": "49501ff30301545292f844403f0de6871a896279a8213c18547819a0b19556bf",
+    "desktop_structured_memory.py": "6beb1472a02da3f7157adf95fc0d410caa01ff76f305b3e93f813d5d6a8f95fa",
+    "osworld.py": "b8d4b1da0b57e02aa23a657d02e8293de0ab38587ec15380e83ab83c44571b17",
+    "desktop_eval.py": "dc3ae46d11f08d1e9375b0ebd4d4d57c9fad62b9238c685b4b80876f3f1b3905",
+    "desktop_rate_limit.py": "520828130b39df079e7cb6bc8d1fc7b93e2f7b40d99b09efa654f53ab5453df1",
+    "desktop_parallel_recovery.py": "0aec903d1629d6a035ef9baa74a7d0a92186fa5f146c830e735ff63fb2ea82b9",
+    "desktop_recovery.py": "991328f8a51f7871662264b6016c7f6aa5b6401e2942ca250f8a3d5398d53370",
+    "desktop_experiment.py": "48ac85b85603d7e72576a58182d2edeaff31e5772f1995308f8ace22477ce833",
+    "desktop_grading_repairs.py": "6f41a56cd65e075edf605d018bc4da2ba7e03125c0ae5e58404777d09c91af06",
+    "desktop_missing_graders.py": "b55b21911405d94e47dec59d5a68bccd7e602cda3ba60085822a0ee8b2f17f2a",
+    "desktop_evolve.py": "ae869a6839b6f5c84fcf06f58f86238cd896453b99949444024fa891f853ea9e"
+  },
+  "task_sha256": "ce6a1df7b0a0ae9d9baa9415e2f0852f830a5e411220911f157a78fd34b0e9ed",
+  "input_assets": [
+    {
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_raw_data/Date_Budget_Variance_HideNA.xlsx",
+      "cache_name": "7a5fa42a-955e-5cf1-b561-0ceb80f3f239_Date_Budget_Variance_HideNA.xlsx",
+      "role": "input",
+      "sha256": "a7620492c4de46012c92a06ea59ac1d6df4a2c49cb474cdb70dbae46f0675866"
+    },
+    {
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_gold_gt/libreoffice_calcT8.xlsx",
+      "cache_name": "libreoffice_calcT8.xlsx",
+      "role": "reference",
+      "sha256": "758f53e8e7f78707a064749370ad79f1b80cb5cf4c0b1ff5a790c8a2d96be3b1"
+    }
+  ],
+  "setup_repairs": [
+    {
+      "field": "config[0].type",
+      "before": "launch",
+      "after": "execute",
+      "reason": "wait for cleanup before uploading task inputs"
+    }
+  ],
+  "v1_integrity_before": {
+    "receipt": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-structured-memory-analysis-v1/v1_before_v2_manifest.json",
+    "receipt_sha256": "3bd5a5358fdfbbf1c94ce695ad9aa9b226a9fcdd2061c07397f28799198c8240",
+    "files_verified": 196,
+    "all_unchanged": true
+  },
+  "native_grader_changed": false,
+  "prior_attempt_integrity_before": {
+    "receipt": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-structured-memory-analysis-v2-recovery-v1/readiness_trial_integrity.json",
+    "receipt_sha256": "b0b62dc604f55531500fd8e84e21e2fd821025fc9cb1fea89a1420827decc377",
+    "files_verified": 73,
+    "all_unchanged": true
+  },
+  "additional_prior_integrity_before": [
+    {
+      "receipt": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-structured-memory-analysis-v2/v2_first_attempt_integrity.json",
+      "receipt_sha256": "8d8bb7ff4ea22dd70a89e53e137b24465dfdc6d1f675fcdab8445d08de71f9d5",
+      "files_verified": 50,
+      "all_unchanged": true
+    }
+  ],
+  "refinement_from_first_v2": "Outcome-based readiness permits legitimate leaf roots; precise protocol field paths; declared-but-unread refs explicit; observation-only effects and root coverage review; generic prompt/schema changes",
+  "runtime_git_commit": "abd465d1b7271b024d94ff0f0ce8ee7c4242a79a",
+  "osworld_git_commit": "b138d348256078fa634fc3b73567a7337c793e6b",
+  "changes_from_v1": [
+    "generic original-requirement provenance and outcome/preservation criteria",
+    "model-declared alternative interpretations and final-state comparison",
+    "per-claim evidence/object/region/version coverage, explicit unknowns and deduplicated observations",
+    "retryable protocol errors separate from uncertain execution; recovery children optional",
+    "scope/version proof invalidation and independent immutable image capture identities",
+    "model views omit prior proof histories; exact views and hashes saved"
+  ],
+  "inference_exclusions": [
+    "no reference/grader feedback",
+    "no prior answers or task-specific lessons",
+    "no application-specific success detector",
+    "no weight training"
+  ],
+  "limits": [
+    "semantic relevance and effect boundaries are model judgments",
+    "natural-language ambiguity may persist",
+    "model checkmarks are not external verification"
+  ],
+  "rate_queue_policy": {
+    "minimum_start_interval": 60,
+    "initial_cooldown": 120,
+    "429_window_floor": 65,
+    "exponential_cap": 300,
+    "additional_retries": 10,
+    "server_Retry_After_is_a_minimum": true,
+    "controls_own_stream_only": true
+  },
+  "wall_seconds": 4969.39,
+  "v1_integrity_after": {
+    "receipt": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-structured-memory-analysis-v1/v1_before_v2_manifest.json",
+    "receipt_sha256": "3bd5a5358fdfbbf1c94ce695ad9aa9b226a9fcdd2061c07397f28799198c8240",
+    "files_verified": 196,
+    "all_unchanged": true
+  },
+  "prior_attempt_integrity_after": {
+    "receipt": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-structured-memory-analysis-v2-recovery-v1/readiness_trial_integrity.json",
+    "receipt_sha256": "b0b62dc604f55531500fd8e84e21e2fd821025fc9cb1fea89a1420827decc377",
+    "files_verified": 73,
+    "all_unchanged": true
+  },
+  "additional_prior_integrity_after": [
+    {
+      "receipt": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-structured-memory-analysis-v2/v2_first_attempt_integrity.json",
+      "receipt_sha256": "8d8bb7ff4ea22dd70a89e53e137b24465dfdc6d1f675fcdab8445d08de71f9d5",
+      "files_verified": 50,
+      "all_unchanged": true
+    }
+  ]
+}

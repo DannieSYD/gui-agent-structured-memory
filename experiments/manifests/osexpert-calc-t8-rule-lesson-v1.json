@@ -1,0 +1,59 @@
+{
+  "source_directory": "runs/osexpert-calc-t8-rule-lesson-v1",
+  "files": [
+    {
+      "path": "runs/osexpert-calc-t8-rule-lesson-v1/compare.py",
+      "bytes": 4506,
+      "sha256": "3850c6248c13ead6c5b878df6c4a282347a1cc4b6d040c0bfc78ce85a2b5cbd1",
+      "source_sha256": "3850c6248c13ead6c5b878df6c4a282347a1cc4b6d040c0bfc78ce85a2b5cbd1"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-rule-lesson-v1/comparison.json",
+      "bytes": 2863,
+      "sha256": "c8aacaed155606a668b84ee7781c60eb717420d82ce532620384f7db3a862ebb",
+      "source_sha256": "c8aacaed155606a668b84ee7781c60eb717420d82ce532620384f7db3a862ebb"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-rule-lesson-v1/lesson.txt",
+      "bytes": 480,
+      "sha256": "18567319aa571f149f8e6b050e36d6a4e05263d91a7f570358f7932e1208b71c",
+      "source_sha256": "18567319aa571f149f8e6b050e36d6a4e05263d91a7f570358f7932e1208b71c"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-rule-lesson-v1/protocol.json",
+      "bytes": 1642,
+      "sha256": "75c50dd470d53d52857e3b2a775e425aa0413ea018ef5a3e0e8f4cdfc3278773",
+      "source_sha256": "75c50dd470d53d52857e3b2a775e425aa0413ea018ef5a3e0e8f4cdfc3278773"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-rule-lesson-v1/run.py",
+      "bytes": 4809,
+      "sha256": "fa9f61375c851e4c59c0005ca8ebf7061689a7b85ee9c0b180335f3c0c671ab3",
+      "source_sha256": "fa9f61375c851e4c59c0005ca8ebf7061689a7b85ee9c0b180335f3c0c671ab3"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-rule-lesson-v1/system_prompt.txt",
+      "bytes": 1336,
+      "sha256": "87103d84f77aae49c420045d8d61cd677a318b3c1921d084197ee6292aefe27e",
+      "source_sha256": "87103d84f77aae49c420045d8d61cd677a318b3c1921d084197ee6292aefe27e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-rule-lesson-v1/cache/osexpert_libreoffice_calc_libreoffice_calc_T8/7a5fa42a-955e-5cf1-b561-0ceb80f3f239_Date_Budget_Variance_HideNA.xlsx",
+      "bytes": 12879,
+      "sha256": "a7620492c4de46012c92a06ea59ac1d6df4a2c49cb474cdb70dbae46f0675866",
+      "source_sha256": "a7620492c4de46012c92a06ea59ac1d6df4a2c49cb474cdb70dbae46f0675866"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-rule-lesson-v1/cache/osexpert_libreoffice_calc_libreoffice_calc_T8/libreoffice_calcT8.xlsx",
+      "bytes": 13246,
+      "sha256": "758f53e8e7f78707a064749370ad79f1b80cb5cf4c0b1ff5a790c8a2d96be3b1",
+      "source_sha256": "758f53e8e7f78707a064749370ad79f1b80cb5cf4c0b1ff5a790c8a2d96be3b1"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-rule-lesson-v1/tasks/libreoffice_calc/libreoffice_calc_T8.json",
+      "bytes": 3088,
+      "sha256": "d5e9ad7339e280b6fce8e7801b801f1b103c28b7b351b026238559ff500da678",
+      "source_sha256": "d5e9ad7339e280b6fce8e7801b801f1b103c28b7b351b026238559ff500da678"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "CJK_characters": 473,
+  "bytes": 201132,
+  "all_CJK_glyphs_verified": true,
+  "source": "https://raw.githubusercontent.com/notofonts/noto-cjk/main/Sans/OTF/SimplifiedChinese/NotoSansCJKsc-Regular.otf",
+  "full_font_sha256": "2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b",
+  "subset_created_offline": true,
+  "license": "report-font-OFL.txt"
+}

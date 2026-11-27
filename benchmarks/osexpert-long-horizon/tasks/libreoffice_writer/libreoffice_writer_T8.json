@@ -1,0 +1,101 @@
+{
+  "type": [
+    "long_horizon"
+  ],
+  "State_Init_INST": [],
+  "State_Init_actions": [],
+  "instruction": "I'm preparing a course guideline document and want to improve readability by splitting the first paragraph. Please separate each sentence by creating one empty line space after each of them, as I am having hard time separating them one by one. After that, please update the formatting for the rest of the document: set the entire Setting section to 1.15 line spacing, and set the Assessment section to double spacing.",
+  "initialization": [],
+  "config": [
+    {
+      "type": "launch",
+      "parameters": {
+        "command": [
+          "bash",
+          "-c",
+          "rm -rf /home/user/Downloads/*  && rm -rf /home/user/Desktop/*"
+        ]
+      }
+    },
+    {
+      "type": "download",
+      "parameters": {
+        "files": [
+          {
+            "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/88fe4b2d-3040-4c70-9a70-546a47764b48/CCCH9003_Tutorial_guidelines.docx",
+            "path": "/home/user/Desktop/CCCH9003_Tutorial_guidelines.docx"
+          }
+        ]
+      }
+    },
+    {
+      "type": "open",
+      "parameters": {
+        "path": "/home/user/Desktop/CCCH9003_Tutorial_guidelines.docx"
+      }
+    }
+  ],
+  "evaluator": {
+    "postconfig": [
+      {
+        "type": "activate_window",
+        "parameters": {
+          "window_name": "CCCH9003_Tutorial_guidelines.docx - LibreOffice Writer",
+          "strict": true
+        }
+      },
+      {
+        "type": "sleep",
+        "parameters": {
+          "seconds": 0.5
+        }
+      },
+      {
+        "type": "execute",
+        "parameters": {
+          "command": [
+            "python",
+            "-c",
+            "import pyautogui; import time; pyautogui.hotkey('ctrl', 's'); time.sleep(0.5); "
+          ]
+        }
+      }
+    ],
+    "postconfig_INST": [],
+    "postconfig_actions": [],
+    "func": [
+      "compare_docx_files",
+      "compare_line_spacing"
+    ],
+    "conj": "and",
+    "result": [
+      {
+        "type": "vm_file",
+        "path": "/home/user/Desktop/CCCH9003_Tutorial_guidelines.docx",
+        "dest": "CCCH9003_Tutorial_guidelines.docx"
+      },
+      {
+        "type": "vm_file",
+        "path": "/home/user/Desktop/CCCH9003_Tutorial_guidelines.docx",
+        "dest": "CCCH9003_Tutorial_guidelines.docx"
+      }
+    ],
+    "expected": [
+      {
+        "type": "cloud_file",
+        "path": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_writer_gold_gt/libreoffice_writerT8.docx",
+        "dest": "libreoffice_writerT8.docx"
+      },
+      {
+        "type": "cloud_file",
+        "path": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_writer_gold_gt/libreoffice_writerT8.docx",
+        "dest": "libreoffice_writerT8.docx"
+      }
+    ]
+  },
+  "Human_Speed": [
+    37
+  ],
+  "id": "osexpert_libreoffice_writer_libreoffice_writer_T8",
+  "_preflight_errors": []
+}

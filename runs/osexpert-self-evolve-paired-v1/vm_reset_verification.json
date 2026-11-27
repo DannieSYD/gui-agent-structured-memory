@@ -1,0 +1,48 @@
+{
+  "observed_at_epoch": 1792786631.2883196,
+  "native_commit": "b138d348256078fa634fc3b73567a7337c793e6b",
+  "experiment_complete": true,
+  "scope": "Existing lifecycle logs and declared native source bytes. No Docker, VM, model or network calls. A partial passing audit does not establish final cleanup.",
+  "progress": {
+    "state": "finished",
+    "current_task": null,
+    "finished": 60,
+    "total": 60
+  },
+  "closed_desktop_episodes": 56,
+  "sources": {
+    "desktop_env/desktop_env.py": {
+      "sha256": "ff73a546074d4cf3b13259f7261a82af5c3f6942bde27101aa74e58da70d84c1",
+      "matches_declared_commit": true
+    },
+    "desktop_env/providers/docker/provider.py": {
+      "sha256": "e80bde7ca92a7ae6525c7dec5efa31193f2e0f556d1f2fec8143f79f54b48be4",
+      "matches_declared_commit": true
+    }
+  },
+  "runtime_log_counts": {
+    "reverts": 55,
+    "starts": 56,
+    "stops": 56,
+    "stop_errors": 0
+  },
+  "stop_error_lines": [],
+  "checks": {
+    "native_sources_equal_declared_commit": true,
+    "one_start_per_closed_or_active_episode": true,
+    "one_revert_between_started_episodes": true,
+    "stop_count_matches_lifecycle": true,
+    "no_stop_or_remove_errors_logged": true
+  },
+  "all_checks_passed": true,
+  "verified_source_behavior": [
+    "DesktopEnv.reset reverts the used environment, then starts its emulator again.",
+    "Docker revert stops/removes the previous container with v=True; it does not use a named snapshot.",
+    "Each start creates a fresh container with the same System.qcow2 bind mounted read-only.",
+    "No writable host VM disk is shared between episodes. Native setup then copies the task inputs."
+  ],
+  "limitations": [
+    "Same base image and setup configuration do not guarantee identical first-frame rendering readiness.",
+    "Input/reference cache equality is verified separately in input_asset_equivalence.json."
+  ]
+}

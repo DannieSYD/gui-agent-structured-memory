@@ -1,0 +1,527 @@
+{
+  "source_directory": "runs/osexpert-calc-t8-graph-usability-analysis-v1",
+  "files": [
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/README.md",
+      "bytes": 3109,
+      "sha256": "821bedbb5d98b4ddea2f50c384a24e399ac945d87adf8964171a7c259e7f5465",
+      "source_sha256": "821bedbb5d98b4ddea2f50c384a24e399ac945d87adf8964171a7c259e7f5465"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/analyze.py",
+      "bytes": 24729,
+      "sha256": "081fe0abdc28247b2605f474a5018bac990b0374439dd88c58eb6fe956ec682c",
+      "source_sha256": "081fe0abdc28247b2605f474a5018bac990b0374439dd88c58eb6fe956ec682c"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/baseline_classification.json",
+      "bytes": 15006,
+      "sha256": "d320259e59cf8423afb7aaad617164abfbe143e653db9a22eb45c4aec05a1903",
+      "source_sha256": "d320259e59cf8423afb7aaad617164abfbe143e653db9a22eb45c4aec05a1903"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/baseline_failed_responses.json",
+      "bytes": 16845,
+      "sha256": "adf668e7fdb1af70eda62b0c7775ca9a60b7692cd336501ee613766efecac1ca",
+      "source_sha256": "adf668e7fdb1af70eda62b0c7775ca9a60b7692cd336501ee613766efecac1ca"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/bundle-verification.json",
+      "bytes": 383,
+      "sha256": "7a3cf6690a62c0bd5214fb188e937839f687699f64189d8645d5b4a0593e27f2",
+      "source_sha256": "7a3cf6690a62c0bd5214fb188e937839f687699f64189d8645d5b4a0593e27f2"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/date_representation_audit.json",
+      "bytes": 2511,
+      "sha256": "1c205a2bd1571c7f5ea4c166363b8fa6f851dbd8498c0eee5466e05d85523575",
+      "source_sha256": "1c205a2bd1571c7f5ea4c166363b8fa6f851dbd8498c0eee5466e05d85523575"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/font-validation.json",
+      "bytes": 203,
+      "sha256": "0d94c908b146629768beab21ac6bbeb40edab61c8b44107bc8399d76e8e6a109",
+      "source_sha256": "0d94c908b146629768beab21ac6bbeb40edab61c8b44107bc8399d76e8e6a109"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/graph_audit.py",
+      "bytes": 12001,
+      "sha256": "d5d5707be75ee3e9a18bf3654acf28e58ec36e501b4d381c5502c61bf505bf8e",
+      "source_sha256": "d5d5707be75ee3e9a18bf3654acf28e58ec36e501b4d381c5502c61bf505bf8e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/interrupted_failed_responses.json",
+      "bytes": 3682,
+      "sha256": "0ab735cb971e998595ffe29b31f8f56d3ba1239f2b35532a2d9d78be670212ab",
+      "source_sha256": "0ab735cb971e998595ffe29b31f8f56d3ba1239f2b35532a2d9d78be670212ab"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/interrupted_usage.json",
+      "bytes": 1122,
+      "sha256": "67a0e91833a2da6e88a9afe8e28eca98d7b5f04cbe5bc677988cda0ef49d42f7",
+      "source_sha256": "67a0e91833a2da6e88a9afe8e28eca98d7b5f04cbe5bc677988cda0ef49d42f7"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/metrics.py",
+      "bytes": 11114,
+      "sha256": "65630eee499d2c62c42290642c4a3f34b0d373ba4c07560a198d4776f986e934",
+      "source_sha256": "65630eee499d2c62c42290642c4a3f34b0d373ba4c07560a198d4776f986e934"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/new_raw_integrity_after.json",
+      "bytes": 179117,
+      "sha256": "ab5dff798465425499605276aa286447837b3d522f5fb61d0865bf5ed1c77ace",
+      "source_sha256": "ab5dff798465425499605276aa286447837b3d522f5fb61d0865bf5ed1c77ace"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/offline_tests.txt",
+      "bytes": 292,
+      "sha256": "aa9635088539f7bdc6cb7173ff19432d0efdec5a928e8470c47176a782b090bd",
+      "source_sha256": "aa9635088539f7bdc6cb7173ff19432d0efdec5a928e8470c47176a782b090bd"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/offline_tests_final.txt",
+      "bytes": 292,
+      "sha256": "908e6453a1865e864584e68ada5bf59940f6cae82f3cc129252ff540247f938b",
+      "source_sha256": "908e6453a1865e864584e68ada5bf59940f6cae82f3cc129252ff540247f938b"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/osexpert-calc-t8-context-ab-analysis-v1.integrity-before.json",
+      "bytes": 4400,
+      "sha256": "42c5aacbc63596502f6fabdb0d6bccc5fdc87da2ea7ccfef68eec1e8cee3ebd0",
+      "source_sha256": "42c5aacbc63596502f6fabdb0d6bccc5fdc87da2ea7ccfef68eec1e8cee3ebd0"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/osexpert-calc-t8-context-ab-v1.integrity-before.json",
+      "bytes": 384095,
+      "sha256": "1864df615ce4414b93751a5f737815937360698929482d3dbd68554783e6c7e3",
+      "source_sha256": "1864df615ce4414b93751a5f737815937360698929482d3dbd68554783e6c7e3"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/osexpert-calc-t8-graph-authority-analysis-v1.integrity-before.json",
+      "bytes": 5830,
+      "sha256": "287f3df85ad3cf55f9f8ce1a0a381d68aa416991a29bc252e04fbd948031ae2c",
+      "source_sha256": "287f3df85ad3cf55f9f8ce1a0a381d68aa416991a29bc252e04fbd948031ae2c"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/osexpert-calc-t8-graph-authority-b-v1.integrity-before.json",
+      "bytes": 216225,
+      "sha256": "c129189eb1d56aeb12a3ce8c1681b279d0e840ddd850301fcf57329aac06b409",
+      "source_sha256": "c129189eb1d56aeb12a3ce8c1681b279d0e840ddd850301fcf57329aac06b409"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/osexpert-calc-t8-graph-usability-b-v1.integrity-before.json",
+      "bytes": 41567,
+      "sha256": "c2b9ac3066664ce1af176a4074f3faebf768c561901fb1819b418371e42dc418",
+      "source_sha256": "c2b9ac3066664ce1af176a4074f3faebf768c561901fb1819b418371e42dc418"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/osexpert-calc-t8-structured-memory-analysis-v4-sufficiency-v1.integrity-before.json",
+      "bytes": 3749,
+      "sha256": "9d32ceb7cddd1d11d3ee67135c2102f80e04350d363e82954c53107085240686",
+      "source_sha256": "9d32ceb7cddd1d11d3ee67135c2102f80e04350d363e82954c53107085240686"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/osexpert-calc-t8-structured-memory-v4-sufficiency-v1.integrity-before.json",
+      "bytes": 38759,
+      "sha256": "c0f1f6303c1f91c9a2dcfcfbbeb459286d62463e400ab413acf5f68d9a42e16e",
+      "source_sha256": "c0f1f6303c1f91c9a2dcfcfbbeb459286d62463e400ab413acf5f68d9a42e16e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/package.py",
+      "bytes": 6151,
+      "sha256": "be9490bbb01ae6c77278e74973d8db539974a083c1c4c2d07fb87aff5822eedc",
+      "source_sha256": "be9490bbb01ae6c77278e74973d8db539974a083c1c4c2d07fb87aff5822eedc"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/progress_reports.jsonl",
+      "bytes": 1913,
+      "sha256": "3424f83b617c639e4d3959f2eb67d819d96fd64b5772a365a7b9d1d04f568b6a",
+      "source_sha256": "3424f83b617c639e4d3959f2eb67d819d96fd64b5772a365a7b9d1d04f568b6a"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/proof_audit.py",
+      "bytes": 4475,
+      "sha256": "bae0a2ca6dceca9f669af8b75d4a51594646435f654d5b6a02dd0c444be5d60a",
+      "source_sha256": "bae0a2ca6dceca9f669af8b75d4a51594646435f654d5b6a02dd0c444be5d60a"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/qa-report.png",
+      "bytes": 150613,
+      "sha256": "46fa5a63cfae840112f50a419f466499174a2b13a697999d43005026ab5737ef",
+      "source_sha256": "46fa5a63cfae840112f50a419f466499174a2b13a697999d43005026ab5737ef"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/qa.json",
+      "bytes": 579,
+      "sha256": "adbcfdd7b9a524a0c5ec7a4240e1a8db7a9bdb924d9917f531e22529449cd20a",
+      "source_sha256": "adbcfdd7b9a524a0c5ec7a4240e1a8db7a9bdb924d9917f531e22529449cd20a"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/qa_report.mjs",
+      "bytes": 6997,
+      "sha256": "8d6d3e50e657cb7a276eeeda2109c13dcf897ade7ecb16cf9fb3c2d48a089930",
+      "source_sha256": "8d6d3e50e657cb7a276eeeda2109c13dcf897ade7ecb16cf9fb3c2d48a089930"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/qualitative_review.md",
+      "bytes": 4489,
+      "sha256": "503e8a393750278e8cadd5b5a17830a7a052355848829289193532344994350b",
+      "source_sha256": "503e8a393750278e8cadd5b5a17830a7a052355848829289193532344994350b"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/report-font-OFL.txt",
+      "bytes": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+      "source_sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/report-font.otf",
+      "bytes": 178044,
+      "sha256": "5fe7d05ef23cc36c1eaf589ba591087e2688555703766c5e5ecfe81b0097d2d1",
+      "source_sha256": "5fe7d05ef23cc36c1eaf589ba591087e2688555703766c5e5ecfe81b0097d2d1"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/report.html",
+      "bytes": 1931501,
+      "sha256": "c405b7a4c59ee2f72e32e1727ef118ecc93f843f137aa63620991e9dbde413cf",
+      "source_sha256": "c405b7a4c59ee2f72e32e1727ef118ecc93f843f137aa63620991e9dbde413cf"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/report.json",
+      "bytes": 595746,
+      "sha256": "37450c5b533f96899050b222370cdb74b760cadf46a9afc023c5c90c759f9c13",
+      "source_sha256": "37450c5b533f96899050b222370cdb74b760cadf46a9afc023c5c90c759f9c13"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/report.md",
+      "bytes": 10499,
+      "sha256": "d636b060bd8212ba22ab9aea789ee10311928035728cef8a988ea627192015bf",
+      "source_sha256": "d636b060bd8212ba22ab9aea789ee10311928035728cef8a988ea627192015bf"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/status.json",
+      "bytes": 2463,
+      "sha256": "80a65fa08109b27d03606e1373eefdb5b0e7b777c40f9d9b429feb04fdf1c7f5",
+      "source_sha256": "80a65fa08109b27d03606e1373eefdb5b0e7b777c40f9d9b429feb04fdf1c7f5"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/validation.json",
+      "bytes": 1991,
+      "sha256": "7a33301561484539063bd01d17e2e5be72d927dd856bc0a5a56078bf8c2f284f",
+      "source_sha256": "7a33301561484539063bd01d17e2e5be72d927dd856bc0a5a56078bf8c2f284f"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage1/agent.py.diff",
+      "bytes": 1107,
+      "sha256": "fe6feb4ba741e0c79559d59cc86a23b59ed36f9611ad7ff8149d592e564eb679",
+      "source_sha256": "fe6feb4ba741e0c79559d59cc86a23b59ed36f9611ad7ff8149d592e564eb679"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage1/desktop_actions.py.diff",
+      "bytes": 6444,
+      "sha256": "daf3f99365ae9bbabb2854db7a868c937f0ab43ccb0567c51677c20e0ca846b9",
+      "source_sha256": "daf3f99365ae9bbabb2854db7a868c937f0ab43ccb0567c51677c20e0ca846b9"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage1/desktop_task_graph_v6.py.diff",
+      "bytes": 6757,
+      "sha256": "5262d84142088e8803e0c062051f018256a902f4336157a2bea703ec19cf5d08",
+      "source_sha256": "5262d84142088e8803e0c062051f018256a902f4336157a2bea703ec19cf5d08"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage1/manifest.json",
+      "bytes": 535,
+      "sha256": "ac329e0ce064ddb66929ecee173c501755964f2c10bd0e8abd790cf2418ff7a2",
+      "source_sha256": "ac329e0ce064ddb66929ecee173c501755964f2c10bd0e8abd790cf2418ff7a2"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage1/test_desktop_graph_v6_tools.py.diff",
+      "bytes": 7830,
+      "sha256": "9aa2f3cc15208932dc5d1c580f86dfa125b0e1bf8f928aed9288dba41fa98df2",
+      "source_sha256": "9aa2f3cc15208932dc5d1c580f86dfa125b0e1bf8f928aed9288dba41fa98df2"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage1/validation.txt",
+      "bytes": 99,
+      "sha256": "f9f7c7599285e0450ff0dbc7dded0aea94e2548eb8ae3428765fcb56527d46a6",
+      "source_sha256": "f9f7c7599285e0450ff0dbc7dded0aea94e2548eb8ae3428765fcb56527d46a6"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage1/source/examples/desktop_actions.py",
+      "bytes": 6251,
+      "sha256": "8a1c4317e19a3ccd486de5eb7b1b9e4398cf244819ed44d06c7647b49f0d6107",
+      "source_sha256": "8a1c4317e19a3ccd486de5eb7b1b9e4398cf244819ed44d06c7647b49f0d6107"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage1/source/examples/desktop_task_graph_v6.py",
+      "bytes": 6534,
+      "sha256": "d7d43cf5d808d8368e3dcb2afbf7cdca0f4159830beb3fda445e7a72e12fba10",
+      "source_sha256": "d7d43cf5d808d8368e3dcb2afbf7cdca0f4159830beb3fda445e7a72e12fba10"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage1/source/openvlharness/agent/agent.py",
+      "bytes": 14118,
+      "sha256": "9390d026ac70b992d6118b1803f3cc675d674a2ae21049d7f582aa6b477119c0",
+      "source_sha256": "9390d026ac70b992d6118b1803f3cc675d674a2ae21049d7f582aa6b477119c0"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage1/source/tests/test_desktop_graph_v6_tools.py",
+      "bytes": 7584,
+      "sha256": "0f5e60e44f73c322abfea3bc6251a175b6d2df786019a741652466ece60cfb7f",
+      "source_sha256": "0f5e60e44f73c322abfea3bc6251a175b6d2df786019a741652466ece60cfb7f"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage2/desktop_graph_context_v6.py.diff",
+      "bytes": 1632,
+      "sha256": "e1caa8c8227524b38e7665edab4e6f13298841d1c0faf7dc0730a5fc3a867e31",
+      "source_sha256": "e1caa8c8227524b38e7665edab4e6f13298841d1c0faf7dc0730a5fc3a867e31"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage2/desktop_task_graph_v6.py.diff",
+      "bytes": 22023,
+      "sha256": "805e3d5d0e88971d4c8c49c8dea4581a6dca156c3f91f0811073f3fa051fa79c",
+      "source_sha256": "805e3d5d0e88971d4c8c49c8dea4581a6dca156c3f91f0811073f3fa051fa79c"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage2/desktop_working_context.py.diff",
+      "bytes": 1337,
+      "sha256": "ba6a31624ebaf36e9ffa576a1f95fc77f35aef4b606354df94e2179c71633ee4",
+      "source_sha256": "ba6a31624ebaf36e9ffa576a1f95fc77f35aef4b606354df94e2179c71633ee4"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage2/manifest.json",
+      "bytes": 570,
+      "sha256": "2869fca8562f76b2402431f45533133503dc47f996251cc5e6d14f63311dea1b",
+      "source_sha256": "2869fca8562f76b2402431f45533133503dc47f996251cc5e6d14f63311dea1b"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage2/test_desktop_graph_v6_consistency.py.diff",
+      "bytes": 6812,
+      "sha256": "7c23a01ac0431b7a208ca414f724a315b34f3d9a3ca2ea6840afe2ecba998665",
+      "source_sha256": "7c23a01ac0431b7a208ca414f724a315b34f3d9a3ca2ea6840afe2ecba998665"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage2/validation.txt",
+      "bytes": 99,
+      "sha256": "db652878150027251a30450181179e07c01ccd618cd359411eebf97e6706e136",
+      "source_sha256": "db652878150027251a30450181179e07c01ccd618cd359411eebf97e6706e136"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage2/source/examples/desktop_graph_context_v6.py",
+      "bytes": 1496,
+      "sha256": "c9b589884f5609ddaead96ff1ce75c0b6fedaeedf0be3d87c38d00ff0898b05c",
+      "source_sha256": "c9b589884f5609ddaead96ff1ce75c0b6fedaeedf0be3d87c38d00ff0898b05c"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage2/source/examples/desktop_task_graph_v6.py",
+      "bytes": 25016,
+      "sha256": "f197621d495ae8633381a4c77f35aa3146d8e70773e2dcd45d8a9894d79255c3",
+      "source_sha256": "f197621d495ae8633381a4c77f35aa3146d8e70773e2dcd45d8a9894d79255c3"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage2/source/examples/desktop_working_context.py",
+      "bytes": 16302,
+      "sha256": "89f090925b8a11ccab2635ea8b8b5caad46cef309c614967f839b3983d3ab1c2",
+      "source_sha256": "89f090925b8a11ccab2635ea8b8b5caad46cef309c614967f839b3983d3ab1c2"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage2/source/tests/test_desktop_graph_v6_consistency.py",
+      "bytes": 6578,
+      "sha256": "1997aab16d16fe0c4bea12b92ed8dd4d5c792df493c50d4945b42e41fd00f206",
+      "source_sha256": "1997aab16d16fe0c4bea12b92ed8dd4d5c792df493c50d4945b42e41fd00f206"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage3/agent.py.diff",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage3/desktop_actions.py.diff",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage3/desktop_evidence_recovery.py.diff",
+      "bytes": 7793,
+      "sha256": "32bdbbf0355cc707163dafbad499b783d38c1273ed085209fdbcdce614de24db",
+      "source_sha256": "32bdbbf0355cc707163dafbad499b783d38c1273ed085209fdbcdce614de24db"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage3/desktop_graph_context_v6.py.diff",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage3/desktop_graph_v6.md.diff",
+      "bytes": 3563,
+      "sha256": "fad4c05a12e3090feae87f65254fa276d1d1f4556bb788ffa545194ff391a660",
+      "source_sha256": "fad4c05a12e3090feae87f65254fa276d1d1f4556bb788ffa545194ff391a660"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage3/desktop_graph_v6_eval.py.diff",
+      "bytes": 9113,
+      "sha256": "d232ce2aa4a34c64060e42354a41cd41aa334b396ca06b7fb1eac6f3d87a31b3",
+      "source_sha256": "d232ce2aa4a34c64060e42354a41cd41aa334b396ca06b7fb1eac6f3d87a31b3"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage3/desktop_memory_eval.py.diff",
+      "bytes": 17809,
+      "sha256": "ff8795659f1a8ae32535dbe104a8a9e4b648729611bc95942c7fbb841fb110ae",
+      "source_sha256": "ff8795659f1a8ae32535dbe104a8a9e4b648729611bc95942c7fbb841fb110ae"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage3/desktop_task_graph_v6.py.diff",
+      "bytes": 28445,
+      "sha256": "b7d1c6cc5ed50e684dbc73498402ba45875f26f318d6ad6dcf3718f67f418319",
+      "source_sha256": "b7d1c6cc5ed50e684dbc73498402ba45875f26f318d6ad6dcf3718f67f418319"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage3/desktop_working_context.py.diff",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage3/manifest.json",
+      "bytes": 1802,
+      "sha256": "09a7289f9f0e9062b8394af9cb8adbf41bbf35abebaf505ac36b332ce8db842b",
+      "source_sha256": "09a7289f9f0e9062b8394af9cb8adbf41bbf35abebaf505ac36b332ce8db842b"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage3/test_desktop_graph_v6_consistency.py.diff",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage3/test_desktop_graph_v6_recovery.py.diff",
+      "bytes": 15443,
+      "sha256": "25e01c4104557dd8d05ea8c36d209cbd8439c825d08f8e091c42cf57d6c91fa8",
+      "source_sha256": "25e01c4104557dd8d05ea8c36d209cbd8439c825d08f8e091c42cf57d6c91fa8"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage3/test_desktop_graph_v6_tools.py.diff",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage3/validation.txt",
+      "bytes": 99,
+      "sha256": "6a5452af42d62f27704bbf0052a07ba91c4c1d46400b869192c206be94e4b0be",
+      "source_sha256": "6a5452af42d62f27704bbf0052a07ba91c4c1d46400b869192c206be94e4b0be"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage3/source/docs/desktop_graph_v6.md",
+      "bytes": 3423,
+      "sha256": "ee1f607a23c668758e476b42595216555dde03111cd02a5529e0ad4d8bfa8225",
+      "source_sha256": "ee1f607a23c668758e476b42595216555dde03111cd02a5529e0ad4d8bfa8225"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage3/source/examples/desktop_actions.py",
+      "bytes": 6251,
+      "sha256": "8a1c4317e19a3ccd486de5eb7b1b9e4398cf244819ed44d06c7647b49f0d6107",
+      "source_sha256": "8a1c4317e19a3ccd486de5eb7b1b9e4398cf244819ed44d06c7647b49f0d6107"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage3/source/examples/desktop_evidence_recovery.py",
+      "bytes": 7577,
+      "sha256": "eb5c85218ffaac445ef3e6b596a35777eef5d95554017a64ce4df336d289cc11",
+      "source_sha256": "eb5c85218ffaac445ef3e6b596a35777eef5d95554017a64ce4df336d289cc11"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage3/source/examples/desktop_graph_context_v6.py",
+      "bytes": 1496,
+      "sha256": "c9b589884f5609ddaead96ff1ce75c0b6fedaeedf0be3d87c38d00ff0898b05c",
+      "source_sha256": "c9b589884f5609ddaead96ff1ce75c0b6fedaeedf0be3d87c38d00ff0898b05c"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage3/source/examples/desktop_graph_v6_eval.py",
+      "bytes": 8875,
+      "sha256": "8023f8e67effe7bb4de21d0e942425efe74975b6a499cfe3ecf2eba07d0ac110",
+      "source_sha256": "8023f8e67effe7bb4de21d0e942425efe74975b6a499cfe3ecf2eba07d0ac110"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage3/source/examples/desktop_memory_eval.py",
+      "bytes": 17442,
+      "sha256": "adf67616d9c63d47fcca68ee20cbacc95ebe5a1cfd15c030167c1aad93f34971",
+      "source_sha256": "adf67616d9c63d47fcca68ee20cbacc95ebe5a1cfd15c030167c1aad93f34971"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage3/source/examples/desktop_task_graph_v6.py",
+      "bytes": 45283,
+      "sha256": "874538c7681f6884ccc0a7d912fdffa452266b98427cf4554f45843c282d686f",
+      "source_sha256": "874538c7681f6884ccc0a7d912fdffa452266b98427cf4554f45843c282d686f"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage3/source/examples/desktop_working_context.py",
+      "bytes": 16302,
+      "sha256": "89f090925b8a11ccab2635ea8b8b5caad46cef309c614967f839b3983d3ab1c2",
+      "source_sha256": "89f090925b8a11ccab2635ea8b8b5caad46cef309c614967f839b3983d3ab1c2"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage3/source/openvlharness/agent/agent.py",
+      "bytes": 14118,
+      "sha256": "9390d026ac70b992d6118b1803f3cc675d674a2ae21049d7f582aa6b477119c0",
+      "source_sha256": "9390d026ac70b992d6118b1803f3cc675d674a2ae21049d7f582aa6b477119c0"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage3/source/tests/test_desktop_graph_v6_consistency.py",
+      "bytes": 6578,
+      "sha256": "1997aab16d16fe0c4bea12b92ed8dd4d5c792df493c50d4945b42e41fd00f206",
+      "source_sha256": "1997aab16d16fe0c4bea12b92ed8dd4d5c792df493c50d4945b42e41fd00f206"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage3/source/tests/test_desktop_graph_v6_recovery.py",
+      "bytes": 15110,
+      "sha256": "8775ac61bbdb9b83881f53886152e986567658a8f1eccf9bf6365e00f376b13c",
+      "source_sha256": "8775ac61bbdb9b83881f53886152e986567658a8f1eccf9bf6365e00f376b13c"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage3/source/tests/test_desktop_graph_v6_tools.py",
+      "bytes": 7584,
+      "sha256": "0f5e60e44f73c322abfea3bc6251a175b6d2df786019a741652466ece60cfb7f",
+      "source_sha256": "0f5e60e44f73c322abfea3bc6251a175b6d2df786019a741652466ece60cfb7f"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage3-receipt-fix/desktop_task_graph_v6.py.diff",
+      "bytes": 1511,
+      "sha256": "6d2d9e7af9b241c0409ffc33590d7a9a521256d98fc0a5f8bccffe35870cf27c",
+      "source_sha256": "6d2d9e7af9b241c0409ffc33590d7a9a521256d98fc0a5f8bccffe35870cf27c"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage3-receipt-fix/manifest.json",
+      "bytes": 1991,
+      "sha256": "7a33301561484539063bd01d17e2e5be72d927dd856bc0a5a56078bf8c2f284f",
+      "source_sha256": "7a33301561484539063bd01d17e2e5be72d927dd856bc0a5a56078bf8c2f284f"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage3-receipt-fix/test_desktop_graph_v6_consistency.py.diff",
+      "bytes": 2521,
+      "sha256": "dc9194d0f5b5b13b8ce96979e7372093ba2e8d00eb6322fb095596ad29e61412",
+      "source_sha256": "dc9194d0f5b5b13b8ce96979e7372093ba2e8d00eb6322fb095596ad29e61412"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage3-receipt-fix/validation.txt",
+      "bytes": 292,
+      "sha256": "908e6453a1865e864584e68ada5bf59940f6cae82f3cc129252ff540247f938b",
+      "source_sha256": "908e6453a1865e864584e68ada5bf59940f6cae82f3cc129252ff540247f938b"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage3-receipt-fix/source/examples/desktop_task_graph_v6.py",
+      "bytes": 45604,
+      "sha256": "721052adf6e67e7fc8676588563ee7b4a8f2ecb0e250d990e2617caccb315dcd",
+      "source_sha256": "721052adf6e67e7fc8676588563ee7b4a8f2ecb0e250d990e2617caccb315dcd"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-graph-usability-analysis-v1/stage3-receipt-fix/source/tests/test_desktop_graph_v6_consistency.py",
+      "bytes": 8698,
+      "sha256": "2f358b6ecba39cfdce94ae524b5ed913367045f7aa4d4b15ce6d78d4b4e34cb2",
+      "source_sha256": "2f358b6ecba39cfdce94ae524b5ed913367045f7aa4d4b15ce6d78d4b4e34cb2"
+    }
+  ]
+}

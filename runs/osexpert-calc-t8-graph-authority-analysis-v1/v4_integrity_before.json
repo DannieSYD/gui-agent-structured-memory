@@ -1,0 +1,833 @@
+{
+  "root": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-structured-memory-v4-sufficiency-v1",
+  "files": {
+    "progress.json": {
+      "sha256": "62673c5c5247e043bc66ba8326d0af7bb82cffc460495a75fea1f9926da15341",
+      "bytes": 83
+    },
+    "environment.log": {
+      "sha256": "3d2c0b0d640a3fbf8526738577acfa4b51db457652dd9f3009d01a52d3677c47",
+      "bytes": 26117
+    },
+    "manifest.json": {
+      "sha256": "b0ee306349f3b3098d4af2c4ddee7a36e41dc52c822f8ce94c59d095ec130fb5",
+      "bytes": 8006
+    },
+    "summary.json": {
+      "sha256": "467985d93276ec39af8cb8e1fcbc179054eb8a345987216b8ff74ac556e01b3f",
+      "bytes": 23293
+    },
+    "task.json": {
+      "sha256": "ce6a1df7b0a0ae9d9baa9415e2f0852f830a5e411220911f157a78fd34b0e9ed",
+      "bytes": 3089
+    },
+    "cache/memory/osexpert_libreoffice_calc_libreoffice_calc_T8/Date_Budget_Variance_HideNA.xlsx": {
+      "sha256": "6a335afa29ece6a242e87470e54bad68ffe801d6b50fd541068051b1638ace2b",
+      "bytes": 9031
+    },
+    "cache/memory/osexpert_libreoffice_calc_libreoffice_calc_T8/7a5fa42a-955e-5cf1-b561-0ceb80f3f239_Date_Budget_Variance_HideNA.xlsx": {
+      "sha256": "a7620492c4de46012c92a06ea59ac1d6df4a2c49cb474cdb70dbae46f0675866",
+      "bytes": 12879
+    },
+    "cache/memory/osexpert_libreoffice_calc_libreoffice_calc_T8/libreoffice_calcT8.xlsx": {
+      "sha256": "758f53e8e7f78707a064749370ad79f1b80cb5cf4c0b1ff5a790c8a2d96be3b1",
+      "bytes": 13246
+    },
+    "source_snapshot/desktop_recovery.py": {
+      "sha256": "991328f8a51f7871662264b6016c7f6aa5b6401e2942ca250f8a3d5398d53370",
+      "bytes": 15533
+    },
+    "source_snapshot/desktop_evolve.py": {
+      "sha256": "ae869a6839b6f5c84fcf06f58f86238cd896453b99949444024fa891f853ea9e",
+      "bytes": 10359
+    },
+    "source_snapshot/desktop_structured_memory_v2.py": {
+      "sha256": "da876f61e3836229836833df7c91c717c2d1668bcb2271f4f69e8ed3eb4f7270",
+      "bytes": 34894
+    },
+    "source_snapshot/desktop_structured_memory_v3.py": {
+      "sha256": "7f2551b2b82634061de4b73526d84e573147754661569969ef95b432d9474924",
+      "bytes": 23049
+    },
+    "source_snapshot/desktop_experiment.py": {
+      "sha256": "48ac85b85603d7e72576a58182d2edeaff31e5772f1995308f8ace22477ce833",
+      "bytes": 16362
+    },
+    "source_snapshot/osworld.py": {
+      "sha256": "b8d4b1da0b57e02aa23a657d02e8293de0ab38587ec15380e83ab83c44571b17",
+      "bytes": 21113
+    },
+    "source_snapshot/desktop_structured_memory_v4.py": {
+      "sha256": "f171f2d86d06373c168eb8c3617204f86078bd03be2b2e1dce272de0ea023fdb",
+      "bytes": 38261
+    },
+    "source_snapshot/desktop_grading_repairs.py": {
+      "sha256": "6f41a56cd65e075edf605d018bc4da2ba7e03125c0ae5e58404777d09c91af06",
+      "bytes": 8375
+    },
+    "source_snapshot/desktop_eval.py": {
+      "sha256": "dc3ae46d11f08d1e9375b0ebd4d4d57c9fad62b9238c685b4b80876f3f1b3905",
+      "bytes": 3832
+    },
+    "source_snapshot/desktop_parallel_recovery.py": {
+      "sha256": "0aec903d1629d6a035ef9baa74a7d0a92186fa5f146c830e735ff63fb2ea82b9",
+      "bytes": 13335
+    },
+    "source_snapshot/desktop_structured_memory.py": {
+      "sha256": "6beb1472a02da3f7157adf95fc0d410caa01ff76f305b3e93f813d5d6a8f95fa",
+      "bytes": 21803
+    },
+    "source_snapshot/desktop_memory_eval_v2.py": {
+      "sha256": "d9bff62d025f76c9712c6818d949411217525e4061101a73898d8a3b0cbd1a1c",
+      "bytes": 12880
+    },
+    "source_snapshot/desktop_quota_queue.py": {
+      "sha256": "76add1f4ea5fad17e06e7724d3effe8d8c58687c9072ad36eac0612b5cf6fea7",
+      "bytes": 1801
+    },
+    "source_snapshot/desktop_structured_memory_v2_1.py": {
+      "sha256": "c2a9cd769e8e1f44ce3c129f4c0bca5d5075d06998ae0f14025c8bd32ce2d39d",
+      "bytes": 1748
+    },
+    "source_snapshot/desktop_missing_graders.py": {
+      "sha256": "b55b21911405d94e47dec59d5a68bccd7e602cda3ba60085822a0ee8b2f17f2a",
+      "bytes": 8601
+    },
+    "source_snapshot/desktop_structured_memory_v2_2.py": {
+      "sha256": "d63a3834d6692f7ec4f60b7cfb1c4ec0b9cdd7678a8035947584651a77b8035a",
+      "bytes": 10832
+    },
+    "source_snapshot/desktop_rate_limit.py": {
+      "sha256": "520828130b39df079e7cb6bc8d1fc7b93e2f7b40d99b09efa654f53ab5453df1",
+      "bytes": 8544
+    },
+    "source_snapshot/desktop_memory_eval.py": {
+      "sha256": "3bab9db482b7d778ed3888be6f37554f3928c62d20c959532b2b13aaae3fa68f",
+      "bytes": 17323
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/0011.png": {
+      "sha256": "3066ef0628918c9892a1c0ca94fca7c7d3d30987631a406bab1f67dc2881aeeb",
+      "bytes": 225172
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/0016.png": {
+      "sha256": "51024a9f49039059fb1410c1f0549b1bd30f9330f6600ad4451a15cdc53414bb",
+      "bytes": 225495
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/0018.png": {
+      "sha256": "c3846c9f20cc66fcba93c40f9a4ea8e13a80ee60623dab8605e21d2f16a0f480",
+      "bytes": 207108
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory_evidence.json": {
+      "sha256": "13dd95654eeca7797d356406f7de2dc352d52a3951ad14e858b49893aefee470",
+      "bytes": 521
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/0023.png": {
+      "sha256": "22d7f6b412bc6555d9ed898cf823402c7ec406a2d4cc075c5666a93cab7ec68d",
+      "bytes": 202890
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/summary.json": {
+      "sha256": "0a9c974744dbd3010c6367399084474c54502c9b386fd2869aafac6e6b6f7408",
+      "bytes": 12411
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/0024.png": {
+      "sha256": "18f861458b46a5015d2d526693120ae0bbd1aa153ffe8ece4a2303ef8b214256",
+      "bytes": 225876
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/agent_policy.json": {
+      "sha256": "650ee9d0a009ba600b369191dc730608e77ee59def3af3068e2ac4765464d26f",
+      "bytes": 29718
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/0009.png": {
+      "sha256": "dee3977be65ede1bf55e46772855dd48629dfec719a93908735fe4865fc1b0ac",
+      "bytes": 210566
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/0007.png": {
+      "sha256": "39dc147a6303d86fbdcf829e29b176ecabe45b416968c63c5a1886ceca16b1ed",
+      "bytes": 207694
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/user_visible_conclusion.json": {
+      "sha256": "c26aa712cdd06fabe449bc3d5ce0d08f9f4249c46351556e1ef81f0139e3f026",
+      "bytes": 8069
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/0000.png": {
+      "sha256": "7f9871e3d9c0a29e2b429a9b2a78f3b34c9ab129eb4ffb2c038ecf83e0a85c40",
+      "bytes": 204077
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/api_parameters.json": {
+      "sha256": "00cc0c6053cd8ff82f87a39148d9d58423fced5930a1af8fa55e358f7a599a76",
+      "bytes": 71
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/0025.png": {
+      "sha256": "fd499e2505d64c73efa90ba4b35efacd75d59460aa68ec1d4db231b2f1e417db",
+      "bytes": 202917
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/0022.png": {
+      "sha256": "15eba628789d9a4c7ee050b5b59024811bbea4050bb5bdc500472e9c7835620a",
+      "bytes": 206898
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/0019.png": {
+      "sha256": "d6e3c208db65103a211fa4504fdde7eb75216695f5d13ee9afff59f2ea7e826f",
+      "bytes": 203181
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/0017.png": {
+      "sha256": "2f225bb1e596f7d1a97505e7db9661763293d6fbe9b377dd2ae1ae28b2fabda5",
+      "bytes": 215532
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/grading_components.json": {
+      "sha256": "e3e5a01b4167790153fe7c1eaec1635fa02568d8c0582a64f1601c610afcb9ed",
+      "bytes": 61
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/0010.png": {
+      "sha256": "1924e44887af2090823b3676c23af1edcf5333137ac4c735ee0d6f4a15316fb5",
+      "bytes": 219516
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/0001.png": {
+      "sha256": "d0a38658a4ad0fcf08df45de31406639463cf4a822324cdf6dc3d902e25e1545",
+      "bytes": 245774
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/0006.png": {
+      "sha256": "80346a7251645cfe706d1a35eb388be44ada11bc03a13dd31b2f9d486a5df953",
+      "bytes": 244159
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/0008.png": {
+      "sha256": "4ef5ef5173db13cb79d7c92648880aec1631bc6491de74eb8f592cac55149114",
+      "bytes": 206693
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/0005.png": {
+      "sha256": "98b57f788af76604b8582a4f0410501502d0a3517cbf9494b51ff89c493427de",
+      "bytes": 216661
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/result.txt": {
+      "sha256": "d0ff5974b6aa52cf562bea5921840c032a860a91a3512f7fe8f768f6bbe005f6",
+      "bytes": 3
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/0002.png": {
+      "sha256": "2aca90872cff3eb7c9131b60ea910c55ad68e26720be2dfd4363a2f197a03a4f",
+      "bytes": 236088
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/0021.png": {
+      "sha256": "a2ed883ff3ac94d8f2c6d384a8e86447e83c74a00fe796753cfa26de5e1268ca",
+      "bytes": 225525
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/api_requests.jsonl": {
+      "sha256": "048ea96d0d75850cd6184f2d1667fc30aa33adad87a53586b86263012861cd56",
+      "bytes": 31494
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/0013.png": {
+      "sha256": "1f8dd1cb3a3d6823f6132385a447a5a716d2444174fe2c5a0124fded25d802b6",
+      "bytes": 232864
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/0014.png": {
+      "sha256": "f03da892b2bced65bb8ad163ae72ff1a70d9b9eab4efcfdf4187748ad5a588a6",
+      "bytes": 229183
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/actions.jsonl": {
+      "sha256": "eba825e3afb0ed79066097820587d459d363665cb1fb574c3fc3450122b81d9e",
+      "bytes": 22497
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/artifact_diagnostics.json": {
+      "sha256": "0fcb0fca845967278dc61302ca7a339927d3b4785a6cb91e537bbb96bb0a9f51",
+      "bytes": 42249
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/trajectory.json": {
+      "sha256": "7f1a8d7d1f264431e59991d76833cbb346b884a810c3bc20b5653547242abb24",
+      "bytes": 10381327
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/0003.png": {
+      "sha256": "16af1ccefea731af4f2d5fd21c5d6786f68e696561e95a341003028e6b714d70",
+      "bytes": 203450
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/0004.png": {
+      "sha256": "f1a31ad028d8c1b317ce90ae921adb05be223e0bd10df495bb4aedbbf178e04a",
+      "bytes": 208448
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/0015.png": {
+      "sha256": "d18e88949b0c1ec7e89ad715f196cd48fd6b39f223363daa3d188a9f4e0d049e",
+      "bytes": 231726
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/0012.png": {
+      "sha256": "150df11b6133254272a24b1e308c9bd03c8ba0599633189fff4e5233a8563cf1",
+      "bytes": 225899
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/0020.png": {
+      "sha256": "0185043f4dae1bdcbdc28effdde79a9b65293263024f735eb82d1c68c2f1438d",
+      "bytes": 203158
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0008.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0005.json": {
+      "sha256": "1f4bcc61b91af542eb48fa5b1d741d8a25c93f281451d6a573b13f10ef782d50",
+      "bytes": 9709
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0034.json": {
+      "sha256": "b700fcefe45329772ef7e6ba1d712f4008e070c37f0ee1370719b71fab2b8e45",
+      "bytes": 12351
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/ref-0004.png": {
+      "sha256": "5ea1db866117c175ae33b479eaad82cdc528a7ec0b1afe19d1ae73402eaa7800",
+      "bytes": 40271
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0003.json": {
+      "sha256": "b0d250c3eac99e1b1e968e6e97d096e7624b1996f3f124977830bbbc771e0a73",
+      "bytes": 16511
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0001.mmd": {
+      "sha256": "67258ae751a04e06de867bbf1a1fe3a1e5f96e2efa69defcaffbe29620073b3a",
+      "bytes": 152
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0006.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/reference_reads.jsonl": {
+      "sha256": "77d4251c368dc53b14d637e228f7cbe0934737a1c3c281e114e5a70051c6e1b2",
+      "bytes": 7198
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/ref-0003.png": {
+      "sha256": "0cead5f86191dca3c11470e28bd132fc79898f3242c0f3dac93812c6c5257d20",
+      "bytes": 11027
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0032.json": {
+      "sha256": "42a0e9c6d36865419bc6c7565d00c6d4d023e015196e0a3d88ac91f533c4cbe3",
+      "bytes": 12531
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0033.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0030.json": {
+      "sha256": "3009632870624c2a66300265e7ac6a6f47fb160e9e3940e73eb2f172e8b65126",
+      "bytes": 10461
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0001.json": {
+      "sha256": "e7ddfcc075142f65af65fe5c5be20aec18cf7da25adad09e07d56753984cce34",
+      "bytes": 1000
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0034.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0028.json": {
+      "sha256": "3cf29b480192035ddf97ff88afb0f8e56d8991eab111a58ead684fcd898ed22e",
+      "bytes": 10399
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0036.json": {
+      "sha256": "bcc989fffcaef9da56610e593211119ffb726e7eb98f9865944b29c8a44ec0c7",
+      "bytes": 16640
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0007.json": {
+      "sha256": "afdcf4d0ad9b25814f778d49edda7b5d21ca1dd7e111a00c908491d4f160c19e",
+      "bytes": 10906
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0041.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0019.json": {
+      "sha256": "629d7fe508521b59b1349c682cd6a9310bbf90eb1f116b0cfeb4f92efbc4d62f",
+      "bytes": 10120
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0040.json": {
+      "sha256": "9a5de64c8020d1132e3e22624487ab5ed15300ec0474a0930a450098503c4609",
+      "bytes": 61238
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0015.json": {
+      "sha256": "ac14f181704c97ee11a1a826aa8a759e13498984fbcf2bca3b72252b4218c303",
+      "bytes": 9993
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0024.json": {
+      "sha256": "6d3fb109735c7042164584f95f248ee77d547e384d2fa72be7a43d5f395acfc4",
+      "bytes": 10275
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0013.json": {
+      "sha256": "eb16620f6dc5d2b76d04deb107ca23f26c2816a76ab3786649994e22f42af60f",
+      "bytes": 11625
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0025.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0022.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0022.json": {
+      "sha256": "b6430861afebf5a154591f012ca914255659b6eb164fcb65c71ff5ae65253da6",
+      "bytes": 12392
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0020.json": {
+      "sha256": "ee86d92ceea9153333b538623e3b01b0978235286f554cefb2b73c2bf59b4355",
+      "bytes": 10151
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0017.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model_input_reads.jsonl": {
+      "sha256": "f1d6a5ce9636720d41b615385e73320b7694cd5a7e98b5879696f0f99b0b6179",
+      "bytes": 24375
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/records.jsonl": {
+      "sha256": "3d99dd331a0f6714a925c0df479c9261343abfec159f085389f0de0903f88c8a",
+      "bytes": 118258
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0011.json": {
+      "sha256": "3e9ae0a09b07061faeadf424bea3e33ec3b4397139f3ad9763a6da0701f253f9",
+      "bytes": 9872
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0010.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0026.json": {
+      "sha256": "d3dff1cb0d8eafd27957bbcb74a91c4fea9ffd92b31a4a0bdd69bd80a83cd5c0",
+      "bytes": 12171
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0038.json": {
+      "sha256": "ea91b03b80553b329af63b42245bc5120d99b5364a8edef0af5bbccde82ec89d",
+      "bytes": 15794
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0019.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0042.json": {
+      "sha256": "ebdf723fb8ff2d42f0540d95643ab8d1ac7800fc892571e12b132b5f8d11029a",
+      "bytes": 55848
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0009.json": {
+      "sha256": "204dff86c8e9536050ccafff6c1040bb3be371bba47af2507a7936afa2a33039",
+      "bytes": 9811
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0017.json": {
+      "sha256": "a2ceaaade5d552c36972f04bdc0b94e57d1128a96605225056f9c20bb876c357",
+      "bytes": 13990
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model_view_reads.jsonl": {
+      "sha256": "5434df830213ae84eea1cc533450fbf8f88e267113928aafa745d684f403ad57",
+      "bytes": 30677
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0041.json": {
+      "sha256": "6bac1119bdcf260b3edefc46fd86a3b0a96243f5130f098f2f7e457b53b8faeb",
+      "bytes": 54290
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0040.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0014.json": {
+      "sha256": "d2733623bc1edd9c4475dcd026cf7b9df9d456be6816e0de4b2e382e88a73301",
+      "bytes": 9962
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0025.json": {
+      "sha256": "bdf55f77c4b36dcc42b325e97a8b3cca7e65795efb34d5da8733c6299752575a",
+      "bytes": 10306
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0035.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0012.json": {
+      "sha256": "1d2475a666399352bb72763ee5dc063a51cfa2a3559a8b1368e11679cbec26ed",
+      "bytes": 12123
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0032.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0023.json": {
+      "sha256": "b341da9260a2ce163fd1c8b0b32ddca966f1d95c377a51a260804aebc5ed6ebc",
+      "bytes": 12418
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0007.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0021.json": {
+      "sha256": "493b56405e11c41af0191a72201d96ffecaf08c2628f3ed815fb4474c97aa99d",
+      "bytes": 10182
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/ref-0002.png": {
+      "sha256": "50e39de09d8c6861fed2c9d687772d177d128da0b7d92f63c85cdb677498877b",
+      "bytes": 4831
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/ref-0005.png": {
+      "sha256": "85f6fd832e81bbb81f90222fcf1242d9509bfd23097d6e0cf351d4e6d1ee07e3",
+      "bytes": 37666
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0010.json": {
+      "sha256": "f486fac521783668bca552a9f58b00f4eee8453c6043e20bffc587ffdbe57472",
+      "bytes": 9842
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0027.json": {
+      "sha256": "941d8c3b72e5b367cc9f15de5f025dffb18b3581d90101cafebee543ae58b3da",
+      "bytes": 14683
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0039.json": {
+      "sha256": "6e4635e57fb85d508ebd6b73a60cae2f7c4381b462243399be664c585b1d896f",
+      "bytes": 16050
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0008.json": {
+      "sha256": "600c14236d8d1e5fb6e0e717c7ceb330201f690c17c8a1f4d9c8f97189e85da7",
+      "bytes": 9781
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0009.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0043.json": {
+      "sha256": "041c37e93a3ab56dfea12c9d2196d5af148c39c3869f498be64e20c01a9f8eea",
+      "bytes": 55947
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0016.json": {
+      "sha256": "f7ef55fd634f1a0075db26eb9b02188eeba529bf106f079a9ece287514d41db7",
+      "bytes": 13944
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0018.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0004.json": {
+      "sha256": "8f6bc217e5c3332980fc341407ee10e4aeb1ec7f6aad8f7fdc508b88570e6113",
+      "bytes": 9709
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/bounded_evidence_reads.jsonl": {
+      "sha256": "af65cd7ee6bb2b9a6ff3dc96370c4d2c7c670cf5d7b1af90c9aecda63d7c2eea",
+      "bytes": 15958
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0035.json": {
+      "sha256": "88e075429d049696637e5bc2191f59eca2582bb24d5b9f7f54ad90fd360f78e3",
+      "bytes": 14205
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0002.json": {
+      "sha256": "4705fef41352c038f8c537e0664e2aedc3c5fdb35fa6037bb394a882c11acbc3",
+      "bytes": 5964
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0011.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0016.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/invalidations.jsonl": {
+      "sha256": "e6be9f4e137ee3c48ca2b7409f9a2a5b748a74760ff0f684d7bbfd61e270fcf2",
+      "bytes": 4572
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0033.json": {
+      "sha256": "fd1bd93f9394228eb889404d7dd8aa40e430952bdda73c9c0982dff25b80ff8c",
+      "bytes": 13296
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0023.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0031.json": {
+      "sha256": "12ccfc21e58bef590c0a8b483953a0a47438e5fe2e5cfedcc0655c206a70f9b0",
+      "bytes": 10492
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/evidence_reads.jsonl": {
+      "sha256": "261784bedb7321600fd2fae13ae288c22894407f9d01d8b53eab4275c9968f5b",
+      "bytes": 14178
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0024.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0029.json": {
+      "sha256": "364987b45a19d926fdf961ff27f801a91fc1872e44fb6da55ed7960c0b116c4f",
+      "bytes": 10430
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0037.json": {
+      "sha256": "0173ce3b6814217a9daddb9b5d0f25b5c92b15cbc217686dc940099c896fda04",
+      "bytes": 17603
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0006.json": {
+      "sha256": "e24695b7f1d2096726d7fefc20475f8684e9b9206ab02de80c99aa37c3dfbc77",
+      "bytes": 10609
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0018.json": {
+      "sha256": "644a1cf10117315490fac32a8f162707f6fe699504c00bbe0a49f4a6c98a9bfc",
+      "bytes": 10089
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0016.json": {
+      "sha256": "357619280257385aa68a5330f8020f48fac9ef685f2749a77b899fcf9613620a",
+      "bytes": 10024
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0008.json": {
+      "sha256": "a438fd2b5928d88b55744b7ffed4a14fd9d5300c11ee1f9a467b75d95d2d63e9",
+      "bytes": 11615
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0039.json": {
+      "sha256": "38538dc5c9c6f165733d9099a234b96ddc212a41f753fe2073a6522471d51a30",
+      "bytes": 33771
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0027.json": {
+      "sha256": "50959a698f37019459235f08c3886a8c4d8ccfeecd6aa72f52b244771539bfbc",
+      "bytes": 10368
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0015.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0010.json": {
+      "sha256": "a694c7bbe0e5c406846eb1031dd095d43b3cf2976b10856fea6fba6da8b9c685",
+      "bytes": 11572
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0012.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0021.json": {
+      "sha256": "1de2f5919f087e426f841f9770bb25e75cd2cf31d4955ed71255d089cd9f8173",
+      "bytes": 14010
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/claim_verifications.jsonl": {
+      "sha256": "7560a513d08c2f6ce30d00b05b662186743170d936a8c77e0aa9925e049d17b3",
+      "bytes": 13422
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0023.json": {
+      "sha256": "20330b4d0553b37309c32eaebd2ee3a420e90a9327df4980ad1764309c39d8ba",
+      "bytes": 10244
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0027.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0012.json": {
+      "sha256": "10911449602c683848f7bc4f88f674faa01761f7bd69ad31843aba37cac5fb02",
+      "bytes": 9902
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0020.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0025.json": {
+      "sha256": "430bfa49a2698b54e3f42489c769dbbabe09327445d200b077e7021bc21f0ee5",
+      "bytes": 11732
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0014.json": {
+      "sha256": "d1b3ca0d52bbda238c147057d9ca334d0ac040d2f11de814ea48dd9994596313",
+      "bytes": 12032
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0029.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0041.json": {
+      "sha256": "1bf49c9cfb598f8924a8632a117e288c46e95ce23ffde14fcf44f88ba640a210",
+      "bytes": 55720
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0018.json": {
+      "sha256": "47465517a30647d84224b8cc58b6a0c0579bf64d85c8cae83ad76f1fe0112c8e",
+      "bytes": 16933
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0038.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0006.json": {
+      "sha256": "04ec8c2b788b1db73078676ad841e660f9ca351389a278e0cb41ce6d016e9863",
+      "bytes": 9739
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0037.json": {
+      "sha256": "2e5b1a620b960e65ca500768cd7e31a8f0317ed2edbdc21b543d391c5ad5f960",
+      "bytes": 15794
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0043.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0029.json": {
+      "sha256": "648249d7224c9310cbd0055608617ccb7e15a4c8d6b93c76fe31e226145b00d0",
+      "bytes": 14726
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0031.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0031.json": {
+      "sha256": "daec683fb2a389dc1e2169b0a2a90a05f4340dc0736d16b4c7212c2561cc47c7",
+      "bytes": 11952
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0036.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/ref-0006.png": {
+      "sha256": "50e39de09d8c6861fed2c9d687772d177d128da0b7d92f63c85cdb677498877b",
+      "bytes": 4831
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0033.json": {
+      "sha256": "8e3a6c192bf56671f32718a5bb1eb86dc5a30c65c485ff7dfdd4164ad0b78239",
+      "bytes": 10554
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0003.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0004.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/ref-0001.png": {
+      "sha256": "45a3cded69cc2c22ab6a1ba0978a02c2b1d1395e322f0c2391d6208bc8aaaa87",
+      "bytes": 38350
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0002.json": {
+      "sha256": "4ffce3f14433766f9e383f47c487e7bca737076551c0e8ddf61e86f9bc7bfa25",
+      "bytes": 1000
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0035.json": {
+      "sha256": "5e53f4978809854e9db54ae63c4880373194c561a3a10cfdaab7a771e5e61592",
+      "bytes": 18621
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0004.json": {
+      "sha256": "1d1ada3351dd9b80e613e31b53e34e9ef1f9033b8a413593a899a18e5a42de0c",
+      "bytes": 22899
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0019.json": {
+      "sha256": "0cc3484e3ec6dd67c3468d09c42b78a71527c618531fec341282ea038953c7b8",
+      "bytes": 16776
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0028.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0007.json": {
+      "sha256": "1f9269f0e19612a0804b329dcf38661e5ccd76e985e5022fac1a46d4fd80eb3d",
+      "bytes": 9739
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0036.json": {
+      "sha256": "f4740ad529e40280101c9c615a8698f3b64d8e06e703da3d9c73b9e206bc55d5",
+      "bytes": 14236
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0028.json": {
+      "sha256": "dafdbed8180007f7ceb0889b93d7030c1c8970c2293b429e46aef623346bb4bb",
+      "bytes": 15987
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0021.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0001.json": {
+      "sha256": "8f8892e638f094ec2937b1aa4cfc0b8e6111ce5a0ea2e2c958d3a7db2938fdca",
+      "bytes": 1675
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0030.json": {
+      "sha256": "e42609736b03032f6a57adc3b8c7b099b3043a1239d3e43afc820196b39b9919",
+      "bytes": 12922
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0026.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0032.json": {
+      "sha256": "ef48b13a1b929ba20030a981be6364747253b15846267f12719007819261e77d",
+      "bytes": 10523
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0013.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0014.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0003.json": {
+      "sha256": "abf75d737ea4ee45357d139b96d36f426cf9dcde42753022d1fd5233711281de",
+      "bytes": 9578
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0034.json": {
+      "sha256": "0ce4ddd24608654ccdfd8a8758c29b1e00370ca8d6d99442d85151ae7fec21e2",
+      "bytes": 16019
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0005.json": {
+      "sha256": "eb7cb028299f0c450f1f90d841ada4822f9314ff9e533b0f21bf09b015fe2380",
+      "bytes": 18795
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0017.json": {
+      "sha256": "af29de661be3a66dc127cb80ef581668459605f0ab6ae0458e9fc856876330a1",
+      "bytes": 10055
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/target_bindings.jsonl": {
+      "sha256": "79a2ef7b849f475595fcaa1ffd9a5b0891d5d7d59fa3c21d0c740b7120f6f68e",
+      "bytes": 3908
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0009.json": {
+      "sha256": "51380b2add1beaef23dca85745aaa1040bc9273d64f28434caba6158a42c5438",
+      "bytes": 11911
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0042.json": {
+      "sha256": "a8c2bf3879bcf95d52d23ed8ef2e5325161a0f7ce17856d578395b5c30919f57",
+      "bytes": 40099
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0038.json": {
+      "sha256": "057738f97b51375b4fa261617e8044a56519e98b3e673ee7f9836e52d3df7f47",
+      "bytes": 23636
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0026.json": {
+      "sha256": "32bb3bd0b3437437afdf2ca9a07aa7092bb53af3adbed0f3c90ca1d089572a3f",
+      "bytes": 10337
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0011.json": {
+      "sha256": "6a3acedf1d26096e2d7433502a95a3c2d1bb82bb79249a8183baf63cf09100fb",
+      "bytes": 11736
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0005.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/ref-0000.png": {
+      "sha256": "4edce8ca19df5eae8cff501ab416308ef2cc8b997243d5922dc522f93c291b22",
+      "bytes": 71850
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0002.mmd": {
+      "sha256": "67258ae751a04e06de867bbf1a1fe3a1e5f96e2efa69defcaffbe29620073b3a",
+      "bytes": 152
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0020.json": {
+      "sha256": "43f4c4eddf2a41ba7609806254368b9666afd456a835207311f9e28cc29af243",
+      "bytes": 16899
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0037.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0022.json": {
+      "sha256": "1c3df2cb6ae41a9af94f62c8110920b309b5d18b51b44b324fffb99eae2dc846",
+      "bytes": 10213
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0030.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0013.json": {
+      "sha256": "2868f8beb120e9effe78e48efd090fbcf37fffa75df2acafdb2ad12a5a660754",
+      "bytes": 9932
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0042.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0024.json": {
+      "sha256": "cf3948d187169f9fdb7b2d456e7952dcacebf9e7ed6b96f409beb3ccbf49d2e3",
+      "bytes": 11513
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0015.json": {
+      "sha256": "b3cd14970a87ca312945b4302bae6598b4af4296b88626699311bb18618396bb",
+      "bytes": 14954
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0039.mmd": {
+      "sha256": "119b7bbc036d3fe7f4ff59aa1bc0ef73d5792588eb00283b67a02d3845f38874",
+      "bytes": 241
+    },
+    "memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0040.json": {
+      "sha256": "23e491eb585749bff35b2e4c8631a8e5f198027bfae36c607289fb127e9f2a8b",
+      "bytes": 35323
+    }
+  }
+}

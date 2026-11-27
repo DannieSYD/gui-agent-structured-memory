@@ -1,0 +1,16 @@
+{
+  "checks": [
+    "Report initialized",
+    "59 immutable snapshots",
+    "59 real tool I/O records",
+    "Final recursive graph contains seven nodes",
+    "Native-zero root stays unconfirmed",
+    "Four crops and three source frames",
+    "All embedded images decoded offline",
+    "Snapshot selector changes real graph",
+    "Protocol failures remain visible",
+    "No browser execution errors"
+  ],
+  "errors": [],
+  "passed": true
+}

@@ -1,0 +1,57 @@
+{
+  "task": "evolved/libreoffice_impress/libreoffice_impress_T6",
+  "status": "budget_exhausted",
+  "score": 0.0,
+  "native_components": [
+    {
+      "function": "compare_pptx_files",
+      "score": 0.0
+    }
+  ],
+  "input": {
+    "path": "runs/osexpert-self-evolve-paired-v1/cache/evolved/osexpert_libreoffice_impress_libreoffice_impress_T6/a5930dc0-3217-5a8f-910a-6dd99726b460_New_Club_Spring_2018_Training.pptx",
+    "sha256": "88355998b185700438671757b3ad61e4626f65b86b138caf1cb42f449ce68ee2",
+    "slides": 7
+  },
+  "saved_result": {
+    "path": "runs/osexpert-self-evolve-paired-v1/cache/evolved/osexpert_libreoffice_impress_libreoffice_impress_T6/New_Club_Spring_2018_Training.pptx",
+    "sha256": "88355998b185700438671757b3ad61e4626f65b86b138caf1cb42f449ce68ee2",
+    "slides": 7
+  },
+  "reference": {
+    "path": "runs/osexpert-self-evolve-paired-v1/cache/evolved/osexpert_libreoffice_impress_libreoffice_impress_T6/libreoffice_impressT6.pptx",
+    "sha256": "c8c30e23a0102a23b423b63141dff3346037356a73bc7628f42853a20f40455d",
+    "slides": 8
+  },
+  "saved_result_equals_initial_input": true,
+  "last_screenshot": {
+    "path": "runs/osexpert-self-evolve-paired-v1/evolved/libreoffice_impress/libreoffice_impress_T6/0029.png",
+    "sha256": "7b5cc144c87d8517d2d7acbc0c4fe7f83446803d44d7fa8c093e81dedf29f57f",
+    "visually_verified": [
+      "Eight slide thumbnails are present; slide 8 says Additional Page.",
+      "Character / Font Effects modal dialog is still open.",
+      "Selected first-slide title font color remains #FFC000, not reference #FF5500."
+    ]
+  },
+  "first_native_mismatch": "Saved result has 7 slides versus reference 8.",
+  "api": {
+    "requests": 32,
+    "attempts": 32,
+    "seconds": 767.1691,
+    "http_seconds": 764.5204,
+    "retry_wait_seconds": 2.6487
+  },
+  "http_status_counts": {
+    "200": 31,
+    "transport_error": 1
+  },
+  "tool_errors": 0,
+  "done_called": false,
+  "interpretation": [
+    "Native zero is preserved; this is a real saved-artifact failure.",
+    "Do not infer that the agent never added a slide: the final screenshot shows unsaved UI progress.",
+    "The color subtask remains incomplete and the final modal dialog is not closed.",
+    "Evaluator postconfig attempts Ctrl+S; it does not guarantee committing modal edits or saving pending work.",
+    "The control episode is pending, so paired outcome is not yet known."
+  ]
+}

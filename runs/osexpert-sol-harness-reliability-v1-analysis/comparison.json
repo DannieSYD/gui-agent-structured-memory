@@ -1,0 +1,4673 @@
+{
+  "state": "finished",
+  "model_weights_fixed": true,
+  "settings": {
+    "model": "gpt-6.1-sol",
+    "max_iterations": 75,
+    "max_output_tokens": 4096,
+    "request_timeout": 180,
+    "additional_retries": 10,
+    "reasoning_effort": "medium",
+    "service_tier": "default",
+    "task_wall_deadline": null,
+    "desktop_step_limit": null,
+    "maximum_parallel_tasks": 4,
+    "experience_library": null
+  },
+  "independent_audit_protocol": {
+    "status": "diagnostic checks implemented during collection, applied equally to every completed artifact",
+    "writer_t4_right_margin_tolerance_pt": 1,
+    "source_sha256": {
+      "desktop_docx_audit.py": "6d55e0eafa3eae38189be66fecbc6a7c287d22a4770c0b7cc0a34c4888f04bc8",
+      "desktop_transfer_audit.py": "05736e24495336a2579c6fcf3e5dc32f3a38817341a2ed29b186ed896eaf1acf",
+      "desktop_harness_reliability_report.py": "21f825052d3aacc3f2d1b98716fd965ce6166b75b5dcd42e8f280e383693309f"
+    }
+  },
+  "experience_sources_excluded": [
+    "gimp/gimp_T1",
+    "gimp/gimp_T2",
+    "libreoffice_calc/libreoffice_calc_T4",
+    "libreoffice_calc/libreoffice_calc_T8",
+    "libreoffice_impress/libreoffice_impress_T2",
+    "libreoffice_impress/libreoffice_impress_T4",
+    "libreoffice_writer/libreoffice_writer_T1",
+    "libreoffice_writer/libreoffice_writer_T2",
+    "libreoffice_writer/libreoffice_writer_T5"
+  ],
+  "previously_evaluated_transfer_tasks": true,
+  "repetitions_per_task_per_arm": 3,
+  "native_grader_unchanged": true,
+  "paired": {
+    "valid_pairs": 9,
+    "new_passes": 0,
+    "regressions": 0,
+    "pairs": [
+      {
+        "task": "libreoffice_calc/libreoffice_calc_T3",
+        "repeat": 1,
+        "old_score": 1.0,
+        "new_score": 1.0,
+        "new_pass": false,
+        "regression": false
+      },
+      {
+        "task": "libreoffice_calc/libreoffice_calc_T3",
+        "repeat": 2,
+        "old_score": 1.0,
+        "new_score": 1.0,
+        "new_pass": false,
+        "regression": false
+      },
+      {
+        "task": "libreoffice_calc/libreoffice_calc_T3",
+        "repeat": 3,
+        "old_score": 1.0,
+        "new_score": 1.0,
+        "new_pass": false,
+        "regression": false
+      },
+      {
+        "task": "libreoffice_impress/libreoffice_impress_T3",
+        "repeat": 1,
+        "old_score": 1.0,
+        "new_score": 1.0,
+        "new_pass": false,
+        "regression": false
+      },
+      {
+        "task": "libreoffice_impress/libreoffice_impress_T3",
+        "repeat": 2,
+        "old_score": 1.0,
+        "new_score": 1.0,
+        "new_pass": false,
+        "regression": false
+      },
+      {
+        "task": "libreoffice_impress/libreoffice_impress_T3",
+        "repeat": 3,
+        "old_score": 1.0,
+        "new_score": 1.0,
+        "new_pass": false,
+        "regression": false
+      },
+      {
+        "task": "libreoffice_writer/libreoffice_writer_T4",
+        "repeat": 1,
+        "old_score": 0.9996794871794872,
+        "new_score": 0.9996794871794872,
+        "new_pass": false,
+        "regression": false
+      },
+      {
+        "task": "libreoffice_writer/libreoffice_writer_T4",
+        "repeat": 2,
+        "old_score": 0.9996794871794872,
+        "new_score": 0.9845619658119658,
+        "new_pass": false,
+        "regression": false
+      },
+      {
+        "task": "libreoffice_writer/libreoffice_writer_T4",
+        "repeat": 3,
+        "old_score": 0.9996794871794872,
+        "new_score": 0.9996794871794872,
+        "new_pass": false,
+        "regression": false
+      }
+    ],
+    "native_score_decreases": 1
+  },
+  "independent_paired": {
+    "valid_pairs": 9,
+    "regressions": 2,
+    "new_passes": 0,
+    "pairs": [
+      {
+        "task": "libreoffice_calc/libreoffice_calc_T3",
+        "repeat": 1,
+        "old_passed": true,
+        "new_passed": true
+      },
+      {
+        "task": "libreoffice_calc/libreoffice_calc_T3",
+        "repeat": 2,
+        "old_passed": true,
+        "new_passed": true
+      },
+      {
+        "task": "libreoffice_calc/libreoffice_calc_T3",
+        "repeat": 3,
+        "old_passed": true,
+        "new_passed": true
+      },
+      {
+        "task": "libreoffice_impress/libreoffice_impress_T3",
+        "repeat": 1,
+        "old_passed": true,
+        "new_passed": true
+      },
+      {
+        "task": "libreoffice_impress/libreoffice_impress_T3",
+        "repeat": 2,
+        "old_passed": true,
+        "new_passed": true
+      },
+      {
+        "task": "libreoffice_impress/libreoffice_impress_T3",
+        "repeat": 3,
+        "old_passed": true,
+        "new_passed": true
+      },
+      {
+        "task": "libreoffice_writer/libreoffice_writer_T4",
+        "repeat": 1,
+        "old_passed": true,
+        "new_passed": true
+      },
+      {
+        "task": "libreoffice_writer/libreoffice_writer_T4",
+        "repeat": 2,
+        "old_passed": true,
+        "new_passed": false
+      },
+      {
+        "task": "libreoffice_writer/libreoffice_writer_T4",
+        "repeat": 3,
+        "old_passed": true,
+        "new_passed": false
+      }
+    ]
+  },
+  "by_arm": {
+    "old": {
+      "completed": 9,
+      "valid_native": 9,
+      "passed": 6,
+      "scores": [
+        1.0,
+        1.0,
+        0.9996794871794872,
+        1.0,
+        0.9996794871794872,
+        1.0,
+        1.0,
+        1.0,
+        0.9996794871794872
+      ],
+      "mean_native_score": 0.9998931623931624,
+      "independent_audit_passed": 9,
+      "independent_audit_failed": 0,
+      "input_tokens": 5654561,
+      "output_tokens": 76588,
+      "task_memory_turns": [
+        12,
+        15,
+        11,
+        37,
+        34,
+        33,
+        12,
+        14,
+        11
+      ],
+      "total_turns": 475,
+      "cost_usd": 9.8233236
+    },
+    "new": {
+      "completed": 9,
+      "valid_native": 9,
+      "passed": 6,
+      "scores": [
+        1.0,
+        1.0,
+        0.9996794871794872,
+        1.0,
+        0.9845619658119658,
+        1.0,
+        1.0,
+        1.0,
+        0.9996794871794872
+      ],
+      "mean_native_score": 0.9982134377967711,
+      "independent_audit_passed": 7,
+      "independent_audit_failed": 2,
+      "input_tokens": 5700111,
+      "output_tokens": 94450,
+      "task_memory_turns": [
+        28,
+        24,
+        23,
+        37,
+        30,
+        38,
+        13,
+        9,
+        14
+      ],
+      "total_turns": 599,
+      "cost_usd": 8.6077462
+    }
+  },
+  "by_task": {
+    "libreoffice_calc/libreoffice_calc_T3": {
+      "old": {
+        "completed": 3,
+        "valid_native": 3,
+        "passed": 3,
+        "scores": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mean_native_score": 1.0,
+        "independent_audit_passed": 3,
+        "independent_audit_failed": 0,
+        "input_tokens": 1138538,
+        "output_tokens": 14983,
+        "task_memory_turns": [
+          12,
+          15,
+          11
+        ],
+        "total_turns": 110,
+        "cost_usd": 1.8282276
+      },
+      "new": {
+        "completed": 3,
+        "valid_native": 3,
+        "passed": 3,
+        "scores": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mean_native_score": 1.0,
+        "independent_audit_passed": 3,
+        "independent_audit_failed": 0,
+        "input_tokens": 1793220,
+        "output_tokens": 26525,
+        "task_memory_turns": [
+          28,
+          24,
+          23
+        ],
+        "total_turns": 192,
+        "cost_usd": 2.6444144
+      }
+    },
+    "libreoffice_impress/libreoffice_impress_T3": {
+      "old": {
+        "completed": 3,
+        "valid_native": 3,
+        "passed": 3,
+        "scores": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mean_native_score": 1.0,
+        "independent_audit_passed": 3,
+        "independent_audit_failed": 0,
+        "input_tokens": 2892560,
+        "output_tokens": 33009,
+        "task_memory_turns": [
+          37,
+          34,
+          33
+        ],
+        "total_turns": 216,
+        "cost_usd": 5.2470284
+      },
+      "new": {
+        "completed": 3,
+        "valid_native": 3,
+        "passed": 3,
+        "scores": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mean_native_score": 1.0,
+        "independent_audit_passed": 3,
+        "independent_audit_failed": 0,
+        "input_tokens": 2223546,
+        "output_tokens": 35622,
+        "task_memory_turns": [
+          37,
+          30,
+          38
+        ],
+        "total_turns": 216,
+        "cost_usd": 3.5358234
+      }
+    },
+    "libreoffice_writer/libreoffice_writer_T4": {
+      "old": {
+        "completed": 3,
+        "valid_native": 3,
+        "passed": 0,
+        "scores": [
+          0.9996794871794872,
+          0.9996794871794872,
+          0.9996794871794872
+        ],
+        "mean_native_score": 0.9996794871794872,
+        "independent_audit_passed": 3,
+        "independent_audit_failed": 0,
+        "input_tokens": 1623463,
+        "output_tokens": 28596,
+        "task_memory_turns": [
+          12,
+          14,
+          11
+        ],
+        "total_turns": 149,
+        "cost_usd": 2.7480675999999997
+      },
+      "new": {
+        "completed": 3,
+        "valid_native": 3,
+        "passed": 0,
+        "scores": [
+          0.9996794871794872,
+          0.9845619658119658,
+          0.9996794871794872
+        ],
+        "mean_native_score": 0.9946403133903133,
+        "independent_audit_passed": 1,
+        "independent_audit_failed": 2,
+        "input_tokens": 1683345,
+        "output_tokens": 32303,
+        "task_memory_turns": [
+          13,
+          9,
+          14
+        ],
+        "total_turns": 191,
+        "cost_usd": 2.4275084
+      }
+    }
+  },
+  "total_actual_cost_usd": 18.4310698,
+  "wall_seconds": 2408.3,
+  "rows": [
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T3",
+      "status": "completed",
+      "score": 1.0,
+      "model": "gpt-6.1-sol",
+      "native_grader_changed": false,
+      "settings": {
+        "model": "gpt-6.1-sol",
+        "max_iterations": 75,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "additional_retries": 10,
+        "reasoning_effort": "medium",
+        "service_tier": "default",
+        "task_wall_deadline": null,
+        "desktop_step_limit": null,
+        "maximum_parallel_tasks": 4,
+        "experience_library": null
+      },
+      "inference_status": "completed",
+      "agent_error": null,
+      "model_requests": 33,
+      "physical_attempts": 33,
+      "desktop_batches": 19,
+      "fatal_api_error": null,
+      "prediction": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "model_verification": {
+        "status": "bounded_checks_passed",
+        "requirements": [
+          {
+            "node_id": "copy",
+            "requirement_id": "goal",
+            "proposition": "Copy Sheet1 as Sheet3 immediately after Sheet1",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "pivot",
+            "requirement_id": "goal",
+            "proposition": "Create revenue by promotion pivot on Sheet2",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "copy",
+            "proposition": "Sheet3 is a copy of Sheet1 and appears immediately after Sheet1.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "pivot",
+            "proposition": "Sheet2 contains a pivot table summing revenue with promotion names across columns.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          }
+        ],
+        "unverified_requirements": [],
+        "unresolved_reviews": [],
+        "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false
+      },
+      "terminal_executed": true,
+      "finish_receipt": {
+        "summary": "Saved the workbook with the revenue pivot on Sheet2 and a copy of Sheet1 named Sheet3 immediately after Sheet1. All requested outcomes were visually verified.",
+        "state_version": 12,
+        "facts_digest": "62d6357cb997dc4944e1ffe8ac0c6452ed8e0d14d55f6043d8f922a57132923a",
+        "status": "bounded_checks_passed",
+        "requirements": [
+          {
+            "node_id": "copy",
+            "requirement_id": "goal",
+            "proposition": "Copy Sheet1 as Sheet3 immediately after Sheet1",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "pivot",
+            "requirement_id": "goal",
+            "proposition": "Create revenue by promotion pivot on Sheet2",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "copy",
+            "proposition": "Sheet3 is a copy of Sheet1 and appears immediately after Sheet1.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "pivot",
+            "proposition": "Sheet2 contains a pivot table summing revenue with promotion names across columns.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          }
+        ],
+        "unverified_requirements": [],
+        "unresolved_reviews": [],
+        "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false,
+        "meaning": "ending does not certify unresolved requirements"
+      },
+      "claim_assurance_counts": {
+        "M": 4,
+        "P": 0
+      },
+      "model_stop_reason": "complete",
+      "terminal_control": "DONE",
+      "wall_seconds": 263.058,
+      "budget_delta": {
+        "physical_attempts": 33,
+        "known_usage_cost_upper_usd": 0.5518653,
+        "unknown_usage_attempts": 0,
+        "inflight_reservations": 0,
+        "cost_exposure_upper_usd": 0.5518653,
+        "input_tokens_known": 340116,
+        "output_tokens_known": 4446
+      },
+      "arm": "old",
+      "repeat": 3,
+      "memory_version": "v7.2-evidence-views",
+      "experience_version": "baseline",
+      "task_memory_turns": 11,
+      "input_tokens": 340116,
+      "output_tokens": 4446,
+      "independent_artifact_audit": {
+        "audit_version": "transfer-instruction-audit-v1",
+        "status": "passed",
+        "passed": true,
+        "checks": {
+          "sheet_order": true,
+          "source_sheet_preserved": true,
+          "copied_sheet_values": true,
+          "pivot_feature_used": true,
+          "promotion_headers_and_totals": true
+        },
+        "coverage": "listed user requirements; not a complete preservation proof"
+      },
+      "cached_input_tokens": 142848,
+      "cache_hit_rate": 0.4199978830751861,
+      "http_statuses": {
+        "200": 33
+      },
+      "cost_usd": 0.5518653
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T3",
+      "status": "completed",
+      "score": 1.0,
+      "model": "gpt-6.1-sol",
+      "native_grader_changed": false,
+      "settings": {
+        "model": "gpt-6.1-sol",
+        "max_iterations": 75,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "additional_retries": 10,
+        "reasoning_effort": "medium",
+        "service_tier": "default",
+        "task_wall_deadline": null,
+        "desktop_step_limit": null,
+        "maximum_parallel_tasks": 4,
+        "experience_library": null
+      },
+      "inference_status": "completed",
+      "agent_error": null,
+      "model_requests": 37,
+      "physical_attempts": 37,
+      "desktop_batches": 21,
+      "fatal_api_error": null,
+      "prediction": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "model_verification": {
+        "status": "bounded_checks_passed",
+        "requirements": [
+          {
+            "node_id": "copy",
+            "requirement_id": "goal",
+            "proposition": "Copy Sheet1 as Sheet3 immediately after Sheet1",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "pivot",
+            "requirement_id": "goal",
+            "proposition": "Create revenue by promotion pivot on Sheet2",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "copy",
+            "proposition": "Sheet3 is a copy of Sheet1 positioned immediately after Sheet1.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "pivot",
+            "proposition": "Sheet2 contains a pivot table summing revenue across promotion-name column headers.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          }
+        ],
+        "unverified_requirements": [],
+        "unresolved_reviews": [],
+        "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false
+      },
+      "terminal_executed": true,
+      "finish_receipt": {
+        "summary": "Created and saved the revenue-by-promotion Pivot Table on Sheet2, with promotion names as column headers. Copied Sheet1 to Sheet3 and positioned it immediately after Sheet1. Both original requirements were visually verified.",
+        "state_version": 12,
+        "facts_digest": "a898ac7ac813ca5e0f35d4dc39e129144b4bf679f5db6106b84c9dcbf550b691",
+        "status": "bounded_checks_passed",
+        "requirements": [
+          {
+            "node_id": "copy",
+            "requirement_id": "goal",
+            "proposition": "Copy Sheet1 as Sheet3 immediately after Sheet1",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "pivot",
+            "requirement_id": "goal",
+            "proposition": "Create revenue by promotion pivot on Sheet2",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "copy",
+            "proposition": "Sheet3 is a copy of Sheet1 positioned immediately after Sheet1.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "pivot",
+            "proposition": "Sheet2 contains a pivot table summing revenue across promotion-name column headers.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          }
+        ],
+        "unverified_requirements": [],
+        "unresolved_reviews": [],
+        "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false,
+        "meaning": "ending does not certify unresolved requirements"
+      },
+      "claim_assurance_counts": {
+        "M": 4,
+        "P": 0
+      },
+      "model_stop_reason": "complete",
+      "terminal_control": "DONE",
+      "wall_seconds": 307.886,
+      "budget_delta": {
+        "physical_attempts": 37,
+        "known_usage_cost_upper_usd": 0.6052213,
+        "unknown_usage_attempts": 0,
+        "inflight_reservations": 0,
+        "cost_exposure_upper_usd": 0.6052213,
+        "input_tokens_known": 381128,
+        "output_tokens_known": 4886
+      },
+      "arm": "old",
+      "repeat": 1,
+      "memory_version": "v7.2-evidence-views",
+      "experience_version": "baseline",
+      "task_memory_turns": 12,
+      "input_tokens": 381128,
+      "output_tokens": 4886,
+      "independent_artifact_audit": {
+        "audit_version": "transfer-instruction-audit-v1",
+        "status": "passed",
+        "passed": true,
+        "checks": {
+          "sheet_order": true,
+          "source_sheet_preserved": true,
+          "copied_sheet_values": true,
+          "pivot_feature_used": true,
+          "promotion_headers_and_totals": true
+        },
+        "coverage": "listed user requirements; not a complete preservation proof"
+      },
+      "cached_input_tokens": 165168,
+      "cache_hit_rate": 0.4333662181734221,
+      "http_statuses": {
+        "200": 37
+      },
+      "cost_usd": 0.6052213
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T3",
+      "status": "completed",
+      "score": 1.0,
+      "model": "gpt-6.1-sol",
+      "native_grader_changed": false,
+      "settings": {
+        "model": "gpt-6.1-sol",
+        "max_iterations": 75,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "additional_retries": 10,
+        "reasoning_effort": "medium",
+        "service_tier": "default",
+        "task_wall_deadline": null,
+        "desktop_step_limit": null,
+        "maximum_parallel_tasks": 4,
+        "experience_library": null
+      },
+      "inference_status": "completed",
+      "agent_error": null,
+      "model_requests": 68,
+      "physical_attempts": 68,
+      "desktop_batches": 33,
+      "fatal_api_error": null,
+      "prediction": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "model_verification": {
+        "status": "bounded_checks_passed",
+        "requirements": [
+          {
+            "node_id": "copy",
+            "requirement_id": "goal",
+            "proposition": "Copy Sheet1 to Sheet3 immediately after Sheet1",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "pivot",
+            "requirement_id": "goal",
+            "proposition": "Create revenue-by-promotion pivot on Sheet2",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "copy",
+            "proposition": "Sheet3 is a copy of Sheet1 positioned immediately after Sheet1.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "pivot",
+            "proposition": "Sheet2 contains a pivot table summing revenue by promotion, promotion names across columns.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          }
+        ],
+        "unverified_requirements": [],
+        "unresolved_reviews": [],
+        "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false
+      },
+      "terminal_executed": true,
+      "finish_receipt": {
+        "summary": "Verified and saved Sheet2 with a pivot table totaling revenue by promotion across columns. Verified Sheet3 as the copy of Sheet1, positioned immediately after Sheet1.",
+        "state_version": 24,
+        "facts_digest": "ebe6b27219d036f012dce954fc7b6f59ffaea6c7429aa8c559805e474318ae20",
+        "status": "bounded_checks_passed",
+        "requirements": [
+          {
+            "node_id": "copy",
+            "requirement_id": "goal",
+            "proposition": "Copy Sheet1 to Sheet3 immediately after Sheet1",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "pivot",
+            "requirement_id": "goal",
+            "proposition": "Create revenue-by-promotion pivot on Sheet2",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "copy",
+            "proposition": "Sheet3 is a copy of Sheet1 positioned immediately after Sheet1.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "pivot",
+            "proposition": "Sheet2 contains a pivot table summing revenue by promotion, promotion names across columns.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          }
+        ],
+        "unverified_requirements": [],
+        "unresolved_reviews": [],
+        "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false,
+        "meaning": "ending does not certify unresolved requirements"
+      },
+      "claim_assurance_counts": {
+        "M": 4,
+        "P": 0
+      },
+      "model_stop_reason": "complete",
+      "terminal_control": "DONE",
+      "wall_seconds": 541.721,
+      "budget_delta": {
+        "physical_attempts": 68,
+        "known_usage_cost_upper_usd": 0.9321843,
+        "unknown_usage_attempts": 0,
+        "inflight_reservations": 0,
+        "cost_exposure_upper_usd": 0.9321843,
+        "input_tokens_known": 632071,
+        "output_tokens_known": 9002
+      },
+      "arm": "new",
+      "repeat": 1,
+      "memory_version": "v7.2-evidence-compact-projection",
+      "experience_version": "writer-footer-v1",
+      "task_memory_turns": 28,
+      "input_tokens": 632071,
+      "output_tokens": 9002,
+      "independent_artifact_audit": {
+        "audit_version": "transfer-instruction-audit-v1",
+        "status": "passed",
+        "passed": true,
+        "checks": {
+          "sheet_order": true,
+          "source_sheet_preserved": true,
+          "copied_sheet_values": true,
+          "pivot_feature_used": true,
+          "promotion_headers_and_totals": true
+        },
+        "coverage": "listed user requirements; not a complete preservation proof"
+      },
+      "cached_input_tokens": 307463,
+      "cache_hit_rate": 0.4864374413633911,
+      "http_statuses": {
+        "200": 68
+      },
+      "cost_usd": 0.9321843
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T3",
+      "status": "completed",
+      "score": 1.0,
+      "model": "gpt-6.1-sol",
+      "native_grader_changed": false,
+      "settings": {
+        "model": "gpt-6.1-sol",
+        "max_iterations": 75,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "additional_retries": 10,
+        "reasoning_effort": "medium",
+        "service_tier": "default",
+        "task_wall_deadline": null,
+        "desktop_step_limit": null,
+        "maximum_parallel_tasks": 4,
+        "experience_library": null
+      },
+      "inference_status": "completed",
+      "agent_error": null,
+      "model_requests": 72,
+      "physical_attempts": 72,
+      "desktop_batches": 44,
+      "fatal_api_error": null,
+      "prediction": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Create revenue pivot on Sheet2 [proof invalidated: desktop action: *, workbook.Sheet3, workbook.sheet_order]; copy: Sheet3 is a copy of Sheet1 positioned immediately after Sheet1. [unassessed or invalidated requirement]; pivot: Sheet2 contains pivot with promotion names as columns and summed revenue. [unassessed or invalidated requirement]; goal: Resolve unexpected whole sheet selection and inspect pivot [Context anchor is absent in this captured view; observe the intended view again, not every original required view has sufficient evidence]\nUnresolved goal review/dependencies: [{\"node_id\": \"pivot\", \"issues\": [\"child requirements remain unconfirmed\"]}]\nOpen graph repair/review nodes: {\"repairs\": [\"pivot_selection_repair\"], \"reviews\": []}",
+      "model_verification": {
+        "status": "ended_with_unverified_requirements",
+        "requirements": [
+          {
+            "node_id": "copy",
+            "requirement_id": "goal",
+            "proposition": "Copy Sheet1 as Sheet3 immediately after Sheet1",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "pivot",
+            "requirement_id": "goal",
+            "proposition": "Create revenue pivot on Sheet2",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, workbook.Sheet3, workbook.sheet_order"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "copy",
+            "proposition": "Sheet3 is a copy of Sheet1 positioned immediately after Sheet1.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "pivot",
+            "proposition": "Sheet2 contains pivot with promotion names as columns and summed revenue.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "pivot_selection_repair",
+            "requirement_id": "goal",
+            "proposition": "Resolve unexpected whole sheet selection and inspect pivot",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "Context anchor is absent in this captured view; observe the intended view again",
+              "not every original required view has sufficient evidence"
+            ]
+          },
+          {
+            "node_id": "caption_repair",
+            "requirement_id": "goal",
+            "proposition": "Restore pivot caption and confirm pivot structure",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          }
+        ],
+        "unverified_requirements": [
+          {
+            "node_id": "pivot",
+            "requirement_id": "goal",
+            "proposition": "Create revenue pivot on Sheet2",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, workbook.Sheet3, workbook.sheet_order"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "copy",
+            "proposition": "Sheet3 is a copy of Sheet1 positioned immediately after Sheet1.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "pivot",
+            "proposition": "Sheet2 contains pivot with promotion names as columns and summed revenue.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "pivot_selection_repair",
+            "requirement_id": "goal",
+            "proposition": "Resolve unexpected whole sheet selection and inspect pivot",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "Context anchor is absent in this captured view; observe the intended view again",
+              "not every original required view has sufficient evidence"
+            ]
+          }
+        ],
+        "unresolved_reviews": [
+          {
+            "node_id": "pivot",
+            "issues": [
+              "child requirements remain unconfirmed"
+            ]
+          }
+        ],
+        "user_visible_text": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Create revenue pivot on Sheet2 [proof invalidated: desktop action: *, workbook.Sheet3, workbook.sheet_order]; copy: Sheet3 is a copy of Sheet1 positioned immediately after Sheet1. [unassessed or invalidated requirement]; pivot: Sheet2 contains pivot with promotion names as columns and summed revenue. [unassessed or invalidated requirement]; goal: Resolve unexpected whole sheet selection and inspect pivot [Context anchor is absent in this captured view; observe the intended view again, not every original required view has sufficient evidence]\nUnresolved goal review/dependencies: [{\"node_id\": \"pivot\", \"issues\": [\"child requirements remain unconfirmed\"]}]\nOpen graph repair/review nodes: {\"repairs\": [\"pivot_selection_repair\"], \"reviews\": []}",
+        "external_verification": false,
+        "open_repair_nodes": [
+          "pivot_selection_repair"
+        ],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false
+      },
+      "terminal_executed": true,
+      "finish_receipt": {
+        "summary": "Workbook shows Sheet2 promotion revenue pivot: Fall Kite Event 46190.74, Festival of Flight 49433.40, None 82215.01, total 177839.15. Sheet3 copy was verified and appears immediately after Sheet1. Caption restoration verified. Final parent verification remains incomplete because the original Sheet2 tab tracking anchor moved after insertion of Sheet3; selection repair evidence and root coverage were not accepted before the request budget ended.",
+        "state_version": 33,
+        "facts_digest": "5019c4ec4b5be1f5a64fc8669f3fb6c2c9a56788fe852e0f47c906c9847070a5",
+        "status": "ended_with_unverified_requirements",
+        "requirements": [
+          {
+            "node_id": "copy",
+            "requirement_id": "goal",
+            "proposition": "Copy Sheet1 as Sheet3 immediately after Sheet1",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "pivot",
+            "requirement_id": "goal",
+            "proposition": "Create revenue pivot on Sheet2",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, workbook.Sheet3, workbook.sheet_order"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "copy",
+            "proposition": "Sheet3 is a copy of Sheet1 positioned immediately after Sheet1.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "pivot",
+            "proposition": "Sheet2 contains pivot with promotion names as columns and summed revenue.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "pivot_selection_repair",
+            "requirement_id": "goal",
+            "proposition": "Resolve unexpected whole sheet selection and inspect pivot",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "Context anchor is absent in this captured view; observe the intended view again",
+              "not every original required view has sufficient evidence"
+            ]
+          },
+          {
+            "node_id": "caption_repair",
+            "requirement_id": "goal",
+            "proposition": "Restore pivot caption and confirm pivot structure",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          }
+        ],
+        "unverified_requirements": [
+          {
+            "node_id": "pivot",
+            "requirement_id": "goal",
+            "proposition": "Create revenue pivot on Sheet2",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, workbook.Sheet3, workbook.sheet_order"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "copy",
+            "proposition": "Sheet3 is a copy of Sheet1 positioned immediately after Sheet1.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "pivot",
+            "proposition": "Sheet2 contains pivot with promotion names as columns and summed revenue.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "pivot_selection_repair",
+            "requirement_id": "goal",
+            "proposition": "Resolve unexpected whole sheet selection and inspect pivot",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "Context anchor is absent in this captured view; observe the intended view again",
+              "not every original required view has sufficient evidence"
+            ]
+          }
+        ],
+        "unresolved_reviews": [
+          {
+            "node_id": "pivot",
+            "issues": [
+              "child requirements remain unconfirmed"
+            ]
+          }
+        ],
+        "user_visible_text": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Create revenue pivot on Sheet2 [proof invalidated: desktop action: *, workbook.Sheet3, workbook.sheet_order]; copy: Sheet3 is a copy of Sheet1 positioned immediately after Sheet1. [unassessed or invalidated requirement]; pivot: Sheet2 contains pivot with promotion names as columns and summed revenue. [unassessed or invalidated requirement]; goal: Resolve unexpected whole sheet selection and inspect pivot [Context anchor is absent in this captured view; observe the intended view again, not every original required view has sufficient evidence]\nUnresolved goal review/dependencies: [{\"node_id\": \"pivot\", \"issues\": [\"child requirements remain unconfirmed\"]}]\nOpen graph repair/review nodes: {\"repairs\": [\"pivot_selection_repair\"], \"reviews\": []}",
+        "external_verification": false,
+        "open_repair_nodes": [
+          "pivot_selection_repair"
+        ],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false,
+        "meaning": "ending does not certify unresolved requirements"
+      },
+      "claim_assurance_counts": {
+        "M": 2,
+        "P": 0
+      },
+      "model_stop_reason": "budget_limit",
+      "terminal_control": "DONE",
+      "wall_seconds": 628.25,
+      "budget_delta": {
+        "physical_attempts": 72,
+        "known_usage_cost_upper_usd": 1.0140828,
+        "unknown_usage_attempts": 0,
+        "inflight_reservations": 0,
+        "cost_exposure_upper_usd": 1.0140828,
+        "input_tokens_known": 682436,
+        "output_tokens_known": 10108
+      },
+      "arm": "new",
+      "repeat": 3,
+      "memory_version": "v7.2-evidence-compact-projection",
+      "experience_version": "writer-footer-v1",
+      "task_memory_turns": 23,
+      "input_tokens": 682436,
+      "output_tokens": 10108,
+      "independent_artifact_audit": {
+        "audit_version": "transfer-instruction-audit-v1",
+        "status": "passed",
+        "passed": true,
+        "checks": {
+          "sheet_order": true,
+          "source_sheet_preserved": true,
+          "copied_sheet_values": true,
+          "pivot_feature_used": true,
+          "promotion_headers_and_totals": true
+        },
+        "coverage": "listed user requirements; not a complete preservation proof"
+      },
+      "cached_input_tokens": 330408,
+      "cache_hit_rate": 0.4841596867691622,
+      "http_statuses": {
+        "200": 72
+      },
+      "cost_usd": 1.0140828
+    },
+    {
+      "task": "libreoffice_impress/libreoffice_impress_T3",
+      "status": "completed",
+      "score": 1.0,
+      "model": "gpt-6.1-sol",
+      "native_grader_changed": false,
+      "settings": {
+        "model": "gpt-6.1-sol",
+        "max_iterations": 75,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "additional_retries": 10,
+        "reasoning_effort": "medium",
+        "service_tier": "default",
+        "task_wall_deadline": null,
+        "desktop_step_limit": null,
+        "maximum_parallel_tasks": 4,
+        "experience_library": null
+      },
+      "inference_status": "completed",
+      "agent_error": null,
+      "model_requests": 71,
+      "physical_attempts": 71,
+      "desktop_batches": 29,
+      "fatal_api_error": null,
+      "prediction": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Format all slide 1 text and title [proof invalidated: desktop action: *, slide4.table]; bold: All slide 1 text is bold. [unassessed or invalidated requirement]; title: Slide 1 title has 44pt size and underline. [unassessed or invalidated requirement]; goal: Inspect title formatting without selecting all slide objects [proof invalidated: desktop action: *, slide4.table]\nUnresolved goal review/dependencies: [{\"node_id\": \"task\", \"issues\": [\"child requirements remain unconfirmed\"]}, {\"node_id\": \"slide1\", \"issues\": [\"child requirements remain unconfirmed\"]}]\nOpen graph repair/review nodes: {\"repairs\": [\"title_repair\"], \"reviews\": []}",
+      "model_verification": {
+        "status": "ended_with_unverified_requirements",
+        "requirements": [
+          {
+            "node_id": "slide1",
+            "requirement_id": "goal",
+            "proposition": "Format all slide 1 text and title",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table"
+            ]
+          },
+          {
+            "node_id": "slide4",
+            "requirement_id": "goal",
+            "proposition": "Update slide 4 table header",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "bold",
+            "proposition": "All slide 1 text is bold.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "row",
+            "proposition": "Slide 4 table first row contains T1, T2, T3, T4 in order.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "title",
+            "proposition": "Slide 1 title has 44pt size and underline.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "title_repair",
+            "requirement_id": "goal",
+            "proposition": "Inspect title formatting without selecting all slide objects",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table"
+            ]
+          }
+        ],
+        "unverified_requirements": [
+          {
+            "node_id": "slide1",
+            "requirement_id": "goal",
+            "proposition": "Format all slide 1 text and title",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "bold",
+            "proposition": "All slide 1 text is bold.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "title",
+            "proposition": "Slide 1 title has 44pt size and underline.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "title_repair",
+            "requirement_id": "goal",
+            "proposition": "Inspect title formatting without selecting all slide objects",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table"
+            ]
+          }
+        ],
+        "unresolved_reviews": [
+          {
+            "node_id": "task",
+            "issues": [
+              "child requirements remain unconfirmed"
+            ]
+          },
+          {
+            "node_id": "slide1",
+            "issues": [
+              "child requirements remain unconfirmed"
+            ]
+          }
+        ],
+        "user_visible_text": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Format all slide 1 text and title [proof invalidated: desktop action: *, slide4.table]; bold: All slide 1 text is bold. [unassessed or invalidated requirement]; title: Slide 1 title has 44pt size and underline. [unassessed or invalidated requirement]; goal: Inspect title formatting without selecting all slide objects [proof invalidated: desktop action: *, slide4.table]\nUnresolved goal review/dependencies: [{\"node_id\": \"task\", \"issues\": [\"child requirements remain unconfirmed\"]}, {\"node_id\": \"slide1\", \"issues\": [\"child requirements remain unconfirmed\"]}]\nOpen graph repair/review nodes: {\"repairs\": [\"title_repair\"], \"reviews\": []}",
+        "external_verification": false,
+        "open_repair_nodes": [
+          "title_repair"
+        ],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false
+      },
+      "terminal_executed": true,
+      "finish_receipt": {
+        "summary": "The table header on slide 4 is verified as T1, T2, T3, T4. Slide 1 text and title formatting were edited and saved, but fresh verification of all bold text and the 44 pt underlined title remains incomplete.",
+        "state_version": 25,
+        "facts_digest": "97603d89d4864b9ff0966f4f41dd2d0cd8967b9788775cb631ae959256168a9f",
+        "status": "ended_with_unverified_requirements",
+        "requirements": [
+          {
+            "node_id": "slide1",
+            "requirement_id": "goal",
+            "proposition": "Format all slide 1 text and title",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table"
+            ]
+          },
+          {
+            "node_id": "slide4",
+            "requirement_id": "goal",
+            "proposition": "Update slide 4 table header",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "bold",
+            "proposition": "All slide 1 text is bold.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "row",
+            "proposition": "Slide 4 table first row contains T1, T2, T3, T4 in order.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "title",
+            "proposition": "Slide 1 title has 44pt size and underline.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "title_repair",
+            "requirement_id": "goal",
+            "proposition": "Inspect title formatting without selecting all slide objects",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table"
+            ]
+          }
+        ],
+        "unverified_requirements": [
+          {
+            "node_id": "slide1",
+            "requirement_id": "goal",
+            "proposition": "Format all slide 1 text and title",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "bold",
+            "proposition": "All slide 1 text is bold.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "title",
+            "proposition": "Slide 1 title has 44pt size and underline.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "title_repair",
+            "requirement_id": "goal",
+            "proposition": "Inspect title formatting without selecting all slide objects",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table"
+            ]
+          }
+        ],
+        "unresolved_reviews": [
+          {
+            "node_id": "task",
+            "issues": [
+              "child requirements remain unconfirmed"
+            ]
+          },
+          {
+            "node_id": "slide1",
+            "issues": [
+              "child requirements remain unconfirmed"
+            ]
+          }
+        ],
+        "user_visible_text": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Format all slide 1 text and title [proof invalidated: desktop action: *, slide4.table]; bold: All slide 1 text is bold. [unassessed or invalidated requirement]; title: Slide 1 title has 44pt size and underline. [unassessed or invalidated requirement]; goal: Inspect title formatting without selecting all slide objects [proof invalidated: desktop action: *, slide4.table]\nUnresolved goal review/dependencies: [{\"node_id\": \"task\", \"issues\": [\"child requirements remain unconfirmed\"]}, {\"node_id\": \"slide1\", \"issues\": [\"child requirements remain unconfirmed\"]}]\nOpen graph repair/review nodes: {\"repairs\": [\"title_repair\"], \"reviews\": []}",
+        "external_verification": false,
+        "open_repair_nodes": [
+          "title_repair"
+        ],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false,
+        "meaning": "ending does not certify unresolved requirements"
+      },
+      "claim_assurance_counts": {
+        "M": 2,
+        "P": 0
+      },
+      "model_stop_reason": "budget_limit",
+      "terminal_control": "DONE",
+      "wall_seconds": 492.779,
+      "budget_delta": {
+        "physical_attempts": 71,
+        "known_usage_cost_upper_usd": 1.7279454,
+        "unknown_usage_attempts": 0,
+        "inflight_reservations": 0,
+        "cost_exposure_upper_usd": 1.7279454,
+        "input_tokens_known": 950627,
+        "output_tokens_known": 11215
+      },
+      "arm": "old",
+      "repeat": 1,
+      "memory_version": "v7.2-evidence-views",
+      "experience_version": "baseline",
+      "task_memory_turns": 37,
+      "input_tokens": 950627,
+      "output_tokens": 11215,
+      "independent_artifact_audit": {
+        "audit_version": "transfer-instruction-audit-v1",
+        "status": "passed",
+        "passed": true,
+        "checks": {
+          "slide4_table_header": true,
+          "slide1_all_text_bold": true,
+          "title_44pt": true,
+          "title_underlined": true
+        },
+        "coverage": "listed user requirements; not a complete preservation proof"
+      },
+      "cached_input_tokens": 316944,
+      "cache_hit_rate": 0.3334052157155225,
+      "http_statuses": {
+        "200": 71
+      },
+      "cost_usd": 1.7279454
+    },
+    {
+      "task": "libreoffice_impress/libreoffice_impress_T3",
+      "status": "completed",
+      "score": 1.0,
+      "model": "gpt-6.1-sol",
+      "native_grader_changed": false,
+      "settings": {
+        "model": "gpt-6.1-sol",
+        "max_iterations": 75,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "additional_retries": 10,
+        "reasoning_effort": "medium",
+        "service_tier": "default",
+        "task_wall_deadline": null,
+        "desktop_step_limit": null,
+        "maximum_parallel_tasks": 4,
+        "experience_library": null
+      },
+      "inference_status": "completed",
+      "agent_error": null,
+      "model_requests": 72,
+      "physical_attempts": 72,
+      "desktop_batches": 29,
+      "fatal_api_error": null,
+      "prediction": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Format slide 1 text bold and title 44pt underlined [proof invalidated: desktop action: *, slide4.table]; goal: Replace slide 4 table first row [Context anchor is absent in this captured view; observe the intended view again, not every original required view has sufficient evidence]; bold: All slide 1 text is bold [proof invalidated: desktop action: *, slide4.table]; table: Slide 4 table first row reads T1 T2 T3 T4 [unassessed or invalidated requirement]; title: Slide 1 title is 44pt and underlined [proof invalidated: desktop action: *, slide4.table]\nUnresolved goal review/dependencies: [{\"node_id\": \"task\", \"issues\": [\"child requirements remain unconfirmed\", \"root original-goal review is missing or incomplete\"]}]",
+      "model_verification": {
+        "status": "ended_with_unverified_requirements",
+        "requirements": [
+          {
+            "node_id": "slide1",
+            "requirement_id": "goal",
+            "proposition": "Format slide 1 text bold and title 44pt underlined",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table"
+            ]
+          },
+          {
+            "node_id": "slide4",
+            "requirement_id": "goal",
+            "proposition": "Replace slide 4 table first row",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "Context anchor is absent in this captured view; observe the intended view again",
+              "not every original required view has sufficient evidence"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "bold",
+            "proposition": "All slide 1 text is bold",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "Slide 4 table first row reads T1 T2 T3 T4",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "title",
+            "proposition": "Slide 1 title is 44pt and underlined",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table"
+            ]
+          }
+        ],
+        "unverified_requirements": [
+          {
+            "node_id": "slide1",
+            "requirement_id": "goal",
+            "proposition": "Format slide 1 text bold and title 44pt underlined",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table"
+            ]
+          },
+          {
+            "node_id": "slide4",
+            "requirement_id": "goal",
+            "proposition": "Replace slide 4 table first row",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "Context anchor is absent in this captured view; observe the intended view again",
+              "not every original required view has sufficient evidence"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "bold",
+            "proposition": "All slide 1 text is bold",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "Slide 4 table first row reads T1 T2 T3 T4",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "title",
+            "proposition": "Slide 1 title is 44pt and underlined",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table"
+            ]
+          }
+        ],
+        "unresolved_reviews": [
+          {
+            "node_id": "task",
+            "issues": [
+              "child requirements remain unconfirmed",
+              "root original-goal review is missing or incomplete"
+            ]
+          }
+        ],
+        "user_visible_text": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Format slide 1 text bold and title 44pt underlined [proof invalidated: desktop action: *, slide4.table]; goal: Replace slide 4 table first row [Context anchor is absent in this captured view; observe the intended view again, not every original required view has sufficient evidence]; bold: All slide 1 text is bold [proof invalidated: desktop action: *, slide4.table]; table: Slide 4 table first row reads T1 T2 T3 T4 [unassessed or invalidated requirement]; title: Slide 1 title is 44pt and underlined [proof invalidated: desktop action: *, slide4.table]\nUnresolved goal review/dependencies: [{\"node_id\": \"task\", \"issues\": [\"child requirements remain unconfirmed\", \"root original-goal review is missing or incomplete\"]}]",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false
+      },
+      "terminal_executed": true,
+      "finish_receipt": {
+        "summary": "The visible slide4 header reads T1, T2, T3, T4. Earlier work formatted slide1, but final formal verification of slide1 and fixed-view verification of slide4 remain unconfirmed within the request budget.",
+        "state_version": 23,
+        "facts_digest": "f4de99d375bc7fa7dabd9fd0baa0384fe8ba2530f826236409970bb7fbb94b6a",
+        "status": "ended_with_unverified_requirements",
+        "requirements": [
+          {
+            "node_id": "slide1",
+            "requirement_id": "goal",
+            "proposition": "Format slide 1 text bold and title 44pt underlined",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table"
+            ]
+          },
+          {
+            "node_id": "slide4",
+            "requirement_id": "goal",
+            "proposition": "Replace slide 4 table first row",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "Context anchor is absent in this captured view; observe the intended view again",
+              "not every original required view has sufficient evidence"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "bold",
+            "proposition": "All slide 1 text is bold",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "Slide 4 table first row reads T1 T2 T3 T4",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "title",
+            "proposition": "Slide 1 title is 44pt and underlined",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table"
+            ]
+          }
+        ],
+        "unverified_requirements": [
+          {
+            "node_id": "slide1",
+            "requirement_id": "goal",
+            "proposition": "Format slide 1 text bold and title 44pt underlined",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table"
+            ]
+          },
+          {
+            "node_id": "slide4",
+            "requirement_id": "goal",
+            "proposition": "Replace slide 4 table first row",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "Context anchor is absent in this captured view; observe the intended view again",
+              "not every original required view has sufficient evidence"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "bold",
+            "proposition": "All slide 1 text is bold",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "Slide 4 table first row reads T1 T2 T3 T4",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "title",
+            "proposition": "Slide 1 title is 44pt and underlined",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table"
+            ]
+          }
+        ],
+        "unresolved_reviews": [
+          {
+            "node_id": "task",
+            "issues": [
+              "child requirements remain unconfirmed",
+              "root original-goal review is missing or incomplete"
+            ]
+          }
+        ],
+        "user_visible_text": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Format slide 1 text bold and title 44pt underlined [proof invalidated: desktop action: *, slide4.table]; goal: Replace slide 4 table first row [Context anchor is absent in this captured view; observe the intended view again, not every original required view has sufficient evidence]; bold: All slide 1 text is bold [proof invalidated: desktop action: *, slide4.table]; table: Slide 4 table first row reads T1 T2 T3 T4 [unassessed or invalidated requirement]; title: Slide 1 title is 44pt and underlined [proof invalidated: desktop action: *, slide4.table]\nUnresolved goal review/dependencies: [{\"node_id\": \"task\", \"issues\": [\"child requirements remain unconfirmed\", \"root original-goal review is missing or incomplete\"]}]",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false,
+        "meaning": "ending does not certify unresolved requirements"
+      },
+      "claim_assurance_counts": {
+        "M": 0,
+        "P": 0
+      },
+      "model_stop_reason": "budget_limit",
+      "terminal_control": "DONE",
+      "wall_seconds": 595.626,
+      "budget_delta": {
+        "physical_attempts": 72,
+        "known_usage_cost_upper_usd": 1.0673103,
+        "unknown_usage_attempts": 0,
+        "inflight_reservations": 0,
+        "cost_exposure_upper_usd": 1.0673103,
+        "input_tokens_known": 700615,
+        "output_tokens_known": 10886
+      },
+      "arm": "new",
+      "repeat": 1,
+      "memory_version": "v7.2-evidence-compact-projection",
+      "experience_version": "writer-footer-v1",
+      "task_memory_turns": 37,
+      "input_tokens": 700615,
+      "output_tokens": 10886,
+      "independent_artifact_audit": {
+        "audit_version": "transfer-instruction-audit-v1",
+        "status": "passed",
+        "passed": true,
+        "checks": {
+          "slide4_table_header": true,
+          "slide1_all_text_bold": true,
+          "title_44pt": true,
+          "title_underlined": true
+        },
+        "coverage": "listed user requirements; not a complete preservation proof"
+      },
+      "cached_input_tokens": 330408,
+      "cache_hit_rate": 0.4715970968363509,
+      "http_statuses": {
+        "200": 72
+      },
+      "cost_usd": 1.0673103
+    },
+    {
+      "task": "libreoffice_impress/libreoffice_impress_T3",
+      "status": "completed",
+      "score": 1.0,
+      "model": "gpt-6.1-sol",
+      "native_grader_changed": false,
+      "settings": {
+        "model": "gpt-6.1-sol",
+        "max_iterations": 75,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "additional_retries": 10,
+        "reasoning_effort": "medium",
+        "service_tier": "default",
+        "task_wall_deadline": null,
+        "desktop_step_limit": null,
+        "maximum_parallel_tasks": 4,
+        "experience_library": null
+      },
+      "inference_status": "completed",
+      "agent_error": null,
+      "model_requests": 73,
+      "physical_attempts": 73,
+      "desktop_batches": 31,
+      "fatal_api_error": null,
+      "prediction": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "model_verification": {
+        "status": "bounded_checks_passed",
+        "requirements": [
+          {
+            "node_id": "slide1",
+            "requirement_id": "goal",
+            "proposition": "Format all slide 1 text and its title",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "slide4",
+            "requirement_id": "goal",
+            "proposition": "Replace slide 4 table header labels",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "bold",
+            "proposition": "All slide 1 text is bold.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "Slide 4 table first row contains T1, T2, T3, T4 in order.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "title",
+            "proposition": "Slide 1 title is 44 pt and underlined.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "repair4",
+            "requirement_id": "goal",
+            "proposition": "Correct the four table header cells individually",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "repair_navigation",
+            "requirement_id": "goal",
+            "proposition": "Select the correct remaining header cells and replace their labels",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          }
+        ],
+        "unverified_requirements": [],
+        "unresolved_reviews": [],
+        "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false
+      },
+      "terminal_executed": true,
+      "finish_receipt": {
+        "summary": "Verified table headers T1, T2, T3, T4 on slide 4, all slide 1 text bold, and slide 1 title 44 pt and underlined. No further edits made.",
+        "state_version": 26,
+        "facts_digest": "b3bc480b8abcc148c0813b56bf394d24394fe6ace2a7b1d16a3e577bff455151",
+        "status": "bounded_checks_passed",
+        "requirements": [
+          {
+            "node_id": "slide1",
+            "requirement_id": "goal",
+            "proposition": "Format all slide 1 text and its title",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "slide4",
+            "requirement_id": "goal",
+            "proposition": "Replace slide 4 table header labels",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "bold",
+            "proposition": "All slide 1 text is bold.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "Slide 4 table first row contains T1, T2, T3, T4 in order.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "title",
+            "proposition": "Slide 1 title is 44 pt and underlined.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "repair4",
+            "requirement_id": "goal",
+            "proposition": "Correct the four table header cells individually",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "repair_navigation",
+            "requirement_id": "goal",
+            "proposition": "Select the correct remaining header cells and replace their labels",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          }
+        ],
+        "unverified_requirements": [],
+        "unresolved_reviews": [],
+        "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false,
+        "meaning": "ending does not certify unresolved requirements"
+      },
+      "claim_assurance_counts": {
+        "M": 7,
+        "P": 0
+      },
+      "model_stop_reason": "complete",
+      "terminal_control": "DONE",
+      "wall_seconds": 499.241,
+      "budget_delta": {
+        "physical_attempts": 73,
+        "known_usage_cost_upper_usd": 1.9149977,
+        "unknown_usage_attempts": 0,
+        "inflight_reservations": 0,
+        "cost_exposure_upper_usd": 1.9149977,
+        "input_tokens_known": 1033136,
+        "output_tokens_known": 11436
+      },
+      "arm": "old",
+      "repeat": 3,
+      "memory_version": "v7.2-evidence-views",
+      "experience_version": "baseline",
+      "task_memory_turns": 33,
+      "input_tokens": 1033136,
+      "output_tokens": 11436,
+      "independent_artifact_audit": {
+        "audit_version": "transfer-instruction-audit-v1",
+        "status": "passed",
+        "passed": true,
+        "checks": {
+          "slide4_table_header": true,
+          "slide1_all_text_bold": true,
+          "title_44pt": true,
+          "title_underlined": true
+        },
+        "coverage": "listed user requirements; not a complete preservation proof"
+      },
+      "cached_input_tokens": 325872,
+      "cache_hit_rate": 0.3154202350900559,
+      "http_statuses": {
+        "200": 73
+      },
+      "cost_usd": 1.9149977
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T3",
+      "status": "completed",
+      "score": 1.0,
+      "model": "gpt-6.1-sol",
+      "native_grader_changed": false,
+      "settings": {
+        "model": "gpt-6.1-sol",
+        "max_iterations": 75,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "additional_retries": 10,
+        "reasoning_effort": "medium",
+        "service_tier": "default",
+        "task_wall_deadline": null,
+        "desktop_step_limit": null,
+        "maximum_parallel_tasks": 4,
+        "experience_library": null
+      },
+      "inference_status": "completed",
+      "agent_error": null,
+      "model_requests": 52,
+      "physical_attempts": 52,
+      "desktop_batches": 24,
+      "fatal_api_error": null,
+      "prediction": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "model_verification": {
+        "status": "bounded_checks_passed",
+        "requirements": [
+          {
+            "node_id": "copy",
+            "requirement_id": "goal",
+            "proposition": "Copy Sheet1 as Sheet3 immediately after original",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "pivot",
+            "requirement_id": "goal",
+            "proposition": "Create revenue pivot in Sheet2",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "copy",
+            "proposition": "Sheet3 is a copied Sheet1 and sits immediately after Sheet1.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "pivot",
+            "proposition": "Sheet2 contains a pivot table summing revenue grouped horizontally by promotion type.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          }
+        ],
+        "unverified_requirements": [],
+        "unresolved_reviews": [],
+        "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false
+      },
+      "terminal_executed": true,
+      "finish_receipt": {
+        "summary": "Created and verified the promotion-column revenue pivot in Sheet2. Copied Sheet1 to Sheet3 and verified Sheet3 is immediately after Sheet1. Workbook saved.",
+        "state_version": 13,
+        "facts_digest": "34538764c6f847f49a8b1a971a0b2d430375fe2d5c27b68387d518704cf396d3",
+        "status": "bounded_checks_passed",
+        "requirements": [
+          {
+            "node_id": "copy",
+            "requirement_id": "goal",
+            "proposition": "Copy Sheet1 as Sheet3 immediately after original",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "pivot",
+            "requirement_id": "goal",
+            "proposition": "Create revenue pivot in Sheet2",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "copy",
+            "proposition": "Sheet3 is a copied Sheet1 and sits immediately after Sheet1.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "pivot",
+            "proposition": "Sheet2 contains a pivot table summing revenue grouped horizontally by promotion type.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          }
+        ],
+        "unverified_requirements": [],
+        "unresolved_reviews": [],
+        "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false,
+        "meaning": "ending does not certify unresolved requirements"
+      },
+      "claim_assurance_counts": {
+        "M": 4,
+        "P": 0
+      },
+      "model_stop_reason": "complete",
+      "terminal_control": "DONE",
+      "wall_seconds": 374.226,
+      "budget_delta": {
+        "physical_attempts": 52,
+        "known_usage_cost_upper_usd": 0.6981473,
+        "unknown_usage_attempts": 0,
+        "inflight_reservations": 0,
+        "cost_exposure_upper_usd": 0.6981473,
+        "input_tokens_known": 478713,
+        "output_tokens_known": 7415
+      },
+      "arm": "new",
+      "repeat": 2,
+      "memory_version": "v7.2-evidence-compact-projection",
+      "experience_version": "writer-footer-v1",
+      "task_memory_turns": 24,
+      "input_tokens": 478713,
+      "output_tokens": 7415,
+      "independent_artifact_audit": {
+        "audit_version": "transfer-instruction-audit-v1",
+        "status": "passed",
+        "passed": true,
+        "checks": {
+          "sheet_order": true,
+          "source_sheet_preserved": true,
+          "copied_sheet_values": true,
+          "pivot_feature_used": true,
+          "promotion_headers_and_totals": true
+        },
+        "coverage": "listed user requirements; not a complete preservation proof"
+      },
+      "cached_input_tokens": 238628,
+      "cache_hit_rate": 0.4984782113709049,
+      "http_statuses": {
+        "200": 52
+      },
+      "cost_usd": 0.6981473
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T3",
+      "status": "completed",
+      "score": 1.0,
+      "model": "gpt-6.1-sol",
+      "native_grader_changed": false,
+      "settings": {
+        "model": "gpt-6.1-sol",
+        "max_iterations": 75,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "additional_retries": 10,
+        "reasoning_effort": "medium",
+        "service_tier": "default",
+        "task_wall_deadline": null,
+        "desktop_step_limit": null,
+        "maximum_parallel_tasks": 4,
+        "experience_library": null
+      },
+      "inference_status": "completed",
+      "agent_error": null,
+      "model_requests": 40,
+      "physical_attempts": 40,
+      "desktop_batches": 22,
+      "fatal_api_error": null,
+      "prediction": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "model_verification": {
+        "status": "bounded_checks_passed",
+        "requirements": [
+          {
+            "node_id": "copy",
+            "requirement_id": "goal",
+            "proposition": "Copy Sheet1 to Sheet3 immediately after Sheet1",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "pivot",
+            "requirement_id": "goal",
+            "proposition": "Create revenue pivot on Sheet2",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "copy",
+            "proposition": "Sheet3 is a copy of Sheet1 and immediately follows Sheet1.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "pivot",
+            "proposition": "Sheet2 contains a pivot table summing revenue with promotion types across columns.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          }
+        ],
+        "unverified_requirements": [],
+        "unresolved_reviews": [],
+        "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false
+      },
+      "terminal_executed": true,
+      "finish_receipt": {
+        "summary": "Created and saved the revenue Pivot Table on Sheet2 with promotion names as column headers. Copied Sheet1 to Sheet3 and positioned it immediately after Sheet1. Both original requirements were visually verified.",
+        "state_version": 13,
+        "facts_digest": "3e2c504b7cb077426fe4baab6989efab13e7113f3e31d98e043f058ddee00ab1",
+        "status": "bounded_checks_passed",
+        "requirements": [
+          {
+            "node_id": "copy",
+            "requirement_id": "goal",
+            "proposition": "Copy Sheet1 to Sheet3 immediately after Sheet1",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "pivot",
+            "requirement_id": "goal",
+            "proposition": "Create revenue pivot on Sheet2",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "copy",
+            "proposition": "Sheet3 is a copy of Sheet1 and immediately follows Sheet1.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "pivot",
+            "proposition": "Sheet2 contains a pivot table summing revenue with promotion types across columns.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          }
+        ],
+        "unverified_requirements": [],
+        "unresolved_reviews": [],
+        "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false,
+        "meaning": "ending does not certify unresolved requirements"
+      },
+      "claim_assurance_counts": {
+        "M": 4,
+        "P": 0
+      },
+      "model_stop_reason": "complete",
+      "terminal_control": "DONE",
+      "wall_seconds": 267.023,
+      "budget_delta": {
+        "physical_attempts": 40,
+        "known_usage_cost_upper_usd": 0.671141,
+        "unknown_usage_attempts": 0,
+        "inflight_reservations": 0,
+        "cost_exposure_upper_usd": 0.671141,
+        "input_tokens_known": 417294,
+        "output_tokens_known": 5651
+      },
+      "arm": "old",
+      "repeat": 2,
+      "memory_version": "v7.2-evidence-views",
+      "experience_version": "baseline",
+      "task_memory_turns": 15,
+      "input_tokens": 417294,
+      "output_tokens": 5651,
+      "independent_artifact_audit": {
+        "audit_version": "transfer-instruction-audit-v1",
+        "status": "passed",
+        "passed": true,
+        "checks": {
+          "sheet_order": true,
+          "source_sheet_preserved": true,
+          "copied_sheet_values": true,
+          "pivot_feature_used": true,
+          "promotion_headers_and_totals": true
+        },
+        "coverage": "listed user requirements; not a complete preservation proof"
+      },
+      "cached_input_tokens": 178560,
+      "cache_hit_rate": 0.4278997541301816,
+      "http_statuses": {
+        "200": 40
+      },
+      "cost_usd": 0.671141
+    },
+    {
+      "task": "libreoffice_impress/libreoffice_impress_T3",
+      "status": "completed",
+      "score": 1.0,
+      "model": "gpt-6.1-sol",
+      "native_grader_changed": false,
+      "settings": {
+        "model": "gpt-6.1-sol",
+        "max_iterations": 75,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "additional_retries": 10,
+        "reasoning_effort": "medium",
+        "service_tier": "default",
+        "task_wall_deadline": null,
+        "desktop_step_limit": null,
+        "maximum_parallel_tasks": 4,
+        "experience_library": null
+      },
+      "inference_status": "completed",
+      "agent_error": null,
+      "model_requests": 72,
+      "physical_attempts": 72,
+      "desktop_batches": 30,
+      "fatal_api_error": null,
+      "prediction": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Format all slide 1 text and title [proof invalidated: desktop action: *, slide4.table, proof invalidated: desktop action: slide1.text]; bold: Every text item on slide 1 is bold. [proof invalidated: desktop action: *, slide4.table, proof invalidated: desktop action: slide1.text]; header: Slide 4 table first row reads T1, T2, T3, T4 left to right. [unassessed or invalidated requirement]; title: Slide 1 title is 44pt and underlined. [proof invalidated: desktop action: *, slide4.table, proof invalidated: desktop action: slide1.text]\nUnresolved goal review/dependencies: [{\"node_id\": \"task\", \"issues\": [\"child requirements remain unconfirmed\", \"root original-goal review is missing or incomplete\"]}]",
+      "model_verification": {
+        "status": "ended_with_unverified_requirements",
+        "requirements": [
+          {
+            "node_id": "s1",
+            "requirement_id": "goal",
+            "proposition": "Format all slide 1 text and title",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table",
+              "proof invalidated: desktop action: slide1.text"
+            ]
+          },
+          {
+            "node_id": "s4",
+            "requirement_id": "goal",
+            "proposition": "Replace slide 4 table header labels",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "bold",
+            "proposition": "Every text item on slide 1 is bold.",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table",
+              "proof invalidated: desktop action: slide1.text"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "header",
+            "proposition": "Slide 4 table first row reads T1, T2, T3, T4 left to right.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "title",
+            "proposition": "Slide 1 title is 44pt and underlined.",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table",
+              "proof invalidated: desktop action: slide1.text"
+            ]
+          },
+          {
+            "node_id": "header_repair",
+            "requirement_id": "goal",
+            "proposition": "Finish header replacement using direct cell focus",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "cellfix",
+            "requirement_id": "goal",
+            "proposition": "Correct remaining table headers with confirmed text editing",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          }
+        ],
+        "unverified_requirements": [
+          {
+            "node_id": "s1",
+            "requirement_id": "goal",
+            "proposition": "Format all slide 1 text and title",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table",
+              "proof invalidated: desktop action: slide1.text"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "bold",
+            "proposition": "Every text item on slide 1 is bold.",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table",
+              "proof invalidated: desktop action: slide1.text"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "header",
+            "proposition": "Slide 4 table first row reads T1, T2, T3, T4 left to right.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "title",
+            "proposition": "Slide 1 title is 44pt and underlined.",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table",
+              "proof invalidated: desktop action: slide1.text"
+            ]
+          }
+        ],
+        "unresolved_reviews": [
+          {
+            "node_id": "task",
+            "issues": [
+              "child requirements remain unconfirmed",
+              "root original-goal review is missing or incomplete"
+            ]
+          }
+        ],
+        "user_visible_text": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Format all slide 1 text and title [proof invalidated: desktop action: *, slide4.table, proof invalidated: desktop action: slide1.text]; bold: Every text item on slide 1 is bold. [proof invalidated: desktop action: *, slide4.table, proof invalidated: desktop action: slide1.text]; header: Slide 4 table first row reads T1, T2, T3, T4 left to right. [unassessed or invalidated requirement]; title: Slide 1 title is 44pt and underlined. [proof invalidated: desktop action: *, slide4.table, proof invalidated: desktop action: slide1.text]\nUnresolved goal review/dependencies: [{\"node_id\": \"task\", \"issues\": [\"child requirements remain unconfirmed\", \"root original-goal review is missing or incomplete\"]}]",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false
+      },
+      "terminal_executed": true,
+      "finish_receipt": {
+        "summary": "Saved the edited presentation. Slide 4 header edits were verified earlier. Slide 1 visibly shows bold VIRTUAL QUIZ and START with the title underlined, but its final 44-point setting and complete root-level verification were not rechecked after the last save.",
+        "state_version": 27,
+        "facts_digest": "485395c7c3f334dff52231245912f7777416f9cc367228f02ee33d9788a7fdc2",
+        "status": "ended_with_unverified_requirements",
+        "requirements": [
+          {
+            "node_id": "s1",
+            "requirement_id": "goal",
+            "proposition": "Format all slide 1 text and title",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table",
+              "proof invalidated: desktop action: slide1.text"
+            ]
+          },
+          {
+            "node_id": "s4",
+            "requirement_id": "goal",
+            "proposition": "Replace slide 4 table header labels",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "bold",
+            "proposition": "Every text item on slide 1 is bold.",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table",
+              "proof invalidated: desktop action: slide1.text"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "header",
+            "proposition": "Slide 4 table first row reads T1, T2, T3, T4 left to right.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "title",
+            "proposition": "Slide 1 title is 44pt and underlined.",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table",
+              "proof invalidated: desktop action: slide1.text"
+            ]
+          },
+          {
+            "node_id": "header_repair",
+            "requirement_id": "goal",
+            "proposition": "Finish header replacement using direct cell focus",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "cellfix",
+            "requirement_id": "goal",
+            "proposition": "Correct remaining table headers with confirmed text editing",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          }
+        ],
+        "unverified_requirements": [
+          {
+            "node_id": "s1",
+            "requirement_id": "goal",
+            "proposition": "Format all slide 1 text and title",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table",
+              "proof invalidated: desktop action: slide1.text"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "bold",
+            "proposition": "Every text item on slide 1 is bold.",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table",
+              "proof invalidated: desktop action: slide1.text"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "header",
+            "proposition": "Slide 4 table first row reads T1, T2, T3, T4 left to right.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "title",
+            "proposition": "Slide 1 title is 44pt and underlined.",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table",
+              "proof invalidated: desktop action: slide1.text"
+            ]
+          }
+        ],
+        "unresolved_reviews": [
+          {
+            "node_id": "task",
+            "issues": [
+              "child requirements remain unconfirmed",
+              "root original-goal review is missing or incomplete"
+            ]
+          }
+        ],
+        "user_visible_text": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Format all slide 1 text and title [proof invalidated: desktop action: *, slide4.table, proof invalidated: desktop action: slide1.text]; bold: Every text item on slide 1 is bold. [proof invalidated: desktop action: *, slide4.table, proof invalidated: desktop action: slide1.text]; header: Slide 4 table first row reads T1, T2, T3, T4 left to right. [unassessed or invalidated requirement]; title: Slide 1 title is 44pt and underlined. [proof invalidated: desktop action: *, slide4.table, proof invalidated: desktop action: slide1.text]\nUnresolved goal review/dependencies: [{\"node_id\": \"task\", \"issues\": [\"child requirements remain unconfirmed\", \"root original-goal review is missing or incomplete\"]}]",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false,
+        "meaning": "ending does not certify unresolved requirements"
+      },
+      "claim_assurance_counts": {
+        "M": 3,
+        "P": 0
+      },
+      "model_stop_reason": "budget_limit",
+      "terminal_control": "DONE",
+      "wall_seconds": 609.92,
+      "budget_delta": {
+        "physical_attempts": 72,
+        "known_usage_cost_upper_usd": 1.1861953,
+        "unknown_usage_attempts": 0,
+        "inflight_reservations": 0,
+        "cost_exposure_upper_usd": 1.1861953,
+        "input_tokens_known": 744721,
+        "output_tokens_known": 11748
+      },
+      "arm": "new",
+      "repeat": 3,
+      "memory_version": "v7.2-evidence-compact-projection",
+      "experience_version": "writer-footer-v1",
+      "task_memory_turns": 38,
+      "input_tokens": 744721,
+      "output_tokens": 11748,
+      "independent_artifact_audit": {
+        "audit_version": "transfer-instruction-audit-v1",
+        "status": "passed",
+        "passed": true,
+        "checks": {
+          "slide4_table_header": true,
+          "slide1_all_text_bold": true,
+          "title_44pt": true,
+          "title_underlined": true
+        },
+        "coverage": "listed user requirements; not a complete preservation proof"
+      },
+      "cached_input_tokens": 330408,
+      "cache_hit_rate": 0.4436668228772923,
+      "http_statuses": {
+        "200": 72
+      },
+      "cost_usd": 1.1861953
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T4",
+      "status": "completed",
+      "score": 0.9996794871794872,
+      "model": "gpt-6.1-sol",
+      "native_grader_changed": false,
+      "settings": {
+        "model": "gpt-6.1-sol",
+        "max_iterations": 75,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "additional_retries": 10,
+        "reasoning_effort": "medium",
+        "service_tier": "default",
+        "task_wall_deadline": null,
+        "desktop_step_limit": null,
+        "maximum_parallel_tasks": 4,
+        "experience_library": null
+      },
+      "inference_status": "completed",
+      "agent_error": null,
+      "model_requests": 34,
+      "physical_attempts": 34,
+      "desktop_batches": 19,
+      "fatal_api_error": null,
+      "prediction": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "model_verification": {
+        "status": "bounded_checks_passed",
+        "requirements": [
+          {
+            "node_id": "align",
+            "requirement_id": "goal",
+            "proposition": "Apply sentence-specific left and right tab alignment",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "table",
+            "requirement_id": "goal",
+            "proposition": "Append empty seven by five table after text",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "alignment",
+            "proposition": "Each sentence has first three words at left and remaining words aligned right using tab stops with middle space.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "An empty seven-column five-row table follows all text.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          }
+        ],
+        "unverified_requirements": [],
+        "unresolved_reviews": [],
+        "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false
+      },
+      "terminal_executed": true,
+      "finish_receipt": {
+        "summary": "Saved the document with the first three words of each sentence left-aligned and the remaining text right-aligned using tabs, leaving space between. Added and visually verified an empty 7-column by 5-row table after all text.",
+        "state_version": 9,
+        "facts_digest": "88a2a3733d8787d2febe1ee124c77db97f7113487b4e264098455c3d47b3cd65",
+        "status": "bounded_checks_passed",
+        "requirements": [
+          {
+            "node_id": "align",
+            "requirement_id": "goal",
+            "proposition": "Apply sentence-specific left and right tab alignment",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "table",
+            "requirement_id": "goal",
+            "proposition": "Append empty seven by five table after text",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "alignment",
+            "proposition": "Each sentence has first three words at left and remaining words aligned right using tab stops with middle space.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "An empty seven-column five-row table follows all text.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          }
+        ],
+        "unverified_requirements": [],
+        "unresolved_reviews": [],
+        "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false,
+        "meaning": "ending does not certify unresolved requirements"
+      },
+      "claim_assurance_counts": {
+        "M": 4,
+        "P": 0
+      },
+      "model_stop_reason": "complete",
+      "terminal_control": "DONE",
+      "wall_seconds": 273.531,
+      "budget_delta": {
+        "physical_attempts": 34,
+        "known_usage_cost_upper_usd": 0.5765041,
+        "unknown_usage_attempts": 0,
+        "inflight_reservations": 0,
+        "cost_exposure_upper_usd": 0.5765041,
+        "input_tokens_known": 353307,
+        "output_tokens_known": 5755
+      },
+      "arm": "old",
+      "repeat": 3,
+      "memory_version": "v7.2-evidence-views",
+      "experience_version": "baseline",
+      "task_memory_turns": 11,
+      "input_tokens": 353307,
+      "output_tokens": 5755,
+      "independent_artifact_audit": {
+        "audit_version": "transfer-instruction-audit-v1",
+        "status": "passed",
+        "passed": true,
+        "checks": {
+          "original_paragraph_text_preserved": true,
+          "every_paragraph_split_after_three_words": true,
+          "right_tab_alignment_each_paragraph": true,
+          "right_tabs_at_text_margin_within_1pt": true,
+          "empty_7_column_5_row_table": true,
+          "table_after_text": true
+        },
+        "coverage": "listed user requirements; not a complete preservation proof"
+      },
+      "cached_input_tokens": 151776,
+      "cache_hit_rate": 0.4295867333508818,
+      "http_statuses": {
+        "200": 34
+      },
+      "cost_usd": 0.5765041
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T4",
+      "status": "completed",
+      "score": 0.9996794871794872,
+      "model": "gpt-6.1-sol",
+      "native_grader_changed": false,
+      "settings": {
+        "model": "gpt-6.1-sol",
+        "max_iterations": 75,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "additional_retries": 10,
+        "reasoning_effort": "medium",
+        "service_tier": "default",
+        "task_wall_deadline": null,
+        "desktop_step_limit": null,
+        "maximum_parallel_tasks": 4,
+        "experience_library": null
+      },
+      "inference_status": "completed",
+      "agent_error": null,
+      "model_requests": 47,
+      "physical_attempts": 47,
+      "desktop_batches": 28,
+      "fatal_api_error": null,
+      "prediction": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "model_verification": {
+        "status": "bounded_checks_passed",
+        "requirements": [
+          {
+            "node_id": "alignment",
+            "requirement_id": "goal",
+            "proposition": "Format all sentences with right aligned tab stops",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "table",
+            "requirement_id": "goal",
+            "proposition": "Append empty seven by five table after text",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "alignment",
+            "proposition": "Each sentence has first three words at left and remaining words right aligned using tab stops with middle space.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "Empty seven column five row table after all existing text.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "alignment-repair",
+            "requirement_id": "goal",
+            "proposition": "Correct support contact word split",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          }
+        ],
+        "unverified_requirements": [],
+        "unresolved_reviews": [],
+        "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false
+      },
+      "terminal_executed": true,
+      "finish_receipt": {
+        "summary": "Saved the document with the first three words of each sentence left-aligned and the remainder right-aligned using tab stops. Verified the complete text and the empty 7-column by 5-row table after all text.",
+        "state_version": 11,
+        "facts_digest": "ebe3e45856abfa5f93c52a07bc8d28dfedd4fd8a8c27398d357fc9ea2ccffab0",
+        "status": "bounded_checks_passed",
+        "requirements": [
+          {
+            "node_id": "alignment",
+            "requirement_id": "goal",
+            "proposition": "Format all sentences with right aligned tab stops",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "table",
+            "requirement_id": "goal",
+            "proposition": "Append empty seven by five table after text",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "alignment",
+            "proposition": "Each sentence has first three words at left and remaining words right aligned using tab stops with middle space.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "Empty seven column five row table after all existing text.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "alignment-repair",
+            "requirement_id": "goal",
+            "proposition": "Correct support contact word split",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          }
+        ],
+        "unverified_requirements": [],
+        "unresolved_reviews": [],
+        "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false,
+        "meaning": "ending does not certify unresolved requirements"
+      },
+      "claim_assurance_counts": {
+        "M": 5,
+        "P": 0
+      },
+      "model_stop_reason": "complete",
+      "terminal_control": "DONE",
+      "wall_seconds": 431.326,
+      "budget_delta": {
+        "physical_attempts": 47,
+        "known_usage_cost_upper_usd": 0.6393278,
+        "unknown_usage_attempts": 0,
+        "inflight_reservations": 0,
+        "cost_exposure_upper_usd": 0.6393278,
+        "input_tokens_known": 426875,
+        "output_tokens_known": 8985
+      },
+      "arm": "new",
+      "repeat": 3,
+      "memory_version": "v7.2-evidence-compact-projection",
+      "experience_version": "writer-footer-v1",
+      "task_memory_turns": 14,
+      "input_tokens": 426875,
+      "output_tokens": 8985,
+      "independent_artifact_audit": {
+        "audit_version": "transfer-instruction-audit-v1",
+        "status": "failed",
+        "passed": false,
+        "checks": {
+          "original_paragraph_text_preserved": false,
+          "every_paragraph_split_after_three_words": false,
+          "right_tab_alignment_each_paragraph": true,
+          "right_tabs_at_text_margin_within_1pt": true,
+          "empty_7_column_5_row_table": true,
+          "table_after_text": true
+        },
+        "coverage": "listed user requirements; not a complete preservation proof"
+      },
+      "cached_input_tokens": 215683,
+      "cache_hit_rate": 0.5052603221083455,
+      "http_statuses": {
+        "200": 47
+      },
+      "cost_usd": 0.6393278
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T4",
+      "status": "completed",
+      "score": 0.9996794871794872,
+      "model": "gpt-6.1-sol",
+      "native_grader_changed": false,
+      "settings": {
+        "model": "gpt-6.1-sol",
+        "max_iterations": 75,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "additional_retries": 10,
+        "reasoning_effort": "medium",
+        "service_tier": "default",
+        "task_wall_deadline": null,
+        "desktop_step_limit": null,
+        "maximum_parallel_tasks": 4,
+        "experience_library": null
+      },
+      "inference_status": "completed",
+      "agent_error": null,
+      "model_requests": 72,
+      "physical_attempts": 72,
+      "desktop_batches": 45,
+      "fatal_api_error": null,
+      "prediction": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: alignment: Each sentence first three words left, remaining words right with middle blank space, using tab stops. [resource-global preservation needs audited resource/change evidence; local final-state pixels and scope labels are insufficient]",
+      "model_verification": {
+        "status": "ended_with_unverified_requirements",
+        "requirements": [
+          {
+            "node_id": "format",
+            "requirement_id": "goal",
+            "proposition": "Format sentences with tab stops",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "table",
+            "requirement_id": "goal",
+            "proposition": "Append empty seven column five row table",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "alignment",
+            "proposition": "Each sentence first three words left, remaining words right with middle blank space, using tab stops.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "resource-global preservation needs audited resource/change evidence; local final-state pixels and scope labels are insufficient"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "Empty seven-column five-row table after all text.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "repair-tabs",
+            "requirement_id": "goal",
+            "proposition": "Repair missing third-word tab boundaries",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "repair-explicit-tabs",
+            "requirement_id": "goal",
+            "proposition": "Insert missing tabs with explicit Tab key gestures",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "repair-boundaries",
+            "requirement_id": "goal",
+            "proposition": "Correct remaining absent sentence tab boundaries",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "repair-rebuild",
+            "requirement_id": "goal",
+            "proposition": "Rebuild consistent sentence tab boundaries and right tab stops",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "repair-doubles",
+            "requirement_id": "goal",
+            "proposition": "Remove duplicate tabs causing sentence wrapping",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          }
+        ],
+        "unverified_requirements": [
+          {
+            "node_id": "task",
+            "requirement_id": "alignment",
+            "proposition": "Each sentence first three words left, remaining words right with middle blank space, using tab stops.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "resource-global preservation needs audited resource/change evidence; local final-state pixels and scope labels are insufficient"
+            ]
+          }
+        ],
+        "unresolved_reviews": [],
+        "user_visible_text": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: alignment: Each sentence first three words left, remaining words right with middle blank space, using tab stops. [resource-global preservation needs audited resource/change evidence; local final-state pixels and scope labels are insufficient]",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false
+      },
+      "terminal_executed": true,
+      "finish_receipt": {
+        "summary": "Saved the document with tab-separated three-word left segments and right-aligned remaining text, plus an empty 7-column by 5-row table after the text. The table is visually verified. Sentence formatting is visually supported across the displayed single page, but whole-resource alignment verification remains unverified because the available tools lack an audited resource observer.",
+        "state_version": 22,
+        "facts_digest": "62db778bc06df08a458e4b473cb8036b8fe0282e28c126ddca8381e71e6abb42",
+        "status": "ended_with_unverified_requirements",
+        "requirements": [
+          {
+            "node_id": "format",
+            "requirement_id": "goal",
+            "proposition": "Format sentences with tab stops",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "table",
+            "requirement_id": "goal",
+            "proposition": "Append empty seven column five row table",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "alignment",
+            "proposition": "Each sentence first three words left, remaining words right with middle blank space, using tab stops.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "resource-global preservation needs audited resource/change evidence; local final-state pixels and scope labels are insufficient"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "Empty seven-column five-row table after all text.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "repair-tabs",
+            "requirement_id": "goal",
+            "proposition": "Repair missing third-word tab boundaries",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "repair-explicit-tabs",
+            "requirement_id": "goal",
+            "proposition": "Insert missing tabs with explicit Tab key gestures",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "repair-boundaries",
+            "requirement_id": "goal",
+            "proposition": "Correct remaining absent sentence tab boundaries",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "repair-rebuild",
+            "requirement_id": "goal",
+            "proposition": "Rebuild consistent sentence tab boundaries and right tab stops",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "repair-doubles",
+            "requirement_id": "goal",
+            "proposition": "Remove duplicate tabs causing sentence wrapping",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          }
+        ],
+        "unverified_requirements": [
+          {
+            "node_id": "task",
+            "requirement_id": "alignment",
+            "proposition": "Each sentence first three words left, remaining words right with middle blank space, using tab stops.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "resource-global preservation needs audited resource/change evidence; local final-state pixels and scope labels are insufficient"
+            ]
+          }
+        ],
+        "unresolved_reviews": [],
+        "user_visible_text": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: alignment: Each sentence first three words left, remaining words right with middle blank space, using tab stops. [resource-global preservation needs audited resource/change evidence; local final-state pixels and scope labels are insufficient]",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false,
+        "meaning": "ending does not certify unresolved requirements"
+      },
+      "claim_assurance_counts": {
+        "M": 8,
+        "P": 0
+      },
+      "model_stop_reason": "capability_limit",
+      "terminal_control": "DONE",
+      "wall_seconds": 633.366,
+      "budget_delta": {
+        "physical_attempts": 72,
+        "known_usage_cost_upper_usd": 1.4268728,
+        "unknown_usage_attempts": 0,
+        "inflight_reservations": 0,
+        "cost_exposure_upper_usd": 1.4268728,
+        "input_tokens_known": 821212,
+        "output_tokens_known": 14533
+      },
+      "arm": "old",
+      "repeat": 2,
+      "memory_version": "v7.2-evidence-views",
+      "experience_version": "baseline",
+      "task_memory_turns": 14,
+      "input_tokens": 821212,
+      "output_tokens": 14533,
+      "independent_artifact_audit": {
+        "audit_version": "transfer-instruction-audit-v1",
+        "status": "passed",
+        "passed": true,
+        "checks": {
+          "original_paragraph_text_preserved": true,
+          "every_paragraph_split_after_three_words": true,
+          "right_tab_alignment_each_paragraph": true,
+          "right_tabs_at_text_margin_within_1pt": true,
+          "empty_7_column_5_row_table": true,
+          "table_after_text": true
+        },
+        "coverage": "listed user requirements; not a complete preservation proof"
+      },
+      "cached_input_tokens": 321408,
+      "cache_hit_rate": 0.3913824931929879,
+      "http_statuses": {
+        "200": 72
+      },
+      "cost_usd": 1.4268728
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T4",
+      "status": "completed",
+      "score": 0.9845619658119658,
+      "model": "gpt-6.1-sol",
+      "native_grader_changed": false,
+      "settings": {
+        "model": "gpt-6.1-sol",
+        "max_iterations": 75,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "additional_retries": 10,
+        "reasoning_effort": "medium",
+        "service_tier": "default",
+        "task_wall_deadline": null,
+        "desktop_step_limit": null,
+        "maximum_parallel_tasks": 4,
+        "experience_library": null
+      },
+      "inference_status": "completed",
+      "agent_error": null,
+      "model_requests": 74,
+      "physical_attempts": 74,
+      "desktop_batches": 54,
+      "fatal_api_error": null,
+      "prediction": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: table: An empty seven-column five-row table follows all text [bind_target is required for fixed view main, not every original required view has sufficient evidence]",
+      "model_verification": {
+        "status": "ended_with_unverified_requirements",
+        "requirements": [
+          {
+            "node_id": "alignment",
+            "requirement_id": "goal",
+            "proposition": "Format all sentences using right tab stops after three words",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "table",
+            "requirement_id": "goal",
+            "proposition": "Append an empty seven-column five-row table",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "alignment",
+            "proposition": "Every sentence uses a tab after its first three words and a right-aligned tab stop to position the remainder with a central gap",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "An empty seven-column five-row table follows all text",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "bind_target is required for fixed view main",
+              "not every original required view has sufficient evidence"
+            ]
+          }
+        ],
+        "unverified_requirements": [
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "An empty seven-column five-row table follows all text",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "bind_target is required for fixed view main",
+              "not every original required view has sufficient evidence"
+            ]
+          }
+        ],
+        "unresolved_reviews": [],
+        "user_visible_text": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: table: An empty seven-column five-row table follows all text [bind_target is required for fixed view main, not every original required view has sufficient evidence]",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false
+      },
+      "terminal_executed": true,
+      "finish_receipt": {
+        "summary": "Sentence alignment and the empty seven-column five-row table were visually verified in their child goals. Root alignment was verified; root table verification remains incomplete because its separate target binding was not registered. The document is saved.",
+        "state_version": 13,
+        "facts_digest": "89250f69d6d7c079cd9e9f3b17da90418d4da949b93609cbc48a8961e6f9e88f",
+        "status": "ended_with_unverified_requirements",
+        "requirements": [
+          {
+            "node_id": "alignment",
+            "requirement_id": "goal",
+            "proposition": "Format all sentences using right tab stops after three words",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "table",
+            "requirement_id": "goal",
+            "proposition": "Append an empty seven-column five-row table",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "alignment",
+            "proposition": "Every sentence uses a tab after its first three words and a right-aligned tab stop to position the remainder with a central gap",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "An empty seven-column five-row table follows all text",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "bind_target is required for fixed view main",
+              "not every original required view has sufficient evidence"
+            ]
+          }
+        ],
+        "unverified_requirements": [
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "An empty seven-column five-row table follows all text",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "bind_target is required for fixed view main",
+              "not every original required view has sufficient evidence"
+            ]
+          }
+        ],
+        "unresolved_reviews": [],
+        "user_visible_text": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: table: An empty seven-column five-row table follows all text [bind_target is required for fixed view main, not every original required view has sufficient evidence]",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false,
+        "meaning": "ending does not certify unresolved requirements"
+      },
+      "claim_assurance_counts": {
+        "M": 3,
+        "P": 0
+      },
+      "model_stop_reason": "budget_limit",
+      "terminal_control": "DONE",
+      "wall_seconds": 652.144,
+      "budget_delta": {
+        "physical_attempts": 74,
+        "known_usage_cost_upper_usd": 0.9061801,
+        "unknown_usage_attempts": 0,
+        "inflight_reservations": 0,
+        "cost_exposure_upper_usd": 0.9061801,
+        "input_tokens_known": 643399,
+        "output_tokens_known": 11280
+      },
+      "arm": "new",
+      "repeat": 2,
+      "memory_version": "v7.2-evidence-compact-projection",
+      "experience_version": "writer-footer-v1",
+      "task_memory_turns": 9,
+      "input_tokens": 643399,
+      "output_tokens": 11280,
+      "independent_artifact_audit": {
+        "audit_version": "transfer-instruction-audit-v1",
+        "status": "failed",
+        "passed": false,
+        "checks": {
+          "original_paragraph_text_preserved": true,
+          "every_paragraph_split_after_three_words": true,
+          "right_tab_alignment_each_paragraph": true,
+          "right_tabs_at_text_margin_within_1pt": false,
+          "empty_7_column_5_row_table": true,
+          "table_after_text": true
+        },
+        "coverage": "listed user requirements; not a complete preservation proof"
+      },
+      "cached_input_tokens": 339586,
+      "cache_hit_rate": 0.5278000121231149,
+      "http_statuses": {
+        "200": 74
+      },
+      "cost_usd": 0.9061801
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T4",
+      "status": "completed",
+      "score": 0.9996794871794872,
+      "model": "gpt-6.1-sol",
+      "native_grader_changed": false,
+      "settings": {
+        "model": "gpt-6.1-sol",
+        "max_iterations": 75,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "additional_retries": 10,
+        "reasoning_effort": "medium",
+        "service_tier": "default",
+        "task_wall_deadline": null,
+        "desktop_step_limit": null,
+        "maximum_parallel_tasks": 4,
+        "experience_library": null
+      },
+      "inference_status": "completed",
+      "agent_error": null,
+      "model_requests": 43,
+      "physical_attempts": 43,
+      "desktop_batches": 28,
+      "fatal_api_error": null,
+      "prediction": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "model_verification": {
+        "status": "bounded_checks_passed",
+        "requirements": [
+          {
+            "node_id": "align",
+            "requirement_id": "goal",
+            "proposition": "Arrange sentences using right aligned tab stops",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "table",
+            "requirement_id": "goal",
+            "proposition": "Insert empty seven by five table after all text",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "alignment",
+            "proposition": "Each sentence starts with three left-aligned words followed by a right aligned tab and remaining text, leaving middle space.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "Empty seven-column five-row table follows all text.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          }
+        ],
+        "unverified_requirements": [],
+        "unresolved_reviews": [],
+        "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false
+      },
+      "terminal_executed": true,
+      "finish_receipt": {
+        "summary": "Formatted each sentence with its first three words left-aligned and its remainder right-aligned using tab stops, leaving middle space for photos. Inserted and visually verified the empty 7-column by 5-row table after all text. The document is saved.",
+        "state_version": 11,
+        "facts_digest": "b756ddbfdb2169c96141befc9162e5c34f2d4031bee39bcb435be2f8f57f9a83",
+        "status": "bounded_checks_passed",
+        "requirements": [
+          {
+            "node_id": "align",
+            "requirement_id": "goal",
+            "proposition": "Arrange sentences using right aligned tab stops",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "table",
+            "requirement_id": "goal",
+            "proposition": "Insert empty seven by five table after all text",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "alignment",
+            "proposition": "Each sentence starts with three left-aligned words followed by a right aligned tab and remaining text, leaving middle space.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "Empty seven-column five-row table follows all text.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          }
+        ],
+        "unverified_requirements": [],
+        "unresolved_reviews": [],
+        "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false,
+        "meaning": "ending does not certify unresolved requirements"
+      },
+      "claim_assurance_counts": {
+        "M": 4,
+        "P": 0
+      },
+      "model_stop_reason": "complete",
+      "terminal_control": "DONE",
+      "wall_seconds": 402.312,
+      "budget_delta": {
+        "physical_attempts": 43,
+        "known_usage_cost_upper_usd": 0.7446907,
+        "unknown_usage_attempts": 0,
+        "inflight_reservations": 0,
+        "cost_exposure_upper_usd": 0.7446907,
+        "input_tokens_known": 448944,
+        "output_tokens_known": 8308
+      },
+      "arm": "old",
+      "repeat": 1,
+      "memory_version": "v7.2-evidence-views",
+      "experience_version": "baseline",
+      "task_memory_turns": 12,
+      "input_tokens": 448944,
+      "output_tokens": 8308,
+      "independent_artifact_audit": {
+        "audit_version": "transfer-instruction-audit-v1",
+        "status": "passed",
+        "passed": true,
+        "checks": {
+          "original_paragraph_text_preserved": true,
+          "every_paragraph_split_after_three_words": true,
+          "right_tab_alignment_each_paragraph": true,
+          "right_tabs_at_text_margin_within_1pt": true,
+          "empty_7_column_5_row_table": true,
+          "table_after_text": true
+        },
+        "coverage": "listed user requirements; not a complete preservation proof"
+      },
+      "cached_input_tokens": 191952,
+      "cache_hit_rate": 0.4275633486581845,
+      "http_statuses": {
+        "200": 43
+      },
+      "cost_usd": 0.7446907
+    },
+    {
+      "task": "libreoffice_impress/libreoffice_impress_T3",
+      "status": "completed",
+      "score": 1.0,
+      "model": "gpt-6.1-sol",
+      "native_grader_changed": false,
+      "settings": {
+        "model": "gpt-6.1-sol",
+        "max_iterations": 75,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "additional_retries": 10,
+        "reasoning_effort": "medium",
+        "service_tier": "default",
+        "task_wall_deadline": null,
+        "desktop_step_limit": null,
+        "maximum_parallel_tasks": 4,
+        "experience_library": null
+      },
+      "inference_status": "completed",
+      "agent_error": null,
+      "model_requests": 72,
+      "physical_attempts": 72,
+      "desktop_batches": 32,
+      "fatal_api_error": null,
+      "prediction": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Replace the first row of slide-four table [proof invalidated: desktop action: *, slide1.text]; table: Slide 4 table first row reads T1 T2 T3 T4 in order. [unassessed or invalidated requirement]\nUnresolved goal review/dependencies: [{\"node_id\": \"task\", \"issues\": [\"child requirements remain unconfirmed\"]}]",
+      "model_verification": {
+        "status": "ended_with_unverified_requirements",
+        "requirements": [
+          {
+            "node_id": "slide1",
+            "requirement_id": "goal",
+            "proposition": "Format all slide-one text and its title",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "slide4",
+            "requirement_id": "goal",
+            "proposition": "Replace the first row of slide-four table",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "bold",
+            "proposition": "All text on slide 1 is bold.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "Slide 4 table first row reads T1 T2 T3 T4 in order.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "title",
+            "proposition": "Slide 1 title has 44pt font size and underline.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          }
+        ],
+        "unverified_requirements": [
+          {
+            "node_id": "slide4",
+            "requirement_id": "goal",
+            "proposition": "Replace the first row of slide-four table",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "Slide 4 table first row reads T1 T2 T3 T4 in order.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          }
+        ],
+        "unresolved_reviews": [
+          {
+            "node_id": "task",
+            "issues": [
+              "child requirements remain unconfirmed"
+            ]
+          }
+        ],
+        "user_visible_text": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Replace the first row of slide-four table [proof invalidated: desktop action: *, slide1.text]; table: Slide 4 table first row reads T1 T2 T3 T4 in order. [unassessed or invalidated requirement]\nUnresolved goal review/dependencies: [{\"node_id\": \"task\", \"issues\": [\"child requirements remain unconfirmed\"]}]",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false
+      },
+      "terminal_executed": true,
+      "finish_receipt": {
+        "summary": "Slide 1 bold text and 44pt underlined title are visually verified. Slide 4 header was edited earlier, but fresh final verification and final save confirmation could not be completed within the remaining budget.",
+        "state_version": 25,
+        "facts_digest": "f4b8c4eb50fa343cbb267725da927dd4fee12ce418ff5ecb2134c8c097b6e639",
+        "status": "ended_with_unverified_requirements",
+        "requirements": [
+          {
+            "node_id": "slide1",
+            "requirement_id": "goal",
+            "proposition": "Format all slide-one text and its title",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "slide4",
+            "requirement_id": "goal",
+            "proposition": "Replace the first row of slide-four table",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "bold",
+            "proposition": "All text on slide 1 is bold.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "Slide 4 table first row reads T1 T2 T3 T4 in order.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "title",
+            "proposition": "Slide 1 title has 44pt font size and underline.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          }
+        ],
+        "unverified_requirements": [
+          {
+            "node_id": "slide4",
+            "requirement_id": "goal",
+            "proposition": "Replace the first row of slide-four table",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "Slide 4 table first row reads T1 T2 T3 T4 in order.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          }
+        ],
+        "unresolved_reviews": [
+          {
+            "node_id": "task",
+            "issues": [
+              "child requirements remain unconfirmed"
+            ]
+          }
+        ],
+        "user_visible_text": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Replace the first row of slide-four table [proof invalidated: desktop action: *, slide1.text]; table: Slide 4 table first row reads T1 T2 T3 T4 in order. [unassessed or invalidated requirement]\nUnresolved goal review/dependencies: [{\"node_id\": \"task\", \"issues\": [\"child requirements remain unconfirmed\"]}]",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false,
+        "meaning": "ending does not certify unresolved requirements"
+      },
+      "claim_assurance_counts": {
+        "M": 3,
+        "P": 0
+      },
+      "model_stop_reason": "budget_limit",
+      "terminal_control": "DONE",
+      "wall_seconds": 552.975,
+      "budget_delta": {
+        "physical_attempts": 72,
+        "known_usage_cost_upper_usd": 1.6040853,
+        "unknown_usage_attempts": 0,
+        "inflight_reservations": 0,
+        "cost_exposure_upper_usd": 1.6040853,
+        "input_tokens_known": 908797,
+        "output_tokens_known": 10358
+      },
+      "arm": "old",
+      "repeat": 2,
+      "memory_version": "v7.2-evidence-views",
+      "experience_version": "baseline",
+      "task_memory_turns": 34,
+      "input_tokens": 908797,
+      "output_tokens": 10358,
+      "independent_artifact_audit": {
+        "audit_version": "transfer-instruction-audit-v1",
+        "status": "passed",
+        "passed": true,
+        "checks": {
+          "slide4_table_header": true,
+          "slide1_all_text_bold": true,
+          "title_44pt": true,
+          "title_underlined": true
+        },
+        "coverage": "listed user requirements; not a complete preservation proof"
+      },
+      "cached_input_tokens": 321408,
+      "cache_hit_rate": 0.3536631392929334,
+      "http_statuses": {
+        "200": 72
+      },
+      "cost_usd": 1.6040853
+    },
+    {
+      "task": "libreoffice_impress/libreoffice_impress_T3",
+      "status": "completed",
+      "score": 1.0,
+      "model": "gpt-6.1-sol",
+      "native_grader_changed": false,
+      "settings": {
+        "model": "gpt-6.1-sol",
+        "max_iterations": 75,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "additional_retries": 10,
+        "reasoning_effort": "medium",
+        "service_tier": "default",
+        "task_wall_deadline": null,
+        "desktop_step_limit": null,
+        "maximum_parallel_tasks": 4,
+        "experience_library": null
+      },
+      "inference_status": "completed",
+      "agent_error": null,
+      "model_requests": 72,
+      "physical_attempts": 72,
+      "desktop_batches": 34,
+      "fatal_api_error": null,
+      "prediction": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Format all slide 1 text and title [proof invalidated: desktop action: *, slide4.table, proof invalidated: desktop action: *, slide1.text]; goal: Replace slide 4 table header labels [proof invalidated: desktop action: *, slide1.text]; bold: Every text item on slide 1 is bold. [proof invalidated: desktop action: *, slide4.table, proof invalidated: desktop action: *, slide1.text]; table: Slide 4 table first row contains T1 T2 T3 T4 in order. [unassessed or invalidated requirement]; title: Slide 1 title is 44 pt and underlined. [proof invalidated: desktop action: *, slide4.table, proof invalidated: desktop action: *, slide1.text]; goal: Correct each table header cell individually [proof invalidated: desktop action: *, slide1.text]; goal: Establish header cell focus explicitly [proof invalidated: desktop action: *, slide1.text]; goal: Inspect and format START text with confirmed text focus [proof invalidated: desktop action: *, slide4.table, proof invalidated: desktop action: *, slide1.text]; goal: Confirm title text focus and final formatting [proof invalidated: desktop action: *, slide4.table, proof invalidated: desktop action: *, slide1.text]; goal: Resolve START text editing focus [proof invalidated: desktop action: *, slide4.table, proof invalidated: desktop action: *, slide1.text]\nUnresolved goal review/dependencies: [{\"node_id\": \"task\", \"issues\": [\"child requirements remain unconfirmed\", \"root original-goal review is missing or incomplete\"]}, {\"node_id\": \"s1\", \"issues\": [\"child requirements remain unconfirmed\"]}, {\"node_id\": \"s4\", \"issues\": [\"child requirements remain unconfirmed\"]}, {\"node_id\": \"header_repair\", \"issues\": [\"child requirements remain unconfirmed\"]}, {\"node_id\": \"start_focus\", \"issues\": [\"child requirements remain unconfirmed\"]}]\nOpen graph repair/review nodes: {\"repairs\": [\"header_repair\", \"cell_focus_repair\", \"start_focus\", \"title_focus\", \"start_selection_repair\"], \"reviews\": []}",
+      "model_verification": {
+        "status": "ended_with_unverified_requirements",
+        "requirements": [
+          {
+            "node_id": "s1",
+            "requirement_id": "goal",
+            "proposition": "Format all slide 1 text and title",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table",
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          },
+          {
+            "node_id": "s4",
+            "requirement_id": "goal",
+            "proposition": "Replace slide 4 table header labels",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "bold",
+            "proposition": "Every text item on slide 1 is bold.",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table",
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "Slide 4 table first row contains T1 T2 T3 T4 in order.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "title",
+            "proposition": "Slide 1 title is 44 pt and underlined.",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table",
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          },
+          {
+            "node_id": "header_repair",
+            "requirement_id": "goal",
+            "proposition": "Correct each table header cell individually",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          },
+          {
+            "node_id": "cell_focus_repair",
+            "requirement_id": "goal",
+            "proposition": "Establish header cell focus explicitly",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          },
+          {
+            "node_id": "start_focus",
+            "requirement_id": "goal",
+            "proposition": "Inspect and format START text with confirmed text focus",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table",
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          },
+          {
+            "node_id": "title_focus",
+            "requirement_id": "goal",
+            "proposition": "Confirm title text focus and final formatting",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table",
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          },
+          {
+            "node_id": "start_selection_repair",
+            "requirement_id": "goal",
+            "proposition": "Resolve START text editing focus",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table",
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          }
+        ],
+        "unverified_requirements": [
+          {
+            "node_id": "s1",
+            "requirement_id": "goal",
+            "proposition": "Format all slide 1 text and title",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table",
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          },
+          {
+            "node_id": "s4",
+            "requirement_id": "goal",
+            "proposition": "Replace slide 4 table header labels",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "bold",
+            "proposition": "Every text item on slide 1 is bold.",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table",
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "Slide 4 table first row contains T1 T2 T3 T4 in order.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "title",
+            "proposition": "Slide 1 title is 44 pt and underlined.",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table",
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          },
+          {
+            "node_id": "header_repair",
+            "requirement_id": "goal",
+            "proposition": "Correct each table header cell individually",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          },
+          {
+            "node_id": "cell_focus_repair",
+            "requirement_id": "goal",
+            "proposition": "Establish header cell focus explicitly",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          },
+          {
+            "node_id": "start_focus",
+            "requirement_id": "goal",
+            "proposition": "Inspect and format START text with confirmed text focus",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table",
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          },
+          {
+            "node_id": "title_focus",
+            "requirement_id": "goal",
+            "proposition": "Confirm title text focus and final formatting",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table",
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          },
+          {
+            "node_id": "start_selection_repair",
+            "requirement_id": "goal",
+            "proposition": "Resolve START text editing focus",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table",
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          }
+        ],
+        "unresolved_reviews": [
+          {
+            "node_id": "task",
+            "issues": [
+              "child requirements remain unconfirmed",
+              "root original-goal review is missing or incomplete"
+            ]
+          },
+          {
+            "node_id": "s1",
+            "issues": [
+              "child requirements remain unconfirmed"
+            ]
+          },
+          {
+            "node_id": "s4",
+            "issues": [
+              "child requirements remain unconfirmed"
+            ]
+          },
+          {
+            "node_id": "header_repair",
+            "issues": [
+              "child requirements remain unconfirmed"
+            ]
+          },
+          {
+            "node_id": "start_focus",
+            "issues": [
+              "child requirements remain unconfirmed"
+            ]
+          }
+        ],
+        "user_visible_text": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Format all slide 1 text and title [proof invalidated: desktop action: *, slide4.table, proof invalidated: desktop action: *, slide1.text]; goal: Replace slide 4 table header labels [proof invalidated: desktop action: *, slide1.text]; bold: Every text item on slide 1 is bold. [proof invalidated: desktop action: *, slide4.table, proof invalidated: desktop action: *, slide1.text]; table: Slide 4 table first row contains T1 T2 T3 T4 in order. [unassessed or invalidated requirement]; title: Slide 1 title is 44 pt and underlined. [proof invalidated: desktop action: *, slide4.table, proof invalidated: desktop action: *, slide1.text]; goal: Correct each table header cell individually [proof invalidated: desktop action: *, slide1.text]; goal: Establish header cell focus explicitly [proof invalidated: desktop action: *, slide1.text]; goal: Inspect and format START text with confirmed text focus [proof invalidated: desktop action: *, slide4.table, proof invalidated: desktop action: *, slide1.text]; goal: Confirm title text focus and final formatting [proof invalidated: desktop action: *, slide4.table, proof invalidated: desktop action: *, slide1.text]; goal: Resolve START text editing focus [proof invalidated: desktop action: *, slide4.table, proof invalidated: desktop action: *, slide1.text]\nUnresolved goal review/dependencies: [{\"node_id\": \"task\", \"issues\": [\"child requirements remain unconfirmed\", \"root original-goal review is missing or incomplete\"]}, {\"node_id\": \"s1\", \"issues\": [\"child requirements remain unconfirmed\"]}, {\"node_id\": \"s4\", \"issues\": [\"child requirements remain unconfirmed\"]}, {\"node_id\": \"header_repair\", \"issues\": [\"child requirements remain unconfirmed\"]}, {\"node_id\": \"start_focus\", \"issues\": [\"child requirements remain unconfirmed\"]}]\nOpen graph repair/review nodes: {\"repairs\": [\"header_repair\", \"cell_focus_repair\", \"start_focus\", \"title_focus\", \"start_selection_repair\"], \"reviews\": []}",
+        "external_verification": false,
+        "open_repair_nodes": [
+          "header_repair",
+          "cell_focus_repair",
+          "start_focus",
+          "title_focus",
+          "start_selection_repair"
+        ],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false
+      },
+      "terminal_executed": true,
+      "finish_receipt": {
+        "summary": "Saved the presentation after editing slide 1 formatting and slide 4 table headers. Final verification remains incomplete: the 44 pt title setting, all slide 1 bold formatting, and slide 4 header values have stale or unconfirmed evidence.",
+        "state_version": 31,
+        "facts_digest": "a86676f32a4abae1814071226f983c0ee2e2d6ff029c175c83aba52e785324df",
+        "status": "ended_with_unverified_requirements",
+        "requirements": [
+          {
+            "node_id": "s1",
+            "requirement_id": "goal",
+            "proposition": "Format all slide 1 text and title",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table",
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          },
+          {
+            "node_id": "s4",
+            "requirement_id": "goal",
+            "proposition": "Replace slide 4 table header labels",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "bold",
+            "proposition": "Every text item on slide 1 is bold.",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table",
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "Slide 4 table first row contains T1 T2 T3 T4 in order.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "title",
+            "proposition": "Slide 1 title is 44 pt and underlined.",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table",
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          },
+          {
+            "node_id": "header_repair",
+            "requirement_id": "goal",
+            "proposition": "Correct each table header cell individually",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          },
+          {
+            "node_id": "cell_focus_repair",
+            "requirement_id": "goal",
+            "proposition": "Establish header cell focus explicitly",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          },
+          {
+            "node_id": "start_focus",
+            "requirement_id": "goal",
+            "proposition": "Inspect and format START text with confirmed text focus",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table",
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          },
+          {
+            "node_id": "title_focus",
+            "requirement_id": "goal",
+            "proposition": "Confirm title text focus and final formatting",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table",
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          },
+          {
+            "node_id": "start_selection_repair",
+            "requirement_id": "goal",
+            "proposition": "Resolve START text editing focus",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table",
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          }
+        ],
+        "unverified_requirements": [
+          {
+            "node_id": "s1",
+            "requirement_id": "goal",
+            "proposition": "Format all slide 1 text and title",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table",
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          },
+          {
+            "node_id": "s4",
+            "requirement_id": "goal",
+            "proposition": "Replace slide 4 table header labels",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "bold",
+            "proposition": "Every text item on slide 1 is bold.",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table",
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "Slide 4 table first row contains T1 T2 T3 T4 in order.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "title",
+            "proposition": "Slide 1 title is 44 pt and underlined.",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table",
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          },
+          {
+            "node_id": "header_repair",
+            "requirement_id": "goal",
+            "proposition": "Correct each table header cell individually",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          },
+          {
+            "node_id": "cell_focus_repair",
+            "requirement_id": "goal",
+            "proposition": "Establish header cell focus explicitly",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          },
+          {
+            "node_id": "start_focus",
+            "requirement_id": "goal",
+            "proposition": "Inspect and format START text with confirmed text focus",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table",
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          },
+          {
+            "node_id": "title_focus",
+            "requirement_id": "goal",
+            "proposition": "Confirm title text focus and final formatting",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table",
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          },
+          {
+            "node_id": "start_selection_repair",
+            "requirement_id": "goal",
+            "proposition": "Resolve START text editing focus",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, slide4.table",
+              "proof invalidated: desktop action: *, slide1.text"
+            ]
+          }
+        ],
+        "unresolved_reviews": [
+          {
+            "node_id": "task",
+            "issues": [
+              "child requirements remain unconfirmed",
+              "root original-goal review is missing or incomplete"
+            ]
+          },
+          {
+            "node_id": "s1",
+            "issues": [
+              "child requirements remain unconfirmed"
+            ]
+          },
+          {
+            "node_id": "s4",
+            "issues": [
+              "child requirements remain unconfirmed"
+            ]
+          },
+          {
+            "node_id": "header_repair",
+            "issues": [
+              "child requirements remain unconfirmed"
+            ]
+          },
+          {
+            "node_id": "start_focus",
+            "issues": [
+              "child requirements remain unconfirmed"
+            ]
+          }
+        ],
+        "user_visible_text": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Format all slide 1 text and title [proof invalidated: desktop action: *, slide4.table, proof invalidated: desktop action: *, slide1.text]; goal: Replace slide 4 table header labels [proof invalidated: desktop action: *, slide1.text]; bold: Every text item on slide 1 is bold. [proof invalidated: desktop action: *, slide4.table, proof invalidated: desktop action: *, slide1.text]; table: Slide 4 table first row contains T1 T2 T3 T4 in order. [unassessed or invalidated requirement]; title: Slide 1 title is 44 pt and underlined. [proof invalidated: desktop action: *, slide4.table, proof invalidated: desktop action: *, slide1.text]; goal: Correct each table header cell individually [proof invalidated: desktop action: *, slide1.text]; goal: Establish header cell focus explicitly [proof invalidated: desktop action: *, slide1.text]; goal: Inspect and format START text with confirmed text focus [proof invalidated: desktop action: *, slide4.table, proof invalidated: desktop action: *, slide1.text]; goal: Confirm title text focus and final formatting [proof invalidated: desktop action: *, slide4.table, proof invalidated: desktop action: *, slide1.text]; goal: Resolve START text editing focus [proof invalidated: desktop action: *, slide4.table, proof invalidated: desktop action: *, slide1.text]\nUnresolved goal review/dependencies: [{\"node_id\": \"task\", \"issues\": [\"child requirements remain unconfirmed\", \"root original-goal review is missing or incomplete\"]}, {\"node_id\": \"s1\", \"issues\": [\"child requirements remain unconfirmed\"]}, {\"node_id\": \"s4\", \"issues\": [\"child requirements remain unconfirmed\"]}, {\"node_id\": \"header_repair\", \"issues\": [\"child requirements remain unconfirmed\"]}, {\"node_id\": \"start_focus\", \"issues\": [\"child requirements remain unconfirmed\"]}]\nOpen graph repair/review nodes: {\"repairs\": [\"header_repair\", \"cell_focus_repair\", \"start_focus\", \"title_focus\", \"start_selection_repair\"], \"reviews\": []}",
+        "external_verification": false,
+        "open_repair_nodes": [
+          "header_repair",
+          "cell_focus_repair",
+          "start_focus",
+          "title_focus",
+          "start_selection_repair"
+        ],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false,
+        "meaning": "ending does not certify unresolved requirements"
+      },
+      "claim_assurance_counts": {
+        "M": 0,
+        "P": 0
+      },
+      "model_stop_reason": "budget_limit",
+      "terminal_control": "DONE",
+      "wall_seconds": 715.514,
+      "budget_delta": {
+        "physical_attempts": 72,
+        "known_usage_cost_upper_usd": 1.2823178,
+        "unknown_usage_attempts": 0,
+        "inflight_reservations": 0,
+        "cost_exposure_upper_usd": 1.2823178,
+        "input_tokens_known": 778210,
+        "output_tokens_known": 12988
+      },
+      "arm": "new",
+      "repeat": 2,
+      "memory_version": "v7.2-evidence-compact-projection",
+      "experience_version": "writer-footer-v1",
+      "task_memory_turns": 30,
+      "input_tokens": 778210,
+      "output_tokens": 12988,
+      "independent_artifact_audit": {
+        "audit_version": "transfer-instruction-audit-v1",
+        "status": "passed",
+        "passed": true,
+        "checks": {
+          "slide4_table_header": true,
+          "slide1_all_text_bold": true,
+          "title_44pt": true,
+          "title_underlined": true
+        },
+        "coverage": "listed user requirements; not a complete preservation proof"
+      },
+      "cached_input_tokens": 330408,
+      "cache_hit_rate": 0.42457434368615155,
+      "http_statuses": {
+        "200": 72
+      },
+      "cost_usd": 1.2823178
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T4",
+      "status": "completed",
+      "score": 0.9996794871794872,
+      "model": "gpt-6.1-sol",
+      "native_grader_changed": false,
+      "settings": {
+        "model": "gpt-6.1-sol",
+        "max_iterations": 75,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "additional_retries": 10,
+        "reasoning_effort": "medium",
+        "service_tier": "default",
+        "task_wall_deadline": null,
+        "desktop_step_limit": null,
+        "maximum_parallel_tasks": 4,
+        "experience_library": null
+      },
+      "inference_status": "completed",
+      "agent_error": null,
+      "model_requests": 70,
+      "physical_attempts": 70,
+      "desktop_batches": 42,
+      "fatal_api_error": null,
+      "prediction": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "model_verification": {
+        "status": "bounded_checks_passed",
+        "requirements": [
+          {
+            "node_id": "layout",
+            "requirement_id": "goal",
+            "proposition": "Format sentences using right-aligned tab stops",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "table",
+            "requirement_id": "goal",
+            "proposition": "Insert empty seven-column five-row table at end",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "layout",
+            "proposition": "Each sentence has its first three words at left and remainder at a right-aligned tab stop with a blank middle gap.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "Empty seven-column five-row table follows all text.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          }
+        ],
+        "unverified_requirements": [],
+        "unresolved_reviews": [],
+        "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false
+      },
+      "terminal_executed": true,
+      "finish_receipt": {
+        "summary": "Saved the document and verified all ten sentences have their first three words at left with the rest right-aligned across a tab gap. Verified the empty 7-column by 5-row table follows all text.",
+        "state_version": 16,
+        "facts_digest": "975b0292f2b0239f08f6c6a542e83c96b579b91e4c852e7f227235ff8f415942",
+        "status": "bounded_checks_passed",
+        "requirements": [
+          {
+            "node_id": "layout",
+            "requirement_id": "goal",
+            "proposition": "Format sentences using right-aligned tab stops",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "table",
+            "requirement_id": "goal",
+            "proposition": "Insert empty seven-column five-row table at end",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "layout",
+            "proposition": "Each sentence has its first three words at left and remainder at a right-aligned tab stop with a blank middle gap.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "Empty seven-column five-row table follows all text.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          }
+        ],
+        "unverified_requirements": [],
+        "unresolved_reviews": [],
+        "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false,
+        "meaning": "ending does not certify unresolved requirements"
+      },
+      "claim_assurance_counts": {
+        "M": 4,
+        "P": 0
+      },
+      "model_stop_reason": "complete",
+      "terminal_control": "DONE",
+      "wall_seconds": 710.022,
+      "budget_delta": {
+        "physical_attempts": 70,
+        "known_usage_cost_upper_usd": 0.8820005,
+        "unknown_usage_attempts": 0,
+        "inflight_reservations": 0,
+        "cost_exposure_upper_usd": 0.8820005,
+        "input_tokens_known": 613071,
+        "output_tokens_known": 12038
+      },
+      "arm": "new",
+      "repeat": 1,
+      "memory_version": "v7.2-evidence-compact-projection",
+      "experience_version": "writer-footer-v1",
+      "task_memory_turns": 13,
+      "input_tokens": 613071,
+      "output_tokens": 12038,
+      "independent_artifact_audit": {
+        "audit_version": "transfer-instruction-audit-v1",
+        "status": "passed",
+        "passed": true,
+        "checks": {
+          "original_paragraph_text_preserved": true,
+          "every_paragraph_split_after_three_words": true,
+          "right_tab_alignment_each_paragraph": true,
+          "right_tabs_at_text_margin_within_1pt": true,
+          "empty_7_column_5_row_table": true,
+          "table_after_text": true
+        },
+        "coverage": "listed user requirements; not a complete preservation proof"
+      },
+      "cached_input_tokens": 321230,
+      "cache_hit_rate": 0.5239686757325008,
+      "http_statuses": {
+        "200": 70
+      },
+      "cost_usd": 0.8820005
+    }
+  ]
+}

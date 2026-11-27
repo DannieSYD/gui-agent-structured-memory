@@ -1,0 +1,44 @@
+{
+  "task": "evolved/libreoffice_calc/libreoffice_calc_T5",
+  "original_task": "libreoffice_calc/libreoffice_calc_T5",
+  "variant": "evolved",
+  "fold": "transfer",
+  "audit_exclusion": null,
+  "instruction": "Help me freeze the range A1:B1 on this sheet to keep the headers always visible. Then create “Sheet2” immediately after “Sheet1”, and copy only the “Devices” section of the table to Sheet2 starting from cell A1 (do not copy the title or the “Payment” section).",
+  "score": 1.0,
+  "setup_seconds": 28.4108,
+  "lesson_ids": [
+    "pyautogui_method_limits",
+    "calc_hide_rows_safely",
+    "save_finish_zoom_once"
+  ],
+  "system_prompt_sha256": "4131e1d41954438696aa25b29a42a07be6b8833eccd1ccc79a73a5e72089e786",
+  "prediction": "Done",
+  "steps": 12,
+  "usage": {
+    "total": {
+      "prompt_tokens": 356919,
+      "completion_tokens": 7765,
+      "total_tokens": 364684,
+      "completion_tokens_details": {
+        "reasoning_tokens": 6735
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 310272
+      },
+      "cached_tokens": 310272
+    }
+  },
+  "agent_error": null,
+  "api": {
+    "requests": 14,
+    "attempts": 16,
+    "seconds": 463.5347,
+    "http_seconds": 451.3355,
+    "retry_wait_seconds": 12.1992
+  },
+  "desktop_seconds": 36.5635,
+  "status": "completed",
+  "grading_seconds": 1.6825,
+  "seconds": 530.55
+}

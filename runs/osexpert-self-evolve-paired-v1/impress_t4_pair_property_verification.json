@@ -1,0 +1,423 @@
+{
+  "task": "libreoffice_impress/libreoffice_impress_T4",
+  "scope": "Five requested properties only, not complete visual equivalence. Targets defined in evolved property evidence and checked against original/gold.",
+  "control": {
+    "path": "runs/osexpert-self-evolve-paired-v1/cache/control/osexpert_libreoffice_impress_libreoffice_impress_T4/38_1.pptx",
+    "sha256": "f46f6aa2a90f250e4438f08f7422c041cfd9f944b2a73072fc1034b4c9bfd3be",
+    "slide_count": 6,
+    "properties": [
+      {
+        "slide": 3,
+        "shape": "Google Shape;136;p16",
+        "property": "alignment",
+        "shape_type": "AUTO_SHAPE (1)",
+        "text": "HELLO\nTHERE!",
+        "alignments": [
+          "RIGHT (3)",
+          "RIGHT (3)"
+        ],
+        "effective_alignments": [
+          "RIGHT",
+          "RIGHT"
+        ]
+      },
+      {
+        "slide": 4,
+        "shape": "Google Shape;152;p17",
+        "property": "alignment",
+        "shape_type": "AUTO_SHAPE (1)",
+        "text": "WRITE YOUR\nTOPIC OR IDEA",
+        "alignments": [
+          "CENTER (2)",
+          "CENTER (2)"
+        ],
+        "effective_alignments": [
+          "CENTER",
+          "CENTER"
+        ]
+      },
+      {
+        "slide": 5,
+        "shape": "Google Shape;163;p18",
+        "property": "alignment",
+        "shape_type": "AUTO_SHAPE (1)",
+        "text": "WRITE AN ORIGINAL\nSTATEMENT OR\nINSPIRING QUOTE",
+        "alignments": [
+          "None",
+          "None",
+          "None"
+        ],
+        "effective_alignments": [
+          "LEFT",
+          "LEFT",
+          "LEFT"
+        ]
+      },
+      {
+        "slide": 3,
+        "shape": "Google Shape;130;p16",
+        "property": "height",
+        "shape_type": "AUTO_SHAPE (1)",
+        "height_emu": 4572000,
+        "height_inches": 5.0,
+        "width_inches": 12.185826771653543
+      },
+      {
+        "slide": 5,
+        "shape": "Google Shape;158;p18",
+        "property": "height",
+        "shape_type": "PICTURE (13)",
+        "height_emu": 10972800,
+        "height_inches": 12.0,
+        "width_inches": 7.77007874015748
+      }
+    ],
+    "checks": [
+      {
+        "slide": 3,
+        "property": "alignment",
+        "candidate": [
+          "RIGHT",
+          "RIGHT"
+        ],
+        "gold": [
+          "RIGHT",
+          "RIGHT"
+        ],
+        "matches_gold": true
+      },
+      {
+        "slide": 4,
+        "property": "alignment",
+        "candidate": [
+          "CENTER",
+          "CENTER"
+        ],
+        "gold": [
+          "CENTER",
+          "CENTER"
+        ],
+        "matches_gold": true
+      },
+      {
+        "slide": 5,
+        "property": "alignment",
+        "candidate": [
+          "LEFT",
+          "LEFT",
+          "LEFT"
+        ],
+        "gold": [
+          "LEFT",
+          "LEFT",
+          "LEFT"
+        ],
+        "matches_gold": true
+      },
+      {
+        "slide": 3,
+        "property": "height",
+        "candidate": 4572000,
+        "gold": 4572000,
+        "matches_gold": true
+      },
+      {
+        "slide": 5,
+        "property": "height",
+        "candidate": 10972800,
+        "gold": 10972800,
+        "matches_gold": true
+      }
+    ],
+    "all_five_match_gold": true
+  },
+  "evolved": {
+    "task": "libreoffice_impress/libreoffice_impress_T4",
+    "scope": "Five requested properties only, not full visual equivalence. Slide 3 height target is the visually verified plant photograph stored in a picture-filled auto-shape.",
+    "documents": {
+      "input": {
+        "path": "runs/osexpert-self-evolve-paired-v1/cache/evolved/osexpert_libreoffice_impress_libreoffice_impress_T4/e940a8f7-7787-58e5-8da2-2e63a8b2f4ed_38_1.pptx",
+        "sha256": "67b6e43fd65bde152c532c5f579cfd04e23855f39bee6c9cb4d0cb6f12e2dd7d",
+        "slide_count": 6,
+        "properties": [
+          {
+            "slide": 3,
+            "shape": "Google Shape;136;p16",
+            "property": "alignment",
+            "shape_type": "AUTO_SHAPE (1)",
+            "text": "HELLO\nTHERE!",
+            "alignments": [
+              "None",
+              "None"
+            ],
+            "effective_alignments": [
+              "LEFT",
+              "LEFT"
+            ]
+          },
+          {
+            "slide": 4,
+            "shape": "Google Shape;152;p17",
+            "property": "alignment",
+            "shape_type": "AUTO_SHAPE (1)",
+            "text": "WRITE YOUR\nTOPIC OR IDEA",
+            "alignments": [
+              "RIGHT (3)",
+              "RIGHT (3)"
+            ],
+            "effective_alignments": [
+              "RIGHT",
+              "RIGHT"
+            ]
+          },
+          {
+            "slide": 5,
+            "shape": "Google Shape;163;p18",
+            "property": "alignment",
+            "shape_type": "AUTO_SHAPE (1)",
+            "text": "WRITE AN ORIGINAL\nSTATEMENT OR\nINSPIRING QUOTE",
+            "alignments": [
+              "RIGHT (3)",
+              "RIGHT (3)",
+              "RIGHT (3)"
+            ],
+            "effective_alignments": [
+              "RIGHT",
+              "RIGHT",
+              "RIGHT"
+            ]
+          },
+          {
+            "slide": 3,
+            "shape": "Google Shape;130;p16",
+            "property": "height",
+            "shape_type": "AUTO_SHAPE (1)",
+            "height_emu": 5408280,
+            "height_inches": 5.9145669291338585,
+            "width_inches": 12.186220472440946
+          },
+          {
+            "slide": 5,
+            "shape": "Google Shape;158;p18",
+            "property": "height",
+            "shape_type": "PICTURE (13)",
+            "height_emu": 10286640,
+            "height_inches": 11.249606299212598,
+            "width_inches": 7.771259842519685
+          }
+        ]
+      },
+      "gold": {
+        "path": "runs/osexpert-self-evolve-paired-v1/cache/evolved/osexpert_libreoffice_impress_libreoffice_impress_T4/libreoffice_impressT4.pptx",
+        "sha256": "39bd14e8cb15fdacfbe22678a3cb8c40b0c646fb0414775a767ddbdee737590e",
+        "slide_count": 6,
+        "properties": [
+          {
+            "slide": 3,
+            "shape": "Google Shape;136;p16",
+            "property": "alignment",
+            "shape_type": "AUTO_SHAPE (1)",
+            "text": "HELLO\nTHERE!",
+            "alignments": [
+              "RIGHT (3)",
+              "RIGHT (3)"
+            ],
+            "effective_alignments": [
+              "RIGHT",
+              "RIGHT"
+            ]
+          },
+          {
+            "slide": 4,
+            "shape": "Google Shape;152;p17",
+            "property": "alignment",
+            "shape_type": "AUTO_SHAPE (1)",
+            "text": "WRITE YOUR\nTOPIC OR IDEA",
+            "alignments": [
+              "CENTER (2)",
+              "CENTER (2)"
+            ],
+            "effective_alignments": [
+              "CENTER",
+              "CENTER"
+            ]
+          },
+          {
+            "slide": 5,
+            "shape": "Google Shape;163;p18",
+            "property": "alignment",
+            "shape_type": "AUTO_SHAPE (1)",
+            "text": "WRITE AN ORIGINAL\nSTATEMENT OR\nINSPIRING QUOTE",
+            "alignments": [
+              "None",
+              "None",
+              "None"
+            ],
+            "effective_alignments": [
+              "LEFT",
+              "LEFT",
+              "LEFT"
+            ]
+          },
+          {
+            "slide": 3,
+            "shape": "Google Shape;130;p16",
+            "property": "height",
+            "shape_type": "AUTO_SHAPE (1)",
+            "height_emu": 4572000,
+            "height_inches": 5.0,
+            "width_inches": 12.185433070866141
+          },
+          {
+            "slide": 5,
+            "shape": "Google Shape;158;p18",
+            "property": "height",
+            "shape_type": "PICTURE (13)",
+            "height_emu": 10972800,
+            "height_inches": 12.0,
+            "width_inches": 7.770472440944882
+          }
+        ]
+      },
+      "evolved": {
+        "path": "runs/osexpert-self-evolve-paired-v1/cache/evolved/osexpert_libreoffice_impress_libreoffice_impress_T4/38_1.pptx",
+        "sha256": "f4c0339066c11abcbd2dfa8692baed3ed30c8a0194905b5cda586a016617decc",
+        "slide_count": 6,
+        "properties": [
+          {
+            "slide": 3,
+            "shape": "Google Shape;136;p16",
+            "property": "alignment",
+            "shape_type": "AUTO_SHAPE (1)",
+            "text": "HELLO\nTHERE!",
+            "alignments": [
+              "RIGHT (3)",
+              "RIGHT (3)"
+            ],
+            "effective_alignments": [
+              "RIGHT",
+              "RIGHT"
+            ]
+          },
+          {
+            "slide": 4,
+            "shape": "Google Shape;152;p17",
+            "property": "alignment",
+            "shape_type": "AUTO_SHAPE (1)",
+            "text": "WRITE YOUR\nTOPIC OR IDEA",
+            "alignments": [
+              "CENTER (2)",
+              "CENTER (2)"
+            ],
+            "effective_alignments": [
+              "CENTER",
+              "CENTER"
+            ]
+          },
+          {
+            "slide": 5,
+            "shape": "Google Shape;163;p18",
+            "property": "alignment",
+            "shape_type": "AUTO_SHAPE (1)",
+            "text": "WRITE AN ORIGINAL\nSTATEMENT OR\nINSPIRING QUOTE",
+            "alignments": [
+              "None",
+              "None",
+              "None"
+            ],
+            "effective_alignments": [
+              "LEFT",
+              "LEFT",
+              "LEFT"
+            ]
+          },
+          {
+            "slide": 3,
+            "shape": "Google Shape;130;p16",
+            "property": "height",
+            "shape_type": "AUTO_SHAPE (1)",
+            "height_emu": 4572000,
+            "height_inches": 5.0,
+            "width_inches": 12.18503937007874
+          },
+          {
+            "slide": 5,
+            "shape": "Google Shape;158;p18",
+            "property": "height",
+            "shape_type": "PICTURE (13)",
+            "height_emu": 10286280,
+            "height_inches": 11.249212598425197,
+            "width_inches": 7.7708661417322835
+          }
+        ]
+      }
+    },
+    "five_property_checks": [
+      {
+        "slide": 3,
+        "property": "alignment",
+        "candidate": [
+          "RIGHT",
+          "RIGHT"
+        ],
+        "gold": [
+          "RIGHT",
+          "RIGHT"
+        ],
+        "matches_gold": true
+      },
+      {
+        "slide": 4,
+        "property": "alignment",
+        "candidate": [
+          "CENTER",
+          "CENTER"
+        ],
+        "gold": [
+          "CENTER",
+          "CENTER"
+        ],
+        "matches_gold": true
+      },
+      {
+        "slide": 5,
+        "property": "alignment",
+        "candidate": [
+          "LEFT",
+          "LEFT",
+          "LEFT"
+        ],
+        "gold": [
+          "LEFT",
+          "LEFT",
+          "LEFT"
+        ],
+        "matches_gold": true
+      },
+      {
+        "slide": 3,
+        "property": "height",
+        "candidate": 4572000,
+        "gold": 4572000,
+        "matches_gold": true
+      },
+      {
+        "slide": 5,
+        "property": "height",
+        "candidate": 10286280,
+        "gold": 10972800,
+        "matches_gold": false
+      }
+    ],
+    "all_five_match_gold": false,
+    "picture_height_changes_from_input": [
+      {
+        "slide": 3,
+        "shape": "Google Shape;130;p16",
+        "before_inches": 5.9145669291338585,
+        "after_inches": 5.0,
+        "delta_inches": -0.9145669291338583
+      }
+    ]
+  }
+}

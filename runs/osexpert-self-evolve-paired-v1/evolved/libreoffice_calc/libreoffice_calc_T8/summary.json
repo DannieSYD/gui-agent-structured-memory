@@ -1,0 +1,44 @@
+{
+  "task": "evolved/libreoffice_calc/libreoffice_calc_T8",
+  "original_task": "libreoffice_calc/libreoffice_calc_T8",
+  "variant": "evolved",
+  "fold": "development",
+  "audit_exclusion": null,
+  "instruction": "In Sheet1, some data are missed by now and are filled by 'N/A' temporarily. Please hide them in the table for now. Do not delete any cells and filter is not needed. Then in Sheet2, given a partial calendar, please highlight all weekends (Saturday & Sunday) by setting the cell background to red (#ff0000). Finish the work and don’t touch irrelevant regions, even if they are blank.",
+  "score": 0.0,
+  "setup_seconds": 27.194,
+  "lesson_ids": [
+    "pyautogui_method_limits",
+    "calc_hide_rows_safely",
+    "save_finish_zoom_once"
+  ],
+  "system_prompt_sha256": "4131e1d41954438696aa25b29a42a07be6b8833eccd1ccc79a73a5e72089e786",
+  "prediction": "Error: Unable to get response from the server.",
+  "steps": 6,
+  "usage": {
+    "total": {
+      "prompt_tokens": 237534,
+      "completion_tokens": 19467,
+      "total_tokens": 257001,
+      "completion_tokens_details": {
+        "reasoning_tokens": 17963
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 207872
+      },
+      "cached_tokens": 207872
+    }
+  },
+  "agent_error": "Task rollout time budget exhausted",
+  "api": {
+    "requests": 13,
+    "attempts": 13,
+    "seconds": 876.0413,
+    "http_seconds": 873.2459,
+    "retry_wait_seconds": 2.7954
+  },
+  "desktop_seconds": 26.3588,
+  "status": "budget_exhausted",
+  "grading_seconds": 2.004,
+  "seconds": 932.09
+}

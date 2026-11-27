@@ -1,0 +1,19 @@
+{
+  "checked_epoch": 1793215126.1515412,
+  "offline_tests": 99,
+  "working_context_tests": 11,
+  "ruff_passed": true,
+  "source_sha256": {
+    "OpenVLHarness/examples/desktop_working_context.py": "8ef1b3e6525d0960e289ef9fd95ed90629c091011b321ebe590d522beac2eabe",
+    "OpenVLHarness/examples/desktop_payload_audit.py": "cd954752c99d395e9d26676061788a5646b64d074499ad4b0bf9fa026efdd577",
+    "OpenVLHarness/examples/desktop_context_eval.py": "46056cd82237154157cdcf119456f4f93187dfaa1148bcc73e758af090b5d377",
+    "OpenVLHarness/tests/test_desktop_working_context.py": "2deedc539d97e6c11520e0a7ec3007b21e24cb614db5507a3fed0d2594f2ac12",
+    "OpenVLHarness/docs/desktop_working_context.md": "7fb4cece8612c1c5f5e46731219909e90cea1b134e1d278596fe829bb508da7c"
+  },
+  "frozen_v4_files_unchanged": 18,
+  "model_requests_in_validation": 0,
+  "local_GPU_jobs": 0,
+  "tokenizer_sha256": "223921b76ee99bde995b7ff738513eef100fb51d18c93597a113bcffe865b2a7",
+  "tokenizer_method": "cl100k estimate, actual Kimi/provider usage separate",
+  "additional_check": "Latest full 99 tests and Ruff passed; common interrupted-body retry repair tested in both exception variants"
+}

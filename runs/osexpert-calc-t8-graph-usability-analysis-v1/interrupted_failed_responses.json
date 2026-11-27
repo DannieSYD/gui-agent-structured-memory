@@ -1,0 +1,101 @@
+[
+  {
+    "turn": 1,
+    "tool_name": "Task_Memory",
+    "tool_call_id": "call_000000006ae391c60de2",
+    "ok": false,
+    "error": {
+      "code": "invalid_tool_arguments",
+      "message": "nodes.1: Additional properties are not allowed ('goal', 'scope', 'source_requirements' were unexpected); NOT EXECUTED. Environment and goal/claim facts unchanged."
+    },
+    "reconstructed_from_exact_encoded_error_text": true
+  },
+  {
+    "turn": 2,
+    "tool_name": "Task_Memory",
+    "tool_call_id": "call_000000006ae391f20dff",
+    "ok": false,
+    "error": {
+      "code": "graph_consistency_rejected",
+      "message": "arguments: Requirement preserve: quote is absent from the original input. Recall the original text; preserve its exact characters rather than inventing a quote.; NOT EXECUTED. Environment and goal/claim facts unchanged."
+    },
+    "reconstructed_from_exact_encoded_error_text": true
+  },
+  {
+    "turn": 3,
+    "tool_name": "Task_Memory",
+    "tool_call_id": "call_000000006ae3922f0e16",
+    "ok": false,
+    "error": {
+      "code": "graph_consistency_rejected",
+      "message": "arguments: Requirement preserve: quote is absent from the original input. Recall the original text; preserve its exact characters rather than inventing a quote.; NOT EXECUTED. Environment and goal/claim facts unchanged."
+    },
+    "reconstructed_from_exact_encoded_error_text": true
+  },
+  {
+    "turn": 5,
+    "tool_name": "Task_Memory",
+    "tool_call_id": "call_000000006ae392b90e6f",
+    "ok": false,
+    "error": {
+      "code": "graph_consistency_rejected",
+      "message": "graph.plan.missing_information: graph.plan.missing_information: state what this recall must resolve; NOT EXECUTED. Environment and goal/claim facts unchanged."
+    },
+    "reconstructed_from_exact_encoded_error_text": true
+  },
+  {
+    "turn": 8,
+    "tool_name": "Desktop_Action",
+    "tool_call_id": "call_000000006ae3935a0ee6",
+    "ok": false,
+    "error": {
+      "code": "invalid_tool_arguments",
+      "message": "arguments: arguments: Additional properties are not allowed ('nodes' was unexpected); NOT EXECUTED. Environment and goal/claim facts unchanged."
+    },
+    "reconstructed_from_exact_encoded_error_text": true
+  },
+  {
+    "turn": 9,
+    "tool_name": "Desktop_Action",
+    "tool_call_id": "call_000000006ae393960f05",
+    "ok": false,
+    "error": {
+      "code": "invalid_tool_arguments",
+      "message": "steps[3].key(s): steps[3].key(s): unsupported key 'Enter'; use exact key names; NOT EXECUTED. Environment and goal/claim facts unchanged."
+    },
+    "reconstructed_from_exact_encoded_error_text": true
+  },
+  {
+    "turn": 10,
+    "tool_name": "Desktop_Action",
+    "tool_call_id": "call_000000006ae393d60f29",
+    "ok": false,
+    "error": {
+      "code": "retryable_desktop_protocol",
+      "message": "Use recall for missing reference kinds: mermaid"
+    },
+    "reconstructed_from_exact_encoded_error_text": true
+  },
+  {
+    "turn": 11,
+    "tool_name": "Task_Memory",
+    "tool_call_id": "call_000000006ae3940a0f47",
+    "ok": false,
+    "error": {
+      "code": "graph_consistency_rejected",
+      "message": "graph.plan.missing_information: graph.plan.missing_information: state what this recall must resolve; NOT EXECUTED. Environment and goal/claim facts unchanged."
+    },
+    "reconstructed_from_exact_encoded_error_text": true
+  },
+  {
+    "turn": 12,
+    "tool_name": "Task_Memory",
+    "tool_call_id": "call_000000006ae394450f71",
+    "ok": false,
+    "error": {
+      "code": "evidence_setup_rejected",
+      "message": "Unknown exact reference or missing prerequisite: 'snapshot_0000'"
+    },
+    "reconstructed_from_exact_encoded_error_text": true
+  }
+]

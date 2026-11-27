@@ -1,0 +1,340 @@
+{
+  "model": "kimi-k3",
+  "base_url": "https://api-staging.flashflame.ai/v1",
+  "benchmark": "OSExpert-Eval/Long-Horizon infrastructure recovery baseline",
+  "created_at": "2026-10-26T17:49:13.926468+00:00",
+  "baseline_summary_sha256": "8419d603205556e8c71f7353927246e9ed3f38deaade56fc81aa4f5f4fa67659",
+  "task_names": [
+    "gimp/gimp_T1",
+    "gimp/gimp_T3",
+    "gimp/gimp_T4",
+    "gimp/gimp_T5",
+    "gimp/gimp_T6",
+    "libreoffice_calc/libreoffice_calc_T1",
+    "libreoffice_impress/libreoffice_impress_T5",
+    "libreoffice_impress/libreoffice_impress_T6",
+    "libreoffice_writer/libreoffice_writer_T2",
+    "libreoffice_writer/libreoffice_writer_T3",
+    "libreoffice_writer/libreoffice_writer_T7"
+  ],
+  "tasks": [
+    {
+      "task": "gimp/gimp_T5",
+      "original_task": "gimp/gimp_T5",
+      "variant": "baseline_recovery",
+      "fold": "transfer",
+      "audit_exclusion": null,
+      "instruction": "Could you help me set the image to Palette-Based, and then shift the text box to the left? I keep accidentally selecting the image layer beneath it when I try to move the text.",
+      "score": null,
+      "status": "blocked_preflight",
+      "errors": [
+        "Missing upstream evaluator: check_palette_only"
+      ],
+      "seconds": 0
+    },
+    {
+      "task": "gimp/gimp_T6",
+      "original_task": "gimp/gimp_T6",
+      "variant": "baseline_recovery",
+      "fold": "transfer",
+      "audit_exclusion": null,
+      "instruction": "I have two images, please upload image dog_with_background.png as the background layer, upload and set Triangle_On_The_Side.png on top layer, resize the top image so its width and height are both 160, and move it to the upper-right corner of the background image.",
+      "score": null,
+      "status": "blocked_preflight",
+      "errors": [
+        "Missing upstream evaluator: check_rect_overlay_position_and_size"
+      ],
+      "seconds": 0
+    },
+    {
+      "task": "gimp/gimp_T1",
+      "original_task": "gimp/gimp_T1",
+      "variant": "baseline_recovery",
+      "fold": "transfer",
+      "audit_exclusion": null,
+      "instruction": "I'm customizing GIMP to better fit my workflow. Could you help me set the minimum number of undo steps to 100, help change GIMP’s theme from dark to light, and remove the dock on the left side of the screen in GIMP?",
+      "score": 0.0,
+      "setup_seconds": 0.9161,
+      "lesson_ids": [],
+      "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+      "prediction": "Error: Unable to get response from the server.",
+      "steps": 0,
+      "usage": {
+        "total": {
+          "prompt_tokens": 3479,
+          "completion_tokens": 48,
+          "total_tokens": 3527,
+          "completion_tokens_details": {
+            "reasoning_tokens": 24
+          }
+        }
+      },
+      "agent_error": "Model request failed: 429 rate limit exceeded: project prj_01M4S8JZDDQAAD431JRYSB8G2Y's limit on input tokens per minute",
+      "api": {
+        "requests": 2,
+        "attempts": 9,
+        "seconds": 113.6072,
+        "http_seconds": 8.6005,
+        "retry_wait_seconds": 105.0067
+      },
+      "desktop_seconds": 0,
+      "status": "inference_error",
+      "grading_seconds": 33.9456,
+      "seconds": 148.57
+    },
+    {
+      "task": "gimp/gimp_T3",
+      "original_task": "gimp/gimp_T3",
+      "variant": "baseline_recovery",
+      "fold": "transfer",
+      "audit_exclusion": null,
+      "instruction": "Could you help me edit this photo by making the background transparent, reducing the brightness to -40, and increasing the contrast from 0 to 15 so the main subject stands out more?",
+      "score": 0.0,
+      "setup_seconds": 32.9842,
+      "lesson_ids": [],
+      "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+      "prediction": "Error: Unable to get response from the server.",
+      "steps": 0,
+      "usage": {},
+      "agent_error": "Model request failed: 429 rate limit exceeded: project prj_01M4S8JZDDQAAD431JRYSB8G2Y's limit on input tokens per minute",
+      "api": {
+        "requests": 1,
+        "attempts": 6,
+        "seconds": 90.526,
+        "http_seconds": 3.6699,
+        "retry_wait_seconds": 86.8561
+      },
+      "desktop_seconds": 0,
+      "status": "inference_error",
+      "grading_seconds": 57.8451,
+      "seconds": 181.47
+    },
+    {
+      "task": "gimp/gimp_T4",
+      "original_task": "gimp/gimp_T4",
+      "variant": "baseline_recovery",
+      "fold": "transfer",
+      "audit_exclusion": null,
+      "instruction": "Please rotate my figure to mirror this image horizontally, and could you then save the photo to my Desktop and rename the exported file to export.jpg?",
+      "score": 0.0,
+      "setup_seconds": 34.0347,
+      "lesson_ids": [],
+      "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+      "prediction": "Error: Unable to get response from the server.",
+      "steps": 0,
+      "usage": {},
+      "agent_error": "Model request failed: 429 rate limit exceeded: project prj_01M4S8JZDDQAAD431JRYSB8G2Y's limit on input tokens per minute",
+      "api": {
+        "requests": 1,
+        "attempts": 6,
+        "seconds": 104.7832,
+        "http_seconds": 2.2698,
+        "retry_wait_seconds": 102.5134
+      },
+      "desktop_seconds": 0,
+      "status": "inference_error",
+      "grading_seconds": 30.2874,
+      "seconds": 169.21
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T1",
+      "original_task": "libreoffice_calc/libreoffice_calc_T1",
+      "variant": "baseline_recovery",
+      "fold": "transfer",
+      "audit_exclusion": null,
+      "instruction": "Compute and fill the missing totals for the rows and columns. Also zoom out slightly—the cells are too large and it’s hard to click the correct one.",
+      "score": 0.0,
+      "setup_seconds": 41.7576,
+      "lesson_ids": [],
+      "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+      "prediction": "Error: Unable to get response from the server.",
+      "steps": 0,
+      "usage": {},
+      "agent_error": "Model request failed: 429 rate limit exceeded: project prj_01M4S8JZDDQAAD431JRYSB8G2Y's limit on input tokens per minute",
+      "api": {
+        "requests": 1,
+        "attempts": 6,
+        "seconds": 82.4461,
+        "http_seconds": 1.4078,
+        "retry_wait_seconds": 81.0383
+      },
+      "desktop_seconds": 0,
+      "status": "inference_error",
+      "grading_seconds": 1.6511,
+      "seconds": 125.95
+    },
+    {
+      "task": "libreoffice_impress/libreoffice_impress_T5",
+      "original_task": "libreoffice_impress/libreoffice_impress_T5",
+      "variant": "baseline_recovery",
+      "fold": "transfer",
+      "audit_exclusion": null,
+      "instruction": "In the first slide, insert a 5-row, 2-column table inside the main text textbox (not the title textbox). Also, make the background color of slide 2 the same as the color of its title.",
+      "score": 0.0,
+      "setup_seconds": 35.9968,
+      "lesson_ids": [],
+      "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+      "prediction": "Error: Unable to get response from the server.",
+      "steps": 0,
+      "usage": {},
+      "agent_error": "Model request failed: 429 rate limit exceeded: project prj_01M4S8JZDDQAAD431JRYSB8G2Y's limit on input tokens per minute",
+      "api": {
+        "requests": 1,
+        "attempts": 6,
+        "seconds": 105.1922,
+        "http_seconds": 3.658,
+        "retry_wait_seconds": 101.5342
+      },
+      "desktop_seconds": 0,
+      "status": "inference_error",
+      "grading_seconds": 2.2252,
+      "seconds": 143.51
+    },
+    {
+      "task": "libreoffice_impress/libreoffice_impress_T6",
+      "original_task": "libreoffice_impress/libreoffice_impress_T6",
+      "variant": "baseline_recovery",
+      "fold": "transfer",
+      "audit_exclusion": null,
+      "instruction": "Then, add a new blank slide at the end, delete any text boxes, and type “Additional Page” in the title textbox using the same formatting and Position as the previous slide’s title—no other changes on this new slide. I also want to change the color of the first slide’s title by adjusting its current color Hue from 45 to 20, without making any other edits.",
+      "score": 0.0,
+      "setup_seconds": 48.6902,
+      "lesson_ids": [],
+      "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+      "prediction": "Error: Unable to get response from the server.",
+      "steps": 0,
+      "usage": {},
+      "agent_error": "Model request failed: 429 rate limit exceeded: project prj_01M4S8JZDDQAAD431JRYSB8G2Y's limit on input tokens per minute",
+      "api": {
+        "requests": 1,
+        "attempts": 6,
+        "seconds": 104.2584,
+        "http_seconds": 4.0047,
+        "retry_wait_seconds": 100.2538
+      },
+      "desktop_seconds": 0,
+      "status": "inference_error",
+      "grading_seconds": 2.1521,
+      "seconds": 155.17
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T2",
+      "original_task": "libreoffice_writer/libreoffice_writer_T2",
+      "variant": "baseline_recovery",
+      "fold": "transfer",
+      "audit_exclusion": null,
+      "instruction": "Can you help me edit this document in LibreOffice Writer? Please add page numbers to every page in the bottom-left footer, change the entire document's font to Times New Roman, and center-align the main heading.",
+      "score": 0.0,
+      "setup_seconds": 35.2394,
+      "lesson_ids": [],
+      "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+      "prediction": "Error: Unable to get response from the server.",
+      "steps": 0,
+      "usage": {},
+      "agent_error": "Model request failed: 429 rate limit exceeded: project prj_01M4S8JZDDQAAD431JRYSB8G2Y's limit on input tokens per minute",
+      "api": {
+        "requests": 1,
+        "attempts": 6,
+        "seconds": 110.8519,
+        "http_seconds": 6.9993,
+        "retry_wait_seconds": 103.8526
+      },
+      "desktop_seconds": 0,
+      "status": "inference_error",
+      "grading_seconds": 1.6413,
+      "seconds": 147.88
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T3",
+      "original_task": "libreoffice_writer/libreoffice_writer_T3",
+      "variant": "baseline_recovery",
+      "fold": "transfer",
+      "audit_exclusion": "find_default_font receives DOCX instead of registry XML",
+      "instruction": "I'm editing a document in LibreOffice Writer and need help with a few formatting changes. Could you please center-align the heading, insert a blank page right after this one, and set Times New Roman as the default font for the document?",
+      "score": 0.0,
+      "setup_seconds": 518.8611,
+      "lesson_ids": [],
+      "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+      "prediction": "Error: Unable to get response from the server.",
+      "steps": 0,
+      "usage": {},
+      "agent_error": "Model request failed: 429 rate limit exceeded: project prj_01M4S8JZDDQAAD431JRYSB8G2Y's limit on input tokens per minute",
+      "api": {
+        "requests": 1,
+        "attempts": 6,
+        "seconds": 92.2827,
+        "http_seconds": 2.136,
+        "retry_wait_seconds": 90.1467
+      },
+      "desktop_seconds": 0,
+      "status": "inference_error",
+      "grading_seconds": 1.8446,
+      "seconds": 613.14
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T7",
+      "original_task": "libreoffice_writer/libreoffice_writer_T7",
+      "variant": "baseline_recovery",
+      "fold": "transfer",
+      "audit_exclusion": null,
+      "instruction": "I'm doing some text processing and need to convert all-uppercase text to lowercase so the document looks consistent and polished. Also, please convert the comma-separated text at the end of the document into a table and add borders to the table. Finally, change the line spacing of all the other text to double spacing, leaving the table unchanged.",
+      "score": 0.0,
+      "setup_seconds": 31.916,
+      "lesson_ids": [],
+      "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+      "prediction": "Error: Unable to get response from the server.",
+      "steps": 0,
+      "usage": {},
+      "agent_error": "Model request failed: 429 rate limit exceeded: project prj_01M4S8JZDDQAAD431JRYSB8G2Y's limit on input tokens per minute",
+      "api": {
+        "requests": 1,
+        "attempts": 6,
+        "seconds": 97.1483,
+        "http_seconds": 1.7017,
+        "retry_wait_seconds": 95.4466
+      },
+      "desktop_seconds": 0,
+      "status": "inference_error",
+      "grading_seconds": 1.7468,
+      "seconds": 130.92
+    }
+  ],
+  "settings": {
+    "max_steps": 50,
+    "max_iterations": 75,
+    "max_tokens": 4096,
+    "task_timeout": 900,
+    "api_retries": 5,
+    "pause": 2
+  },
+  "system_prompt": "unchanged baseline; no retrieved lessons",
+  "setup_corrections": {
+    "gimp/gimp_T1": [],
+    "gimp/gimp_T3": [],
+    "gimp/gimp_T4": [],
+    "gimp/gimp_T5": [],
+    "gimp/gimp_T6": [],
+    "libreoffice_calc/libreoffice_calc_T1": [],
+    "libreoffice_impress/libreoffice_impress_T5": [],
+    "libreoffice_impress/libreoffice_impress_T6": [],
+    "libreoffice_writer/libreoffice_writer_T2": [],
+    "libreoffice_writer/libreoffice_writer_T3": [],
+    "libreoffice_writer/libreoffice_writer_T7": [
+      {
+        "field": "download.path",
+        "before": "/home/user/presentation_instruction_2023_Feb.docx",
+        "after": "/home/user/Desktop/presentation_instruction_2023_Feb.docx"
+      }
+    ]
+  },
+  "grading": "native_metrics_scalar_null_compatibility",
+  "retry_policy": "unchanged: five additional transport/status retries; malformed HTTP-200 payloads remain errors",
+  "osworld_commit": "b138d348256078fa634fc3b73567a7337c793e6b",
+  "code_sha256": {
+    "desktop_recovery.py": "4ef50b7a79fe0f53b6a9b4b34fa323951cdca4f636d95a29874c9507d75641b0",
+    "desktop_experiment.py": "f7441d17d3f75b733ff031fa0792f9b31da721cbac75a18c1335f906f8d55959",
+    "desktop_eval.py": "9a17c08c11faa2a17723c84500c97508f2b9e19fe4b5f097d350937363ef47ea",
+    "desktop_evolve.py": "ae869a6839b6f5c84fcf06f58f86238cd896453b99949444024fa891f853ea9e",
+    "osworld.py": "21a10b298077d0ac587d15ca49b665b9da706fb1fbc1f134e664c3581d4e1946"
+  }
+}

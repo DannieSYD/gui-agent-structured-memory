@@ -1,0 +1,409 @@
+{
+  "synthetic_non_benchmark": true,
+  "new_model_requests": 0,
+  "insufficient_area": {
+    "requirement_id": "visual",
+    "assertion": "The original bounded proposition holds",
+    "verdict": "supported",
+    "coverage": "full",
+    "basis": "model_visual",
+    "scope": [
+      "untrusted model label"
+    ],
+    "unknowns": [],
+    "evidence": [
+      {
+        "evidence_id": "evidence_71b5bc25aeb0fcd9",
+        "region": [
+          10,
+          35,
+          25,
+          70
+        ],
+        "observation": "Observed exact bounded area"
+      }
+    ],
+    "proposition": "Indicator is visibly blue",
+    "original_quote": "Make the indicator blue. Preserve only the visible caption pixels.",
+    "verification_mode": "visual",
+    "verified": false,
+    "verification_level": null,
+    "check_status": "insufficient_evidence",
+    "runtime_issues": [
+      "fixed target has unobserved area; broader labels/repeated crops cannot cover it",
+      "not every original required view has sufficient evidence"
+    ],
+    "checked_views": [],
+    "observation_footprints": [
+      {
+        "evidence_id": "evidence_71b5bc25aeb0fcd9",
+        "root_image_id": "input_image_1",
+        "region": [
+          10,
+          35,
+          25,
+          70
+        ],
+        "state_version": 0,
+        "crop_sha256": "6caadb0fbf410d09329f2a4303cd3445d2f6dcb9741145eb1fd242e0140b2f80"
+      }
+    ],
+    "unique_source_frames": 1,
+    "scope_labels_used_for_coverage": false,
+    "guarantee_scope": "no sufficient proof for the declared obligation",
+    "semantic_support": "unconfirmed",
+    "external_verification": false,
+    "conditional_freshness": "resource versions depend on declared action effects; unknown effects invalidate all"
+  },
+  "same_evidence_relabel": {
+    "requirement_id": "visual",
+    "assertion": "The original bounded proposition holds",
+    "verdict": "supported",
+    "coverage": "full",
+    "basis": "model_visual",
+    "scope": [
+      "untrusted model label"
+    ],
+    "unknowns": [],
+    "evidence": [
+      {
+        "evidence_id": "evidence_71b5bc25aeb0fcd9",
+        "region": [
+          10,
+          35,
+          25,
+          70
+        ],
+        "observation": "Observed exact bounded area",
+        "scope": [
+          "everything"
+        ]
+      }
+    ],
+    "proposition": "Indicator is visibly blue",
+    "original_quote": "Make the indicator blue. Preserve only the visible caption pixels.",
+    "verification_mode": "visual",
+    "verified": false,
+    "verification_level": null,
+    "check_status": "insufficient_evidence",
+    "runtime_issues": [
+      "fixed target has unobserved area; broader labels/repeated crops cannot cover it",
+      "not every original required view has sufficient evidence"
+    ],
+    "checked_views": [],
+    "observation_footprints": [
+      {
+        "evidence_id": "evidence_71b5bc25aeb0fcd9",
+        "root_image_id": "input_image_1",
+        "region": [
+          10,
+          35,
+          25,
+          70
+        ],
+        "state_version": 0,
+        "crop_sha256": "6caadb0fbf410d09329f2a4303cd3445d2f6dcb9741145eb1fd242e0140b2f80"
+      }
+    ],
+    "unique_source_frames": 1,
+    "scope_labels_used_for_coverage": false,
+    "guarantee_scope": "no sufficient proof for the declared obligation",
+    "semantic_support": "unconfirmed",
+    "external_verification": false,
+    "conditional_freshness": "resource versions depend on declared action effects; unknown effects invalidate all"
+  },
+  "new_full_observation_passes_M": {
+    "requirement_id": "visual",
+    "assertion": "The original bounded proposition holds",
+    "verdict": "supported",
+    "coverage": "full",
+    "basis": "model_visual",
+    "scope": [
+      "untrusted model label"
+    ],
+    "unknowns": [],
+    "evidence": [
+      {
+        "evidence_id": "evidence_10e753c4ea909fab",
+        "region": [
+          10,
+          35,
+          45,
+          70
+        ],
+        "observation": "Observed exact bounded area"
+      }
+    ],
+    "proposition": "Indicator is visibly blue",
+    "original_quote": "Make the indicator blue. Preserve only the visible caption pixels.",
+    "verification_mode": "visual",
+    "verified": true,
+    "verification_level": "M",
+    "check_status": "verified_by_recorded_pixel_derivation",
+    "runtime_issues": [],
+    "checked_views": [
+      {
+        "binding_id": "task/visual/main",
+        "view_id": "main",
+        "root_image_id": "input_image_1",
+        "target_region": [
+          10,
+          35,
+          45,
+          70
+        ],
+        "tracking": {
+          "translation": [
+            0,
+            0
+          ],
+          "anchor_count": 1,
+          "rule": "unique exact RGB context patches; no label-based correspondence"
+        },
+        "capture_state_version": 0,
+        "coverage": "full fixed pixel target",
+        "semantic_mapping": "model-proposed, not independently certified"
+      }
+    ],
+    "observation_footprints": [
+      {
+        "evidence_id": "evidence_10e753c4ea909fab",
+        "root_image_id": "input_image_1",
+        "region": [
+          10,
+          35,
+          45,
+          70
+        ],
+        "state_version": 0,
+        "crop_sha256": "27acdc9492c5c29b13cae235192fad8e8d73c73edc628216f4c6ab791f517fd9"
+      }
+    ],
+    "unique_source_frames": 1,
+    "scope_labels_used_for_coverage": false,
+    "guarantee_scope": "the fixed tracked view bounds only",
+    "semantic_support": "model visual judgment",
+    "external_verification": false,
+    "conditional_freshness": "resource versions depend on declared action effects; unknown effects invalidate all",
+    "latest_pixel_derivation": {
+      "node_id": "task",
+      "requirement_id": "visual",
+      "state_version": 1,
+      "level": "M",
+      "comparisons": [
+        {
+          "binding_id": "task/visual/main",
+          "reference_image_id": "input_image_1",
+          "reference_region": [
+            10,
+            35,
+            45,
+            70
+          ],
+          "current_image_id": "tool_generated_image_3",
+          "current_region": [
+            10,
+            35,
+            45,
+            70
+          ],
+          "changed_pixels": 0,
+          "tracking": {
+            "translation": [
+              0,
+              0
+            ],
+            "anchor_count": 1,
+            "rule": "unique exact RGB context patches; no label-based correspondence"
+          }
+        }
+      ],
+      "equal": true,
+      "verified_after": true,
+      "rule": "identical captured appearance transfers prior M; P rechecks fixed pixels; no new semantic oracle"
+    }
+  },
+  "legal_checked_M_and_P_final": {
+    "kind": "graded_evidence_sufficiency",
+    "state_version": 1,
+    "unknown_epoch": 0,
+    "resources": {
+      "A": 1,
+      "B": 0,
+      "*": 1
+    },
+    "claims": [
+      {
+        "requirement_id": "visual",
+        "assertion": "The original bounded proposition holds",
+        "verdict": "supported",
+        "coverage": "full",
+        "basis": "model_visual",
+        "scope": [
+          "untrusted model label"
+        ],
+        "unknowns": [],
+        "evidence": [
+          {
+            "evidence_id": "evidence_b4884a818e6e11e2",
+            "region": [
+              10,
+              35,
+              45,
+              70
+            ],
+            "observation": "Observed exact bounded area"
+          }
+        ],
+        "proposition": "Indicator is visibly blue",
+        "original_quote": "Make the indicator blue. Preserve only the visible caption pixels.",
+        "verification_mode": "visual",
+        "verified": true,
+        "verification_level": "M",
+        "check_status": "verified_at_declared_level",
+        "runtime_issues": [],
+        "checked_views": [
+          {
+            "binding_id": "task/visual/main",
+            "view_id": "main",
+            "root_image_id": "tool_generated_image_3",
+            "target_region": [
+              10,
+              35,
+              45,
+              70
+            ],
+            "tracking": {
+              "translation": [
+                0,
+                0
+              ],
+              "anchor_count": 1,
+              "rule": "unique exact RGB context patches; no label-based correspondence"
+            },
+            "capture_state_version": 1,
+            "coverage": "full fixed pixel target",
+            "semantic_mapping": "model-proposed, not independently certified"
+          }
+        ],
+        "observation_footprints": [
+          {
+            "evidence_id": "evidence_b4884a818e6e11e2",
+            "root_image_id": "tool_generated_image_3",
+            "region": [
+              10,
+              35,
+              45,
+              70
+            ],
+            "state_version": 1,
+            "crop_sha256": "27acdc9492c5c29b13cae235192fad8e8d73c73edc628216f4c6ab791f517fd9"
+          }
+        ],
+        "unique_source_frames": 1,
+        "scope_labels_used_for_coverage": false,
+        "guarantee_scope": "the fixed tracked view bounds only",
+        "semantic_support": "model visual judgment",
+        "external_verification": false,
+        "conditional_freshness": "resource versions depend on declared action effects; unknown effects invalidate all"
+      },
+      {
+        "requirement_id": "keep",
+        "assertion": "The original bounded proposition holds",
+        "verdict": "supported",
+        "coverage": "full",
+        "basis": "model_visual",
+        "scope": [
+          "untrusted model label"
+        ],
+        "unknowns": [],
+        "evidence": [
+          {
+            "evidence_id": "evidence_8e43b7e20ebe89b8",
+            "region": [
+              65,
+              45,
+              125,
+              85
+            ],
+            "observation": "Observed exact bounded area"
+          }
+        ],
+        "proposition": "Only captured caption RGB pixels equal their initial bound",
+        "original_quote": "Make the indicator blue. Preserve only the visible caption pixels.",
+        "verification_mode": "visible_pixels_equal",
+        "verified": true,
+        "verification_level": "P",
+        "check_status": "verified_at_declared_level",
+        "runtime_issues": [],
+        "checked_views": [
+          {
+            "binding_id": "task/keep/main",
+            "view_id": "main",
+            "root_image_id": "tool_generated_image_3",
+            "target_region": [
+              65,
+              45,
+              125,
+              85
+            ],
+            "tracking": {
+              "translation": [
+                0,
+                0
+              ],
+              "anchor_count": 1,
+              "rule": "unique exact RGB context patches; no label-based correspondence"
+            },
+            "capture_state_version": 1,
+            "coverage": "full fixed pixel target",
+            "semantic_mapping": "model-proposed, not independently certified",
+            "comparison": {
+              "rule": "exact RGB equality on fixed observed bounds",
+              "baseline_image_id": "input_image_1",
+              "baseline_state_version": 0,
+              "changed_pixels": 0,
+              "total_pixels": 2400,
+              "equal": true,
+              "global_resource_preservation": false
+            }
+          }
+        ],
+        "observation_footprints": [
+          {
+            "evidence_id": "evidence_8e43b7e20ebe89b8",
+            "root_image_id": "tool_generated_image_3",
+            "region": [
+              65,
+              45,
+              125,
+              85
+            ],
+            "state_version": 1,
+            "crop_sha256": "4d3eb8cf62ae81e707eefa2b612ab41fb656f679d3e6cfafd6ef978e6bfd8145"
+          }
+        ],
+        "unique_source_frames": 1,
+        "scope_labels_used_for_coverage": false,
+        "guarantee_scope": "the fixed tracked view bounds only",
+        "semantic_support": "bounded pixel equality; semantic interpretation remains model-proposed",
+        "external_verification": false,
+        "conditional_freshness": "resource versions depend on declared action effects; unknown effects invalidate all",
+        "program_predicate": "the fixed baseline and tracked current target pixels are equal for every required view",
+        "original_goal_entailment": "bounded-goal interpretation is model proposed; program checks only the stated pixel predicate"
+      }
+    ],
+    "coverage_review": "Both original visible propositions checked at their declared assurance levels",
+    "uncovered_requirements": [],
+    "resolution": null,
+    "issues": [],
+    "external_verification": false,
+    "levels": {
+      "M": "model visual with checked source/bounds/context",
+      "P": "program-checked bounded pixels",
+      "N": "post-inference native only"
+    }
+  },
+  "qualified_root_verified": true,
+  "limits": "M semantic interpretation is model judged; P is bounded RGB comparison. Neither is independent global resource or native evaluation."
+}

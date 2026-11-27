@@ -1,0 +1,53 @@
+{
+  "reference": {
+    "slide_count": 26,
+    "width_inches": 7.5,
+    "height_inches": 10.0,
+    "text_fingerprints_first_four": [
+      "dc2345d810e0",
+      "44552ec89e33",
+      "4909bf3fbbb8",
+      "a24c169474ca"
+    ],
+    "text_fingerprints_last_four": [
+      "1a1425be94bc",
+      "aa3383d505c2",
+      "1a1425be94bc",
+      "aa3383d505c2"
+    ]
+  },
+  "control": {
+    "slide_count": 24,
+    "width_inches": 10.0,
+    "height_inches": 7.5,
+    "text_fingerprints_first_four": [
+      "dc2345d810e0",
+      "44552ec89e33",
+      "a24c169474ca",
+      "4909bf3fbbb8"
+    ],
+    "text_fingerprints_last_four": [
+      "b42041bbd5bf",
+      "6c12c470306c",
+      "1a1425be94bc",
+      "aa3383d505c2"
+    ]
+  },
+  "evolved": {
+    "slide_count": 26,
+    "width_inches": 7.5,
+    "height_inches": 10.0,
+    "text_fingerprints_first_four": [
+      "dc2345d810e0",
+      "44552ec89e33",
+      "4909bf3fbbb8",
+      "a24c169474ca"
+    ],
+    "text_fingerprints_last_four": [
+      "1a1425be94bc",
+      "aa3383d505c2",
+      "1a1425be94bc",
+      "aa3383d505c2"
+    ]
+  }
+}

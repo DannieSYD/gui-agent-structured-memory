@@ -1,0 +1,34 @@
+{
+  "task": "libreoffice_impress/libreoffice_impress_T2",
+  "instruction": "Set the background color to yellow for any slide that contains one or more images of real people, and set the title of slide 2 as \"Let's start\". Set the color of titles in slides 2, 3, and 5 as black(000000) and underline them.",
+  "score": 0.0,
+  "setup_seconds": 23.9924,
+  "prediction": "Error: Unable to get response from the server.",
+  "steps": 26,
+  "usage": {
+    "total": {
+      "prompt_tokens": 1668196,
+      "completion_tokens": 13111,
+      "total_tokens": 1681307,
+      "completion_tokens_details": {
+        "reasoning_tokens": 10941
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 1567744
+      },
+      "cached_tokens": 1567744
+    }
+  },
+  "agent_error": "Task rollout time budget exhausted",
+  "api": {
+    "requests": 36,
+    "attempts": 36,
+    "seconds": 825.8398,
+    "http_seconds": 819.4756,
+    "retry_wait_seconds": 6.3642
+  },
+  "desktop_seconds": 76.1667,
+  "status": "budget_exhausted",
+  "grading_seconds": 5.1606,
+  "seconds": 932.49
+}

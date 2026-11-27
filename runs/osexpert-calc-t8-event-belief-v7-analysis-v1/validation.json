@@ -1,0 +1,18 @@
+{
+  "offline_tests": "33 passed in 2.70s",
+  "ruff": "passed E9,F63,F7,F82",
+  "source_sha256": {
+    "OpenVLHarness/examples/desktop_task_graph_v7.py": "21bed91a952ebfce7a021d238b98542e2ea7a3695e710c3d70f732fc52676948",
+    "OpenVLHarness/examples/desktop_graph_v7_context.py": "d60ea498ff2543911bb9d446eb06d29ebceac93bdd51bbf42f5df55ba3557167",
+    "OpenVLHarness/examples/desktop_event_log.py": "5aa39d4144cf4b396747898690325f8256c58da6abe196b365a976f10bd67c44",
+    "OpenVLHarness/examples/desktop_graph_v7_eval.py": "76c9ef01ea2f975aac74f9de6576c8b84d12322b7d75618e23c5da91be926c20",
+    "OpenVLHarness/tests/test_desktop_task_graph_v7.py": "cffcc9e86cc52bf9a64104245eae03d1f1c21f3a692f7baff56457ca598c3859",
+    "OpenVLHarness/tests/test_desktop_event_log.py": "513b5cf0412fb57b5842b704f25bcd2cc17afb60e1c2265ca03e68423b591ac9",
+    "OpenVLHarness/tests/test_desktop_graph_v7_eval.py": "1f94bfb2a737ed9fb5280700a8beb99a9d632728461bdb3931ec44a628348f5f",
+    "OpenVLHarness/docs/desktop_graph_v7.md": "64b2ec791f31fc9a37fea6d19c4765aff4a0f45fa90f877f6e72c5c6578953fc",
+    "OpenVLHarness/openvlharness/agent/agent.py": "9390d026ac70b992d6118b1803f3cc675d674a2ae21049d7f582aa6b477119c0"
+  },
+  "existing_v7_semantics_modified": false,
+  "runner_integration_added": true,
+  "local_GPU": false
+}

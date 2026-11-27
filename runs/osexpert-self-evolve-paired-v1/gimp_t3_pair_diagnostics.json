@@ -1,0 +1,138 @@
+{
+  "task": "gimp/gimp_T3",
+  "fold": "transfer",
+  "native_outcome": "0/0 tie; original scores unchanged",
+  "control": {
+    "task": "control/gimp/gimp_T3",
+    "observed_at_epoch": 1792768409.791948,
+    "native_metric_source_sha256": "e18c542c9bec8b1a7bb046dfa47ecce9b92d809d6667793b26924681b9c718ec",
+    "images": {
+      "input": {
+        "path": "runs/osexpert-self-evolve-paired-v1/cache/control/osexpert_gimp_gimp_T3/4ea2009a-0b28-56fb-93cd-87e0614158a5_dog_with_background.png",
+        "sha256": "e08ef7f647e9394682f3ee4858137c69cc931d2ace8b7bc618e25da83618d581",
+        "size": [
+          1578,
+          948
+        ],
+        "mode": "RGBA",
+        "brightness_native": 139.8611806324301,
+        "contrast_native_rgba_std": 82.86141204833984,
+        "transparent_fraction": 0.0
+      },
+      "control": {
+        "path": "runs/osexpert-self-evolve-paired-v1/cache/control/osexpert_gimp_gimp_T3/dog_without_background.png",
+        "sha256": "2b0f056388050b185f9f0fa8327143dbe1054dc0d449766097349eec6c10a638",
+        "size": [
+          1578,
+          948
+        ],
+        "mode": "RGBA",
+        "brightness_native": 13.954139994545251,
+        "contrast_native_rgba_std": 76.17215728759766,
+        "transparent_fraction": 0.6353640243217661
+      },
+      "reference": {
+        "path": "runs/osexpert-self-evolve-paired-v1/cache/control/osexpert_gimp_gimp_T3/gimpT3.png",
+        "sha256": "cea859b261660a01737f9886b9da62627ef9c57cceaac79d54ee0ebf9f635753",
+        "size": [
+          1578,
+          948
+        ],
+        "mode": "RGBA",
+        "brightness_native": 16.684375885728343,
+        "contrast_native_rgba_std": 78.43148040771484,
+        "transparent_fraction": 0.6015231853598798
+      }
+    },
+    "native_scores_reproduced": {
+      "check_structure_sim": 1.0,
+      "check_brightness_decrease_and_structure_sim": 0.0,
+      "check_contrast_increase_and_structure_sim": 0.0
+    },
+    "native_conditions": {
+      "rgb_ssim": 0.9241310936161794,
+      "structure_threshold": 0.9,
+      "brightness_lower_than_reference": true,
+      "normalized_rgb_mse": 0.03360097110271454,
+      "brightness_mse_threshold": 0.03,
+      "rgba_contrast_higher_than_reference": false
+    },
+    "mask_diagnostics": {
+      "foreground_alpha_ge128_iou": 0.9359844158144065,
+      "control_transparent_pixels_inside_opaque_reference_subject": 17388,
+      "control_visible_pixels_in_fully_transparent_reference_background": 3749,
+      "common_opaque_foreground_mean_luminance": {
+        "input": 46.183614751722004,
+        "control": 31.010906837017266,
+        "reference": 31.077929400473863
+      }
+    },
+    "visual_observations": [
+      "Residual blue sky fragments remain above the dog.",
+      "Parts of the white fur and outline are mistakenly transparent."
+    ],
+    "interpretation": [
+      "A native structure pass does not establish a clean cutout. The control output has visible mask errors.",
+      "Brightness is lower than the reference, but the brightness metric also gates on normalized structure MSE.",
+      "Native contrast computes standard deviation over all stored RGBA channels, including alpha.",
+      "All three metrics use the already-transparent gold image as reference; relative-color scores do not directly verify the requested UI slider values.",
+      "Do not infer a benchmark defect solely from gold-against-itself zeros on change-detection metrics.",
+      "Native score remains zero and the predefined exclusion list remains unchanged. Evolved outcome is pending."
+    ]
+  },
+  "evolved": {
+    "summary": {
+      "status": "completed",
+      "score": 0.0,
+      "seconds": 641.37,
+      "steps": 21,
+      "api": {
+        "requests": 23,
+        "attempts": 23,
+        "seconds": 515.3503,
+        "http_seconds": 515.2412,
+        "retry_wait_seconds": 0.1091
+      }
+    },
+    "image": {
+      "path": "runs/osexpert-self-evolve-paired-v1/cache/evolved/osexpert_gimp_gimp_T3/dog_without_background.png",
+      "sha256": "956e8ece12eac5d9f425a280449e5592af2d6a3dc7eed61580a1ce9d71f4d514",
+      "size": [
+        1578,
+        948
+      ],
+      "mode": "RGBA"
+    },
+    "native_scores_reproduced": {
+      "check_structure_sim": 1.0,
+      "check_brightness_decrease_and_structure_sim": 0.0,
+      "check_contrast_increase_and_structure_sim": 1.0
+    },
+    "native_conditions": {
+      "rgb_ssim": 0.9413754597467957,
+      "brightness": 19.060185408009925,
+      "reference_brightness": 16.684375885728343,
+      "brightness_lower_than_reference": false,
+      "normalized_rgb_mse": 0.02408834733068943,
+      "contrast_native_rgba_std": 80.74247741699219,
+      "reference_contrast_native_rgba_std": 78.43148040771484,
+      "rgba_contrast_higher_than_reference": true
+    },
+    "mask_diagnostics": {
+      "foreground_alpha_ge128_iou": 0.9461433571744291,
+      "transparent_pixels_inside_opaque_reference_subject": 4599,
+      "visible_pixels_in_fully_transparent_reference_background": 16800
+    },
+    "visual_observations": [
+      "Blue/gray sky fragments remain, including a larger area beside the lower neck and right edge.",
+      "Parts of the subject fur/outline are transparent; the forehead is less damaged than in control."
+    ]
+  },
+  "interpretation": [
+    "Both outputs have visible mask errors; a native structural pass does not certify a clean transparent background.",
+    "Control native components are [1,0,0], evolved [1,0,1], but both conjunction scores are zero.",
+    "Brightness/contrast checks combine photometric changes and structure or alpha-dependent statistics; they are not direct slider-value checks.",
+    "Mask/metric diagnostics are supplementary; no replacement score or post-hoc exclusion is applied.",
+    "A faster failed episode is not a successful-task efficiency gain."
+  ]
+}

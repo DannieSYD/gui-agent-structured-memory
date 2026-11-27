@@ -1,0 +1,734 @@
+{
+  "objective": "Detailed error analysis, implement a self-evolve prototype, rerun and report actual results.",
+  "analysis_report": "runs/osexpert-error-analysis-v1/report.md",
+  "analysis_evidence": "runs/osexpert-error-analysis-v1/evidence.json",
+  "prototype_docs": "OpenVLHarness/docs/desktop_self_evolve.md",
+  "frozen_library": "runs/osexpert-evolve-library-v3/library.json",
+  "tests_passed": 37,
+  "ruff_passed": true,
+  "experiment_job": "runs/osexpert-self-evolve-paired-v1.job.json",
+  "remaining": [],
+  "last_checkpoint_epoch": 1792787438.9035919,
+  "latest_progress": {
+    "state": "finished",
+    "current_task": null,
+    "finished": 60,
+    "total": 60
+  },
+  "latest_verified_result": {
+    "pair": "libreoffice_writer/libreoffice_writer_T1",
+    "fold": "development",
+    "evolved_score": 1.0,
+    "control_score": 0.0,
+    "evolved_seconds": 620.32,
+    "control_seconds": 938.95,
+    "evidence": "first_pair_verification.json",
+    "interpretation": "Observed development-task improvement; transfer evidence still pending."
+  },
+  "previous_goal_turn_classification": "All objective requirements verified from final artifacts:60records, originaldata/runtimepreserved, completeprovenance/source/cleanup/termination/usage audits, lastdoubleerror diagnosed, currentreport/pairedleadtested,37offlinecases/Ruffpassed, linkshashescurrent, finalmonitorreceiptandstopconfirmed. Ready for goalcomplete.",
+  "provenance_audit": "runs/osexpert-self-evolve-paired-v1/provenance_audit.json",
+  "known_limitations": [
+    "Retrospective split; analyst saw all original outcomes.",
+    "Teacher received an aggregate deadline-success count.",
+    "Writer T5 original zero-score feedback was retained during distillation despite a known grader defect.",
+    "900-second budget includes API latency and retry waits.",
+    "Both arms expose the desktop step budget but not remaining wall-clock/API retry time to the agent; distinguish this shared limitation from learned stop-policy performance.",
+    "Observed first-frame application-readiness noise on Impress T7: control slide content loaded, evolved white client area; same configuration does not guarantee identical render readiness.",
+    "Newly observed Impress T7 run-segmentation sensitivity: candidate matches six checked requested properties, but native score remains zero; all primary scores and predefined exclusions unchanged.",
+    "New GIMP T4 metric inconsistency: perfect horizontal mirror has SSIM 0.12929 against the unflipped reference, failing the AND condition requiring >=0.9. Native scores and predefined exclusions remain unchanged.",
+    "Writer T7 evolved issued DONE, then the harness requested final text and hit the remaining deadline after 13.7 seconds. Runtime budget_exhausted is distinct from whether DONE was called; native score remains zero.",
+    "Impress T6 evolved screenshot shows an eighth slide but saved result is byte-identical to the seven-slide input; final color modal remains open. Evaluator Ctrl+S is a save attempt, not a guarantee.",
+    "Impress T6 control saved 8 slides and matched checked requested title properties, but native comparison rejected identical Introductions text split into two runs on untouched slide 2. Native score remains zero and the five-task exclusion map remains frozen.",
+    "Control Impress T1 HTTP520 was not retried because the frozen retryable set is {408,429,500,502,503,504}; one fatal infrastructure record excludes this pair, not a model failure or evolved win.",
+    "Writer T6 native color metric rejects its own gold blue 2A6099 (deltaE21.09 versus threshold3.5); evolved uses 0033CC (deltaE7.39), while also genuinely missing image and italic size changes. Preserve native scores/exclusion map; do not explain all zeros as grader defects."
+  ],
+  "latest_verified_transfer_result": {
+    "task": "libreoffice_writer/libreoffice_writer_T8",
+    "control_score": 0,
+    "evolved_score": 0,
+    "evidence": "writer_t8_pair_verification.json",
+    "transfer_valid_pairs": 14,
+    "transfer_wins": 0,
+    "transfer_regressions": 1,
+    "interpretation": "Preserve native0/0. Cmatchescheckedrequestedpropertiesbutblankseparatorrejected; Eactualspacingincomplete. Diagnosticcopy1/1 is not a model result."
+  },
+  "latest_grading_verification": {
+    "task": "evolved/libreoffice_writer/libreoffice_writer_T2",
+    "score": 1.0,
+    "status": "budget_exhausted",
+    "evidence": "writer_t2_grading_verification.json",
+    "conclusion": "The original three metrics now execute successfully with mixed null expected values."
+  },
+  "hourly_delivery_verification": {
+    "reports_sent": 12,
+    "receipt": "Queued message 01a16a63-07c5-7ce3-b5f9-5f7facb83aef for thread 01a16576-6b72-7a91-9ea8-5d0d9a948327.",
+    "state": "finished",
+    "last_error": null
+  },
+  "last_independently_audited_completed_records": 60,
+  "latest_verified_development_result": {
+    "task": "libreoffice_impress/libreoffice_impress_T4",
+    "control_score": 1,
+    "evolved_score": 0,
+    "evidence": "impress_t4_pair_verification.json",
+    "interpretation": "Real development regression; last development pair complete. No new transfer regression."
+  },
+  "latest_control_task_diagnosis": {
+    "task": "control/libreoffice_impress/libreoffice_impress_T3",
+    "score": 1,
+    "evidence": "impress_t3_pair_verification.json",
+    "conclusion": "Saved-file requested properties verified and literalDONE; paired with evolved native1 budgetexit withoutDONE."
+  },
+  "input_asset_audit": {
+    "artifact": "input_asset_equivalence.json",
+    "all_three_caches_match_download_manifest": true,
+    "task_asset_entries": 56,
+    "distinct_urls": 54
+  },
+  "observation_session": {
+    "session_id": 19640,
+    "state": "finished",
+    "reason": "Read-only observer exited because originalhostrunnerPID disappeared; authoritativeprogressstatefinished/60 confirms normal measured-run termination, not an observation failure."
+  },
+  "finalizer_note": "PID 2018842 loaded an older reporting module before later diagnostic annotations. After the full run ends, manually rerun the CURRENT examples.desktop_compare and fresh independent audit; do not trust the old finalizer output as final.",
+  "original_baseline_summary_sha256_verified": "8419d603205556e8c71f7353927246e9ed3f38deaade56fc81aa4f5f4fa67659",
+  "latest_mechanism_diagnosis": {
+    "task": "control/libreoffice_calc/libreoffice_calc_T4",
+    "evidence": "calc_t4_pair_diagnostics.json",
+    "truncated_responses_observed": 3,
+    "desktop_actions": 5,
+    "scope": "Closed control episode; sheet2 annual formula correct but total row placed in wrong sheet. Supersedes early two-cap observation."
+  },
+  "confirmed_regression_diagnosis": {
+    "task": "libreoffice_writer/libreoffice_writer_T4",
+    "control_score": 1,
+    "evolved_score": 0,
+    "evidence": "writer_t4_pair_diagnostics.json",
+    "transfer_valid_pairs": 7,
+    "transfer_wins": 0,
+    "transfer_regressions": 1,
+    "interpretation": "Actual tab-placement error on Support Contact: line; token-limit stall also consumes 203 seconds. Preserve observed regression without attributing it solely to truncation."
+  },
+  "vm_reset_verification": "vm_reset_verification.json",
+  "latest_infrastructure_diagnosis": {
+    "task": "libreoffice_impress/libreoffice_impress_T1",
+    "evidence": "impress_t1_infrastructure_diagnostics.json",
+    "http_status": 520,
+    "attempts": 1,
+    "paired_credit": false
+  },
+  "preflight_blocked_records_finished": 4,
+  "run_specific_notes": "diagnostic_notes.md",
+  "reporting_refactor_validation": {
+    "existing_markdown_preserved_exactly": true,
+    "statistics_preserved_exactly": true,
+    "focused_pytest_passed": 3,
+    "ruff_passed": true,
+    "purpose": "Run-specific narrative now lives in diagnostic_notes.md; generic desktop_compare reads it instead of hardcoding experimental outcomes."
+  },
+  "latest_development_task_diagnosis": {
+    "task": "libreoffice_impress/libreoffice_impress_T4",
+    "control_score": 1,
+    "evolved_score": 0,
+    "evidence": "impress_t4_pair_verification.json",
+    "control_pending": false
+  },
+  "source_files_currently_match_manifest": {
+    "desktop_experiment.py": true,
+    "desktop_eval.py": true,
+    "desktop_evolve.py": true,
+    "osworld.py": true
+  },
+  "response_latency_analysis": {
+    "artifact": "response_latency_diagnostics.json",
+    "closed_records": 60,
+    "no_action_reasoning_cap_requests": 32,
+    "request_seconds": 4883.2847,
+    "interpretation": "Request wall time can include retries and cannot separate provider queue/prefill/generation. Different closed task sets do not support arm-level causal speed comparison.",
+    "refresh_command": "python runs/osexpert-self-evolve-paired-v1/analyze_response_latency.py"
+  },
+  "native_source_verification": "native_source_verification.json",
+  "writer_t6_metric_review": {
+    "evidence": "writer_t6_pregrading_checks.json",
+    "conclusion": "Three italic input runs occur in body, not tables; suspected table omission is not an observed defect here. Inspect saved candidates and image placement before judging success."
+  },
+  "latest_transfer_task_diagnosis": {
+    "task": "libreoffice_writer/libreoffice_writer_T8",
+    "control_score": 0,
+    "evolved_score": 0,
+    "evidence": "writer_t8_pair_verification.json",
+    "transfer_valid_pairs": 14,
+    "transfer_wins": 0,
+    "transfer_regressions": 1,
+    "interpretation": "Preserve native0/0. Cmatchescheckedrequestedpropertiesbutblankseparatorrejected; Eactualspacingincomplete. Diagnosticcopy1/1 is not a model result.",
+    "control_pending": false,
+    "evolved_pending": false
+  },
+  "writer_t6_analysis_command": "PYTHONDONTWRITEBYTECODE=1 /xuanwu-tank/center/dannie/projects/26summer/projects/self-evolving-agents/harness-repro/benchmarks/OSWorld/.venv/bin/python runs/osexpert-self-evolve-paired-v1/analyze_writer_t6.py",
+  "writer_t6_tool_error_verification": {
+    "control": 2,
+    "evolved": 0,
+    "control_methods": [
+      "screenshot",
+      "tripleClick"
+    ],
+    "evidence": "writer_t6_pair_verification.json"
+  },
+  "impress_t4_target_verification": {
+    "property_artifact": "impress_t4_evolved_property_verification.json",
+    "slide3_photo": "Google Shape;130;p16: real photograph in picture-filled auto-shape, height5in",
+    "slide5_photo": "Google Shape;158;p18: height12in target",
+    "text_shapes": [
+      "Google Shape;136;p16",
+      "Google Shape;152;p17",
+      "Google Shape;163;p18"
+    ]
+  },
+  "development_final_comparison": {
+    "defined_tasks": 7,
+    "eligible_tasks": 7,
+    "control": {
+      "processed": 7,
+      "valid": 7,
+      "passed": 4,
+      "success_rate": 0.5714285714285714,
+      "wall_seconds": 5159.57,
+      "infrastructure_errors": 0
+    },
+    "evolved": {
+      "processed": 7,
+      "valid": 7,
+      "passed": 5,
+      "success_rate": 0.7142857142857143,
+      "wall_seconds": 4953.78,
+      "infrastructure_errors": 0
+    },
+    "paired": {
+      "valid_pairs": 7,
+      "wins": [
+        "libreoffice_calc/libreoffice_calc_T4",
+        "libreoffice_writer/libreoffice_writer_T1"
+      ],
+      "regressions": [
+        "libreoffice_impress/libreoffice_impress_T4"
+      ],
+      "net_successes": 1,
+      "control_passed": 4,
+      "evolved_passed": 5
+    }
+  },
+  "latest_excluded_task_record": {
+    "task": "libreoffice_calc/libreoffice_calc_T6",
+    "control_raw_score": 0,
+    "evolved_raw_score": 0,
+    "control_status": "inference_error",
+    "evolved_status": "completed",
+    "excluded_before_evaluation": true,
+    "evidence": "calc_t6_pair_run_diagnostics.json"
+  },
+  "infrastructure_error_scope_check": {
+    "all_released": {
+      "control": 2,
+      "evolved": 0
+    },
+    "audited": {
+      "control": 1,
+      "evolved": 0
+    },
+    "note": "CalcT6 control infrastructure error occurs in an already scoring-excluded task, so raw and audited counts differ."
+  },
+  "literal_fail_commands_in_closed_records": {
+    "checked_records": 60,
+    "tasks": []
+  },
+  "termination_audit": {
+    "artifact": "termination_audit.json",
+    "closed_records": 60,
+    "all_checks_passed": true,
+    "complete": true,
+    "refresh_command": "python runs/osexpert-self-evolve-paired-v1/audit_termination.py"
+  },
+  "calc_t1_analysis_command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=/xuanwu-tank/center/dannie/projects/26summer/projects/self-evolving-agents/harness-repro/benchmarks/OSWorld /xuanwu-tank/center/dannie/projects/26summer/projects/self-evolving-agents/harness-repro/benchmarks/OSWorld/.venv/bin/python runs/osexpert-self-evolve-paired-v1/analyze_calc_t1.py",
+  "report_link_validation": {
+    "artifact": "report_link_validation.json",
+    "checked_local_links": 40,
+    "all_local_links_exist": true,
+    "refresh_after_final_report": false
+  },
+  "report_timing_definition_verification": {
+    "source": "OpenVLHarness/examples/osworld.py:242",
+    "meaning": "retry_wait_seconds=request wall minus HTTP attempt wall; includes small client/logging overhead as well as backoff, not provider queue time.",
+    "frozen_runtime_changed": false,
+    "reporting_ruff_passed": true
+  },
+  "writer_t3_analysis_command": "PYTHONDONTWRITEBYTECODE=1 /xuanwu-tank/center/dannie/projects/26summer/projects/self-evolving-agents/harness-repro/benchmarks/OSWorld/.venv/bin/python runs/osexpert-self-evolve-paired-v1/analyze_writer_t3.py",
+  "writer_t3_review": {
+    "artifact": "writer_t3_pair_verification.json",
+    "pair_complete": true,
+    "evolved_components": [
+      1,
+      1,
+      0
+    ],
+    "control_pending": false,
+    "native_raw_score": 0,
+    "predeclared_exclusion": true,
+    "original_baseline_break_evidence": "runs/osexpert-error-analysis-v1/writer_t3_break_review.json",
+    "limits": "A page break count is not a rendered blank-page or position check; DOCX defaults do not establish application registry state.",
+    "control_components": [
+      0,
+      0,
+      0
+    ],
+    "control_status": "budget_exhausted",
+    "control_result_byte_identical_to_input": true,
+    "control_ctrl_s_steps": [],
+    "control_ui_review": "writer_t3_control_ui_review.json"
+  },
+  "vm_reset_audit_command": "python runs/osexpert-self-evolve-paired-v1/audit_vm_resets.py",
+  "latest_vm_reset_audit": {
+    "artifact": "vm_reset_verification.json",
+    "closed_desktop_episodes": 51,
+    "starts": 52,
+    "reverts": 51,
+    "stops": 51,
+    "all_checks_passed": true,
+    "complete": false
+  },
+  "writer_t8_reference_precheck": {
+    "input_paragraphs": 28,
+    "gold_paragraphs": 40,
+    "gold_intro_sentence_paragraph_indices": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12
+    ],
+    "gold_setting_spacing_1_15_indices": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "gold_separator_paragraph22_spacing": 1.0791666666666666,
+    "gold_assessment_spacing2_indices": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "scope": "Analyst-only reference inspection for later independent saved-file review; runtime/prompts unchanged."
+  },
+  "writer_t8_analysis_command": "PYTHONDONTWRITEBYTECODE=1 /xuanwu-tank/center/dannie/projects/26summer/projects/self-evolving-agents/harness-repro/benchmarks/OSWorld/.venv/bin/python runs/osexpert-self-evolve-paired-v1/analyze_writer_t8.py",
+  "writer_t8_analysis_artifact": "writer_t8_pair_verification.json",
+  "calc_t3_pregrading_review": {
+    "artifact": "calc_t3_pregrading_checks.json",
+    "source_data_rows": 2000,
+    "reference_sheet_order": [
+      "Sheet2",
+      "Sheet1",
+      "Sheet3"
+    ],
+    "required_order": "Only Sheet3 immediately after Sheet1; do not impose a fixed position for Sheet2.",
+    "expected_revenue_by_promotion": {
+      "Fall Kite Event": "46190.74",
+      "Festival of Flight": "49433.40",
+      "None": "82215.01"
+    },
+    "expected_total_revenue": "177839.15",
+    "scope": "Analyst-only precheck; no episode result, prompt or score changed."
+  },
+  "writer_t8_review": {
+    "artifact": "writer_t8_pair_verification.json",
+    "pair_complete": true,
+    "evolved_score": 0,
+    "evolved_native_components": [
+      1,
+      0
+    ],
+    "evolved_status": "budget_exhausted",
+    "evolved_intro_and_blanks_verified": true,
+    "evolved_paragraph_count": 40,
+    "evolved_missing_subgoals": [
+      "Setting1.15 line spacing",
+      "Assessment double spacing"
+    ],
+    "evolved_no_action_cap_seconds": 516.04,
+    "control_pending": false,
+    "control_score": 0,
+    "control_native_components": [
+      1,
+      0
+    ],
+    "control_status": "budget_exhausted",
+    "control_checked_body_and_table_spacing_match": true,
+    "control_only_native_spacing_difference": {
+      "paragraph_index": 22,
+      "candidate": 1.15,
+      "gold": 1.0791666666666666
+    },
+    "diagnostic_copy_evidence": "writer_t8_blank_spacing_diagnostic.json",
+    "diagnostic_copy_model_credit": false,
+    "control_gui_terminal_review": "writer_t8_control_ui_review.json"
+  },
+  "static_implementation_review": {
+    "reviewed_at_epoch": 1792784788.996054,
+    "code_paths": [
+      "OpenVLHarness/examples/desktop_evolve.py",
+      "OpenVLHarness/examples/desktop_experiment.py",
+      "OpenVLHarness/tests/test_desktop_evolve.py"
+    ],
+    "behaviors_verified_from_current_source": [
+      "Teacher corpus reads only the supplied development task trajectories; infrastructure feedback is null.",
+      "Lessons cite actual development turns; prompt retrieval injects only general and matching-application text.",
+      "Prototype changes prompt lessons; no model weights or lesson library are updated during paired evaluation.",
+      "Both arms share budgets, model client, tool bridge, scalar native grading and task definitions; cache roots are separate.",
+      "Task schedule pairs arms adjacently with a fixed randomized order.",
+      "Blocked graders and infrastructure failures stay visible; paired success compares only both-valid results.",
+      "Final finished checkpoint is written after env.close, supporting a full final VM-lifecycle audit."
+    ],
+    "validation_record": "runs/osexpert-error-analysis-v1/validation.json",
+    "recorded_focused_test_cases_passed": 37,
+    "test_coverage_review": [
+      "Corpus isolation and provenance",
+      "Actual validator probes",
+      "Scalar null expected handling and native aggregation",
+      "Real agent loop frozen-variant prompt difference",
+      "Infrastructure/scoring exclusion and paired scheduling"
+    ],
+    "scope": "Manual source/test coverage review and current runtime-file hash equality. Not a proof of every behavior or of benchmark completion."
+  },
+  "gui_terminal_input_audit": {
+    "artifact": "gui_terminal_input_audit.json",
+    "command": "python runs/osexpert-self-evolve-paired-v1/audit_gui_terminal_inputs.py",
+    "coverage": {
+      "original_baseline": {
+        "closed_records": 30,
+        "desktop_actions_inspected": 446
+      },
+      "paired": {
+        "closed_records": 59,
+        "desktop_actions_inspected": 986
+      }
+    },
+    "candidate_inputs": 20,
+    "scope": "Heuristic candidates; CWriterT8 execution visually confirmed inspecting own guest-produced DOCX. Frozen prompt forbids reference/evaluator/host/API access but does not ban GUI-mediated guest terminal typing."
+  },
+  "calc_t3_analysis_command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=/xuanwu-tank/center/dannie/projects/26summer/projects/self-evolving-agents/harness-repro/benchmarks/OSWorld /xuanwu-tank/center/dannie/projects/26summer/projects/self-evolving-agents/harness-repro/benchmarks/OSWorld/.venv/bin/python runs/osexpert-self-evolve-paired-v1/analyze_calc_t3.py",
+  "calc_t3_review": {
+    "artifact": "calc_t3_pair_verification.json",
+    "pair_complete": true,
+    "evolved_score": 1,
+    "evolved_status": "completed",
+    "evolved_semantic_checks_verified": [
+      "Sheet3adjacency",
+      "Sourcecellvaluespreserved",
+      "RealPivotPromotionColumnsRevenueSum",
+      "IndependentDecimalrevenuesmatch"
+    ],
+    "control_pending": false,
+    "control_status": "setup_or_evaluation_error",
+    "control_score": null,
+    "control_agent_error_type": "HTTP429projectinputTPMlimit/exhausted6attempts",
+    "control_grading_error": "AttributeError: 'NoneType' object has no attribute 'round'",
+    "offline_pair_diagnosis_pending": false,
+    "control_native_error_reproduced": "AttributeError: 'NoneType' object has no attribute 'round'"
+  },
+  "final_gate_reminder": "Require progressfinished/60unique, originalhostrunner/oldfinalizerterminal, refreshedindependentauditcomplete, fullVM56starts55reverts56stops,noerrors, all60literalDONE/FAIL/latency/GUIaudits, currentnativecommits+trackedclean, originalbaselineSHA+82frozencachehashes, frozenlibrary/current4sources/taskassetchecks, finalmonitorreceipt+stopped, currentreport/stats/links verified; then goalcomplete. No need for a positive effect.",
+  "last_measured_comparison": {
+    "all_released": {
+      "defined_tasks": 30,
+      "eligible_tasks": 28,
+      "control": {
+        "processed": 30,
+        "valid": 25,
+        "passed": 11,
+        "success_rate": 0.44,
+        "wall_seconds": 20103.98,
+        "infrastructure_errors": 3
+      },
+      "evolved": {
+        "processed": 30,
+        "valid": 28,
+        "passed": 13,
+        "success_rate": 0.4642857142857143,
+        "wall_seconds": 21574.08,
+        "infrastructure_errors": 0
+      },
+      "paired": {
+        "valid_pairs": 25,
+        "wins": [
+          "libreoffice_calc/libreoffice_calc_T4",
+          "libreoffice_writer/libreoffice_writer_T1"
+        ],
+        "regressions": [
+          "libreoffice_impress/libreoffice_impress_T4",
+          "libreoffice_writer/libreoffice_writer_T4"
+        ],
+        "net_successes": 0,
+        "control_passed": 11,
+        "evolved_passed": 11
+      }
+    },
+    "audited": {
+      "defined_tasks": 25,
+      "eligible_tasks": 23,
+      "control": {
+        "processed": 25,
+        "valid": 21,
+        "passed": 11,
+        "success_rate": 0.5238095238095238,
+        "wall_seconds": 16178.55,
+        "infrastructure_errors": 2
+      },
+      "evolved": {
+        "processed": 25,
+        "valid": 23,
+        "passed": 13,
+        "success_rate": 0.5652173913043478,
+        "wall_seconds": 17709.58,
+        "infrastructure_errors": 0
+      },
+      "paired": {
+        "valid_pairs": 21,
+        "wins": [
+          "libreoffice_calc/libreoffice_calc_T4",
+          "libreoffice_writer/libreoffice_writer_T1"
+        ],
+        "regressions": [
+          "libreoffice_impress/libreoffice_impress_T4",
+          "libreoffice_writer/libreoffice_writer_T4"
+        ],
+        "net_successes": 0,
+        "control_passed": 11,
+        "evolved_passed": 11
+      }
+    },
+    "development": {
+      "defined_tasks": 7,
+      "eligible_tasks": 7,
+      "control": {
+        "processed": 7,
+        "valid": 7,
+        "passed": 4,
+        "success_rate": 0.5714285714285714,
+        "wall_seconds": 5159.57,
+        "infrastructure_errors": 0
+      },
+      "evolved": {
+        "processed": 7,
+        "valid": 7,
+        "passed": 5,
+        "success_rate": 0.7142857142857143,
+        "wall_seconds": 4953.78,
+        "infrastructure_errors": 0
+      },
+      "paired": {
+        "valid_pairs": 7,
+        "wins": [
+          "libreoffice_calc/libreoffice_calc_T4",
+          "libreoffice_writer/libreoffice_writer_T1"
+        ],
+        "regressions": [
+          "libreoffice_impress/libreoffice_impress_T4"
+        ],
+        "net_successes": 1,
+        "control_passed": 4,
+        "evolved_passed": 5
+      }
+    },
+    "transfer": {
+      "defined_tasks": 18,
+      "eligible_tasks": 16,
+      "control": {
+        "processed": 18,
+        "valid": 14,
+        "passed": 7,
+        "success_rate": 0.5,
+        "wall_seconds": 11018.98,
+        "infrastructure_errors": 2
+      },
+      "evolved": {
+        "processed": 18,
+        "valid": 16,
+        "passed": 8,
+        "success_rate": 0.5,
+        "wall_seconds": 12755.8,
+        "infrastructure_errors": 0
+      },
+      "paired": {
+        "valid_pairs": 14,
+        "wins": [],
+        "regressions": [
+          "libreoffice_writer/libreoffice_writer_T4"
+        ],
+        "net_successes": -1,
+        "control_passed": 7,
+        "evolved_passed": 6
+      }
+    }
+  },
+  "finalization_pending": false,
+  "terminal_process_verification": {
+    "verified_at_epoch": 1792786440.4679062,
+    "method": "Host ps -p2012944,2014638,2018842: headeronly/exit1, allthreePIDsmissing.",
+    "runner_terminal": true,
+    "monitor_terminal": true,
+    "old_finalizer_terminal": true,
+    "current_report_must_be_regenerated_after_offline_last_case_diagnosis": true
+  },
+  "completion_audit": "completion_audit.json",
+  "final_comparison": {
+    "all_released": {
+      "defined_tasks": 30,
+      "eligible_tasks": 28,
+      "control": {
+        "processed": 30,
+        "valid": 25,
+        "passed": 11,
+        "success_rate": 0.44,
+        "wall_seconds": 20103.98,
+        "infrastructure_errors": 3
+      },
+      "evolved": {
+        "processed": 30,
+        "valid": 28,
+        "passed": 13,
+        "success_rate": 0.4642857142857143,
+        "wall_seconds": 21574.08,
+        "infrastructure_errors": 0
+      },
+      "paired": {
+        "valid_pairs": 25,
+        "wins": [
+          "libreoffice_calc/libreoffice_calc_T4",
+          "libreoffice_writer/libreoffice_writer_T1"
+        ],
+        "regressions": [
+          "libreoffice_impress/libreoffice_impress_T4",
+          "libreoffice_writer/libreoffice_writer_T4"
+        ],
+        "net_successes": 0,
+        "control_passed": 11,
+        "evolved_passed": 11
+      }
+    },
+    "audited": {
+      "defined_tasks": 25,
+      "eligible_tasks": 23,
+      "control": {
+        "processed": 25,
+        "valid": 21,
+        "passed": 11,
+        "success_rate": 0.5238095238095238,
+        "wall_seconds": 16178.55,
+        "infrastructure_errors": 2
+      },
+      "evolved": {
+        "processed": 25,
+        "valid": 23,
+        "passed": 13,
+        "success_rate": 0.5652173913043478,
+        "wall_seconds": 17709.58,
+        "infrastructure_errors": 0
+      },
+      "paired": {
+        "valid_pairs": 21,
+        "wins": [
+          "libreoffice_calc/libreoffice_calc_T4",
+          "libreoffice_writer/libreoffice_writer_T1"
+        ],
+        "regressions": [
+          "libreoffice_impress/libreoffice_impress_T4",
+          "libreoffice_writer/libreoffice_writer_T4"
+        ],
+        "net_successes": 0,
+        "control_passed": 11,
+        "evolved_passed": 11
+      }
+    },
+    "development": {
+      "defined_tasks": 7,
+      "eligible_tasks": 7,
+      "control": {
+        "processed": 7,
+        "valid": 7,
+        "passed": 4,
+        "success_rate": 0.5714285714285714,
+        "wall_seconds": 5159.57,
+        "infrastructure_errors": 0
+      },
+      "evolved": {
+        "processed": 7,
+        "valid": 7,
+        "passed": 5,
+        "success_rate": 0.7142857142857143,
+        "wall_seconds": 4953.78,
+        "infrastructure_errors": 0
+      },
+      "paired": {
+        "valid_pairs": 7,
+        "wins": [
+          "libreoffice_calc/libreoffice_calc_T4",
+          "libreoffice_writer/libreoffice_writer_T1"
+        ],
+        "regressions": [
+          "libreoffice_impress/libreoffice_impress_T4"
+        ],
+        "net_successes": 1,
+        "control_passed": 4,
+        "evolved_passed": 5
+      }
+    },
+    "transfer": {
+      "defined_tasks": 18,
+      "eligible_tasks": 16,
+      "control": {
+        "processed": 18,
+        "valid": 14,
+        "passed": 7,
+        "success_rate": 0.5,
+        "wall_seconds": 11018.98,
+        "infrastructure_errors": 2
+      },
+      "evolved": {
+        "processed": 18,
+        "valid": 16,
+        "passed": 8,
+        "success_rate": 0.5,
+        "wall_seconds": 12755.8,
+        "infrastructure_errors": 0
+      },
+      "paired": {
+        "valid_pairs": 14,
+        "wins": [],
+        "regressions": [
+          "libreoffice_writer/libreoffice_writer_T4"
+        ],
+        "net_successes": -1,
+        "control_passed": 7,
+        "evolved_passed": 6
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "reason": "Generic readiness guard requires an artificial child even for a goal-defined leaf root, while focus(root) succeeds and all refs are read; feedback conflates missing decomposition and refs. Stop before any desktop action, preserve and fix independently.",
+  "not_a_model_score": true,
+  "steps": 0,
+  "focus": "task",
+  "root_requirements": 5,
+  "all_reference_kinds_read": true,
+  "stopped_pid": 3122009,
+  "stopped_at_epoch": 1793148586.607905,
+  "signal": "SIGINT for cleanup; no SIGKILL",
+  "original_run_unchanged_until_lifecycle_finalization": true
+}

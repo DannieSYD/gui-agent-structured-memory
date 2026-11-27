@@ -1,0 +1,36 @@
+[
+  {
+    "task": "libreoffice_writer/libreoffice_writer_T3",
+    "stage": "setup_before_first_model_request",
+    "time_epoch": 1793038529.075119,
+    "reason": "xdg-open produced no document window; native open_file waited over six minutes",
+    "repair": "explicitly launch the same input in LibreOffice Writer",
+    "command": [
+      "libreoffice",
+      "--writer",
+      "/home/user/Desktop/Constitution_Template_With_Guidelines.docx"
+    ],
+    "http_status": 200,
+    "response": "libreoffice --writer /home/user/Desktop/Constitution_Template_With_Guidelines.docx launched successfully",
+    "inference_budget_unchanged": true
+  },
+  {
+    "task": "libreoffice_writer/libreoffice_writer_T3",
+    "stage": "setup_before_first_model_request",
+    "time_epoch": 1793038605.3082628,
+    "reason": "Guest confirmed uploaded input absent after async cleanup/open initialization; restore exact cached input",
+    "repair": "Re-upload unchanged cached input, dismiss missing-file dialog, launch same input in Writer",
+    "original_input_sha256": "29c478b49fbc9f460ad4a9c4d1b23b71513167c118f0ed5fec3de98c28ba5251",
+    "upload_status": 200,
+    "launch_status": 200,
+    "guest_check_before": {
+      "error": "",
+      "output": "{\"input_exists\": false, \"desktop_files\": []}\n",
+      "returncode": 0,
+      "status": "success"
+    },
+    "inference_budget_unchanged": true,
+    "restored_guest_input_matches_original": true,
+    "root_cause_hypothesis": "asynchronous cleanup raced with upload; ordering not directly traced"
+  }
+]

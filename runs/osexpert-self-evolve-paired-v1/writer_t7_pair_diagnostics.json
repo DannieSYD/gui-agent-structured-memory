@@ -1,0 +1,382 @@
+{
+  "task": "libreoffice_writer/libreoffice_writer_T7",
+  "source": {
+    "path": "runs/osexpert-self-evolve-paired-v1/cache/control/osexpert_libreoffice_writer_libreoffice_writer_T7/670ed1aa-e9ae-5c01-a2bf-250c5d16d465_presentation_instruction_2023_Feb.docx",
+    "sha256": "b477c8141c54f96035451bdfaac3fa87091d5578128a56e6cb525271cf7e0527",
+    "paragraphs": [
+      {
+        "text": "Presentation Instruction",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      {
+        "text": "CHIN9505",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      {
+        "text": "",
+        "line": "360",
+        "line_rule": "auto"
+      },
+      {
+        "text": "Describe some customs in China which are different from yours. Such as: gift-giving culture, food culture, etc. What do you usually do if you have to face different customs and cultures? Please give us an example.",
+        "line": "276",
+        "line_rule": "auto"
+      },
+      {
+        "text": "Do you agree that “disciples are not necessarily inferior to their teachers, while teachers are not necessarily wiser than their disciples”? Do you agree? Why or why not?",
+        "line": "276",
+        "line_rule": "auto"
+      },
+      {
+        "text": "Talk about one of your family members / teachers / friends / pets / plants.",
+        "line": "276",
+        "line_rule": "auto"
+      },
+      {
+        "text": "",
+        "line": "276",
+        "line_rule": "auto"
+      },
+      {
+        "text": "PREPARE A PRESENTATION ABOUT 2-3 MINUTES BEFORE YOUR PRESENTATION DATE. YOU NEED TO TALK IN THE FRONT OF THE CLASSROOM. YOU CAN USE POWERPOINT, BUT MAX 10 CHINESE CHARACTERS IN EACH PAGE. MARKS WILL BE DEDUCTED IF YOU READ A SCRIPT FROM THE BEGINNING TO THE END.",
+        "line": "276",
+        "line_rule": "auto"
+      },
+      {
+        "text": "Please pay attention to the grammar, the pronunciations and tones and the fluency.",
+        "line": "276",
+        "line_rule": "auto"
+      },
+      {
+        "text": "",
+        "line": "276",
+        "line_rule": "auto"
+      },
+      {
+        "text": "Sound-Letter Pattern,Grapheme,Example Grapheme,Example Word ",
+        "line": null,
+        "line_rule": null
+      },
+      {
+        "text": "1 letter making 1 sound,Graph,b    a,rub  cat ",
+        "line": null,
+        "line_rule": null
+      },
+      {
+        "text": "2 letters making 1 sound,Digraph      , ch    oy ,chop  soy ",
+        "line": null,
+        "line_rule": null
+      },
+      {
+        "text": "3 letters making 1 sound  ,Trigraph ,dge    ere ,ridge    here ",
+        "line": null,
+        "line_rule": null
+      },
+      {
+        "text": "4 letters making 1 sound  ,Quadgraph     ,ough ,through  though ",
+        "line": "276",
+        "line_rule": "auto"
+      }
+    ],
+    "tables": []
+  },
+  "reference": {
+    "path": "runs/osexpert-self-evolve-paired-v1/cache/control/osexpert_libreoffice_writer_libreoffice_writer_T7/libreoffice_writerT7.docx",
+    "sha256": "1487ce2152485baac42da2479ff1d61c0aad4bafccd9034da029bb9f29237507",
+    "paragraphs": [
+      {
+        "text": "presentation instruction",
+        "line": "480",
+        "line_rule": "auto"
+      },
+      {
+        "text": "chin9505",
+        "line": "480",
+        "line_rule": "auto"
+      },
+      {
+        "text": "",
+        "line": "480",
+        "line_rule": "auto"
+      },
+      {
+        "text": "describe some customs in china which are different from yours. such as: gift-giving culture, food culture, etc. what do you usually do if you have to face different customs and cultures? please give us an example.",
+        "line": "480",
+        "line_rule": "auto"
+      },
+      {
+        "text": "do you agree that “disciples are not necessarily inferior to their teachers, while teachers are not necessarily wiser than their disciples”? do you agree? why or why not?",
+        "line": "480",
+        "line_rule": "auto"
+      },
+      {
+        "text": "talk about one of your family members / teachers / friends / pets / plants.",
+        "line": "480",
+        "line_rule": "auto"
+      },
+      {
+        "text": "",
+        "line": "480",
+        "line_rule": "auto"
+      },
+      {
+        "text": "prepare a presentation about 2-3 minutes before your presentation date. you need to talk in the front of the classroom. you can use powerpoint, but max 10 chinese characters in each page. marks will be deducted if you read a script from the beginning to the end.",
+        "line": "480",
+        "line_rule": "auto"
+      },
+      {
+        "text": "please pay attention to the grammar, the pronunciations and tones and the fluency.",
+        "line": "480",
+        "line_rule": "auto"
+      },
+      {
+        "text": "",
+        "line": "276",
+        "line_rule": "auto"
+      },
+      {
+        "text": "",
+        "line": "276",
+        "line_rule": "auto"
+      }
+    ],
+    "tables": [
+      {
+        "rows": 5,
+        "cells": 20,
+        "cells_with_four_explicit_borders": 20
+      }
+    ]
+  },
+  "arms": {
+    "control": {
+      "summary": {
+        "status": "budget_exhausted",
+        "score": 0.0,
+        "steps": 25,
+        "seconds": 927.07,
+        "api": {
+          "requests": 30,
+          "attempts": 32,
+          "seconds": 808.9187,
+          "http_seconds": 800.3089,
+          "retry_wait_seconds": 8.6098
+        },
+        "lesson_ids": []
+      },
+      "native_components": [
+        {
+          "function": "compare_docx_files",
+          "score": 0.0
+        },
+        {
+          "function": "compare_docx_tables",
+          "score": 1.0
+        },
+        {
+          "function": "compare_line_spacing",
+          "score": 0.0
+        }
+      ],
+      "artifact": {
+        "path": "runs/osexpert-self-evolve-paired-v1/cache/control/osexpert_libreoffice_writer_libreoffice_writer_T7/presentation_instruction_2023_Feb.docx",
+        "sha256": "8a6b5e7fe4d9bcec29e779a6dbf3f26538b0fe4b85a8071ec395133ebfdc534a",
+        "paragraphs": [
+          {
+            "text": "Presentation Instruction",
+            "line": "480",
+            "line_rule": "auto"
+          },
+          {
+            "text": "CHIN9505",
+            "line": "480",
+            "line_rule": "auto"
+          },
+          {
+            "text": "",
+            "line": "480",
+            "line_rule": "auto"
+          },
+          {
+            "text": "Describe some customs in China which are different from yours. Such as: gift-giving culture, food culture, etc. What do you usually do if you have to face different customs and cultures? Please give us an example.",
+            "line": "480",
+            "line_rule": "auto"
+          },
+          {
+            "text": "Do you agree that “disciples are not necessarily inferior to their teachers, while teachers are not necessarily wiser than their disciples”? Do you agree? Why or why not?",
+            "line": "480",
+            "line_rule": "auto"
+          },
+          {
+            "text": "Talk about one of your family members / teachers / friends / pets / plants.",
+            "line": "480",
+            "line_rule": "auto"
+          },
+          {
+            "text": "",
+            "line": "480",
+            "line_rule": "auto"
+          },
+          {
+            "text": "prepare a presentation about 2-3 minutes before your presentation date. you need to talk in the front of the classroom. you can use powerpoint, but max 10 chinese characters in each page. marks will be deducted if you read a script from the beginning to the end.",
+            "line": "480",
+            "line_rule": "auto"
+          },
+          {
+            "text": "Please pay attention to the grammar, the pronunciations and tones and the fluency.",
+            "line": "276",
+            "line_rule": "auto"
+          },
+          {
+            "text": "",
+            "line": "276",
+            "line_rule": "auto"
+          },
+          {
+            "text": "",
+            "line": "276",
+            "line_rule": "auto"
+          }
+        ],
+        "tables": [
+          {
+            "rows": 5,
+            "cells": 20,
+            "cells_with_four_explicit_borders": 1,
+            "grid_edge_count": 49,
+            "covered_grid_edges": 49
+          }
+        ]
+      },
+      "all_original_uppercase_paragraphs_lowered": false,
+      "all_nonempty_body_paragraphs_double_spaced": false,
+      "body_plain_text_equal_ignoring_case": true,
+      "done_called": false
+    },
+    "evolved": {
+      "summary": {
+        "status": "budget_exhausted",
+        "score": 0.0,
+        "steps": 35,
+        "seconds": 925.73,
+        "api": {
+          "requests": 41,
+          "attempts": 41,
+          "seconds": 760.8678,
+          "http_seconds": 758.4292,
+          "retry_wait_seconds": 2.4386
+        },
+        "lesson_ids": [
+          "pyautogui_method_limits",
+          "writer_regex_find_all",
+          "writer_autocorrect_off",
+          "save_finish_zoom_once"
+        ]
+      },
+      "native_components": [
+        {
+          "function": "compare_docx_files",
+          "score": 0.0
+        },
+        {
+          "function": "compare_docx_tables",
+          "score": 1.0
+        },
+        {
+          "function": "compare_line_spacing",
+          "score": 0.0
+        }
+      ],
+      "artifact": {
+        "path": "runs/osexpert-self-evolve-paired-v1/cache/evolved/osexpert_libreoffice_writer_libreoffice_writer_T7/presentation_instruction_2023_Feb.docx",
+        "sha256": "b12f24ffccc279c170136acc8f76ff2cf4c01e58dfc372c5350a796fe607fe53",
+        "paragraphs": [
+          {
+            "text": "Presentation Instruction",
+            "line": "480",
+            "line_rule": "auto"
+          },
+          {
+            "text": "chin9505",
+            "line": "480",
+            "line_rule": "auto"
+          },
+          {
+            "text": "",
+            "line": "480",
+            "line_rule": "auto"
+          },
+          {
+            "text": "Describe some customs in China which are different from yours. Such as: gift-giving culture, food culture, etc. What do you usually do if you have to face different customs and cultures? Please give us an example.",
+            "line": "480",
+            "line_rule": "auto"
+          },
+          {
+            "text": "Do you agree that “disciples are not necessarily inferior to their teachers, while teachers are not necessarily wiser than their disciples”? Do you agree? Why or why not?",
+            "line": "480",
+            "line_rule": "auto"
+          },
+          {
+            "text": "Talk about one of your family members / teachers / friends / pets / plants.",
+            "line": "480",
+            "line_rule": "auto"
+          },
+          {
+            "text": "",
+            "line": "480",
+            "line_rule": "auto"
+          },
+          {
+            "text": "prepare a presentation about 2-3 minutes before your presentation date. you need to talk in the front of the classroom. you can use powerpoint, but max 10 chinese characters in each page. marks will be deducted if you read a script from the beginning to the end.",
+            "line": "480",
+            "line_rule": "auto"
+          },
+          {
+            "text": "Please pay attention to the grammar, the pronunciations and tones and the fluency.",
+            "line": "480",
+            "line_rule": "auto"
+          },
+          {
+            "text": "",
+            "line": "480",
+            "line_rule": "auto"
+          },
+          {
+            "text": "",
+            "line": "480",
+            "line_rule": "auto"
+          }
+        ],
+        "tables": [
+          {
+            "rows": 5,
+            "cells": 20,
+            "cells_with_four_explicit_borders": 1,
+            "grid_edge_count": 49,
+            "covered_grid_edges": 49
+          }
+        ]
+      },
+      "all_original_uppercase_paragraphs_lowered": true,
+      "all_nonempty_body_paragraphs_double_spaced": true,
+      "body_plain_text_equal_ignoring_case": true,
+      "done_called": true,
+      "post_done_model_request": {
+        "request": 41,
+        "seconds": 13.6967,
+        "evidence": "DONE is final desktop action; a subsequent model request times out before final text. Runtime status remains budget_exhausted."
+      }
+    }
+  },
+  "interpretation": [
+    "Official paired result stays 0 vs 0; this is property diagnosis, not a replacement grader.",
+    "Evolved corrects the control omissions CHIN9505 and the last nonempty body paragraph line spacing.",
+    "Both native table-content comparisons pass; XML separately covers all 49 outer/internal table grid edges; shared cell edges need not be written twice.",
+    "Gold lowercases mixed-case paragraphs beyond the instruction to lowercase all-uppercase text. Evolved and control both retain some original mixed-case text.",
+    "Native line-spacing comparison gates on full case-sensitive text equality. Blank trailing paragraphs also have different spacing in evolved vs gold.",
+    "No prompt, exclusion list, score, or trial budget is changed.",
+    "Evolved issued DONE before the final API request; the final model request lasted 13.6967 seconds and hit the remaining deadline. Runtime budget_exhausted does not imply no DONE."
+  ]
+}

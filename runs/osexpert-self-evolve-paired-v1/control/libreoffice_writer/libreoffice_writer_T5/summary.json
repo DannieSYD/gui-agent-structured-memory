@@ -1,0 +1,40 @@
+{
+  "task": "control/libreoffice_writer/libreoffice_writer_T5",
+  "original_task": "libreoffice_writer/libreoffice_writer_T5",
+  "variant": "control",
+  "fold": "development",
+  "audit_exclusion": "DOCX passed to ODF loader; gold fails its own checks",
+  "instruction": "I'm revising a document and need help with a few final edits. Some words were previously highlighted in yellow to mark revisions, but I’ve already fixed them—could you remove all yellow highlighting so there’s no highlighted text left? Also, I think the last paragraph is redundant, so please apply strikethrough to all the text in the last paragraph. Finally, please add the following citation to my reference list:“Steinberg, F. M., Bearden, M. M., & Keen, C. L. (2003). Cocoa and chocolate flavonoids: Implications for cardiovascular health. Journal of the American Dietetic Association, 103(2), 215–223. doi: 10.1053/jada.2003.50028”and insert a numbered cross-reference to it in the fourth paragraph at the spot marked “<add here>”.",
+  "score": 0.0,
+  "setup_seconds": 23.2018,
+  "lesson_ids": [],
+  "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+  "prediction": "Error: Unable to get response from the server.",
+  "steps": 15,
+  "usage": {
+    "total": {
+      "prompt_tokens": 545447,
+      "completion_tokens": 22978,
+      "total_tokens": 568425,
+      "prompt_tokens_details": {
+        "cached_tokens": 490496
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 22145
+      },
+      "cached_tokens": 490496
+    }
+  },
+  "agent_error": "Task rollout time budget exhausted",
+  "api": {
+    "requests": 17,
+    "attempts": 17,
+    "seconds": 837.8707,
+    "http_seconds": 835.2145,
+    "retry_wait_seconds": 2.6562
+  },
+  "desktop_seconds": 64.671,
+  "status": "budget_exhausted",
+  "grading_seconds": 1.7129,
+  "seconds": 927.77
+}

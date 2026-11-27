@@ -1,0 +1,202 @@
+{
+  "task": "gimp/gimp_T1",
+  "fold": "development",
+  "native_paired_outcome": "control 1, evolved 1: tie",
+  "control": {
+    "task": "control/gimp/gimp_T1",
+    "fold": "development",
+    "summary": {
+      "task": "control/gimp/gimp_T1",
+      "original_task": "gimp/gimp_T1",
+      "variant": "control",
+      "fold": "development",
+      "audit_exclusion": null,
+      "instruction": "I'm customizing GIMP to better fit my workflow. Could you help me set the minimum number of undo steps to 100, help change GIMP’s theme from dark to light, and remove the dock on the left side of the screen in GIMP?",
+      "score": 1.0,
+      "setup_seconds": 19.9297,
+      "lesson_ids": [],
+      "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+      "prediction": "Done",
+      "steps": 13,
+      "usage": {
+        "total": {
+          "prompt_tokens": 391533,
+          "completion_tokens": 9283,
+          "total_tokens": 400816,
+          "prompt_tokens_details": {
+            "cached_tokens": 345088
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 8484
+          },
+          "cached_tokens": 345088
+        }
+      },
+      "agent_error": null,
+      "api": {
+        "requests": 14,
+        "attempts": 14,
+        "seconds": 413.4185,
+        "http_seconds": 413.3536,
+        "retry_wait_seconds": 0.0648
+      },
+      "desktop_seconds": 67.8322,
+      "status": "completed",
+      "grading_seconds": 6.3561,
+      "seconds": 507.9
+    },
+    "native_components": [
+      {
+        "function": "check_config_status",
+        "score": 1.0
+      },
+      {
+        "function": "check_config_status",
+        "score": 1.0
+      },
+      {
+        "function": "check_config_status",
+        "score": 1.0
+      }
+    ],
+    "native_components_reproduced": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "source": {
+      "path": "/xuanwu-tank/center/dannie/projects/26summer/projects/self-evolving-agents/harness-repro/benchmarks/OSWorld/desktop_env/evaluators/metrics/gimp.py",
+      "sha256": "e18c542c9bec8b1a7bb046dfa47ecce9b92d809d6667793b26924681b9c718ec",
+      "function": "check_config_status",
+      "function_sha256": "35dadf6380db2602414a098da37ea0658c9147dd6fee17130971285bd0835f26",
+      "execution": "Extracted unchanged native function via AST; CPU/file reads only."
+    },
+    "config_evidence": {
+      "gimprc": {
+        "path": "runs/osexpert-self-evolve-paired-v1/cache/control/osexpert_gimp_gimp_T1/gimprc",
+        "sha256": "e4bafa06946ef62203b1db97d4bfb899247859e422250131d9cc38e9bd41899f",
+        "relevant_lines": [
+          "(undo-levels 100)",
+          "(theme \"Light\")"
+        ]
+      },
+      "sessionrc": {
+        "path": "runs/osexpert-self-evolve-paired-v1/cache/control/osexpert_gimp_gimp_T1/sessionrc",
+        "sha256": "25fa8cba3d4c01fc6002c000536db95dff3f4e47abb0bcba9c6408db6fb8fa1e",
+        "relevant_lines": [
+          "(hide-docks yes)"
+        ]
+      }
+    },
+    "failed_tool_calls": 0,
+    "no_action_length_responses": 0,
+    "http_status_counts": {
+      "200": 14
+    },
+    "done_called": true,
+    "interpretation": "All three original configuration checks pass; same-run evolved also passes. See gimp_t1_pair_verification.json. Historical service failure is not a self-evolve gain."
+  },
+  "evolved": {
+    "task": "evolved/gimp/gimp_T1",
+    "fold": "development",
+    "summary": {
+      "task": "evolved/gimp/gimp_T1",
+      "original_task": "gimp/gimp_T1",
+      "variant": "evolved",
+      "fold": "development",
+      "audit_exclusion": null,
+      "instruction": "I'm customizing GIMP to better fit my workflow. Could you help me set the minimum number of undo steps to 100, help change GIMP’s theme from dark to light, and remove the dock on the left side of the screen in GIMP?",
+      "score": 1.0,
+      "setup_seconds": 20.0272,
+      "lesson_ids": [
+        "pyautogui_method_limits",
+        "save_finish_zoom_once"
+      ],
+      "system_prompt_sha256": "abc16b5862616dfea14b0e532f340fb094dbe2aed355a4034b39fe6426a9169a",
+      "prediction": "Done",
+      "steps": 13,
+      "usage": {
+        "total": {
+          "prompt_tokens": 366514,
+          "completion_tokens": 5855,
+          "total_tokens": 372369,
+          "prompt_tokens_details": {
+            "cached_tokens": 322048
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 4875
+          },
+          "cached_tokens": 322048
+        }
+      },
+      "agent_error": null,
+      "api": {
+        "requests": 14,
+        "attempts": 14,
+        "seconds": 281.2477,
+        "http_seconds": 281.1713,
+        "retry_wait_seconds": 0.0763
+      },
+      "desktop_seconds": 81.0557,
+      "status": "completed",
+      "grading_seconds": 3.1965,
+      "seconds": 385.92
+    },
+    "native_components": [
+      {
+        "function": "check_config_status",
+        "score": 1.0
+      },
+      {
+        "function": "check_config_status",
+        "score": 1.0
+      },
+      {
+        "function": "check_config_status",
+        "score": 1.0
+      }
+    ],
+    "native_components_reproduced": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "source": {
+      "path": "/xuanwu-tank/center/dannie/projects/26summer/projects/self-evolving-agents/harness-repro/benchmarks/OSWorld/desktop_env/evaluators/metrics/gimp.py",
+      "sha256": "e18c542c9bec8b1a7bb046dfa47ecce9b92d809d6667793b26924681b9c718ec",
+      "function": "check_config_status",
+      "function_sha256": "35dadf6380db2602414a098da37ea0658c9147dd6fee17130971285bd0835f26",
+      "execution": "Extracted unchanged native function via AST; CPU/file reads only."
+    },
+    "config_evidence": {
+      "gimprc": {
+        "path": "runs/osexpert-self-evolve-paired-v1/cache/evolved/osexpert_gimp_gimp_T1/gimprc",
+        "sha256": "e4bafa06946ef62203b1db97d4bfb899247859e422250131d9cc38e9bd41899f",
+        "relevant_lines": [
+          "(undo-levels 100)",
+          "(theme \"Light\")"
+        ]
+      },
+      "sessionrc": {
+        "path": "runs/osexpert-self-evolve-paired-v1/cache/evolved/osexpert_gimp_gimp_T1/sessionrc",
+        "sha256": "25fa8cba3d4c01fc6002c000536db95dff3f4e47abb0bcba9c6408db6fb8fa1e",
+        "relevant_lines": [
+          "(hide-docks yes)"
+        ]
+      }
+    },
+    "failed_tool_calls": 0,
+    "no_action_length_responses": 0,
+    "http_status_counts": {
+      "200": 14
+    },
+    "done_called": true
+  },
+  "evolved_minus_control": {
+    "wall_seconds": -121.98,
+    "api_seconds": -132.1708,
+    "desktop_seconds": 13.2235,
+    "reasoning_tokens": -3609
+  },
+  "interpretation": "Both complete the original configuration task and call DONE with no tool errors or length truncations. Same steps and request count, different API timing and reasoning usage; this one development-task pair cannot isolate a causal policy speedup."
+}

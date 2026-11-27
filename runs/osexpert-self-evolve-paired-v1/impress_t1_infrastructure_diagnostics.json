@@ -1,0 +1,80 @@
+{
+  "task": "libreoffice_impress/libreoffice_impress_T1",
+  "paired_credit": false,
+  "reason": "Control terminated with infrastructure HTTP 520; evolved native pass is unpaired.",
+  "arms": {
+    "control": {
+      "summary": {
+        "status": "inference_error",
+        "score": 0.0,
+        "seconds": 30.65,
+        "steps": 0,
+        "api": {
+          "requests": 1,
+          "attempts": 1,
+          "seconds": 0.0567,
+          "http_seconds": 0.0528,
+          "retry_wait_seconds": 0.0039
+        }
+      },
+      "http_status_counts": {
+        "520": 1
+      },
+      "done_called": false,
+      "grading_components": [
+        {
+          "function": "evaluate_presentation_fill_to_rgb_distance",
+          "score": 0.0
+        },
+        {
+          "function": "check_transition",
+          "score": 0.0
+        }
+      ]
+    },
+    "evolved": {
+      "summary": {
+        "status": "budget_exhausted",
+        "score": 1.0,
+        "seconds": 932.15,
+        "steps": 22,
+        "api": {
+          "requests": 24,
+          "attempts": 29,
+          "seconds": 789.0393,
+          "http_seconds": 759.4173,
+          "retry_wait_seconds": 29.622
+        }
+      },
+      "http_status_counts": {
+        "200": 23,
+        "503": 6
+      },
+      "done_called": true,
+      "grading_components": [
+        {
+          "function": "evaluate_presentation_fill_to_rgb_distance",
+          "score": 1.0
+        },
+        {
+          "function": "check_transition",
+          "score": 1.0
+        }
+      ]
+    }
+  },
+  "retry_scope": {
+    "source": "OpenVLHarness/openvlharness/services/http.py",
+    "source_sha256": "e0e5cdab6e229dae59d315001e72d2450fb71749746467a08125b70251acadeb",
+    "transient_statuses": [
+      408,
+      429,
+      500,
+      502,
+      503,
+      504
+    ],
+    "http_520_included": false,
+    "interpretation": "Five additional retries apply only to the listed transient statuses; 520 was not retried. The frozen trial is not changed."
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "task": "control/libreoffice_calc/libreoffice_calc_T8",
+  "summary": {
+    "task": "control/libreoffice_calc/libreoffice_calc_T8",
+    "original_task": "libreoffice_calc/libreoffice_calc_T8",
+    "variant": "control",
+    "fold": "development",
+    "audit_exclusion": null,
+    "instruction": "In Sheet1, some data are missed by now and are filled by 'N/A' temporarily. Please hide them in the table for now. Do not delete any cells and filter is not needed. Then in Sheet2, given a partial calendar, please highlight all weekends (Saturday & Sunday) by setting the cell background to red (#ff0000). Finish the work and don’t touch irrelevant regions, even if they are blank.",
+    "score": 0.0,
+    "setup_seconds": 25.3708,
+    "lesson_ids": [],
+    "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+    "prediction": "Error: Unable to get response from the server.",
+    "steps": 9,
+    "usage": {
+      "total": {
+        "prompt_tokens": 297224,
+        "completion_tokens": 20739,
+        "total_tokens": 317963,
+        "completion_tokens_details": {
+          "reasoning_tokens": 18649
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 232448
+        },
+        "cached_tokens": 232448
+      }
+    },
+    "agent_error": "Task rollout time budget exhausted",
+    "api": {
+      "requests": 16,
+      "attempts": 16,
+      "seconds": 864.2452,
+      "http_seconds": 861.0103,
+      "retry_wait_seconds": 3.2349
+    },
+    "desktop_seconds": 38.7163,
+    "status": "budget_exhausted",
+    "grading_seconds": 1.6525,
+    "seconds": 930.34
+  },
+  "asset_paths": {
+    "input": "runs/osexpert-self-evolve-paired-v1/cache/control/osexpert_libreoffice_calc_libreoffice_calc_T8/7a5fa42a-955e-5cf1-b561-0ceb80f3f239_Date_Budget_Variance_HideNA.xlsx",
+    "result": "runs/osexpert-self-evolve-paired-v1/cache/control/osexpert_libreoffice_calc_libreoffice_calc_T8/Date_Budget_Variance_HideNA.xlsx",
+    "gold": "runs/osexpert-self-evolve-paired-v1/cache/control/osexpert_libreoffice_calc_libreoffice_calc_T8/libreoffice_calcT8.xlsx"
+  },
+  "asset_sha256": {
+    "input": "a7620492c4de46012c92a06ea59ac1d6df4a2c49cb474cdb70dbae46f0675866",
+    "result": "6493016da2b855363a8b0a0c339b2d56423f4724e08866274d90586f06048443",
+    "gold": "758f53e8e7f78707a064749370ad79f1b80cb5cf4c0b1ff5a790c8a2d96be3b1"
+  },
+  "native_rules_reproduced": [
+    {
+      "rule": {
+        "type": "sheet_data",
+        "sheet_idx0": 0,
+        "sheet_idx1": "EI0"
+      },
+      "score": 1.0
+    },
+    {
+      "rule": {
+        "type": "row_props",
+        "sheet_idx0": 0,
+        "sheet_idx1": "EI0",
+        "props": [
+          "hidden"
+        ]
+      },
+      "score": 0.0
+    },
+    {
+      "rule": {
+        "type": "sheet_data",
+        "sheet_idx0": "RNSheet2",
+        "sheet_idx1": "ENSheet2"
+      },
+      "score": 1.0
+    },
+    {
+      "rule": {
+        "type": "style",
+        "sheet_idx0": "RNSheet2",
+        "sheet_idx1": "ENSheet2",
+        "props": [
+          "bgcolor"
+        ]
+      },
+      "score": 0.0
+    }
+  ],
+  "hidden_rows_Sheet1": {
+    "input": [],
+    "result": [],
+    "gold": [
+      3,
+      6,
+      8,
+      9,
+      12,
+      14,
+      18,
+      19,
+      20,
+      24,
+      27,
+      32,
+      33
+    ]
+  },
+  "sheets": {
+    "Sheet1": {
+      "same_values_as_input": true,
+      "same_values_as_gold": true,
+      "result_fills": {},
+      "gold_fills": {}
+    },
+    "Sheet2": {
+      "same_values_as_input": true,
+      "same_values_as_gold": true,
+      "result_fills": {},
+      "gold_fills": {
+        "C4": {
+          "pattern": "solid",
+          "fg": "<openpyxl.styles.colors.Color object>\nParameters:\nrgb='FFFF0000', indexed=None, auto=None, theme=None, tint=0.0, type='rgb'"
+        }
+      }
+    }
+  },
+  "conditional_formatting_Sheet2": {
+    "input": [],
+    "result": [],
+    "gold": [
+      {
+        "range": "B3:F33",
+        "rules": [
+          {
+            "type": "expression",
+            "dxfId": "0",
+            "formulae": [
+              "IF(B3<>\"\",WEEKDAY(B3,11)>5,0)"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "truncated_no_action_responses": [
+    {
+      "request": 6,
+      "seconds": 153.1084,
+      "completion_tokens": 4096,
+      "reasoning_tokens": 4096
+    },
+    {
+      "request": 8,
+      "seconds": 145.5982,
+      "completion_tokens": 4096,
+      "reasoning_tokens": 4096
+    },
+    {
+      "request": 10,
+      "seconds": 147.8922,
+      "completion_tokens": 4096,
+      "reasoning_tokens": 4096
+    },
+    {
+      "request": 14,
+      "seconds": 176.6755,
+      "completion_tokens": 4096,
+      "reasoning_tokens": 4096
+    }
+  ],
+  "truncation_seconds": 623.2743,
+  "done_called": false,
+  "interpretation": "Keep native score zero. Exact per-rule and saved-artifact evidence, no replacement metric."
+}

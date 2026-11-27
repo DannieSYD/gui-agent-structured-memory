@@ -1,0 +1,35 @@
+{
+  "task": "libreoffice_writer/libreoffice_writer_T2",
+  "status": "inference_error",
+  "score": null,
+  "model": "gpt-6.1-sol",
+  "native_grader_changed": false,
+  "settings": {
+    "model": "gpt-6.1-sol",
+    "max_iterations": 75,
+    "max_output_tokens": 4096,
+    "request_timeout": 180,
+    "additional_retries": 10,
+    "reasoning_effort": "medium",
+    "service_tier": "default",
+    "task_wall_deadline": null,
+    "desktop_step_limit": null,
+    "maximum_parallel_tasks": 1,
+    "experience_library": null
+  },
+  "error": "AttributeError: module 'examples.desktop_task_graph_v7_2' has no attribute 'TaskMemoryCapability'",
+  "error_stage": "inference",
+  "wall_seconds": 23.094,
+  "model_requests": 0,
+  "physical_attempts": 0,
+  "fatal_api_error": null,
+  "budget_delta": {
+    "physical_attempts": 0,
+    "known_usage_cost_upper_usd": 0.0,
+    "unknown_usage_attempts": 0,
+    "inflight_reservations": 0,
+    "cost_exposure_upper_usd": 0.0,
+    "input_tokens_known": 0,
+    "output_tokens_known": 0
+  }
+}

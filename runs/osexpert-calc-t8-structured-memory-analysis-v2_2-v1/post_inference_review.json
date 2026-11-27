@@ -1,0 +1,56 @@
+{
+  "scope": "Post-inference artifact and representative-image review only; never returned to the model; raw run files unchanged.",
+  "direct_solid_fills": {
+    "Sheet1": 0,
+    "Sheet2": 44
+  },
+  "direct_red_solid_fills": {
+    "Sheet1": 0,
+    "Sheet2": 44
+  },
+  "hidden_row_count": {
+    "Sheet1": 13,
+    "Sheet2": 0
+  },
+  "value_or_formula_changes": 0,
+  "non_background_style_difference_count": 302,
+  "crop_source_frames": {
+    "runs/osexpert-calc-t8-structured-memory-v2_2-v1/memory/libreoffice_calc/libreoffice_calc_T8/0000.png": 1,
+    "runs/osexpert-calc-t8-structured-memory-v2_2-v1/memory/libreoffice_calc/libreoffice_calc_T8/0005.png": 1,
+    "runs/osexpert-calc-t8-structured-memory-v2_2-v1/memory/libreoffice_calc/libreoffice_calc_T8/0025.png": 1,
+    "runs/osexpert-calc-t8-structured-memory-v2_2-v1/memory/libreoffice_calc/libreoffice_calc_T8/0022.png": 1,
+    "runs/osexpert-calc-t8-structured-memory-v2_2-v1/memory/libreoffice_calc/libreoffice_calc_T8/0026.png": 1,
+    "runs/osexpert-calc-t8-structured-memory-v2_2-v1/memory/libreoffice_calc/libreoffice_calc_T8/0027.png": 1,
+    "runs/osexpert-calc-t8-structured-memory-v2_2-v1/memory/libreoffice_calc/libreoffice_calc_T8/0029.png": 1,
+    "runs/osexpert-calc-t8-structured-memory-v2_2-v1/memory/libreoffice_calc/libreoffice_calc_T8/0030.png": 3
+  },
+  "manual_viewed_crops": [
+    "ref-0006.png",
+    "ref-0007.png",
+    "ref-0004.png",
+    "ref-0008.png",
+    "ref-0009.png"
+  ],
+  "semantic_findings": [
+    {
+      "code": "broad_claims_exceed_crops",
+      "detail": "最终 Sheet1/Sheet2 裁剪支持可见行号跳跃、无可见 N/A 和日历红色分布；局部截图不能独立证明整本工作簿没有删除/无关格式改动。模型把 Sheet1/Sheet2 的 evidence.scope 改为整个工作簿后通过了声明范围检查；这不是新增观测或独立语义验证。"
+    },
+    {
+      "code": "overclaim_no_valid_data_hidden",
+      "detail": "最终根节点 coverage_review 声称隐藏整行不会隐藏任何有效数据。实际被隐藏的行仍包含日期、Budget 等有效单元格，因此该句过度声称；原生行隐藏标准通过与这句自然语言的正确性分开记录。"
+    },
+    {
+      "code": "serialized_styles_not_exactly_preserved",
+      "detail": "值和公式逐项相同，原生四项通过；另有 302 处非背景样式原始差异（可能包含 LibreOffice 序列化差异），不能声称所有无关格式严格保持。"
+    },
+    {
+      "code": "correlated_crops",
+      "detail": "10 张裁剪来自 8 个原始截图，其中最终 3 张来自同一帧。不同区域是不同证据片段，不应称作 10 次独立验证。"
+    },
+    {
+      "code": "save_evidence_is_visual",
+      "detail": "标题栏和状态图标是模型视觉保存判断；事后原生评分取得的已保存工作簿才是外部文件证据。"
+    }
+  ]
+}

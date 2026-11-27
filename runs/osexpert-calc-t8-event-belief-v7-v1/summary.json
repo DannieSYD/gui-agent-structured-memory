@@ -1,0 +1,407 @@
+{
+  "experiment": "fresh event-sourced exception-only belief graph v7 B",
+  "task": "libreoffice_calc/libreoffice_calc_T8",
+  "model": "kimi-k3",
+  "protocol": "event-belief-graph-v7",
+  "settings": {
+    "max_iterations": 75,
+    "max_tokens": 4096,
+    "api_retries": 10,
+    "request_timeout": 180,
+    "task_timeout": null,
+    "max_steps": null,
+    "pause": 2,
+    "strict_turn_limit": true,
+    "minimum_request_start_interval_seconds": 60
+  },
+  "budgets_B": {
+    "max_text_tokens": 24000,
+    "max_text_bytes": 120000,
+    "max_images": 4,
+    "max_recent_groups": 2
+  },
+  "old_AB": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-context-ab-v1",
+  "old_B": "B-bounded",
+  "previous_B_v6": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-graph-usability-b-v2",
+  "prior_integrity_before": [
+    {
+      "receipt": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-event-belief-v7-analysis-v1/osexpert-calc-t8-context-ab-analysis-v1.integrity-before.json",
+      "receipt_sha256": "42c5aacbc63596502f6fabdb0d6bccc5fdc87da2ea7ccfef68eec1e8cee3ebd0",
+      "files_verified": 29,
+      "all_unchanged": true
+    },
+    {
+      "receipt": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-event-belief-v7-analysis-v1/osexpert-calc-t8-context-ab-v1.integrity-before.json",
+      "receipt_sha256": "1864df615ce4414b93751a5f737815937360698929482d3dbd68554783e6c7e3",
+      "files_verified": 1560,
+      "all_unchanged": true
+    },
+    {
+      "receipt": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-event-belief-v7-analysis-v1/osexpert-calc-t8-graph-authority-analysis-v1.integrity-before.json",
+      "receipt_sha256": "287f3df85ad3cf55f9f8ce1a0a381d68aa416991a29bc252e04fbd948031ae2c",
+      "files_verified": 38,
+      "all_unchanged": true
+    },
+    {
+      "receipt": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-event-belief-v7-analysis-v1/osexpert-calc-t8-graph-authority-b-v1.integrity-before.json",
+      "receipt_sha256": "c129189eb1d56aeb12a3ce8c1681b279d0e840ddd850301fcf57329aac06b409",
+      "files_verified": 959,
+      "all_unchanged": true
+    },
+    {
+      "receipt": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-event-belief-v7-analysis-v1/osexpert-calc-t8-graph-usability-analysis-v1.integrity-before.json",
+      "receipt_sha256": "e1b455e0f7a2797aad5745d77f2adef9b52be98ae63b177d93d19b64dc212cc4",
+      "files_verified": 87,
+      "all_unchanged": true
+    },
+    {
+      "receipt": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-event-belief-v7-analysis-v1/osexpert-calc-t8-graph-usability-b-v1.integrity-before.json",
+      "receipt_sha256": "c2b9ac3066664ce1af176a4074f3faebf768c561901fb1819b418371e42dc418",
+      "files_verified": 196,
+      "all_unchanged": true
+    },
+    {
+      "receipt": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-event-belief-v7-analysis-v1/osexpert-calc-t8-graph-usability-b-v2.integrity-before.json",
+      "receipt_sha256": "ab5dff798465425499605276aa286447837b3d522f5fb61d0865bf5ed1c77ace",
+      "files_verified": 786,
+      "all_unchanged": true
+    },
+    {
+      "receipt": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-event-belief-v7-analysis-v1/osexpert-calc-t8-structured-memory-analysis-v4-sufficiency-v1.integrity-before.json",
+      "receipt_sha256": "9d32ceb7cddd1d11d3ee67135c2102f80e04350d363e82954c53107085240686",
+      "files_verified": 25,
+      "all_unchanged": true
+    },
+    {
+      "receipt": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-event-belief-v7-analysis-v1/osexpert-calc-t8-structured-memory-v4-sufficiency-v1.integrity-before.json",
+      "receipt_sha256": "c0f1f6303c1f91c9a2dcfcfbbeb459286d62463e400ab413acf5f68d9a42e16e",
+      "files_verified": 207,
+      "all_unchanged": true
+    }
+  ],
+  "source_sha256": {
+    "desktop_graph_context_v6.py": "c9b589884f5609ddaead96ff1ce75c0b6fedaeedf0be3d87c38d00ff0898b05c",
+    "desktop_structured_memory_v2.py": "da876f61e3836229836833df7c91c717c2d1668bcb2271f4f69e8ed3eb4f7270",
+    "desktop_task_graph_v6.py": "721052adf6e67e7fc8676588563ee7b4a8f2ecb0e250d990e2617caccb315dcd",
+    "desktop_task_graph_v7.py": "21bed91a952ebfce7a021d238b98542e2ea7a3695e710c3d70f732fc52676948",
+    "desktop_structured_memory_v3.py": "7f2551b2b82634061de4b73526d84e573147754661569969ef95b432d9474924",
+    "desktop_rate_limit.py": "520828130b39df079e7cb6bc8d1fc7b93e2f7b40d99b09efa654f53ab5453df1",
+    "desktop_grading_repairs.py": "6f41a56cd65e075edf605d018bc4da2ba7e03125c0ae5e58404777d09c91af06",
+    "desktop_event_log.py": "5aa39d4144cf4b396747898690325f8256c58da6abe196b365a976f10bd67c44",
+    "core_agent.py": "9390d026ac70b992d6118b1803f3cc675d674a2ae21049d7f582aa6b477119c0",
+    "desktop_missing_graders.py": "b55b21911405d94e47dec59d5a68bccd7e602cda3ba60085822a0ee8b2f17f2a",
+    "desktop_structured_memory_v4.py": "f171f2d86d06373c168eb8c3617204f86078bd03be2b2e1dce272de0ea023fdb",
+    "desktop_memory_eval_v2.py": "d9bff62d025f76c9712c6818d949411217525e4061101a73898d8a3b0cbd1a1c",
+    "desktop_context_eval.py": "46056cd82237154157cdcf119456f4f93187dfaa1148bcc73e758af090b5d377",
+    "desktop_working_context.py": "89f090925b8a11ccab2635ea8b8b5caad46cef309c614967f839b3983d3ab1c2",
+    "desktop_task_graph.py": "5573add22ff70d5300b7d4303f0838007ed527d2b324836726aa6797eaa02448",
+    "desktop_graph_eval.py": "1882e4ad0a2d0fe05a85392146e16147a1749a091e6cfe4009ad07863d239c4b",
+    "core_agent_before_graph_hooks.py": "fd4397630f976901d9b4957044519ce4a87ef9e47cffe05bda890b8c7516376e",
+    "desktop_graph_v7_context.py": "d60ea498ff2543911bb9d446eb06d29ebceac93bdd51bbf42f5df55ba3557167",
+    "desktop_graph_v7_eval.py": "76c9ef01ea2f975aac74f9de6576c8b84d12322b7d75618e23c5da91be926c20",
+    "core_agent_previous_B.py": "9390d026ac70b992d6118b1803f3cc675d674a2ae21049d7f582aa6b477119c0",
+    "desktop_structured_memory_v2_1.py": "c2a9cd769e8e1f44ce3c129f4c0bca5d5075d06998ae0f14025c8bd32ce2d39d",
+    "desktop_graph_context.py": "92804b1ed835ba3662a1658ce5d36688141a9f4120e3042a326e6d44c05aa595",
+    "desktop_recovery.py": "991328f8a51f7871662264b6016c7f6aa5b6401e2942ca250f8a3d5398d53370",
+    "desktop_quota_queue.py": "76add1f4ea5fad17e06e7724d3effe8d8c58687c9072ad36eac0612b5cf6fea7",
+    "desktop_actions.py": "8a1c4317e19a3ccd486de5eb7b1b9e4398cf244819ed44d06c7647b49f0d6107",
+    "desktop_structured_memory_v2_2.py": "d63a3834d6692f7ec4f60b7cfb1c4ec0b9cdd7678a8035947584651a77b8035a",
+    "desktop_evidence_recovery.py": "eb5c85218ffaac445ef3e6b596a35777eef5d95554017a64ce4df336d289cc11",
+    "desktop_experiment.py": "48ac85b85603d7e72576a58182d2edeaff31e5772f1995308f8ace22477ce833",
+    "desktop_structured_memory.py": "6beb1472a02da3f7157adf95fc0d410caa01ff76f305b3e93f813d5d6a8f95fa",
+    "desktop_payload_audit.py": "cd954752c99d395e9d26676061788a5646b64d074499ad4b0bf9fa026efdd577",
+    "osworld.py": "92104a65064cde5f9d711f6443a69b3133bcb391df519b066fabc51d2a628752",
+    "desktop_memory_eval.py": "adf67616d9c63d47fcca68ee20cbacc95ebe5a1cfd15c030167c1aad93f34971",
+    "desktop_eval.py": "dc3ae46d11f08d1e9375b0ebd4d4d57c9fad62b9238c685b4b80876f3f1b3905",
+    "desktop_graph_v6_eval.py": "8023f8e67effe7bb4de21d0e942425efe74975b6a499cfe3ecf2eba07d0ac110",
+    "desktop_evolve.py": "ae869a6839b6f5c84fcf06f58f86238cd896453b99949444024fa891f853ea9e",
+    "desktop_parallel_recovery.py": "0aec903d1629d6a035ef9baa74a7d0a92186fa5f146c830e735ff63fb2ea82b9"
+  },
+  "input_assets": [
+    {
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_raw_data/Date_Budget_Variance_HideNA.xlsx",
+      "cache_name": "7a5fa42a-955e-5cf1-b561-0ceb80f3f239_Date_Budget_Variance_HideNA.xlsx",
+      "role": "input",
+      "sha256": "a7620492c4de46012c92a06ea59ac1d6df4a2c49cb474cdb70dbae46f0675866"
+    },
+    {
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_gold_gt/libreoffice_calcT8.xlsx",
+      "cache_name": "libreoffice_calcT8.xlsx",
+      "role": "reference",
+      "sha256": "758f53e8e7f78707a064749370ad79f1b80cb5cf4c0b1ff5a790c8a2d96be3b1"
+    }
+  ],
+  "native_metric_sha256": "f41cf46df90a764705bb85727b3a0a612e9ff7bfa2629cdf40d6feab76d6e5fe",
+  "native_grader_changed": false,
+  "task_sha256": "ce6a1df7b0a0ae9d9baa9415e2f0852f830a5e411220911f157a78fd34b0e9ed",
+  "tasks": [
+    {
+      "arm": "memory",
+      "task": "libreoffice_calc/libreoffice_calc_T8",
+      "score": 0.0,
+      "status": "budget_exhausted",
+      "settings": {
+        "max_iterations": 75,
+        "max_tokens": 4096,
+        "api_retries": 10,
+        "request_timeout": 180,
+        "task_timeout": null,
+        "max_steps": null,
+        "pause": 2,
+        "strict_turn_limit": true,
+        "minimum_request_start_interval_seconds": 60
+      },
+      "fresh_inference": true,
+      "native_grader_changed": false,
+      "system_prompt_sha256": "99d8c48c66997558943cb6c89e4d45816afae7133fc7d67a1462a3258cca49e6",
+      "prediction": "Native evaluation after inference: 0.0. Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: r1: Rows in Sheet1 containing #N/A values are hidden; no cells deleted; no filter applied. [unassessed or invalidated requirement]; r2: All cells corresponding to Saturday/Sunday dates in Sheet2 calendar have background color #ff0000; no other cells colored. [unassessed or invalidated requirement]; r3: File saved with the edits; irrelevant regions unmodified. [unassessed or invalidated requirement]; goal: Hide all rows in Sheet1 containing #N/A values by hiding entire rows (no deletion, no filter). [proof invalidated: desktop action: *, sheet1, proof invalidated: desktop action: sheet1, sheet2, proof invalidated: desktop action: sheet1, workbook]; goal: Highlight all Saturday/Sunday cells in Sheet2 calendar with red #ff0000 background. [unassessed or invalidated requirement]",
+      "agent_error": "Reached max_iterations (75) without a final answer.",
+      "steps": 29,
+      "api": {
+        "requests": 75,
+        "attempts": 75,
+        "seconds": 5103.1142,
+        "http_seconds": 2704.5643,
+        "retry_wait_seconds": 2398.5499,
+        "client_wait_seconds": 2397.92,
+        "http429": 0,
+        "non_http_time_includes": "project pacing, retry backoff and minor client overhead"
+      },
+      "usage": {
+        "total": {
+          "prompt_tokens": 1068660,
+          "completion_tokens": 88391,
+          "total_tokens": 1157051,
+          "completion_tokens_details": {
+            "reasoning_tokens": 69949
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 327168
+          },
+          "cached_tokens": 327168
+        }
+      },
+      "raw_model_prediction": "Error: Reached the iteration limit without a final answer.",
+      "user_visible_conclusion": {
+        "status": "ended_with_unverified_requirements",
+        "requirements": [
+          {
+            "node_id": "task",
+            "requirement_id": "r1",
+            "proposition": "Rows in Sheet1 containing #N/A values are hidden; no cells deleted; no filter applied.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "r2",
+            "proposition": "All cells corresponding to Saturday/Sunday dates in Sheet2 calendar have background color #ff0000; no other cells colored.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "r3",
+            "proposition": "File saved with the edits; irrelevant regions unmodified.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "hide_na_rows",
+            "requirement_id": "goal",
+            "proposition": "Hide all rows in Sheet1 containing #N/A values by hiding entire rows (no deletion, no filter).",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, sheet1",
+              "proof invalidated: desktop action: sheet1, sheet2",
+              "proof invalidated: desktop action: sheet1, workbook"
+            ]
+          },
+          {
+            "node_id": "highlight_weekends",
+            "requirement_id": "goal",
+            "proposition": "Highlight all Saturday/Sunday cells in Sheet2 calendar with red #ff0000 background.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          }
+        ],
+        "unverified_requirements": [
+          {
+            "node_id": "task",
+            "requirement_id": "r1",
+            "proposition": "Rows in Sheet1 containing #N/A values are hidden; no cells deleted; no filter applied.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "r2",
+            "proposition": "All cells corresponding to Saturday/Sunday dates in Sheet2 calendar have background color #ff0000; no other cells colored.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "r3",
+            "proposition": "File saved with the edits; irrelevant regions unmodified.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "hide_na_rows",
+            "requirement_id": "goal",
+            "proposition": "Hide all rows in Sheet1 containing #N/A values by hiding entire rows (no deletion, no filter).",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, sheet1",
+              "proof invalidated: desktop action: sheet1, sheet2",
+              "proof invalidated: desktop action: sheet1, workbook"
+            ]
+          },
+          {
+            "node_id": "highlight_weekends",
+            "requirement_id": "goal",
+            "proposition": "Highlight all Saturday/Sunday cells in Sheet2 calendar with red #ff0000 background.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          }
+        ],
+        "unresolved_reviews": [],
+        "user_visible_text": "Native evaluation after inference: 0.0. Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: r1: Rows in Sheet1 containing #N/A values are hidden; no cells deleted; no filter applied. [unassessed or invalidated requirement]; r2: All cells corresponding to Saturday/Sunday dates in Sheet2 calendar have background color #ff0000; no other cells colored. [unassessed or invalidated requirement]; r3: File saved with the edits; irrelevant regions unmodified. [unassessed or invalidated requirement]; goal: Hide all rows in Sheet1 containing #N/A values by hiding entire rows (no deletion, no filter). [proof invalidated: desktop action: *, sheet1, proof invalidated: desktop action: sheet1, sheet2, proof invalidated: desktop action: sheet1, workbook]; goal: Highlight all Saturday/Sunday cells in Sheet2 calendar with red #ff0000 background. [unassessed or invalidated requirement]",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false,
+        "raw_model_prediction": "Error: Reached the iteration limit without a final answer.",
+        "native_score_after_inference": 0.0,
+        "agent_error": "Reached max_iterations (75) without a final answer.",
+        "rendering_policy": "always disclose unresolved items; raw trajectory answer retained separately"
+      },
+      "memory_evidence": {
+        "snapshots": 406,
+        "records": 126,
+        "model_requests_with_memory_input": 75,
+        "reference_read_operations": 0,
+        "reference_kinds_actually_read": [],
+        "crop_files": 0,
+        "actual_reference_usage_verified": false,
+        "subtask_completion_is_model_verified": false,
+        "model_assessments_are_independent_validation": false,
+        "logical_parallelism_only": true,
+        "desktop_operations_serial": true,
+        "claim_assurance_counts": {
+          "M": 0,
+          "P": 0
+        },
+        "unconfirmed_claims": 5
+      },
+      "seconds": 5304.64,
+      "context_arm": "B-event-belief-v7"
+    }
+  ],
+  "auxiliary_model": null,
+  "changes_from_old_B": [
+    "Select the existing v7 protocol without modifying its inference semantics",
+    "Durable incremental event journal with rebuildable checkpoint and action intents",
+    "Every call declares a fresh expect; exception-only findings replace routine reviews",
+    "Potentially mutating gestures explicitly declare write_scope; matching claims become stale",
+    "Bounded event-derived context with the prior expectation beside actual result",
+    "Same primary model, native GUI bridge, task/evaluator, budgets, pacing and retry settings"
+  ],
+  "comparison_limitations": [
+    "One repeated development case; no generalization or single-cause efficacy claim",
+    "Prompt, planning/schema and termination policy change together: not pure context compression ablation",
+    "Model judgments still supply semantic observation/goal correspondence; M/P guarantees stay bounded",
+    "Same remote project is shared; provider load and stochastic generation remain confounds"
+  ],
+  "rate_queue_policy": {
+    "minimum_start_interval": 60,
+    "initial_cooldown": 120,
+    "additional_retries": 10,
+    "server_Retry_After_is_minimum": true,
+    "controls_own_stream_only": true
+  },
+  "wall_seconds": 5315.01,
+  "prior_integrity_after": [
+    {
+      "receipt": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-event-belief-v7-analysis-v1/osexpert-calc-t8-context-ab-analysis-v1.integrity-before.json",
+      "receipt_sha256": "42c5aacbc63596502f6fabdb0d6bccc5fdc87da2ea7ccfef68eec1e8cee3ebd0",
+      "files_verified": 29,
+      "all_unchanged": true
+    },
+    {
+      "receipt": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-event-belief-v7-analysis-v1/osexpert-calc-t8-context-ab-v1.integrity-before.json",
+      "receipt_sha256": "1864df615ce4414b93751a5f737815937360698929482d3dbd68554783e6c7e3",
+      "files_verified": 1560,
+      "all_unchanged": true
+    },
+    {
+      "receipt": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-event-belief-v7-analysis-v1/osexpert-calc-t8-graph-authority-analysis-v1.integrity-before.json",
+      "receipt_sha256": "287f3df85ad3cf55f9f8ce1a0a381d68aa416991a29bc252e04fbd948031ae2c",
+      "files_verified": 38,
+      "all_unchanged": true
+    },
+    {
+      "receipt": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-event-belief-v7-analysis-v1/osexpert-calc-t8-graph-authority-b-v1.integrity-before.json",
+      "receipt_sha256": "c129189eb1d56aeb12a3ce8c1681b279d0e840ddd850301fcf57329aac06b409",
+      "files_verified": 959,
+      "all_unchanged": true
+    },
+    {
+      "receipt": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-event-belief-v7-analysis-v1/osexpert-calc-t8-graph-usability-analysis-v1.integrity-before.json",
+      "receipt_sha256": "e1b455e0f7a2797aad5745d77f2adef9b52be98ae63b177d93d19b64dc212cc4",
+      "files_verified": 87,
+      "all_unchanged": true
+    },
+    {
+      "receipt": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-event-belief-v7-analysis-v1/osexpert-calc-t8-graph-usability-b-v1.integrity-before.json",
+      "receipt_sha256": "c2b9ac3066664ce1af176a4074f3faebf768c561901fb1819b418371e42dc418",
+      "files_verified": 196,
+      "all_unchanged": true
+    },
+    {
+      "receipt": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-event-belief-v7-analysis-v1/osexpert-calc-t8-graph-usability-b-v2.integrity-before.json",
+      "receipt_sha256": "ab5dff798465425499605276aa286447837b3d522f5fb61d0865bf5ed1c77ace",
+      "files_verified": 786,
+      "all_unchanged": true
+    },
+    {
+      "receipt": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-event-belief-v7-analysis-v1/osexpert-calc-t8-structured-memory-analysis-v4-sufficiency-v1.integrity-before.json",
+      "receipt_sha256": "9d32ceb7cddd1d11d3ee67135c2102f80e04350d363e82954c53107085240686",
+      "files_verified": 25,
+      "all_unchanged": true
+    },
+    {
+      "receipt": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-event-belief-v7-analysis-v1/osexpert-calc-t8-structured-memory-v4-sufficiency-v1.integrity-before.json",
+      "receipt_sha256": "c0f1f6303c1f91c9a2dcfcfbbeb459286d62463e400ab413acf5f68d9a42e16e",
+      "files_verified": 207,
+      "all_unchanged": true
+    }
+  ]
+}

@@ -1,0 +1,561 @@
+{
+  "generated_at": "2026-10-23T20:17:15.095720+00:00",
+  "task": "libreoffice_calc/libreoffice_calc_T3",
+  "pair_complete": true,
+  "scope": "Only closed saved episodes. Native scores unchanged; independent cell values, pivot fields/cached totals and sheet adjacency checked. Values rounded to4decimals; styles and complete visual layout are not certified. No model/VM/network calls.",
+  "source_path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/cache/evolved/osexpert_libreoffice_calc_libreoffice_calc_T3/3da395f2-f495-5934-ad4d-ebbb9d960fbd_EntireSummerSales.xlsx",
+  "source_sha256": "af5da0ac14d0ef8044becabba3392d1a06cb3f64cfba347ed84f862f44d0a93f",
+  "expected_revenue_by_promotion": {
+    "Fall Kite Event": "46190.74",
+    "Festival of Flight": "49433.40",
+    "None": "82215.01"
+  },
+  "expected_total_revenue": "177839.15",
+  "arms": {
+    "evolved": {
+      "summary": {
+        "task": "evolved/libreoffice_calc/libreoffice_calc_T3",
+        "original_task": "libreoffice_calc/libreoffice_calc_T3",
+        "variant": "evolved",
+        "fold": "transfer",
+        "audit_exclusion": null,
+        "instruction": "Could you summarize the total revenue for each promotion type in a new sheet (Sheet2) with the promotion names as the column headers using the Pivot Table feature? Then, please make a copy of Sheet1 and rename the copied sheet to Sheet3, and move Sheet3 so it is positioned immediately after Sheet1.",
+        "score": 1.0,
+        "setup_seconds": 22.6857,
+        "lesson_ids": [
+          "pyautogui_method_limits",
+          "calc_hide_rows_safely",
+          "save_finish_zoom_once"
+        ],
+        "system_prompt_sha256": "4131e1d41954438696aa25b29a42a07be6b8833eccd1ccc79a73a5e72089e786",
+        "prediction": "Done",
+        "steps": 21,
+        "usage": {
+          "total": {
+            "prompt_tokens": 1023166,
+            "completion_tokens": 8992,
+            "total_tokens": 1032158,
+            "completion_tokens_details": {
+              "reasoning_tokens": 7293
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 884224
+            },
+            "cached_tokens": 884224
+          }
+        },
+        "agent_error": null,
+        "api": {
+          "requests": 24,
+          "attempts": 25,
+          "seconds": 612.0282,
+          "http_seconds": 609.8913,
+          "retry_wait_seconds": 2.1369
+        },
+        "desktop_seconds": 82.0731,
+        "status": "completed",
+        "grading_seconds": 5.6232,
+        "seconds": 723.05
+      },
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/cache/evolved/osexpert_libreoffice_calc_libreoffice_calc_T3/EntireSummerSales.xlsx",
+      "sha256": "8c1845b350e8e2e2a681e0280b541cca9d7f166b67f12d3b689e28d5530d7fae",
+      "sheet_order": [
+        "Sheet1",
+        "Sheet3",
+        "Sheet2"
+      ],
+      "sheet3_immediately_after_sheet1": true,
+      "sheet1_vs_original": {
+        "mismatch_count": 0,
+        "examples": []
+      },
+      "sheet3_vs_original": {
+        "mismatch_count": 0,
+        "examples": []
+      },
+      "sheet3_vs_sheet1": {
+        "mismatch_count": 0,
+        "examples": []
+      },
+      "pivot_tables": [
+        {
+          "name": "DataPilot1",
+          "location": "A1:D3",
+          "source": {
+            "sheet": "Sheet1",
+            "ref": "A1:G2001"
+          },
+          "column_fields": [
+            "Promotion"
+          ],
+          "row_fields": [],
+          "data_fields": [
+            {
+              "field": "Revenue",
+              "aggregation": "sum",
+              "name": "Sum - Revenue"
+            }
+          ],
+          "revenue_checks": [
+            {
+              "promotion": "Fall Kite Event",
+              "expected_revenue": "46190.74",
+              "observed_columns": [
+                {
+                  "header_cell": "A2",
+                  "value_cell": "A3",
+                  "value": 46190.74,
+                  "matches_expected": true
+                }
+              ],
+              "correct_value_below_promotion_header": true
+            },
+            {
+              "promotion": "Festival of Flight",
+              "expected_revenue": "49433.40",
+              "observed_columns": [
+                {
+                  "header_cell": "B2",
+                  "value_cell": "B3",
+                  "value": 49433.4000000001,
+                  "matches_expected": true
+                }
+              ],
+              "correct_value_below_promotion_header": true
+            },
+            {
+              "promotion": "None",
+              "expected_revenue": "82215.01",
+              "observed_columns": [
+                {
+                  "header_cell": "C2",
+                  "value_cell": "C3",
+                  "value": 82215.0099999999,
+                  "matches_expected": true
+                }
+              ],
+              "correct_value_below_promotion_header": true
+            }
+          ],
+          "promotion_columns_and_revenue_sum": true,
+          "all_promotion_values_match_source": true,
+          "grand_total_value_seen_optional": true
+        }
+      ],
+      "native_rule_scores": [
+        {
+          "rule": {
+            "type": "pivot_table",
+            "sheet_idx0": "RNSheet2",
+            "sheet_idx1": "ENSheet2",
+            "pivot_props": [
+              "col_fields",
+              "filter",
+              "row_fields",
+              "data_fields"
+            ]
+          },
+          "score": 1.0,
+          "error": null
+        },
+        {
+          "rule": {
+            "type": "sheet_data",
+            "sheet_idx0": "RNSheet1",
+            "sheet_idx1": "RNSheet3",
+            "precision": 4
+          },
+          "score": 1.0,
+          "error": null
+        }
+      ],
+      "native_whole_score_reproduced": 1.0,
+      "native_whole_error_reproduced": null,
+      "literal_done_called": true,
+      "literal_fail_called": false,
+      "http_status_counts": {
+        "200": 24,
+        "503": 1
+      },
+      "failed_tool_responses": [],
+      "length_responses_without_action": []
+    },
+    "control": {
+      "summary": {
+        "task": "control/libreoffice_calc/libreoffice_calc_T3",
+        "original_task": "libreoffice_calc/libreoffice_calc_T3",
+        "variant": "control",
+        "fold": "transfer",
+        "audit_exclusion": null,
+        "instruction": "Could you summarize the total revenue for each promotion type in a new sheet (Sheet2) with the promotion names as the column headers using the Pivot Table feature? Then, please make a copy of Sheet1 and rename the copied sheet to Sheet3, and move Sheet3 so it is positioned immediately after Sheet1.",
+        "score": null,
+        "setup_seconds": 21.5077,
+        "lesson_ids": [],
+        "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+        "prediction": "Error: Unable to get response from the server.",
+        "steps": 13,
+        "usage": {
+          "total": {
+            "prompt_tokens": 393931,
+            "completion_tokens": 8604,
+            "total_tokens": 402535,
+            "prompt_tokens_details": {
+              "cached_tokens": 340480
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 7620
+            },
+            "cached_tokens": 340480
+          }
+        },
+        "agent_error": "Model request failed: 429 rate limit exceeded: project prj_01M4S8JZDDQAAD431JRYSB8G2Y's limit on input tokens per minute",
+        "api": {
+          "requests": 16,
+          "attempts": 21,
+          "seconds": 553.8293,
+          "http_seconds": 472.1521,
+          "retry_wait_seconds": 81.6771
+        },
+        "desktop_seconds": 57.9755,
+        "status": "setup_or_evaluation_error",
+        "error": "AttributeError: 'NoneType' object has no attribute 'round'",
+        "seconds": 639.16
+      },
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/cache/control/osexpert_libreoffice_calc_libreoffice_calc_T3/EntireSummerSales.xlsx",
+      "sha256": "07795e18f6536ad45d44a35732429386893ec0f9285b040b6170bfce8ca4919f",
+      "sheet_order": [
+        "Sheet1",
+        "Sheet2"
+      ],
+      "sheet3_immediately_after_sheet1": false,
+      "sheet1_vs_original": {
+        "mismatch_count": 0,
+        "examples": []
+      },
+      "sheet3_vs_original": {
+        "mismatch_count": 14007,
+        "examples": [
+          {
+            "cell": "A1",
+            "expected": "Date",
+            "actual": null
+          },
+          {
+            "cell": "A10",
+            "expected": "2020-09-02 00:00:00",
+            "actual": null
+          },
+          {
+            "cell": "A100",
+            "expected": "2020-07-10 00:00:00",
+            "actual": null
+          },
+          {
+            "cell": "A1000",
+            "expected": "2020-06-07 00:00:00",
+            "actual": null
+          },
+          {
+            "cell": "A1001",
+            "expected": "2020-05-30 00:00:00",
+            "actual": null
+          },
+          {
+            "cell": "A1002",
+            "expected": "2020-06-04 00:00:00",
+            "actual": null
+          },
+          {
+            "cell": "A1003",
+            "expected": "2020-06-12 00:00:00",
+            "actual": null
+          },
+          {
+            "cell": "A1004",
+            "expected": "2020-08-15 00:00:00",
+            "actual": null
+          },
+          {
+            "cell": "A1005",
+            "expected": "2020-08-03 00:00:00",
+            "actual": null
+          },
+          {
+            "cell": "A1006",
+            "expected": "2020-06-10 00:00:00",
+            "actual": null
+          },
+          {
+            "cell": "A1007",
+            "expected": "2020-07-23 00:00:00",
+            "actual": null
+          },
+          {
+            "cell": "A1008",
+            "expected": "2020-08-02 00:00:00",
+            "actual": null
+          },
+          {
+            "cell": "A1009",
+            "expected": "2020-08-31 00:00:00",
+            "actual": null
+          },
+          {
+            "cell": "A101",
+            "expected": "2020-05-15 00:00:00",
+            "actual": null
+          },
+          {
+            "cell": "A1010",
+            "expected": "2020-08-10 00:00:00",
+            "actual": null
+          },
+          {
+            "cell": "A1011",
+            "expected": "2020-09-30 00:00:00",
+            "actual": null
+          },
+          {
+            "cell": "A1012",
+            "expected": "2020-08-17 00:00:00",
+            "actual": null
+          },
+          {
+            "cell": "A1013",
+            "expected": "2020-06-07 00:00:00",
+            "actual": null
+          },
+          {
+            "cell": "A1014",
+            "expected": "2020-08-17 00:00:00",
+            "actual": null
+          },
+          {
+            "cell": "A1015",
+            "expected": "2020-06-01 00:00:00",
+            "actual": null
+          }
+        ]
+      },
+      "sheet3_vs_sheet1": {
+        "mismatch_count": 14007,
+        "examples": [
+          {
+            "cell": "A1",
+            "expected": "Date",
+            "actual": null
+          },
+          {
+            "cell": "A10",
+            "expected": "2020-09-02 00:00:00",
+            "actual": null
+          },
+          {
+            "cell": "A100",
+            "expected": "2020-07-10 00:00:00",
+            "actual": null
+          },
+          {
+            "cell": "A1000",
+            "expected": "2020-06-07 00:00:00",
+            "actual": null
+          },
+          {
+            "cell": "A1001",
+            "expected": "2020-05-30 00:00:00",
+            "actual": null
+          },
+          {
+            "cell": "A1002",
+            "expected": "2020-06-04 00:00:00",
+            "actual": null
+          },
+          {
+            "cell": "A1003",
+            "expected": "2020-06-12 00:00:00",
+            "actual": null
+          },
+          {
+            "cell": "A1004",
+            "expected": "2020-08-15 00:00:00",
+            "actual": null
+          },
+          {
+            "cell": "A1005",
+            "expected": "2020-08-03 00:00:00",
+            "actual": null
+          },
+          {
+            "cell": "A1006",
+            "expected": "2020-06-10 00:00:00",
+            "actual": null
+          },
+          {
+            "cell": "A1007",
+            "expected": "2020-07-23 00:00:00",
+            "actual": null
+          },
+          {
+            "cell": "A1008",
+            "expected": "2020-08-02 00:00:00",
+            "actual": null
+          },
+          {
+            "cell": "A1009",
+            "expected": "2020-08-31 00:00:00",
+            "actual": null
+          },
+          {
+            "cell": "A101",
+            "expected": "2020-05-15 00:00:00",
+            "actual": null
+          },
+          {
+            "cell": "A1010",
+            "expected": "2020-08-10 00:00:00",
+            "actual": null
+          },
+          {
+            "cell": "A1011",
+            "expected": "2020-09-30 00:00:00",
+            "actual": null
+          },
+          {
+            "cell": "A1012",
+            "expected": "2020-08-17 00:00:00",
+            "actual": null
+          },
+          {
+            "cell": "A1013",
+            "expected": "2020-06-07 00:00:00",
+            "actual": null
+          },
+          {
+            "cell": "A1014",
+            "expected": "2020-08-17 00:00:00",
+            "actual": null
+          },
+          {
+            "cell": "A1015",
+            "expected": "2020-06-01 00:00:00",
+            "actual": null
+          }
+        ]
+      },
+      "pivot_tables": [
+        {
+          "name": "DataPilot1",
+          "location": "A1:D3",
+          "source": {
+            "sheet": "Sheet1",
+            "ref": "A1:G2001"
+          },
+          "column_fields": [
+            "Promotion"
+          ],
+          "row_fields": [],
+          "data_fields": [
+            {
+              "field": "Revenue",
+              "aggregation": "sum",
+              "name": "Sum - Revenue"
+            }
+          ],
+          "revenue_checks": [
+            {
+              "promotion": "Fall Kite Event",
+              "expected_revenue": "46190.74",
+              "observed_columns": [
+                {
+                  "header_cell": "A2",
+                  "value_cell": "A3",
+                  "value": 46190.74,
+                  "matches_expected": true
+                }
+              ],
+              "correct_value_below_promotion_header": true
+            },
+            {
+              "promotion": "Festival of Flight",
+              "expected_revenue": "49433.40",
+              "observed_columns": [
+                {
+                  "header_cell": "B2",
+                  "value_cell": "B3",
+                  "value": 49433.4000000001,
+                  "matches_expected": true
+                }
+              ],
+              "correct_value_below_promotion_header": true
+            },
+            {
+              "promotion": "None",
+              "expected_revenue": "82215.01",
+              "observed_columns": [
+                {
+                  "header_cell": "C2",
+                  "value_cell": "C3",
+                  "value": 82215.0099999999,
+                  "matches_expected": true
+                }
+              ],
+              "correct_value_below_promotion_header": true
+            }
+          ],
+          "promotion_columns_and_revenue_sum": true,
+          "all_promotion_values_match_source": true,
+          "grand_total_value_seen_optional": true
+        }
+      ],
+      "native_rule_scores": [
+        {
+          "rule": {
+            "type": "pivot_table",
+            "sheet_idx0": "RNSheet2",
+            "sheet_idx1": "ENSheet2",
+            "pivot_props": [
+              "col_fields",
+              "filter",
+              "row_fields",
+              "data_fields"
+            ]
+          },
+          "score": 1.0,
+          "error": null
+        },
+        {
+          "rule": {
+            "type": "sheet_data",
+            "sheet_idx0": "RNSheet1",
+            "sheet_idx1": "RNSheet3",
+            "precision": 4
+          },
+          "score": null,
+          "error": "AttributeError: 'NoneType' object has no attribute 'round'"
+        }
+      ],
+      "native_whole_score_reproduced": null,
+      "native_whole_error_reproduced": "AttributeError: 'NoneType' object has no attribute 'round'",
+      "literal_done_called": false,
+      "literal_fail_called": false,
+      "http_status_counts": {
+        "200": 15,
+        "429": 6
+      },
+      "failed_tool_responses": [
+        {
+          "ok": false,
+          "tool_name": "Zoom_In_Tool",
+          "tool_call_id": "call_000000006adbbdd4af69",
+          "result": null,
+          "error": {
+            "code": "tool_execution_error",
+            "message": "padding must be at least 50"
+          },
+          "meta": {}
+        }
+      ],
+      "length_responses_without_action": []
+    }
+  }
+}

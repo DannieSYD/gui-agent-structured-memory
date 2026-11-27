@@ -1,0 +1,566 @@
+[
+  {
+    "turn": 1,
+    "ok": false,
+    "tool_name": "Task_Memory",
+    "tool_call_id": "call_000000006ae2b05e643b",
+    "result": null,
+    "error": {
+      "code": "invalid_tool_arguments_json",
+      "message": "Tool call arguments are not valid JSON.",
+      "details": {
+        "raw_arguments": "{\"op\":\"decompose\",\"graph\":{\"focus\": \"}",
+        "exception": "Unterminated string starting at: line 1 column 37 (char 36)"
+      }
+    },
+    "meta": {}
+  },
+  {
+    "turn": 2,
+    "ok": false,
+    "tool_name": "Task_Memory",
+    "tool_call_id": "call_000000006ae2b074643d",
+    "result": null,
+    "error": {
+      "code": "retryable_graph_protocol",
+      "message": "Graph update required before execution: Unknown requirement ref: task/req1",
+      "details": {
+        "environment_action_executed": false,
+        "environment_restored": false
+      }
+    },
+    "meta": {}
+  },
+  {
+    "turn": 5,
+    "ok": false,
+    "tool_name": "Desktop_Action",
+    "tool_call_id": "call_000000006ae2b11b6446",
+    "result": null,
+    "error": {
+      "code": "retryable_desktop_protocol",
+      "message": "Use only pyautogui calls with literal arguments and time.sleep",
+      "details": {
+        "task_facts_unchanged": true
+      }
+    },
+    "meta": {}
+  },
+  {
+    "turn": 6,
+    "ok": false,
+    "tool_name": "Desktop_Action",
+    "tool_call_id": "call_000000006ae2b158644f",
+    "result": null,
+    "error": {
+      "code": "retryable_desktop_protocol",
+      "message": "Use only pyautogui calls with literal arguments and time.sleep",
+      "details": {
+        "task_facts_unchanged": true
+      }
+    },
+    "meta": {}
+  },
+  {
+    "turn": 7,
+    "ok": false,
+    "tool_name": "Desktop_Action",
+    "tool_call_id": "call_000000006ae2b1936458",
+    "result": null,
+    "error": {
+      "code": "retryable_desktop_protocol",
+      "message": "Use only pyautogui calls with literal arguments and time.sleep",
+      "details": {
+        "task_facts_unchanged": true
+      }
+    },
+    "meta": {}
+  },
+  {
+    "turn": 15,
+    "ok": false,
+    "tool_name": "Desktop_Action",
+    "tool_call_id": "call_000000006ae2b3b364ab",
+    "result": null,
+    "error": {
+      "code": "retryable_graph_protocol",
+      "message": "Graph update required before execution: Execute on an unfinished leaf, including its repair branch",
+      "details": {
+        "environment_action_executed": false,
+        "environment_restored": false
+      }
+    },
+    "meta": {}
+  },
+  {
+    "turn": 16,
+    "ok": false,
+    "tool_name": "Desktop_Action",
+    "tool_call_id": "call_000000006ae2b3bd64ac",
+    "result": null,
+    "error": {
+      "code": "retryable_graph_protocol",
+      "message": "Graph update required before execution: Commit contradiction as required repair child nodes, not only prose",
+      "details": {
+        "environment_action_executed": false,
+        "environment_restored": false
+      }
+    },
+    "meta": {}
+  },
+  {
+    "turn": 17,
+    "ok": false,
+    "tool_name": "Desktop_Action",
+    "tool_call_id": "call_000000006ae2b3fa64af",
+    "result": null,
+    "error": {
+      "code": "retryable_graph_protocol",
+      "message": "Graph update required before execution: Additional properties are not allowed ('record_id_placeholder' was unexpected)\n\nFailed validating 'additionalProperties' in schema['properties']['review']:\n    {'type': 'object',\n     'properties': {'record_id': {'type': 'string'},\n                    'assessment': {'enum': ['progress',\n                                            'contradiction',\n                                            'uncertain',\n                                            'protocol_only',\n                                            'not_applicable']},\n                    'explanation': {'type': 'string', 'minLength': 8}},\n     'required': ['record_id', 'assessment', 'explanation'],\n     'additionalProperties': False}\n\nOn instance['review']:\n    {'record_id': 'latest',\n     'assessment': 'contradiction',\n     'explanation': \"Find All for exact 'N/A' reported 'Search key not \"\n                    \"found' because cells contain '#N/A' error values. \"\n                    'Creating repair child for corrected search.',\n     'record_id_placeholder': ''}",
+      "details": {
+        "environment_action_executed": false,
+        "environment_restored": false
+      }
+    },
+    "meta": {}
+  },
+  {
+    "turn": 18,
+    "ok": false,
+    "tool_name": "Desktop_Action",
+    "tool_call_id": "call_000000006ae2b43464b1",
+    "result": null,
+    "error": {
+      "code": "retryable_desktop_protocol",
+      "message": "Use only pyautogui calls with literal arguments and time.sleep",
+      "details": {
+        "task_facts_unchanged": true
+      }
+    },
+    "meta": {}
+  },
+  {
+    "turn": 20,
+    "ok": false,
+    "tool_name": "Desktop_Action",
+    "tool_call_id": "call_000000006ae2b4b564bb",
+    "result": null,
+    "error": {
+      "code": "retryable_graph_protocol",
+      "message": "Graph update required before execution: Commit contradiction as required repair child nodes, not only prose",
+      "details": {
+        "environment_action_executed": false,
+        "environment_restored": false
+      }
+    },
+    "meta": {}
+  },
+  {
+    "turn": 21,
+    "ok": false,
+    "tool_name": "Desktop_Action",
+    "tool_call_id": "call_000000006ae2b4e864bc",
+    "result": null,
+    "error": {
+      "code": "retryable_graph_protocol",
+      "message": "Graph update required before execution: Execute on an unfinished leaf, including its repair branch",
+      "details": {
+        "environment_action_executed": false,
+        "environment_restored": false
+      }
+    },
+    "meta": {}
+  },
+  {
+    "turn": 22,
+    "ok": false,
+    "tool_name": "Desktop_Action",
+    "tool_call_id": "call_000000006ae2b52364bd",
+    "result": null,
+    "error": {
+      "code": "retryable_graph_protocol",
+      "message": "Graph update required before execution: Unknown active goal: fix_find_values",
+      "details": {
+        "environment_action_executed": false,
+        "environment_restored": false
+      }
+    },
+    "meta": {}
+  },
+  {
+    "turn": 23,
+    "ok": false,
+    "tool_name": "Desktop_Action",
+    "tool_call_id": "call_000000006ae2b56464c3",
+    "result": null,
+    "error": {
+      "code": "retryable_graph_protocol",
+      "message": "Graph update required before execution: Execute on an unfinished leaf, including its repair branch",
+      "details": {
+        "environment_action_executed": false,
+        "environment_restored": false
+      }
+    },
+    "meta": {}
+  },
+  {
+    "turn": 24,
+    "ok": false,
+    "tool_name": "Task_Memory",
+    "tool_call_id": "call_000000006ae2b5a464c6",
+    "result": null,
+    "error": {
+      "code": "retryable_graph_protocol",
+      "message": "Graph update required before execution: Commit contradiction as required repair child nodes, not only prose",
+      "details": {
+        "environment_action_executed": false,
+        "environment_restored": false
+      }
+    },
+    "meta": {}
+  },
+  {
+    "turn": 25,
+    "ok": false,
+    "tool_name": "Task_Memory",
+    "tool_call_id": "call_000000006ae2b5e664c7",
+    "result": null,
+    "error": {
+      "code": "retryable_graph_protocol",
+      "message": "Graph update required before execution: Commit contradiction as required repair child nodes, not only prose",
+      "details": {
+        "environment_action_executed": false,
+        "environment_restored": false
+      }
+    },
+    "meta": {}
+  },
+  {
+    "turn": 30,
+    "ok": false,
+    "tool_name": "Zoom_In_Tool",
+    "tool_call_id": "call_000000006ae2b76464d5",
+    "result": null,
+    "error": {
+      "code": "retryable_graph_protocol",
+      "message": "Graph update required before execution: Commit contradiction as required repair child nodes, not only prose",
+      "details": {
+        "environment_action_executed": false,
+        "environment_restored": false
+      }
+    },
+    "meta": {}
+  },
+  {
+    "turn": 36,
+    "ok": false,
+    "tool_name": "Task_Memory",
+    "tool_call_id": "call_000000006ae2b90364e0",
+    "result": null,
+    "error": {
+      "code": "retryable_memory_protocol",
+      "message": "; correct this operation or inspect missing evidence. Task facts unchanged; no recovery child is required.",
+      "details": {
+        "target_node": "sheet1_hide",
+        "task_facts_unchanged": true,
+        "recovery_child_required": false
+      }
+    },
+    "meta": {}
+  },
+  {
+    "turn": 37,
+    "ok": false,
+    "tool_name": "Task_Memory",
+    "tool_call_id": "call_000000006ae2b92264e1",
+    "result": null,
+    "error": {
+      "code": "retryable_memory_protocol",
+      "message": "Anchor matches multiple locations; choose uniquely identifying context; correct this operation or inspect missing evidence. Task facts unchanged; no recovery child is required.",
+      "details": {
+        "target_node": "task",
+        "task_facts_unchanged": true,
+        "recovery_child_required": false
+      }
+    },
+    "meta": {}
+  },
+  {
+    "turn": 38,
+    "ok": false,
+    "tool_name": "Task_Memory",
+    "tool_call_id": "call_000000006ae2b95964e3",
+    "result": null,
+    "error": {
+      "code": "retryable_memory_protocol",
+      "message": "Flat anchors cannot identify a view; correct this operation or inspect missing evidence. Task facts unchanged; no recovery child is required.",
+      "details": {
+        "target_node": "task",
+        "task_facts_unchanged": true,
+        "recovery_child_required": false
+      }
+    },
+    "meta": {}
+  },
+  {
+    "turn": 39,
+    "ok": false,
+    "tool_name": "Task_Memory",
+    "tool_call_id": "call_000000006ae2b98b64e5",
+    "result": null,
+    "error": {
+      "code": "retryable_memory_protocol",
+      "message": "Anchor matches multiple locations; choose uniquely identifying context; correct this operation or inspect missing evidence. Task facts unchanged; no recovery child is required.",
+      "details": {
+        "target_node": "task",
+        "task_facts_unchanged": true,
+        "recovery_child_required": false
+      }
+    },
+    "meta": {}
+  },
+  {
+    "turn": 41,
+    "ok": false,
+    "tool_name": "Task_Memory",
+    "tool_call_id": "call_000000006ae2ba1c64ec",
+    "result": null,
+    "error": {
+      "code": "retryable_memory_protocol",
+      "message": "'ev_req1_num'; correct this operation or inspect missing evidence. Task facts unchanged; no recovery child is required.",
+      "details": {
+        "target_node": "task",
+        "task_facts_unchanged": true,
+        "recovery_child_required": false
+      }
+    },
+    "meta": {}
+  },
+  {
+    "turn": 42,
+    "ok": false,
+    "tool_name": "Task_Memory",
+    "tool_call_id": "call_000000006ae2ba5764ee",
+    "result": null,
+    "error": {
+      "code": "retryable_memory_protocol",
+      "message": "'task/req1/main'; correct this operation or inspect missing evidence. Task facts unchanged; no recovery child is required.",
+      "details": {
+        "target_node": "task",
+        "task_facts_unchanged": true,
+        "recovery_child_required": false
+      }
+    },
+    "meta": {}
+  },
+  {
+    "turn": 46,
+    "ok": false,
+    "tool_name": "Task_Memory",
+    "tool_call_id": "call_000000006ae2bb4164fd",
+    "result": null,
+    "error": {
+      "code": "retryable_graph_protocol",
+      "message": "Graph update required before execution: Tool ok is not a goal assessment; inspect actual result and compare with goal",
+      "details": {
+        "environment_action_executed": false,
+        "environment_restored": false
+      }
+    },
+    "meta": {}
+  },
+  {
+    "turn": 49,
+    "ok": false,
+    "tool_name": "Task_Memory",
+    "tool_call_id": "call_000000006ae2bc1b6500",
+    "result": null,
+    "error": {
+      "code": "multiple_tool_calls_not_allowed",
+      "message": "Multiple tool calls in one assistant message are not allowed. Call at most one tool per turn.",
+      "details": {
+        "phase": "main",
+        "turn": 49,
+        "tool_call_count": 3,
+        "tool_call_index": 1,
+        "tool_names": [
+          "Task_Memory",
+          "Task_Memory",
+          "Task_Memory"
+        ]
+      }
+    },
+    "meta": {}
+  },
+  {
+    "turn": 49,
+    "ok": false,
+    "tool_name": "Task_Memory",
+    "tool_call_id": "call_000000006ae2bc1b6501",
+    "result": null,
+    "error": {
+      "code": "multiple_tool_calls_not_allowed",
+      "message": "Multiple tool calls in one assistant message are not allowed. Call at most one tool per turn.",
+      "details": {
+        "phase": "main",
+        "turn": 49,
+        "tool_call_count": 3,
+        "tool_call_index": 2,
+        "tool_names": [
+          "Task_Memory",
+          "Task_Memory",
+          "Task_Memory"
+        ]
+      }
+    },
+    "meta": {}
+  },
+  {
+    "turn": 49,
+    "ok": false,
+    "tool_name": "Task_Memory",
+    "tool_call_id": "call_000000006ae2bc1b6502",
+    "result": null,
+    "error": {
+      "code": "multiple_tool_calls_not_allowed",
+      "message": "Multiple tool calls in one assistant message are not allowed. Call at most one tool per turn.",
+      "details": {
+        "phase": "main",
+        "turn": 49,
+        "tool_call_count": 3,
+        "tool_call_index": 3,
+        "tool_names": [
+          "Task_Memory",
+          "Task_Memory",
+          "Task_Memory"
+        ]
+      }
+    },
+    "meta": {}
+  },
+  {
+    "turn": 50,
+    "ok": false,
+    "tool_name": "Task_Memory",
+    "tool_call_id": "call_000000006ae2bc2d6504",
+    "result": null,
+    "error": {
+      "code": "retryable_graph_protocol",
+      "message": "Graph update required before execution: Tool ok is not a goal assessment; inspect actual result and compare with goal",
+      "details": {
+        "environment_action_executed": false,
+        "environment_restored": false
+      }
+    },
+    "meta": {}
+  },
+  {
+    "turn": 51,
+    "ok": false,
+    "tool_name": "Task_Memory",
+    "tool_call_id": "call_000000006ae2bc746506",
+    "result": null,
+    "error": {
+      "code": "retryable_graph_protocol",
+      "message": "Graph update required before execution: Review must reference an actual pending node IO record",
+      "details": {
+        "environment_action_executed": false,
+        "environment_restored": false
+      }
+    },
+    "meta": {}
+  },
+  {
+    "turn": 52,
+    "ok": false,
+    "tool_name": "Task_Memory",
+    "tool_call_id": "call_000000006ae2bcaf6508",
+    "result": null,
+    "error": {
+      "code": "retryable_graph_protocol",
+      "message": "Graph update required before execution: Review must reference an actual pending node IO record",
+      "details": {
+        "environment_action_executed": false,
+        "environment_restored": false
+      }
+    },
+    "meta": {}
+  },
+  {
+    "turn": 53,
+    "ok": false,
+    "tool_name": "Task_Memory",
+    "tool_call_id": "call_000000006ae2bcf36509",
+    "result": null,
+    "error": {
+      "code": "retryable_graph_protocol",
+      "message": "Graph update required before execution: Review must reference an actual pending node IO record",
+      "details": {
+        "environment_action_executed": false,
+        "environment_restored": false
+      }
+    },
+    "meta": {}
+  },
+  {
+    "turn": 56,
+    "ok": false,
+    "tool_name": "Task_Memory",
+    "tool_call_id": "call_000000006ae2bdaf650e",
+    "result": null,
+    "error": {
+      "code": "retryable_graph_protocol",
+      "message": "Graph update required before execution: Review must reference an actual pending node IO record",
+      "details": {
+        "environment_action_executed": false,
+        "environment_restored": false
+      }
+    },
+    "meta": {}
+  },
+  {
+    "turn": 65,
+    "ok": false,
+    "tool_name": "Desktop_Action",
+    "tool_call_id": "call_000000006ae2c0476565",
+    "result": null,
+    "error": {
+      "code": "retryable_graph_protocol",
+      "message": "Graph update required before execution: 'graph'",
+      "details": {
+        "environment_action_executed": false,
+        "environment_restored": false
+      }
+    },
+    "meta": {}
+  },
+  {
+    "turn": 67,
+    "ok": false,
+    "tool_name": "Zoom_In_Tool",
+    "tool_call_id": "call_000000006ae2c0a86571",
+    "result": null,
+    "error": {
+      "code": "tool_execution_error",
+      "message": "padding must be at least 50"
+    },
+    "meta": {}
+  },
+  {
+    "turn": 75,
+    "ok": false,
+    "tool_name": "Task_Memory",
+    "tool_call_id": "call_000000006ae2c2a3658d",
+    "result": null,
+    "error": {
+      "code": "retryable_memory_protocol",
+      "message": "Target already bound and cannot be shrunk/relabelled; inspect it and collect evidence for the same target; correct this operation or inspect missing evidence. Task facts unchanged; no recovery child is required.",
+      "details": {
+        "target_node": "sheet2_weekend",
+        "task_facts_unchanged": true,
+        "recovery_child_required": false
+      }
+    },
+    "meta": {}
+  }
+]

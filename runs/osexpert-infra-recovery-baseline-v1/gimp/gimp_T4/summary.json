@@ -1,0 +1,27 @@
+{
+  "task": "gimp/gimp_T4",
+  "original_task": "gimp/gimp_T4",
+  "variant": "baseline_recovery",
+  "fold": "transfer",
+  "audit_exclusion": null,
+  "instruction": "Please rotate my figure to mirror this image horizontally, and could you then save the photo to my Desktop and rename the exported file to export.jpg?",
+  "score": 0.0,
+  "setup_seconds": 34.0347,
+  "lesson_ids": [],
+  "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+  "prediction": "Error: Unable to get response from the server.",
+  "steps": 0,
+  "usage": {},
+  "agent_error": "Model request failed: 429 rate limit exceeded: project prj_01M4S8JZDDQAAD431JRYSB8G2Y's limit on input tokens per minute",
+  "api": {
+    "requests": 1,
+    "attempts": 6,
+    "seconds": 104.7832,
+    "http_seconds": 2.2698,
+    "retry_wait_seconds": 102.5134
+  },
+  "desktop_seconds": 0,
+  "status": "inference_error",
+  "grading_seconds": 30.2874,
+  "seconds": 169.21
+}

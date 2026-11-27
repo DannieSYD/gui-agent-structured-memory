@@ -1,0 +1,29 @@
+{
+  "source_directory": "runs/osexpert-sol-v7_2-nav-writer-t2-analysis-v1",
+  "files": [
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-analysis-v1/comparison.json",
+      "bytes": 23979,
+      "sha256": "6d3af2b83d484e5820f1be170c6cc823440570bff81a009e747aaf63f2200f96",
+      "source_sha256": "6d3af2b83d484e5820f1be170c6cc823440570bff81a009e747aaf63f2200f96"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-analysis-v1/evidence-replay.json",
+      "bytes": 14326,
+      "sha256": "37e91bfb52f32045cbbcef7a1c54e70c62d6b855e2beeab742546f9a8a2b0d18",
+      "source_sha256": "37e91bfb52f32045cbbcef7a1c54e70c62d6b855e2beeab742546f9a8a2b0d18"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-analysis-v1/preflight.json",
+      "bytes": 4582,
+      "sha256": "434d01b9b069132869d7aa8e75bfeee4a2876faec39081b33c50685e84de2c79",
+      "source_sha256": "434d01b9b069132869d7aa8e75bfeee4a2876faec39081b33c50685e84de2c79"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-analysis-v1/rejections.json",
+      "bytes": 37244,
+      "sha256": "8b089de757a82f4554902d141063fcc0ed5f78bb5de3eba3e1a8df3340545fa7",
+      "source_sha256": "8b089de757a82f4554902d141063fcc0ed5f78bb5de3eba3e1a8df3340545fa7"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "task": "libreoffice_writer/libreoffice_writer_T4",
+  "status": "completed",
+  "score": 0.9996794871794872,
+  "model": "gpt-6.1-sol",
+  "native_grader_changed": false,
+  "settings": {
+    "model": "gpt-6.1-sol",
+    "max_iterations": 75,
+    "max_output_tokens": 4096,
+    "request_timeout": 180,
+    "additional_retries": 10,
+    "reasoning_effort": "medium",
+    "service_tier": "default",
+    "task_wall_deadline": null,
+    "desktop_step_limit": null,
+    "maximum_parallel_tasks": 1,
+    "experience_library": null
+  },
+  "inference_status": "completed",
+  "agent_error": null,
+  "model_requests": 51,
+  "physical_attempts": 51,
+  "desktop_batches": 19,
+  "fatal_api_error": null,
+  "prediction": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+  "model_verification": {
+    "status": "bounded_checks_passed",
+    "requirements": [
+      {
+        "node_id": "task",
+        "requirement_id": "layout",
+        "proposition": "Each sentence has its first three words on the left and remaining words at a right-aligned tab stop, leaving a middle gap.",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "table",
+        "proposition": "Empty seven-column five-row table appears after all text.",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "layout",
+        "requirement_id": "goal",
+        "proposition": "Format each sentence using a right-aligned tab after three words",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "table",
+        "requirement_id": "goal",
+        "proposition": "Add an empty seven-column five-row table after all text",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      }
+    ],
+    "unverified_requirements": [],
+    "unresolved_reviews": [],
+    "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+    "external_verification": false,
+    "open_repair_nodes": [],
+    "pending_goal_review_nodes": [],
+    "environment_restoration_claimed": false
+  },
+  "terminal_executed": true,
+  "finish_receipt": {
+    "summary": "Saved the document with the first three words of each sentence left-aligned, the remainder aligned to a right tab stop, and an empty 7-column by 5-row table after all text. Both requested outcomes were visually verified.",
+    "state_version": 18,
+    "facts_digest": "e19e0d46c93bde01bd85ebe7332524ebd6d2e9bf48e5b8373c808529112a9cbf",
+    "status": "bounded_checks_passed",
+    "requirements": [
+      {
+        "node_id": "task",
+        "requirement_id": "layout",
+        "proposition": "Each sentence has its first three words on the left and remaining words at a right-aligned tab stop, leaving a middle gap.",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "table",
+        "proposition": "Empty seven-column five-row table appears after all text.",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "layout",
+        "requirement_id": "goal",
+        "proposition": "Format each sentence using a right-aligned tab after three words",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "table",
+        "requirement_id": "goal",
+        "proposition": "Add an empty seven-column five-row table after all text",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      }
+    ],
+    "unverified_requirements": [],
+    "unresolved_reviews": [],
+    "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+    "external_verification": false,
+    "open_repair_nodes": [],
+    "pending_goal_review_nodes": [],
+    "environment_restoration_claimed": false,
+    "meaning": "ending does not certify unresolved requirements"
+  },
+  "claim_assurance_counts": {
+    "M": 4,
+    "P": 0
+  },
+  "wall_seconds": 276.684,
+  "budget_delta": {
+    "physical_attempts": 51,
+    "known_usage_cost_upper_usd": 0.8598530000000002,
+    "unknown_usage_attempts": 0,
+    "inflight_reservations": 0,
+    "cost_exposure_upper_usd": 0.8598530000000002,
+    "input_tokens_known": 498635,
+    "output_tokens_known": 6867
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "task": "gimp/gimp_T3",
+  "original_task": "gimp/gimp_T3",
+  "variant": "baseline_recovery",
+  "fold": "transfer",
+  "audit_exclusion": null,
+  "instruction": "Could you help me edit this photo by making the background transparent, reducing the brightness to -40, and increasing the contrast from 0 to 15 so the main subject stands out more?",
+  "score": 0.0,
+  "setup_seconds": 25.5448,
+  "lesson_ids": [],
+  "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+  "prediction": "Done",
+  "steps": 18,
+  "usage": {
+    "total": {
+      "prompt_tokens": 780061,
+      "completion_tokens": 12439,
+      "total_tokens": 792500,
+      "prompt_tokens_details": {
+        "cached_tokens": 717312
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 11382
+      },
+      "cached_tokens": 717312
+    }
+  },
+  "agent_error": null,
+  "api": {
+    "requests": 21,
+    "attempts": 24,
+    "seconds": 535.4669,
+    "http_seconds": 394.4106,
+    "retry_wait_seconds": 141.0563,
+    "client_wait_seconds": 140.8955,
+    "http429": 3,
+    "non_http_time_includes": "project pacing, retry backoff and minor client overhead"
+  },
+  "desktop_seconds": 78.9812,
+  "status": "completed",
+  "grading_seconds": 20.9665,
+  "seconds": 661.59
+}

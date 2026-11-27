@@ -1,0 +1,227 @@
+{
+  "source_directory": "runs/osexpert-sol-v7_1-pilot-analysis-v1",
+  "files": [
+    {
+      "path": "runs/osexpert-sol-v7_1-pilot-analysis-v1/README.md",
+      "bytes": 3926,
+      "sha256": "a895e0ea902834730ad349e73f12a362080b4577f5a6ac0015381518785f4455",
+      "source_sha256": "a895e0ea902834730ad349e73f12a362080b4577f5a6ac0015381518785f4455"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_1-pilot-analysis-v1/build_report.py",
+      "bytes": 14534,
+      "sha256": "6fc2d85241c74178166138f476943b0d351bbccc8e13ad9b178b8591d565b6f7",
+      "source_sha256": "6fc2d85241c74178166138f476943b0d351bbccc8e13ad9b178b8591d565b6f7"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_1-pilot-analysis-v1/calc_t8_native_rule_audit.json",
+      "bytes": 572,
+      "sha256": "29eb6c224179908ea8d15f09f17f3870dcb68b0f3b038b8584f2015ebbba475c",
+      "source_sha256": "29eb6c224179908ea8d15f09f17f3870dcb68b0f3b038b8584f2015ebbba475c"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_1-pilot-analysis-v1/check_model_access.py",
+      "bytes": 894,
+      "sha256": "382fdf711d0899058f8a8f0f507bf2e7a99a8262e22d0442a874ff66911b2a56",
+      "source_sha256": "382fdf711d0899058f8a8f0f507bf2e7a99a8262e22d0442a874ff66911b2a56"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_1-pilot-analysis-v1/final_audit.py",
+      "bytes": 6761,
+      "sha256": "de9bf72746f2c1d0b5adf5684ea678ec93c560831541aef9411b9664fe37cf39",
+      "source_sha256": "de9bf72746f2c1d0b5adf5684ea678ec93c560831541aef9411b9664fe37cf39"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_1-pilot-analysis-v1/final_validation.json",
+      "bytes": 2623,
+      "sha256": "1e45173c0926efe01e2aa45e0043876b654e915325807f89a54bfd05d516e0b2",
+      "source_sha256": "1e45173c0926efe01e2aa45e0043876b654e915325807f89a54bfd05d516e0b2"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_1-pilot-analysis-v1/focused_tests.txt",
+      "bytes": 99,
+      "sha256": "320dc9ec104639f2c5d47cc8a3c6fce64a93bf3bc82206779fcd184dae0b65bd",
+      "source_sha256": "320dc9ec104639f2c5d47cc8a3c6fce64a93bf3bc82206779fcd184dae0b65bd"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_1-pilot-analysis-v1/launch.lock",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_1-pilot-analysis-v1/launch.py",
+      "bytes": 5961,
+      "sha256": "cad501a7b57501a0031d223a7ca10a502030c063b82c6e73f8060baa19a25715",
+      "source_sha256": "cad501a7b57501a0031d223a7ca10a502030c063b82c6e73f8060baa19a25715"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_1-pilot-analysis-v1/model_access_check.json",
+      "bytes": 484,
+      "sha256": "5e0b31b076271dbb50561ea1ae18c19090d0105ceca615cdccd1a57f2588e7d8",
+      "source_sha256": "5e0b31b076271dbb50561ea1ae18c19090d0105ceca615cdccd1a57f2588e7d8"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_1-pilot-analysis-v1/model_access_history.jsonl",
+      "bytes": 984,
+      "sha256": "810ac5a66c3f5182ede8d2ad388f27f775c7aa10bec67d412a16cbec383d9c62",
+      "source_sha256": "810ac5a66c3f5182ede8d2ad388f27f775c7aa10bec67d412a16cbec383d9c62"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_1-pilot-analysis-v1/native_focused_tests.txt",
+      "bytes": 99,
+      "sha256": "41edc1f7f1b4790215508c497528242350891959eeec166a313baaa1396edd25",
+      "source_sha256": "41edc1f7f1b4790215508c497528242350891959eeec166a313baaa1396edd25"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_1-pilot-analysis-v1/new_raw_integrity_after.json",
+      "bytes": 597980,
+      "sha256": "4f9db1c2f50304e36d03b64b04d781fccbbfa5352e226e8e5629f84cb6e49283",
+      "source_sha256": "4f9db1c2f50304e36d03b64b04d781fccbbfa5352e226e8e5629f84cb6e49283"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_1-pilot-analysis-v1/osexpert-calc-t8-context-ab-analysis-v1.integrity-before.json",
+      "bytes": 4400,
+      "sha256": "42c5aacbc63596502f6fabdb0d6bccc5fdc87da2ea7ccfef68eec1e8cee3ebd0",
+      "source_sha256": "42c5aacbc63596502f6fabdb0d6bccc5fdc87da2ea7ccfef68eec1e8cee3ebd0"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_1-pilot-analysis-v1/osexpert-calc-t8-context-ab-v1.integrity-before.json",
+      "bytes": 384095,
+      "sha256": "1864df615ce4414b93751a5f737815937360698929482d3dbd68554783e6c7e3",
+      "source_sha256": "1864df615ce4414b93751a5f737815937360698929482d3dbd68554783e6c7e3"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_1-pilot-analysis-v1/osexpert-calc-t8-event-belief-v7-analysis-v1.integrity-before.json",
+      "bytes": 7158,
+      "sha256": "122054d6a03fb70797d51f81744d9ce6a8d79f41e5bd088510f178e3feb83526",
+      "source_sha256": "122054d6a03fb70797d51f81744d9ce6a8d79f41e5bd088510f178e3feb83526"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_1-pilot-analysis-v1/osexpert-calc-t8-event-belief-v7-v1.integrity-before.json",
+      "bytes": 155406,
+      "sha256": "dbe3e237da73398169533a25a78b504166699673e5ef15b6cd6a7cac82ba0016",
+      "source_sha256": "dbe3e237da73398169533a25a78b504166699673e5ef15b6cd6a7cac82ba0016"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_1-pilot-analysis-v1/osexpert-calc-t8-graph-authority-analysis-v1.integrity-before.json",
+      "bytes": 5830,
+      "sha256": "287f3df85ad3cf55f9f8ce1a0a381d68aa416991a29bc252e04fbd948031ae2c",
+      "source_sha256": "287f3df85ad3cf55f9f8ce1a0a381d68aa416991a29bc252e04fbd948031ae2c"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_1-pilot-analysis-v1/osexpert-calc-t8-graph-authority-b-v1.integrity-before.json",
+      "bytes": 216225,
+      "sha256": "c129189eb1d56aeb12a3ce8c1681b279d0e840ddd850301fcf57329aac06b409",
+      "source_sha256": "c129189eb1d56aeb12a3ce8c1681b279d0e840ddd850301fcf57329aac06b409"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_1-pilot-analysis-v1/osexpert-calc-t8-graph-usability-analysis-v1.integrity-before.json",
+      "bytes": 13707,
+      "sha256": "e1b455e0f7a2797aad5745d77f2adef9b52be98ae63b177d93d19b64dc212cc4",
+      "source_sha256": "e1b455e0f7a2797aad5745d77f2adef9b52be98ae63b177d93d19b64dc212cc4"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_1-pilot-analysis-v1/osexpert-calc-t8-graph-usability-b-v1.integrity-before.json",
+      "bytes": 41567,
+      "sha256": "c2b9ac3066664ce1af176a4074f3faebf768c561901fb1819b418371e42dc418",
+      "source_sha256": "c2b9ac3066664ce1af176a4074f3faebf768c561901fb1819b418371e42dc418"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_1-pilot-analysis-v1/osexpert-calc-t8-graph-usability-b-v2.integrity-before.json",
+      "bytes": 179117,
+      "sha256": "ab5dff798465425499605276aa286447837b3d522f5fb61d0865bf5ed1c77ace",
+      "source_sha256": "ab5dff798465425499605276aa286447837b3d522f5fb61d0865bf5ed1c77ace"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_1-pilot-analysis-v1/osexpert-calc-t8-structured-memory-analysis-v4-sufficiency-v1.integrity-before.json",
+      "bytes": 3749,
+      "sha256": "9d32ceb7cddd1d11d3ee67135c2102f80e04350d363e82954c53107085240686",
+      "source_sha256": "9d32ceb7cddd1d11d3ee67135c2102f80e04350d363e82954c53107085240686"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_1-pilot-analysis-v1/osexpert-calc-t8-structured-memory-v4-sufficiency-v1.integrity-before.json",
+      "bytes": 38759,
+      "sha256": "c0f1f6303c1f91c9a2dcfcfbbeb459286d62463e400ab413acf5f68d9a42e16e",
+      "source_sha256": "c0f1f6303c1f91c9a2dcfcfbbeb459286d62463e400ab413acf5f68d9a42e16e"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_1-pilot-analysis-v1/preflight.json",
+      "bytes": 5855,
+      "sha256": "2e0b00e4d04ab034ebea794271a93859a79664a7bfac4225d673ca5e6d3fe0f9",
+      "source_sha256": "2e0b00e4d04ab034ebea794271a93859a79664a7bfac4225d673ca5e6d3fe0f9"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_1-pilot-analysis-v1/protocol_tests.txt",
+      "bytes": 99,
+      "sha256": "d3578a7a1a62d14d09fa05502b04ebf15591c1df36a52a70a90429c27d511e39",
+      "source_sha256": "d3578a7a1a62d14d09fa05502b04ebf15591c1df36a52a70a90429c27d511e39"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_1-pilot-analysis-v1/provider_response_audit.json",
+      "bytes": 229,
+      "sha256": "25df63aec3e286e19e4fb86fdba4724169f46b7ea5161bd794416d82d3089f58",
+      "source_sha256": "25df63aec3e286e19e4fb86fdba4724169f46b7ea5161bd794416d82d3089f58"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_1-pilot-analysis-v1/qa-report.png",
+      "bytes": 137393,
+      "sha256": "46ed7934890e626fdde4cb25f90c26901df5d7f28c790eda06eaf589200f8316",
+      "source_sha256": "46ed7934890e626fdde4cb25f90c26901df5d7f28c790eda06eaf589200f8316"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_1-pilot-analysis-v1/qa.json",
+      "bytes": 776,
+      "sha256": "61bc9c46a05ac98a486432bfc25c0eb7b8d59383300c8cb9142074e1c9c3779f",
+      "source_sha256": "61bc9c46a05ac98a486432bfc25c0eb7b8d59383300c8cb9142074e1c9c3779f"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_1-pilot-analysis-v1/qa_report.mjs",
+      "bytes": 4619,
+      "sha256": "86004bdc814c380b0449c34c2a89d45a55927e476197568392c20dc334d74f2e",
+      "source_sha256": "86004bdc814c380b0449c34c2a89d45a55927e476197568392c20dc334d74f2e"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_1-pilot-analysis-v1/report.html",
+      "bytes": 48535904,
+      "sha256": "776390f16f28f30096cf9ba5da47c25cb084b5375aae6623c1c5156bce0361a4",
+      "source_sha256": "776390f16f28f30096cf9ba5da47c25cb084b5375aae6623c1c5156bce0361a4"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_1-pilot-analysis-v1/report.json",
+      "bytes": 49628939,
+      "sha256": "fecc642b5fe06a4ba53b36ed8fafce7f5ba060781e5102a19a1aeebbd24c2d3c",
+      "source_sha256": "fecc642b5fe06a4ba53b36ed8fafce7f5ba060781e5102a19a1aeebbd24c2d3c"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_1-pilot-analysis-v1/ruff.txt",
+      "bytes": 19,
+      "sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+      "source_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_1-pilot-analysis-v1/runtime_environment.json",
+      "bytes": 4064,
+      "sha256": "ff8bb01e3012f89e45ac54a1af969fb94f9c5a6116eae3eb3b62cc754cfc8034",
+      "source_sha256": "ff8bb01e3012f89e45ac54a1af969fb94f9c5a6116eae3eb3b62cc754cfc8034"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_1-pilot-analysis-v1/status.json",
+      "bytes": 1810,
+      "sha256": "b3ace7651a9d4894a8ef197301abd00ef7f9819870ace1ab29d96565b2980a4a",
+      "source_sha256": "b3ace7651a9d4894a8ef197301abd00ef7f9819870ace1ab29d96565b2980a4a"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_1-pilot-analysis-v1/timing.json",
+      "bytes": 201,
+      "sha256": "8ed93d07eeca8f531e5dd1bd908925696ce50738a4a441173e386ecd171babc6",
+      "source_sha256": "8ed93d07eeca8f531e5dd1bd908925696ce50738a4a441173e386ecd171babc6"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_1-pilot-analysis-v1/validation.json",
+      "bytes": 11165,
+      "sha256": "62b2355778e48e27218c700ed81a5dd971cf6e5e91a24db25e6ccf5449ca8a36",
+      "source_sha256": "62b2355778e48e27218c700ed81a5dd971cf6e5e91a24db25e6ccf5449ca8a36"
+    }
+  ]
+}

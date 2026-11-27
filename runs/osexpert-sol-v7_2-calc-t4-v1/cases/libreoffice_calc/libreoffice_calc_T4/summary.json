@@ -1,0 +1,168 @@
+{
+  "task": "libreoffice_calc/libreoffice_calc_T4",
+  "status": "completed",
+  "score": 1.0,
+  "model": "gpt-6.1-sol",
+  "native_grader_changed": false,
+  "settings": {
+    "model": "gpt-6.1-sol",
+    "max_iterations": 75,
+    "max_output_tokens": 4096,
+    "request_timeout": 180,
+    "additional_retries": 10,
+    "reasoning_effort": "medium",
+    "service_tier": "default",
+    "task_wall_deadline": null,
+    "desktop_step_limit": null,
+    "maximum_parallel_tasks": 1,
+    "experience_library": null
+  },
+  "inference_status": "completed",
+  "agent_error": null,
+  "model_requests": 55,
+  "physical_attempts": 55,
+  "desktop_batches": 21,
+  "fatal_api_error": null,
+  "prediction": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+  "model_verification": {
+    "status": "bounded_checks_passed",
+    "requirements": [
+      {
+        "node_id": "task",
+        "requirement_id": "changes",
+        "proposition": "Sheet2 contains specified headers, years 2015–2019 and correct prior-year percentage changes.",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "totals",
+        "proposition": "Original sheet row below 2019 has right-aligned SUM and six sums with two decimals, thousands separator, no dollar sign.",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "annual",
+        "requirement_id": "goal",
+        "proposition": "Create Sheet2 annual percentage changes",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "sums",
+        "requirement_id": "goal",
+        "proposition": "Add formatted total row to original sheet",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "repair_headers",
+        "requirement_id": "goal",
+        "proposition": "Make all Sheet2 headers readable",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "repair_totals",
+        "requirement_id": "goal",
+        "proposition": "Correct shifted totals and finish total formatting",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      }
+    ],
+    "unverified_requirements": [],
+    "unresolved_reviews": [],
+    "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+    "external_verification": false,
+    "open_repair_nodes": [],
+    "pending_goal_review_nodes": [],
+    "environment_restoration_claimed": false
+  },
+  "terminal_executed": true,
+  "finish_receipt": {
+    "summary": "Completed and saved Sheet2 annual percentage changes for 2015–2019 and the original sheet's right-aligned SUM row with six totals, two decimals, thousands separators, and no dollar signs. All requested outcomes were visually verified.",
+    "state_version": 12,
+    "facts_digest": "e9002ceee750505b76660a3d4f1de13e1e474823ec57fa6e3a13e5912f0adfc4",
+    "status": "bounded_checks_passed",
+    "requirements": [
+      {
+        "node_id": "task",
+        "requirement_id": "changes",
+        "proposition": "Sheet2 contains specified headers, years 2015–2019 and correct prior-year percentage changes.",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "totals",
+        "proposition": "Original sheet row below 2019 has right-aligned SUM and six sums with two decimals, thousands separator, no dollar sign.",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "annual",
+        "requirement_id": "goal",
+        "proposition": "Create Sheet2 annual percentage changes",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "sums",
+        "requirement_id": "goal",
+        "proposition": "Add formatted total row to original sheet",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "repair_headers",
+        "requirement_id": "goal",
+        "proposition": "Make all Sheet2 headers readable",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "repair_totals",
+        "requirement_id": "goal",
+        "proposition": "Correct shifted totals and finish total formatting",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      }
+    ],
+    "unverified_requirements": [],
+    "unresolved_reviews": [],
+    "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+    "external_verification": false,
+    "open_repair_nodes": [],
+    "pending_goal_review_nodes": [],
+    "environment_restoration_claimed": false,
+    "meaning": "ending does not certify unresolved requirements"
+  },
+  "claim_assurance_counts": {
+    "M": 6,
+    "P": 0
+  },
+  "model_stop_reason": "complete",
+  "terminal_control": "DONE",
+  "wall_seconds": 334.154,
+  "budget_delta": {
+    "physical_attempts": 55,
+    "known_usage_cost_upper_usd": 1.0771726,
+    "unknown_usage_attempts": 0,
+    "inflight_reservations": 0,
+    "cost_exposure_upper_usd": 1.0771726,
+    "input_tokens_known": 596187,
+    "output_tokens_known": 8821
+  }
+}

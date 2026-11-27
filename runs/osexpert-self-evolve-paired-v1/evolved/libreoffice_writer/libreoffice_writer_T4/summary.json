@@ -1,0 +1,45 @@
+{
+  "task": "evolved/libreoffice_writer/libreoffice_writer_T4",
+  "original_task": "libreoffice_writer/libreoffice_writer_T4",
+  "variant": "evolved",
+  "fold": "transfer",
+  "audit_exclusion": null,
+  "instruction": "I'm formatting a document in LibreOffice Writer and need help with two changes. For each sentence, I want the first three words to stay left-aligned and the rest of the sentence to be right-aligned, leaving blank space in the middle for inserting photos (you can assume every sentence has at least three words). Could you set this up using tab stops, and then insert an empty 7-column * 5-row table at the end of the document after all the text?",
+  "score": 0.0,
+  "setup_seconds": 29.4306,
+  "lesson_ids": [
+    "pyautogui_method_limits",
+    "writer_regex_find_all",
+    "writer_autocorrect_off",
+    "save_finish_zoom_once"
+  ],
+  "system_prompt_sha256": "130af21d56b1df0cb3f014b11075f1c26a80d82ac759203161f3860315282d3e",
+  "prediction": "Error: Unable to get response from the server.",
+  "steps": 14,
+  "usage": {
+    "total": {
+      "prompt_tokens": 464091,
+      "completion_tokens": 15930,
+      "total_tokens": 480021,
+      "prompt_tokens_details": {
+        "cached_tokens": 403456
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 13883
+      },
+      "cached_tokens": 403456
+    }
+  },
+  "agent_error": "Task rollout time budget exhausted",
+  "api": {
+    "requests": 19,
+    "attempts": 22,
+    "seconds": 845.5822,
+    "http_seconds": 831.932,
+    "retry_wait_seconds": 13.6503
+  },
+  "desktop_seconds": 57.5709,
+  "status": "budget_exhausted",
+  "grading_seconds": 1.6684,
+  "seconds": 934.66
+}

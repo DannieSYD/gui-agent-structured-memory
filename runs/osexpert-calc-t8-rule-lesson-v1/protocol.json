@@ -1,0 +1,35 @@
+{
+  "task": "libreoffice_calc/libreoffice_calc_T8",
+  "settings": {
+    "model": "kimi-k3",
+    "base_url": "https://api.moonshot.ai/v1",
+    "benchmark": "OSExpert-Eval/Long-Horizon",
+    "max_steps": 50,
+    "max_iterations": 75,
+    "max_tokens": 4096,
+    "api_retries": 5,
+    "task_timeout": 900.0,
+    "pause": 2
+  },
+  "baseline": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-long-horizon-kimi-baseline-v1",
+  "osworld_repo": "/xuanwu-tank/center/dannie/projects/26summer/projects/self-evolving-agents/harness-repro/benchmarks/OSWorld",
+  "vm": "/xuanwu-tank/center/dannie/projects/26summer/projects/self-evolving-agents/harness-repro/benchmarks/OSWorld/docker_vm_data/Ubuntu.qcow2",
+  "assets": [
+    {
+      "role": "input",
+      "name": "7a5fa42a-955e-5cf1-b561-0ceb80f3f239_Date_Budget_Variance_HideNA.xlsx",
+      "sha256": "a7620492c4de46012c92a06ea59ac1d6df4a2c49cb474cdb70dbae46f0675866"
+    },
+    {
+      "role": "reference",
+      "name": "libreoffice_calcT8.xlsx",
+      "sha256": "758f53e8e7f78707a064749370ad79f1b80cb5cf4c0b1ff5a790c8a2d96be3b1"
+    }
+  ],
+  "task_sha256": "d5e9ad7339e280b6fce8e7801b801f1b103c28b7b351b026238559ff500da678",
+  "baseline_system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+  "lesson_system_prompt_sha256": "87103d84f77aae49c420045d8d61cd677a318b3c1921d084197ee6292aefe27e",
+  "baseline_runner_sha256": "adc805ec83bde2281911cddf5d22ee9237c084e5658be86fa05701a37773c773",
+  "current_runner_sha256": "92104a65064cde5f9d711f6443a69b3133bcb391df519b066fabc51d2a628752",
+  "baseline_base_url": "https://api-staging.flashflame.ai/v1"
+}

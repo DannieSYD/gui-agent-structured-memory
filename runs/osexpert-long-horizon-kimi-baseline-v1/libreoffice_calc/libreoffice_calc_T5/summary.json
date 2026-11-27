@@ -1,0 +1,34 @@
+{
+  "task": "libreoffice_calc/libreoffice_calc_T5",
+  "instruction": "Help me freeze the range A1:B1 on this sheet to keep the headers always visible. Then create \u201cSheet2\u201d immediately after \u201cSheet1\u201d, and copy only the \u201cDevices\u201d section of the table to Sheet2 starting from cell A1 (do not copy the title or the \u201cPayment\u201d section).",
+  "score": 1.0,
+  "setup_seconds": 33.7551,
+  "prediction": "Error: Unable to get response from the server.",
+  "steps": 16,
+  "usage": {
+    "total": {
+      "prompt_tokens": 736495,
+      "completion_tokens": 11113,
+      "total_tokens": 747608,
+      "completion_tokens_details": {
+        "reasoning_tokens": 9617
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 673280
+      },
+      "cached_tokens": 673280
+    }
+  },
+  "agent_error": "Task rollout time budget exhausted",
+  "api": {
+    "requests": 24,
+    "attempts": 26,
+    "seconds": 826.0173,
+    "http_seconds": 809.6561,
+    "retry_wait_seconds": 16.3612
+  },
+  "desktop_seconds": 62.5771,
+  "status": "budget_exhausted",
+  "grading_seconds": 1.7261,
+  "seconds": 938.06
+}

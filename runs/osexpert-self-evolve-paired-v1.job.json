@@ -1,0 +1,26 @@
+{
+  "pid": 2012944,
+  "launched_at": 1792744515.3789566,
+  "command": [
+    "/xuanwu-tank/center/dannie/projects/26summer/projects/self-evolving-agents/harness-repro/benchmarks/OSWorld/.venv/bin/python",
+    "-u",
+    "-m",
+    "examples.desktop_experiment",
+    "--osworld-repo",
+    "/xuanwu-tank/center/dannie/projects/26summer/projects/self-evolving-agents/harness-repro/benchmarks/OSWorld",
+    "--vm",
+    "/xuanwu-tank/center/dannie/projects/26summer/projects/self-evolving-agents/harness-repro/benchmarks/OSWorld/docker_vm_data/Ubuntu.qcow2",
+    "--prepared",
+    "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon",
+    "--library",
+    "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-evolve-library-v3/library.json",
+    "--output-dir",
+    "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1"
+  ],
+  "cwd": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/OpenVLHarness",
+  "output_dir": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1",
+  "log": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1.log",
+  "api_key_source": "process environment only",
+  "monitor_pid": 2014638,
+  "finalizer_pid": 2018842
+}

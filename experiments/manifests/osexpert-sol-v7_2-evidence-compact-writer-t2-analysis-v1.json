@@ -1,0 +1,17 @@
+{
+  "source_directory": "runs/osexpert-sol-v7_2-evidence-compact-writer-t2-analysis-v1",
+  "files": [
+    {
+      "path": "runs/osexpert-sol-v7_2-evidence-compact-writer-t2-analysis-v1/comparison.json",
+      "bytes": 25014,
+      "sha256": "ffe9b7c80374555005b75a3078310991571b0d70468023ad7419a3657c317102",
+      "source_sha256": "ffe9b7c80374555005b75a3078310991571b0d70468023ad7419a3657c317102"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-evidence-compact-writer-t2-analysis-v1/preflight.json",
+      "bytes": 4582,
+      "sha256": "434d01b9b069132869d7aa8e75bfeee4a2876faec39081b33c50685e84de2c79",
+      "source_sha256": "434d01b9b069132869d7aa8e75bfeee4a2876faec39081b33c50685e84de2c79"
+    }
+  ]
+}

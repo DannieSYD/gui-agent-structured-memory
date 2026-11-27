@@ -1,0 +1,15 @@
+{
+  "control": {
+    "initial_screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/control/libreoffice_impress/libreoffice_impress_T7/0000.png",
+    "sha256": "1fa61b85361d85aa8815bcbd2d9413b79aab6be78c21b6a8283bf665c2730dbe",
+    "first_request_seconds": 27.5436,
+    "first_action": "import pyautogui\npyautogui.click(111, 76)\nimport time\ntime.sleep(1.0)"
+  },
+  "evolved": {
+    "initial_screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/evolved/libreoffice_impress/libreoffice_impress_T7/0000.png",
+    "sha256": "33dc9096e95c24d7c6f044dd67e91be62617c922946bc931adec94df7982155c",
+    "first_request_seconds": 29.4066,
+    "first_action": "import time\nimport pyautogui\ntime.sleep(3)\npyautogui.click(960, 540)\ntime.sleep(1)"
+  },
+  "observation": "Control initial screenshot shows slide content; evolved initial screenshot has an unpainted white application client area. Same initialization configuration, different initial render readiness. No protocol or policy change was made."
+}

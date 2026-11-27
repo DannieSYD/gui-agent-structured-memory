@@ -1,0 +1,143 @@
+[
+  {
+    "task": "libreoffice_calc/libreoffice_calc_T3",
+    "status": "completed",
+    "score": 1.0,
+    "model": "gpt-6.1-sol",
+    "native_grader_changed": false,
+    "settings": {
+      "model": "gpt-6.1-sol",
+      "max_iterations": 75,
+      "max_output_tokens": 4096,
+      "request_timeout": 180,
+      "additional_retries": 10,
+      "reasoning_effort": "medium",
+      "service_tier": "default",
+      "task_wall_deadline": null,
+      "desktop_step_limit": null,
+      "maximum_parallel_tasks": 2,
+      "experience_library": null
+    },
+    "inference_status": "completed",
+    "agent_error": null,
+    "model_requests": 39,
+    "physical_attempts": 39,
+    "desktop_batches": 24,
+    "fatal_api_error": null,
+    "prediction": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+    "model_verification": {
+      "status": "bounded_checks_passed",
+      "requirements": [
+        {
+          "node_id": "copy",
+          "requirement_id": "goal",
+          "proposition": "Copy Sheet1 to Sheet3 immediately after Sheet1",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "pivot",
+          "requirement_id": "goal",
+          "proposition": "Create revenue Pivot Table on Sheet2",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "copy",
+          "proposition": "Sheet3 is a copy of Sheet1 and immediately follows it.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "pivot",
+          "proposition": "Sheet2 contains a Pivot Table summing revenue with promotion types across columns.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        }
+      ],
+      "unverified_requirements": [],
+      "unresolved_reviews": [],
+      "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "external_verification": false,
+      "open_repair_nodes": [],
+      "pending_goal_review_nodes": [],
+      "environment_restoration_claimed": false
+    },
+    "terminal_executed": true,
+    "finish_receipt": {
+      "summary": "Created and verified the promotion revenue Pivot Table on Sheet2; copied Sheet1 as Sheet3 and positioned it immediately after Sheet1. Saved the workbook.",
+      "state_version": 14,
+      "facts_digest": "1a699c670b66e33d16f09b46b040461292d13bc7043888505a3462cf3b3d852b",
+      "status": "bounded_checks_passed",
+      "requirements": [
+        {
+          "node_id": "copy",
+          "requirement_id": "goal",
+          "proposition": "Copy Sheet1 to Sheet3 immediately after Sheet1",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "pivot",
+          "requirement_id": "goal",
+          "proposition": "Create revenue Pivot Table on Sheet2",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "copy",
+          "proposition": "Sheet3 is a copy of Sheet1 and immediately follows it.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "pivot",
+          "proposition": "Sheet2 contains a Pivot Table summing revenue with promotion types across columns.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        }
+      ],
+      "unverified_requirements": [],
+      "unresolved_reviews": [],
+      "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "external_verification": false,
+      "open_repair_nodes": [],
+      "pending_goal_review_nodes": [],
+      "environment_restoration_claimed": false,
+      "meaning": "ending does not certify unresolved requirements"
+    },
+    "claim_assurance_counts": {
+      "M": 4,
+      "P": 0
+    },
+    "model_stop_reason": "complete",
+    "terminal_control": "DONE",
+    "wall_seconds": 345.575,
+    "budget_delta": {
+      "physical_attempts": 39,
+      "known_usage_cost_upper_usd": 0.6761822,
+      "unknown_usage_attempts": 0,
+      "inflight_reservations": 0,
+      "cost_exposure_upper_usd": 0.6761822,
+      "input_tokens_known": 413339,
+      "output_tokens_known": 5001
+    },
+    "arm": "old",
+    "repeat": 1,
+    "memory_version": "v7.2-evidence-views",
+    "experience_version": "baseline",
+    "task_memory_turns": 12
+  }
+]

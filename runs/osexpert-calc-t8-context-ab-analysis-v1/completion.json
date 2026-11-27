@@ -1,0 +1,64 @@
+{
+  "state": "finished_and_audited",
+  "completed_epoch": 1793228230.558819,
+  "real_model_requests": 150,
+  "auxiliary_model_requests": 0,
+  "parallel_tasks": 1,
+  "same_project_used": true,
+  "additional_retry_cap": 10,
+  "max_turns_each": 75,
+  "native_scores": [
+    0.0,
+    0.0
+  ],
+  "statuses": [
+    "budget_exhausted",
+    "budget_exhausted"
+  ],
+  "input_known_reduction": 0.9622522004774507,
+  "known_output_increase": 0.4519020025820397,
+  "wall_minutes": [
+    83.93,
+    120.16
+  ],
+  "all_API_errors_recovered": true,
+  "all_prepared_HTTP_body_hashes_reconstructed": true,
+  "source_archive_messages_verified": [
+    287,
+    264
+  ],
+  "raw_files_preserved": 1560,
+  "raw_bytes": 102392530,
+  "raw_receipt_sha256": "cb1d36ba32a0b515e1854e4f5d81af3541bbda1d66a55b69dd7326e42aab70c1",
+  "cache_hashes": {
+    "A-full": {
+      "result": "c5965a58c883c2610cd6b630052ad63b9fb21e8cc2fe043a34982b2a5e4c1673",
+      "expected": "758f53e8e7f78707a064749370ad79f1b80cb5cf4c0b1ff5a790c8a2d96be3b1"
+    },
+    "B-bounded": {
+      "result": "a1ed6d7f6b92927bdd7dae75a8d3accfea7bb4af10fbddf6ce8dc98c425b64d1",
+      "expected": "758f53e8e7f78707a064749370ad79f1b80cb5cf4c0b1ff5a790c8a2d96be3b1"
+    }
+  },
+  "offline_tests": 99,
+  "browser_checks": [
+    "Report initialized offline",
+    "Every actual arm available",
+    "Input, cache, image and snapshot curves rendered",
+    "Bounded arm selector works",
+    "Curve coordinates valid",
+    "Unknown failed-request usage retained",
+    "Embedded Chinese font loads offline",
+    "Mobile layout without horizontal overflow",
+    "No browser execution errors"
+  ],
+  "monitor_automatically_stopped": true,
+  "private_report": "report.html",
+  "independent_v4_preserved": {
+    "receipt": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-context-ab-v1/independent_v4_integrity_before.json",
+    "receipt_sha256": "ae396e0040ffdf5e516300e15c034c719a699cd29839b372aca26f58f234c016",
+    "files_verified": 207,
+    "all_unchanged": true
+  },
+  "no_new_public_deployment": true
+}

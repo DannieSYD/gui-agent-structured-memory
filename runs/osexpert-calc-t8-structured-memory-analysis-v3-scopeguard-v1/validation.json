@@ -1,0 +1,17 @@
+{
+  "checked_epoch": 1793159915.3813937,
+  "offline_tests": 61,
+  "v3_tests": 17,
+  "real_offline_agent_requests": 8,
+  "real_offline_desktop_records": 2,
+  "ruff_passed": true,
+  "native_metric_matches_HEAD": true,
+  "native_metric_sha256": "f41cf46df90a764705bb85727b3a0a612e9ff7bfa2629cdf40d6feab76d6e5fe",
+  "source_sha256": {
+    "OpenVLHarness/examples/desktop_structured_memory_v3.py": "7f2551b2b82634061de4b73526d84e573147754661569969ef95b432d9474924",
+    "OpenVLHarness/tests/test_desktop_structured_memory_v3.py": "96d6d03ec356d1150786bd74368bfcea19ac33aca545cdc61d61becdc338b7fe",
+    "OpenVLHarness/docs/desktop_structured_memory_v3.md": "9aa703ec1e5b93228afd01398d0c6c1ddf73c94bcb870fa23d824a4551f42f31"
+  },
+  "no_local_GPU": true,
+  "network_requests_in_tests": 0
+}

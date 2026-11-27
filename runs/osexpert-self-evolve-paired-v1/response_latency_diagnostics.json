@@ -1,0 +1,335 @@
+{
+  "generated_at": "2026-10-23T20:17:11.569187+00:00",
+  "complete": true,
+  "closed_episode_records": 60,
+  "scope": "Only ended episode records, including budget exits and infrastructure failures. Active episodes omitted. Request seconds include any retry waits; they are not server compute time.",
+  "retry_wait_seconds_definition": "Logical request wall time minus HTTP-attempt wall time; includes retry backoff and small client/logging overhead. Not provider queue time or an exact isolated sleep timer.",
+  "arms": {
+    "control": {
+      "closed_episode_records": 30,
+      "model_and_retry_seconds": 17291.0799,
+      "retry_wait_seconds": 603.2146999999999,
+      "no_action_length_responses": 13,
+      "their_request_seconds": 2065.4623,
+      "fraction_of_model_and_retry_seconds": 0.11945247560853617,
+      "pure_reasoning_cap_responses": 13,
+      "http_status_counts": {
+        "503": 60,
+        "200": 557,
+        "transport_error": 11,
+        "520": 1,
+        "429": 6
+      },
+      "http200_median_seconds": 17.6797,
+      "http200_max_seconds": 201.909,
+      "truncated_requests": [
+        {
+          "task": "control/libreoffice_calc/libreoffice_calc_T4",
+          "request": 1,
+          "seconds": 205.3616,
+          "completion_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "content_characters": 0,
+          "tool_calls": 0
+        },
+        {
+          "task": "control/libreoffice_calc/libreoffice_calc_T4",
+          "request": 2,
+          "seconds": 200.8984,
+          "completion_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "content_characters": 0,
+          "tool_calls": 0
+        },
+        {
+          "task": "control/libreoffice_calc/libreoffice_calc_T4",
+          "request": 3,
+          "seconds": 199.9533,
+          "completion_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "content_characters": 0,
+          "tool_calls": 0
+        },
+        {
+          "task": "control/libreoffice_writer/libreoffice_writer_T5",
+          "request": 16,
+          "seconds": 129.8085,
+          "completion_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "content_characters": 0,
+          "tool_calls": 0
+        },
+        {
+          "task": "control/libreoffice_calc/libreoffice_calc_T7",
+          "request": 1,
+          "seconds": 96.971,
+          "completion_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "content_characters": 0,
+          "tool_calls": 0
+        },
+        {
+          "task": "control/libreoffice_calc/libreoffice_calc_T8",
+          "request": 6,
+          "seconds": 153.1084,
+          "completion_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "content_characters": 0,
+          "tool_calls": 0
+        },
+        {
+          "task": "control/libreoffice_calc/libreoffice_calc_T8",
+          "request": 8,
+          "seconds": 145.5982,
+          "completion_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "content_characters": 0,
+          "tool_calls": 0
+        },
+        {
+          "task": "control/libreoffice_calc/libreoffice_calc_T8",
+          "request": 10,
+          "seconds": 147.8922,
+          "completion_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "content_characters": 0,
+          "tool_calls": 0
+        },
+        {
+          "task": "control/libreoffice_calc/libreoffice_calc_T8",
+          "request": 14,
+          "seconds": 176.6755,
+          "completion_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "content_characters": 0,
+          "tool_calls": 0
+        },
+        {
+          "task": "control/libreoffice_writer/libreoffice_writer_T6",
+          "request": 3,
+          "seconds": 148.365,
+          "completion_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "content_characters": 0,
+          "tool_calls": 0
+        },
+        {
+          "task": "control/libreoffice_writer/libreoffice_writer_T6",
+          "request": 8,
+          "seconds": 145.246,
+          "completion_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "content_characters": 0,
+          "tool_calls": 0
+        },
+        {
+          "task": "control/libreoffice_writer/libreoffice_writer_T3",
+          "request": 1,
+          "seconds": 163.0704,
+          "completion_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "content_characters": 0,
+          "tool_calls": 0
+        },
+        {
+          "task": "control/libreoffice_writer/libreoffice_writer_T3",
+          "request": 2,
+          "seconds": 152.5138,
+          "completion_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "content_characters": 0,
+          "tool_calls": 0
+        }
+      ]
+    },
+    "evolved": {
+      "closed_episode_records": 30,
+      "model_and_retry_seconds": 18456.1945,
+      "retry_wait_seconds": 349.93550000000005,
+      "no_action_length_responses": 19,
+      "their_request_seconds": 2817.8224000000005,
+      "fraction_of_model_and_retry_seconds": 0.15267624103116167,
+      "pure_reasoning_cap_responses": 19,
+      "http_status_counts": {
+        "200": 628,
+        "503": 51,
+        "transport_error": 12
+      },
+      "http200_median_seconds": 18.0638,
+      "http200_max_seconds": 203.0997,
+      "truncated_requests": [
+        {
+          "task": "evolved/libreoffice_writer/libreoffice_writer_T4",
+          "request": 6,
+          "seconds": 203.1046,
+          "completion_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "content_characters": 0,
+          "tool_calls": 0
+        },
+        {
+          "task": "evolved/libreoffice_calc/libreoffice_calc_T4",
+          "request": 3,
+          "seconds": 132.8945,
+          "completion_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "content_characters": 0,
+          "tool_calls": 0
+        },
+        {
+          "task": "evolved/libreoffice_writer/libreoffice_writer_T5",
+          "request": 6,
+          "seconds": 125.2341,
+          "completion_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "content_characters": 0,
+          "tool_calls": 0
+        },
+        {
+          "task": "evolved/libreoffice_writer/libreoffice_writer_T5",
+          "request": 14,
+          "seconds": 143.3311,
+          "completion_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "content_characters": 0,
+          "tool_calls": 0
+        },
+        {
+          "task": "evolved/libreoffice_writer/libreoffice_writer_T5",
+          "request": 18,
+          "seconds": 112.5946,
+          "completion_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "content_characters": 0,
+          "tool_calls": 0
+        },
+        {
+          "task": "evolved/libreoffice_calc/libreoffice_calc_T7",
+          "request": 2,
+          "seconds": 113.6305,
+          "completion_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "content_characters": 0,
+          "tool_calls": 0
+        },
+        {
+          "task": "evolved/libreoffice_calc/libreoffice_calc_T8",
+          "request": 7,
+          "seconds": 161.7979,
+          "completion_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "content_characters": 0,
+          "tool_calls": 0
+        },
+        {
+          "task": "evolved/libreoffice_calc/libreoffice_calc_T8",
+          "request": 10,
+          "seconds": 169.0399,
+          "completion_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "content_characters": 0,
+          "tool_calls": 0
+        },
+        {
+          "task": "evolved/libreoffice_calc/libreoffice_calc_T8",
+          "request": 12,
+          "seconds": 163.972,
+          "completion_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "content_characters": 0,
+          "tool_calls": 0
+        },
+        {
+          "task": "evolved/libreoffice_writer/libreoffice_writer_T6",
+          "request": 1,
+          "seconds": 166.0099,
+          "completion_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "content_characters": 0,
+          "tool_calls": 0
+        },
+        {
+          "task": "evolved/libreoffice_calc/libreoffice_calc_T2",
+          "request": 1,
+          "seconds": 130.5958,
+          "completion_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "content_characters": 0,
+          "tool_calls": 0
+        },
+        {
+          "task": "evolved/libreoffice_calc/libreoffice_calc_T2",
+          "request": 2,
+          "seconds": 132.5369,
+          "completion_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "content_characters": 0,
+          "tool_calls": 0
+        },
+        {
+          "task": "evolved/libreoffice_calc/libreoffice_calc_T2",
+          "request": 4,
+          "seconds": 142.7634,
+          "completion_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "content_characters": 0,
+          "tool_calls": 0
+        },
+        {
+          "task": "evolved/libreoffice_calc/libreoffice_calc_T2",
+          "request": 6,
+          "seconds": 138.3793,
+          "completion_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "content_characters": 0,
+          "tool_calls": 0
+        },
+        {
+          "task": "evolved/libreoffice_calc/libreoffice_calc_T2",
+          "request": 8,
+          "seconds": 121.7593,
+          "completion_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "content_characters": 0,
+          "tool_calls": 0
+        },
+        {
+          "task": "evolved/libreoffice_calc/libreoffice_calc_T2",
+          "request": 10,
+          "seconds": 144.1386,
+          "completion_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "content_characters": 0,
+          "tool_calls": 0
+        },
+        {
+          "task": "evolved/libreoffice_writer/libreoffice_writer_T8",
+          "request": 1,
+          "seconds": 183.7202,
+          "completion_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "content_characters": 0,
+          "tool_calls": 0
+        },
+        {
+          "task": "evolved/libreoffice_writer/libreoffice_writer_T8",
+          "request": 2,
+          "seconds": 165.5374,
+          "completion_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "content_characters": 0,
+          "tool_calls": 0
+        },
+        {
+          "task": "evolved/libreoffice_writer/libreoffice_writer_T8",
+          "request": 4,
+          "seconds": 166.7824,
+          "completion_tokens": 4096,
+          "reasoning_tokens": 4096,
+          "content_characters": 0,
+          "tool_calls": 0
+        }
+      ]
+    }
+  }
+}

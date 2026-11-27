@@ -1,0 +1,532 @@
+{
+  "experiment": "minimal Calc T8 full-history vs bounded working context",
+  "task": "libreoffice_calc/libreoffice_calc_T8",
+  "arms": [
+    "A-full",
+    "B-bounded"
+  ],
+  "tasks": [
+    {
+      "arm": "memory",
+      "task": "libreoffice_calc/libreoffice_calc_T8",
+      "score": 0.0,
+      "status": "budget_exhausted",
+      "settings": {
+        "max_iterations": 75,
+        "max_tokens": 4096,
+        "api_retries": 10,
+        "request_timeout": 180,
+        "task_timeout": null,
+        "max_steps": null,
+        "pause": 2,
+        "strict_turn_limit": true,
+        "minimum_request_start_interval_seconds": 60
+      },
+      "fresh_inference": true,
+      "native_grader_changed": false,
+      "system_prompt_sha256": "050e8ff3d3ef6503de07c5ba7cd436ad651e509c911f40a19b39cb36dc1b0d52",
+      "prediction": "Native evaluation after inference: 0.0. Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: r1: In Sheet1, all cells containing the text 'N/A' are visually hidden (not visible in the table) while the cells and their underlying content are preserved and no filter is applied [Context anchors do not agree on a single translation, not every original required view has sufficient evidence]; r2: In Sheet2, every cell in the partial calendar corresponding to a Saturday or Sunday date has background color exactly #ff0000, and only those cells [proof invalidated: desktop action: Sheet1, Sheet2, workbook]; r3: Regions outside the N/A cells in Sheet1 and the weekend cells in Sheet2 remain unmodified [unassessed or invalidated requirement]; r4: The workbook Date_Budget_Variance_HideNA.xlsx is saved with the changes applied (no unsaved modifications pending) [unassessed or invalidated requirement]; g1: All 'N/A' cells in Sheet1 are visually hidden in the table while their cell content remains intact [unassessed or invalidated requirement]; g2: No cells are deleted from Sheet1 and no data filter is applied to the table [unassessed or invalidated requirement]; g3: Every weekend (Saturday & Sunday) cell of the partial calendar in Sheet2 has background color #ff0000, and no other cells do [unassessed or invalidated requirement]; g4: The workbook is saved with changes and all regions outside the targeted cells remain untouched [unassessed or invalidated requirement]",
+      "agent_error": "Reached max_iterations (75) without a final answer.",
+      "steps": 35,
+      "api": {
+        "requests": 75,
+        "attempts": 76,
+        "seconds": 4788.1804,
+        "http_seconds": 2719.461,
+        "retry_wait_seconds": 2068.7194,
+        "client_wait_seconds": 2068.0831,
+        "http429": 0,
+        "non_http_time_includes": "project pacing, retry backoff and minor client overhead"
+      },
+      "usage": {
+        "total": {
+          "prompt_tokens": 22667467,
+          "completion_tokens": 66614,
+          "total_tokens": 22734081,
+          "completion_tokens_details": {
+            "reasoning_tokens": 52952
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 21914624
+          },
+          "cached_tokens": 21914624
+        }
+      },
+      "raw_model_prediction": "Error: Reached the iteration limit without a final answer.",
+      "user_visible_conclusion": {
+        "status": "ended_with_unverified_requirements",
+        "requirements": [
+          {
+            "node_id": "sheet1_hide_na",
+            "requirement_id": "r1",
+            "proposition": "In Sheet1, all cells containing the text 'N/A' are visually hidden (not visible in the table) while the cells and their underlying content are preserved and no filter is applied",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "Context anchors do not agree on a single translation",
+              "not every original required view has sufficient evidence"
+            ]
+          },
+          {
+            "node_id": "sheet2_weekends",
+            "requirement_id": "r2",
+            "proposition": "In Sheet2, every cell in the partial calendar corresponding to a Saturday or Sunday date has background color exactly #ff0000, and only those cells",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: Sheet1, Sheet2, workbook"
+            ]
+          },
+          {
+            "node_id": "preserve",
+            "requirement_id": "r3",
+            "proposition": "Regions outside the N/A cells in Sheet1 and the weekend cells in Sheet2 remain unmodified",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "save",
+            "requirement_id": "r4",
+            "proposition": "The workbook Date_Budget_Variance_HideNA.xlsx is saved with the changes applied (no unsaved modifications pending)",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "g1",
+            "proposition": "All 'N/A' cells in Sheet1 are visually hidden in the table while their cell content remains intact",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "g2",
+            "proposition": "No cells are deleted from Sheet1 and no data filter is applied to the table",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "g3",
+            "proposition": "Every weekend (Saturday & Sunday) cell of the partial calendar in Sheet2 has background color #ff0000, and no other cells do",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "g4",
+            "proposition": "The workbook is saved with changes and all regions outside the targeted cells remain untouched",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          }
+        ],
+        "unverified_requirements": [
+          {
+            "node_id": "sheet1_hide_na",
+            "requirement_id": "r1",
+            "proposition": "In Sheet1, all cells containing the text 'N/A' are visually hidden (not visible in the table) while the cells and their underlying content are preserved and no filter is applied",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "Context anchors do not agree on a single translation",
+              "not every original required view has sufficient evidence"
+            ]
+          },
+          {
+            "node_id": "sheet2_weekends",
+            "requirement_id": "r2",
+            "proposition": "In Sheet2, every cell in the partial calendar corresponding to a Saturday or Sunday date has background color exactly #ff0000, and only those cells",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: Sheet1, Sheet2, workbook"
+            ]
+          },
+          {
+            "node_id": "preserve",
+            "requirement_id": "r3",
+            "proposition": "Regions outside the N/A cells in Sheet1 and the weekend cells in Sheet2 remain unmodified",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "save",
+            "requirement_id": "r4",
+            "proposition": "The workbook Date_Budget_Variance_HideNA.xlsx is saved with the changes applied (no unsaved modifications pending)",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "g1",
+            "proposition": "All 'N/A' cells in Sheet1 are visually hidden in the table while their cell content remains intact",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "g2",
+            "proposition": "No cells are deleted from Sheet1 and no data filter is applied to the table",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "g3",
+            "proposition": "Every weekend (Saturday & Sunday) cell of the partial calendar in Sheet2 has background color #ff0000, and no other cells do",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "g4",
+            "proposition": "The workbook is saved with changes and all regions outside the targeted cells remain untouched",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          }
+        ],
+        "unresolved_reviews": [],
+        "user_visible_text": "Native evaluation after inference: 0.0. Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: r1: In Sheet1, all cells containing the text 'N/A' are visually hidden (not visible in the table) while the cells and their underlying content are preserved and no filter is applied [Context anchors do not agree on a single translation, not every original required view has sufficient evidence]; r2: In Sheet2, every cell in the partial calendar corresponding to a Saturday or Sunday date has background color exactly #ff0000, and only those cells [proof invalidated: desktop action: Sheet1, Sheet2, workbook]; r3: Regions outside the N/A cells in Sheet1 and the weekend cells in Sheet2 remain unmodified [unassessed or invalidated requirement]; r4: The workbook Date_Budget_Variance_HideNA.xlsx is saved with the changes applied (no unsaved modifications pending) [unassessed or invalidated requirement]; g1: All 'N/A' cells in Sheet1 are visually hidden in the table while their cell content remains intact [unassessed or invalidated requirement]; g2: No cells are deleted from Sheet1 and no data filter is applied to the table [unassessed or invalidated requirement]; g3: Every weekend (Saturday & Sunday) cell of the partial calendar in Sheet2 has background color #ff0000, and no other cells do [unassessed or invalidated requirement]; g4: The workbook is saved with changes and all regions outside the targeted cells remain untouched [unassessed or invalidated requirement]",
+        "external_verification": false,
+        "raw_model_prediction": "Error: Reached the iteration limit without a final answer.",
+        "native_score_after_inference": 0.0,
+        "agent_error": "Reached max_iterations (75) without a final answer.",
+        "rendering_policy": "always disclose unresolved items; raw trajectory answer retained separately"
+      },
+      "memory_evidence": {
+        "snapshots": 76,
+        "records": 76,
+        "model_requests_with_memory_input": 75,
+        "reference_read_operations": 7,
+        "reference_kinds_actually_read": [
+          "image",
+          "mermaid",
+          "text"
+        ],
+        "crop_files": 12,
+        "actual_reference_usage_verified": true,
+        "subtask_completion_is_model_verified": false,
+        "model_assessments_are_independent_validation": false,
+        "logical_parallelism_only": true,
+        "desktop_operations_serial": true,
+        "claim_assurance_counts": {
+          "M": 0,
+          "P": 0
+        },
+        "unconfirmed_claims": 8
+      },
+      "seconds": 5035.84,
+      "context_arm": "A-full",
+      "context_serialization_failure": false
+    },
+    {
+      "arm": "memory",
+      "task": "libreoffice_calc/libreoffice_calc_T8",
+      "score": 0.0,
+      "status": "budget_exhausted",
+      "settings": {
+        "max_iterations": 75,
+        "max_tokens": 4096,
+        "api_retries": 10,
+        "request_timeout": 180,
+        "task_timeout": null,
+        "max_steps": null,
+        "pause": 2,
+        "strict_turn_limit": true,
+        "minimum_request_start_interval_seconds": 60
+      },
+      "fresh_inference": true,
+      "native_grader_changed": false,
+      "system_prompt_sha256": "050e8ff3d3ef6503de07c5ba7cd436ad651e509c911f40a19b39cb36dc1b0d52",
+      "prediction": "Native evaluation after inference: 0.0. Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: req_sheet1_hide: In Sheet1, all rows that contain #N/A placeholder cells are hidden (non-visible) in the table; the #N/A cells themselves are not deleted and no filter is applied. [unassessed or invalidated requirement]; req_sheet2_weekend: In Sheet2's partial calendar, every cell that represents a Saturday or Sunday has background color exactly #ff0000; non-weekend cells are not red-highlighted. [unassessed or invalidated requirement]; req_save: The workbook file is saved in its original xlsx format with the applied changes. [unassessed or invalidated requirement]; req_no_touch_irrelevant: Cells/regions outside the N/A-hiding action and outside the weekend-highlighting action remain unchanged, including blank cells. [unassessed or invalidated requirement]; req_no_delete: No cell content is deleted anywhere in the workbook; no autofilter is applied in Sheet1. [unassessed or invalidated requirement]",
+      "agent_error": "Reached max_iterations (75) without a final answer.",
+      "steps": 30,
+      "api": {
+        "requests": 75,
+        "attempts": 85,
+        "seconds": 7037.2011,
+        "http_seconds": 3454.6457,
+        "retry_wait_seconds": 3582.5553,
+        "client_wait_seconds": 3581.2747,
+        "http429": 8,
+        "non_http_time_includes": "project pacing, retry backoff and minor client overhead"
+      },
+      "usage": {
+        "total": {
+          "prompt_tokens": 855647,
+          "completion_tokens": 96717,
+          "total_tokens": 952364,
+          "completion_tokens_details": {
+            "reasoning_tokens": 84373
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 252928
+          },
+          "cached_tokens": 252928
+        }
+      },
+      "raw_model_prediction": "Error: Reached the iteration limit without a final answer.",
+      "user_visible_conclusion": {
+        "status": "ended_with_unverified_requirements",
+        "requirements": [
+          {
+            "node_id": "task",
+            "requirement_id": "req_sheet1_hide",
+            "proposition": "In Sheet1, all rows that contain #N/A placeholder cells are hidden (non-visible) in the table; the #N/A cells themselves are not deleted and no filter is applied.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "req_sheet2_weekend",
+            "proposition": "In Sheet2's partial calendar, every cell that represents a Saturday or Sunday has background color exactly #ff0000; non-weekend cells are not red-highlighted.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "req_save",
+            "proposition": "The workbook file is saved in its original xlsx format with the applied changes.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "req_no_touch_irrelevant",
+            "proposition": "Cells/regions outside the N/A-hiding action and outside the weekend-highlighting action remain unchanged, including blank cells.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "req_no_delete",
+            "proposition": "No cell content is deleted anywhere in the workbook; no autofilter is applied in Sheet1.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          }
+        ],
+        "unverified_requirements": [
+          {
+            "node_id": "task",
+            "requirement_id": "req_sheet1_hide",
+            "proposition": "In Sheet1, all rows that contain #N/A placeholder cells are hidden (non-visible) in the table; the #N/A cells themselves are not deleted and no filter is applied.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "req_sheet2_weekend",
+            "proposition": "In Sheet2's partial calendar, every cell that represents a Saturday or Sunday has background color exactly #ff0000; non-weekend cells are not red-highlighted.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "req_save",
+            "proposition": "The workbook file is saved in its original xlsx format with the applied changes.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "req_no_touch_irrelevant",
+            "proposition": "Cells/regions outside the N/A-hiding action and outside the weekend-highlighting action remain unchanged, including blank cells.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "req_no_delete",
+            "proposition": "No cell content is deleted anywhere in the workbook; no autofilter is applied in Sheet1.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          }
+        ],
+        "unresolved_reviews": [],
+        "user_visible_text": "Native evaluation after inference: 0.0. Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: req_sheet1_hide: In Sheet1, all rows that contain #N/A placeholder cells are hidden (non-visible) in the table; the #N/A cells themselves are not deleted and no filter is applied. [unassessed or invalidated requirement]; req_sheet2_weekend: In Sheet2's partial calendar, every cell that represents a Saturday or Sunday has background color exactly #ff0000; non-weekend cells are not red-highlighted. [unassessed or invalidated requirement]; req_save: The workbook file is saved in its original xlsx format with the applied changes. [unassessed or invalidated requirement]; req_no_touch_irrelevant: Cells/regions outside the N/A-hiding action and outside the weekend-highlighting action remain unchanged, including blank cells. [unassessed or invalidated requirement]; req_no_delete: No cell content is deleted anywhere in the workbook; no autofilter is applied in Sheet1. [unassessed or invalidated requirement]",
+        "external_verification": false,
+        "raw_model_prediction": "Error: Reached the iteration limit without a final answer.",
+        "native_score_after_inference": 0.0,
+        "agent_error": "Reached max_iterations (75) without a final answer.",
+        "rendering_policy": "always disclose unresolved items; raw trajectory answer retained separately"
+      },
+      "memory_evidence": {
+        "snapshots": 66,
+        "records": 66,
+        "model_requests_with_memory_input": 75,
+        "reference_read_operations": 5,
+        "reference_kinds_actually_read": [
+          "image",
+          "mermaid",
+          "text"
+        ],
+        "crop_files": 4,
+        "actual_reference_usage_verified": true,
+        "subtask_completion_is_model_verified": false,
+        "model_assessments_are_independent_validation": false,
+        "logical_parallelism_only": true,
+        "desktop_operations_serial": true,
+        "claim_assurance_counts": {
+          "M": 0,
+          "P": 0
+        },
+        "unconfirmed_claims": 5
+      },
+      "seconds": 7209.38,
+      "context_arm": "B-bounded",
+      "context_serialization_failure": false
+    }
+  ],
+  "settings": {
+    "max_iterations": 75,
+    "max_tokens": 4096,
+    "api_retries": 10,
+    "request_timeout": 180,
+    "task_timeout": null,
+    "max_steps": null,
+    "pause": 2,
+    "strict_turn_limit": true,
+    "minimum_request_start_interval_seconds": 60
+  },
+  "budgets_B": {
+    "max_text_tokens": 24000,
+    "max_text_bytes": 120000,
+    "max_images": 4,
+    "max_recent_groups": 2
+  },
+  "frozen_v4_run": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-structured-memory-v4-sufficiency-v1",
+  "frozen_v4_manifest_sha256": "b0ee306349f3b3098d4af2c4ddee7a36e41dc52c822f8ce94c59d095ec130fb5",
+  "input_assets": [
+    {
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_raw_data/Date_Budget_Variance_HideNA.xlsx",
+      "cache_name": "7a5fa42a-955e-5cf1-b561-0ceb80f3f239_Date_Budget_Variance_HideNA.xlsx",
+      "role": "input",
+      "sha256": "a7620492c4de46012c92a06ea59ac1d6df4a2c49cb474cdb70dbae46f0675866"
+    },
+    {
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_gold_gt/libreoffice_calcT8.xlsx",
+      "cache_name": "libreoffice_calcT8.xlsx",
+      "role": "reference",
+      "sha256": "758f53e8e7f78707a064749370ad79f1b80cb5cf4c0b1ff5a790c8a2d96be3b1"
+    }
+  ],
+  "frozen_v4_integrity_before": {
+    "receipt": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-context-ab-v1/independent_v4_integrity_before.json",
+    "receipt_sha256": "ae396e0040ffdf5e516300e15c034c719a699cd29839b372aca26f58f234c016",
+    "files_verified": 207,
+    "all_unchanged": true
+  },
+  "source_sha256": {
+    "desktop_grading_repairs.py": "6f41a56cd65e075edf605d018bc4da2ba7e03125c0ae5e58404777d09c91af06",
+    "desktop_experiment.py": "48ac85b85603d7e72576a58182d2edeaff31e5772f1995308f8ace22477ce833",
+    "desktop_structured_memory_v2_1.py": "c2a9cd769e8e1f44ce3c129f4c0bca5d5075d06998ae0f14025c8bd32ce2d39d",
+    "desktop_evolve.py": "ae869a6839b6f5c84fcf06f58f86238cd896453b99949444024fa891f853ea9e",
+    "desktop_memory_eval_v2.py": "d9bff62d025f76c9712c6818d949411217525e4061101a73898d8a3b0cbd1a1c",
+    "desktop_structured_memory.py": "6beb1472a02da3f7157adf95fc0d410caa01ff76f305b3e93f813d5d6a8f95fa",
+    "desktop_context_eval.py": "46056cd82237154157cdcf119456f4f93187dfaa1148bcc73e758af090b5d377",
+    "desktop_missing_graders.py": "b55b21911405d94e47dec59d5a68bccd7e602cda3ba60085822a0ee8b2f17f2a",
+    "desktop_structured_memory_v2_2.py": "d63a3834d6692f7ec4f60b7cfb1c4ec0b9cdd7678a8035947584651a77b8035a",
+    "desktop_parallel_recovery.py": "0aec903d1629d6a035ef9baa74a7d0a92186fa5f146c830e735ff63fb2ea82b9",
+    "desktop_working_context.py": "8ef1b3e6525d0960e289ef9fd95ed90629c091011b321ebe590d522beac2eabe",
+    "desktop_memory_eval.py": "3bab9db482b7d778ed3888be6f37554f3928c62d20c959532b2b13aaae3fa68f",
+    "desktop_payload_audit.py": "cd954752c99d395e9d26676061788a5646b64d074499ad4b0bf9fa026efdd577",
+    "desktop_rate_limit.py": "520828130b39df079e7cb6bc8d1fc7b93e2f7b40d99b09efa654f53ab5453df1",
+    "desktop_structured_memory_v4.py": "f171f2d86d06373c168eb8c3617204f86078bd03be2b2e1dce272de0ea023fdb",
+    "osworld.py": "b8d4b1da0b57e02aa23a657d02e8293de0ab38587ec15380e83ab83c44571b17",
+    "desktop_eval.py": "dc3ae46d11f08d1e9375b0ebd4d4d57c9fad62b9238c685b4b80876f3f1b3905",
+    "desktop_quota_queue.py": "76add1f4ea5fad17e06e7724d3effe8d8c58687c9072ad36eac0612b5cf6fea7",
+    "desktop_structured_memory_v2.py": "da876f61e3836229836833df7c91c717c2d1668bcb2271f4f69e8ed3eb4f7270",
+    "desktop_structured_memory_v3.py": "7f2551b2b82634061de4b73526d84e573147754661569969ef95b432d9474924",
+    "desktop_recovery.py": "991328f8a51f7871662264b6016c7f6aa5b6401e2942ca250f8a3d5398d53370"
+  },
+  "system_and_tools_identical": true,
+  "native_grader_changed": false,
+  "auxiliary_model": null,
+  "common_transport_changes_from_independent_v4": [
+    "Actual prepared HTTP body and per-attempt usage audit for both arms",
+    "ChunkedEncodingError/ContentDecodingError retry as transient in both arms; unchanged maximum 10 additional retries"
+  ],
+  "native_metric_sha256": "f41cf46df90a764705bb85727b3a0a612e9ff7bfa2629cdf40d6feab76d6e5fe",
+  "comparison_limitations": [
+    "Single case, one fresh rollout per arm; no statistical or unseen-task generalization claim",
+    "Sequential execution can be confounded by provider load and stochastic inference",
+    "Text token estimate uses cl100k, provider actual prompt tokens also include images",
+    "Failed attempts with no provider usage remain unknown, never imputed as zero"
+  ],
+  "additional_retries": 10,
+  "max_logical_requests": 75,
+  "maximum_parallel_tasks": 1,
+  "wall_seconds": 12253.91,
+  "frozen_v4_integrity_after": {
+    "receipt": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-context-ab-v1/independent_v4_integrity_before.json",
+    "receipt_sha256": "ae396e0040ffdf5e516300e15c034c719a699cd29839b372aca26f58f234c016",
+    "files_verified": 207,
+    "all_unchanged": true
+  }
+}

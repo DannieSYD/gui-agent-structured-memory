@@ -1,0 +1,488 @@
+{
+  "repository": "DannieSYD/gui-agent-structured-memory",
+  "release": "experiment-archive-2026-11-27",
+  "assets": [
+    {
+      "experiment": "osexpert-calc-t8-context-ab-analysis-v1",
+      "asset": "osexpert-calc-t8-context-ab-analysis-v1.tar.gz",
+      "bytes": 669587,
+      "sha256": "33b1f0fafe2bce559d739b5c1fb84b2cfce395704c7b0ecd0f23b7090c7a004a",
+      "files": 26,
+      "manifest": "experiments/manifests/osexpert-calc-t8-context-ab-analysis-v1.json"
+    },
+    {
+      "experiment": "osexpert-calc-t8-context-ab-v1",
+      "asset": "osexpert-calc-t8-context-ab-v1.tar.gz",
+      "bytes": 77524618,
+      "sha256": "228a99d5dd8834d399b7ff082969c0828acc0b340792d2a58a2e5930dcfd8fb6",
+      "files": 1562,
+      "manifest": "experiments/manifests/osexpert-calc-t8-context-ab-v1.json"
+    },
+    {
+      "experiment": "osexpert-calc-t8-event-belief-v7-analysis-v1",
+      "asset": "osexpert-calc-t8-event-belief-v7-analysis-v1.tar.gz",
+      "bytes": 1051491,
+      "sha256": "6ac75bd3597011d508c58e83a2c399b1b3ccfdb3cdcc85d0f6efbc38a84f5cf1",
+      "files": 45,
+      "manifest": "experiments/manifests/osexpert-calc-t8-event-belief-v7-analysis-v1.json"
+    },
+    {
+      "experiment": "osexpert-calc-t8-event-belief-v7-v1",
+      "asset": "osexpert-calc-t8-event-belief-v7-v1.tar.gz",
+      "bytes": 38040731,
+      "sha256": "ee169b7d9527eafddacef837fd019c866d8e70a754b3f340c77d0777d89c53d2",
+      "files": 620,
+      "manifest": "experiments/manifests/osexpert-calc-t8-event-belief-v7-v1.json"
+    },
+    {
+      "experiment": "osexpert-calc-t8-graph-authority-analysis-v1",
+      "asset": "osexpert-calc-t8-graph-authority-analysis-v1.tar.gz",
+      "bytes": 1190527,
+      "sha256": "b8c6f2b7c817d0fa3b83fd3fd1a91166c38e980a0703b73bf9a5828f36354a15",
+      "files": 36,
+      "manifest": "experiments/manifests/osexpert-calc-t8-graph-authority-analysis-v1.json"
+    },
+    {
+      "experiment": "osexpert-calc-t8-graph-authority-b-v1",
+      "asset": "osexpert-calc-t8-graph-authority-b-v1.tar.gz",
+      "bytes": 28089284,
+      "sha256": "efe755ea18de7b80df6ed14465ddbd1942bc93eb519889f8988fdba82ec4e48a",
+      "files": 961,
+      "manifest": "experiments/manifests/osexpert-calc-t8-graph-authority-b-v1.json"
+    },
+    {
+      "experiment": "osexpert-calc-t8-graph-usability-analysis-v1",
+      "asset": "osexpert-calc-t8-graph-usability-analysis-v1.tar.gz",
+      "bytes": 1124550,
+      "sha256": "3c9ebfb6ae3a77d0459ba8d4e431d0c371fe5f0b9d5a3d8bd3528bc699c88f55",
+      "files": 87,
+      "manifest": "experiments/manifests/osexpert-calc-t8-graph-usability-analysis-v1.json"
+    },
+    {
+      "experiment": "osexpert-calc-t8-graph-usability-b-v1",
+      "asset": "osexpert-calc-t8-graph-usability-b-v1.tar.gz",
+      "bytes": 1904037,
+      "sha256": "da34bfb084293de37abf5a8b4dab077c535e51bf1a3b1a41267b3097802b9f5e",
+      "files": 198,
+      "manifest": "experiments/manifests/osexpert-calc-t8-graph-usability-b-v1.json"
+    },
+    {
+      "experiment": "osexpert-calc-t8-graph-usability-b-v2",
+      "asset": "osexpert-calc-t8-graph-usability-b-v2.tar.gz",
+      "bytes": 21679244,
+      "sha256": "b9b1c668e00385d15b055793afd01de893039ee3198f9711e3f551541b32a836",
+      "files": 788,
+      "manifest": "experiments/manifests/osexpert-calc-t8-graph-usability-b-v2.json"
+    },
+    {
+      "experiment": "osexpert-calc-t8-rule-lesson-v1",
+      "asset": "osexpert-calc-t8-rule-lesson-v1.tar.gz",
+      "bytes": 25476,
+      "sha256": "7b1fc5bcc738cfee2f53cb823fda05e3a4db0e5687e86e3e26fd0490456998fd",
+      "files": 9,
+      "manifest": "experiments/manifests/osexpert-calc-t8-rule-lesson-v1.json"
+    },
+    {
+      "experiment": "osexpert-calc-t8-structured-memory-analysis-v1",
+      "asset": "osexpert-calc-t8-structured-memory-analysis-v1.tar.gz",
+      "bytes": 993305,
+      "sha256": "7ec9ed9173a6fce712f13b8fc68ceb0295d28d410aabf781b7dd7448e9905be9",
+      "files": 10,
+      "manifest": "experiments/manifests/osexpert-calc-t8-structured-memory-analysis-v1.json"
+    },
+    {
+      "experiment": "osexpert-calc-t8-structured-memory-analysis-v2",
+      "asset": "osexpert-calc-t8-structured-memory-analysis-v2.tar.gz",
+      "bytes": 30097,
+      "sha256": "ea2de45a90d2cb014011c87d18d8941f44653eacb5dba9bb48df503a6b9d0364",
+      "files": 6,
+      "manifest": "experiments/manifests/osexpert-calc-t8-structured-memory-analysis-v2.json"
+    },
+    {
+      "experiment": "osexpert-calc-t8-structured-memory-analysis-v2-recovery-v1",
+      "asset": "osexpert-calc-t8-structured-memory-analysis-v2-recovery-v1.tar.gz",
+      "bytes": 12807,
+      "sha256": "31c159f509cef131d505b412ca2af0c20cbd2e4e556d9179a214cc14e9fd886d",
+      "files": 4,
+      "manifest": "experiments/manifests/osexpert-calc-t8-structured-memory-analysis-v2-recovery-v1.json"
+    },
+    {
+      "experiment": "osexpert-calc-t8-structured-memory-analysis-v2_2-v1",
+      "asset": "osexpert-calc-t8-structured-memory-analysis-v2_2-v1.tar.gz",
+      "bytes": 1001809,
+      "sha256": "a68b88c14d5409e6bee97f8dfbb10fd1ddf4a39de9ea2b6ee73bad2793f6d825",
+      "files": 14,
+      "manifest": "experiments/manifests/osexpert-calc-t8-structured-memory-analysis-v2_2-v1.json"
+    },
+    {
+      "experiment": "osexpert-calc-t8-structured-memory-analysis-v3-scopeguard-v1",
+      "asset": "osexpert-calc-t8-structured-memory-analysis-v3-scopeguard-v1.tar.gz",
+      "bytes": 1105243,
+      "sha256": "0211c9149725a59c785e5b9f9f76afe3d0a66036b798332bce15d00a4b49d586",
+      "files": 23,
+      "manifest": "experiments/manifests/osexpert-calc-t8-structured-memory-analysis-v3-scopeguard-v1.json"
+    },
+    {
+      "experiment": "osexpert-calc-t8-structured-memory-analysis-v4-sufficiency-v1",
+      "asset": "osexpert-calc-t8-structured-memory-analysis-v4-sufficiency-v1.tar.gz",
+      "bytes": 1017276,
+      "sha256": "69da2fd13e9641aea55d144c8207b04aebd162ed6dd37298e1f50c6e99c48c80",
+      "files": 25,
+      "manifest": "experiments/manifests/osexpert-calc-t8-structured-memory-analysis-v4-sufficiency-v1.json"
+    },
+    {
+      "experiment": "osexpert-calc-t8-structured-memory-v1",
+      "asset": "osexpert-calc-t8-structured-memory-v1.tar.gz",
+      "bytes": 15966472,
+      "sha256": "afbbefa2ceffa4d1927285ae3fe23058dfb9a8c264902f46f8d0fb468e09eabb",
+      "files": 198,
+      "manifest": "experiments/manifests/osexpert-calc-t8-structured-memory-v1.json"
+    },
+    {
+      "experiment": "osexpert-calc-t8-structured-memory-v2",
+      "asset": "osexpert-calc-t8-structured-memory-v2.tar.gz",
+      "bytes": 290393,
+      "sha256": "726356bbcf9396da0c3df7e471cb913ea41a65ec9db2563a6f9bc137a58e9162",
+      "files": 52,
+      "manifest": "experiments/manifests/osexpert-calc-t8-structured-memory-v2.json"
+    },
+    {
+      "experiment": "osexpert-calc-t8-structured-memory-v2-rpm-recovery-v1",
+      "asset": "osexpert-calc-t8-structured-memory-v2-rpm-recovery-v1.tar.gz",
+      "bytes": 252879,
+      "sha256": "9b7a67b612730c53d4d571cfdf88fb234b54634ddd121adc77a4a8e892576301",
+      "files": 75,
+      "manifest": "experiments/manifests/osexpert-calc-t8-structured-memory-v2-rpm-recovery-v1.json"
+    },
+    {
+      "experiment": "osexpert-calc-t8-structured-memory-v2_2-v1",
+      "asset": "osexpert-calc-t8-structured-memory-v2_2-v1.tar.gz",
+      "bytes": 16127316,
+      "sha256": "461ffa65f5d35a4aa0a720dfa4fca75b3110adf834f60c76ad7209e2dd5d29bd",
+      "files": 283,
+      "manifest": "experiments/manifests/osexpert-calc-t8-structured-memory-v2_2-v1.json"
+    },
+    {
+      "experiment": "osexpert-calc-t8-structured-memory-v3-scopeguard-v1",
+      "asset": "osexpert-calc-t8-structured-memory-v3-scopeguard-v1.tar.gz",
+      "bytes": 19742202,
+      "sha256": "49cd9ea2ad21dd75454d6fd3a13dd9c4abbfc5e00d45f09ba941f312b362d951",
+      "files": 252,
+      "manifest": "experiments/manifests/osexpert-calc-t8-structured-memory-v3-scopeguard-v1.json"
+    },
+    {
+      "experiment": "osexpert-calc-t8-structured-memory-v4-sufficiency-v1",
+      "asset": "osexpert-calc-t8-structured-memory-v4-sufficiency-v1.tar.gz",
+      "bytes": 12405559,
+      "sha256": "9f27d6400f8b8ccae0968594d0368cc72801fd1a2d7e6d968ba93947cbd90ae8",
+      "files": 209,
+      "manifest": "experiments/manifests/osexpert-calc-t8-structured-memory-v4-sufficiency-v1.json"
+    },
+    {
+      "experiment": "osexpert-error-analysis-v1",
+      "asset": "osexpert-error-analysis-v1.tar.gz",
+      "bytes": 95764664,
+      "sha256": "cd92f7c963ee1730064b4ceb6f40119d459cabec26e5786924b0ace2120541bf",
+      "files": 94,
+      "manifest": "experiments/manifests/osexpert-error-analysis-v1.json"
+    },
+    {
+      "experiment": "osexpert-infra-recovery-baseline-v1",
+      "asset": "osexpert-infra-recovery-baseline-v1.tar.gz",
+      "bytes": 24145221,
+      "sha256": "fb5bbde0ddf74724a340534997aa841fa0bca9cb5779567db165bb965144a354",
+      "files": 115,
+      "manifest": "experiments/manifests/osexpert-infra-recovery-baseline-v1.json"
+    },
+    {
+      "experiment": "osexpert-infra-recovery-baseline-v2",
+      "asset": "osexpert-infra-recovery-baseline-v2.tar.gz",
+      "bytes": 145086762,
+      "sha256": "454cab5b6c562797ff31a8b57ac539df7eb043f969495a3375e825d1323443f0",
+      "files": 298,
+      "manifest": "experiments/manifests/osexpert-infra-recovery-baseline-v2.json"
+    },
+    {
+      "experiment": "osexpert-long-horizon-kimi-baseline-v1",
+      "asset": "osexpert-long-horizon-kimi-baseline-v1.tar.gz",
+      "bytes": 308366310,
+      "sha256": "fe88333e505b84a32c46a3afd4662968eb4f16a3e6856958008add567ce2c645",
+      "files": 632,
+      "manifest": "experiments/manifests/osexpert-long-horizon-kimi-baseline-v1.json"
+    },
+    {
+      "experiment": "osexpert-self-evolve-paired-v1",
+      "asset": "osexpert-self-evolve-paired-v1.tar.gz",
+      "bytes": 896773964,
+      "sha256": "92b9ec396736dce4b3d1a2d3b4a6a2c8bb7d6e40296602e7da9f09e692a42cfb",
+      "files": 1777,
+      "manifest": "experiments/manifests/osexpert-self-evolve-paired-v1.json"
+    },
+    {
+      "experiment": "osexpert-sol-calc-t4-diagnosis-v1",
+      "asset": "osexpert-sol-calc-t4-diagnosis-v1.tar.gz",
+      "bytes": 3251420,
+      "sha256": "b53a7fb0b0ab5cd2cd951e6ab45595f121b7be287affae8996e62e69243fe2e3",
+      "files": 27,
+      "manifest": "experiments/manifests/osexpert-sol-calc-t4-diagnosis-v1.json"
+    },
+    {
+      "experiment": "osexpert-sol-full-v1",
+      "asset": "osexpert-sol-full-v1.tar.gz",
+      "bytes": 3230410134,
+      "sha256": "cbf636a5825febd1821b1df4861cb43259dce43960218482e657876a49d773ad",
+      "files": 17036,
+      "manifest": "experiments/manifests/osexpert-sol-full-v1.json",
+      "parts": [
+        {
+          "asset": "osexpert-sol-full-v1.tar.gz.part01",
+          "bytes": 943718400,
+          "sha256": "d33482ce898678f56290ed8bda8fbe4c34f7153fceba630aec09cfc6d0e9e51c"
+        },
+        {
+          "asset": "osexpert-sol-full-v1.tar.gz.part02",
+          "bytes": 943718400,
+          "sha256": "c7ab48c6a95e7b617e2bd7227d97dd72652ee84f272b6be31e5d11c66c527e95"
+        },
+        {
+          "asset": "osexpert-sol-full-v1.tar.gz.part03",
+          "bytes": 943718400,
+          "sha256": "ae597142d5972a2edeb413abe7813224f723bb9dd4386c0b8a46ff871479eb91"
+        },
+        {
+          "asset": "osexpert-sol-full-v1.tar.gz.part04",
+          "bytes": 399254934,
+          "sha256": "002a21b2a6d0ac4b1612132657bfa5a86255e76f60881f0a531469b9de453b4d"
+        }
+      ]
+    },
+    {
+      "experiment": "osexpert-sol-harness-reliability-v1",
+      "asset": "osexpert-sol-harness-reliability-v1.tar.gz",
+      "bytes": 948973395,
+      "sha256": "0a0cfbb46a2afedf7e83a572f003e340186f37bf0511b3316a72a4f54f5aed0c",
+      "files": 9452,
+      "manifest": "experiments/manifests/osexpert-sol-harness-reliability-v1.json",
+      "parts": [
+        {
+          "asset": "osexpert-sol-harness-reliability-v1.tar.gz.part01",
+          "bytes": 943718400,
+          "sha256": "3e2ca55cd0a45b4603f055ab0a7eddbe9173f6afe879df1ebdcf65f16a022f6f"
+        },
+        {
+          "asset": "osexpert-sol-harness-reliability-v1.tar.gz.part02",
+          "bytes": 5254995,
+          "sha256": "7017968c102d85e16fc8a0ec46a25d6089b0020f8049dcd64590a76596dd34dc"
+        }
+      ]
+    },
+    {
+      "experiment": "osexpert-sol-harness-reliability-v1-analysis",
+      "asset": "osexpert-sol-harness-reliability-v1-analysis.tar.gz",
+      "bytes": 21535,
+      "sha256": "d702fe1b2ec565fa061d07c132379337ae357434adeb1a17f146ce09b576a3fd",
+      "files": 3,
+      "manifest": "experiments/manifests/osexpert-sol-harness-reliability-v1-analysis.json"
+    },
+    {
+      "experiment": "osexpert-sol-harness-repair-v2",
+      "asset": "osexpert-sol-harness-repair-v2.tar.gz",
+      "bytes": 160893386,
+      "sha256": "727892d2bae54519bc3b552cc0ca8ed0921df344d749683de58feb237239b643",
+      "files": 1733,
+      "manifest": "experiments/manifests/osexpert-sol-harness-repair-v2.json"
+    },
+    {
+      "experiment": "osexpert-sol-harness-repair-v2-analysis",
+      "asset": "osexpert-sol-harness-repair-v2-analysis.tar.gz",
+      "bytes": 4621,
+      "sha256": "04a9ec3247135f47975fccf20a4b8568580e34bce38be038b0de05ab708c8d1e",
+      "files": 2,
+      "manifest": "experiments/manifests/osexpert-sol-harness-repair-v2-analysis.json"
+    },
+    {
+      "experiment": "osexpert-sol-harness-repair-v3",
+      "asset": "osexpert-sol-harness-repair-v3.tar.gz",
+      "bytes": 533458000,
+      "sha256": "9d6e1eea7230c14cff62f9cc95c4ad362265667859294bb28a627546e1200c34",
+      "files": 5535,
+      "manifest": "experiments/manifests/osexpert-sol-harness-repair-v3.json"
+    },
+    {
+      "experiment": "osexpert-sol-harness-repair-v3-analysis",
+      "asset": "osexpert-sol-harness-repair-v3-analysis.tar.gz",
+      "bytes": 14159,
+      "sha256": "69cdd685944d7d2bb00277c4e6d2b2e2168b43c9dcb2a4025991ec0bb377debd",
+      "files": 5,
+      "manifest": "experiments/manifests/osexpert-sol-harness-repair-v3-analysis.json"
+    },
+    {
+      "experiment": "osexpert-sol-harness-repair-v4",
+      "asset": "osexpert-sol-harness-repair-v4.tar.gz",
+      "bytes": 162976925,
+      "sha256": "e6f9aa8011fcc4c2356413bc903d406134c549e1c0125401e4186c9c5a2112b1",
+      "files": 2215,
+      "manifest": "experiments/manifests/osexpert-sol-harness-repair-v4.json"
+    },
+    {
+      "experiment": "osexpert-sol-harness-repair-v4-analysis",
+      "asset": "osexpert-sol-harness-repair-v4-analysis.tar.gz",
+      "bytes": 205969,
+      "sha256": "dfd52afb4b15a96f7fddd8e3a5f9a4b8046d3278f53b91891f6568a5a66dc14c",
+      "files": 11,
+      "manifest": "experiments/manifests/osexpert-sol-harness-repair-v4-analysis.json"
+    },
+    {
+      "experiment": "osexpert-sol-harness-repair-v5",
+      "asset": "osexpert-sol-harness-repair-v5.tar.gz",
+      "bytes": 122591684,
+      "sha256": "d41eb377a073b8e4d200f8bf1834558fe25ed20280399e13332d54c2f737a2dc",
+      "files": 1850,
+      "manifest": "experiments/manifests/osexpert-sol-harness-repair-v5.json"
+    },
+    {
+      "experiment": "osexpert-sol-harness-repair-v5-analysis",
+      "asset": "osexpert-sol-harness-repair-v5-analysis.tar.gz",
+      "bytes": 17931,
+      "sha256": "373afa8f607656aaa5518956efdae8be2498b261788e36bae9b8c8de383b7a87",
+      "files": 5,
+      "manifest": "experiments/manifests/osexpert-sol-harness-repair-v5-analysis.json"
+    },
+    {
+      "experiment": "osexpert-sol-plain-control-analysis-v1",
+      "asset": "osexpert-sol-plain-control-analysis-v1.tar.gz",
+      "bytes": 180373,
+      "sha256": "d16deef60a01f11b49afbad5f3d7af414aa3de403f557b79220270c310d03f9e",
+      "files": 2,
+      "manifest": "experiments/manifests/osexpert-sol-plain-control-analysis-v1.json"
+    },
+    {
+      "experiment": "osexpert-sol-plain-control-v1",
+      "asset": "osexpert-sol-plain-control-v1.tar.gz",
+      "bytes": 234812389,
+      "sha256": "9ad4070a6a32e15a5e261d0bc162b4974d3da882026be6619484d180ea7548cf",
+      "files": 285,
+      "manifest": "experiments/manifests/osexpert-sol-plain-control-v1.json"
+    },
+    {
+      "experiment": "osexpert-sol-v7_1-pilot-analysis-v1",
+      "asset": "osexpert-sol-v7_1-pilot-analysis-v1.tar.gz",
+      "bytes": 72271244,
+      "sha256": "59102aa910f1c7be71bdbd1a8c0e59a88b36dc65db4ab81afada547b268c1135",
+      "files": 37,
+      "manifest": "experiments/manifests/osexpert-sol-v7_1-pilot-analysis-v1.json"
+    },
+    {
+      "experiment": "osexpert-sol-v7_1-pilot-v1",
+      "asset": "osexpert-sol-v7_1-pilot-v1.tar.gz",
+      "bytes": 328877955,
+      "sha256": "01f44bd0a12256b2cae610a849095f8b24612ba6e02f72d53748f91bd7d58ee3",
+      "files": 2432,
+      "manifest": "experiments/manifests/osexpert-sol-v7_1-pilot-v1.json"
+    },
+    {
+      "experiment": "osexpert-sol-v7_2-calc-t4-analysis-v1",
+      "asset": "osexpert-sol-v7_2-calc-t4-analysis-v1.tar.gz",
+      "bytes": 181085,
+      "sha256": "50a578f06df842e789317312034036af465755d7e988949c543a29d5fb4f1708",
+      "files": 2,
+      "manifest": "experiments/manifests/osexpert-sol-v7_2-calc-t4-analysis-v1.json"
+    },
+    {
+      "experiment": "osexpert-sol-v7_2-calc-t4-v1",
+      "asset": "osexpert-sol-v7_2-calc-t4-v1.tar.gz",
+      "bytes": 25154361,
+      "sha256": "431aa74b150a7cc28885b68287d5274c02a1fe4c0f9a251288ac5e309704e9f2",
+      "files": 537,
+      "manifest": "experiments/manifests/osexpert-sol-v7_2-calc-t4-v1.json"
+    },
+    {
+      "experiment": "osexpert-sol-v7_2-evidence-compact-writer-t2-analysis-v1",
+      "asset": "osexpert-sol-v7_2-evidence-compact-writer-t2-analysis-v1.tar.gz",
+      "bytes": 4385,
+      "sha256": "d2034a27567d2e2845134f22e5b5b07db0a891bd6db39ac39030f8f8864ed318",
+      "files": 2,
+      "manifest": "experiments/manifests/osexpert-sol-v7_2-evidence-compact-writer-t2-analysis-v1.json"
+    },
+    {
+      "experiment": "osexpert-sol-v7_2-evidence-compact-writer-t2-v1",
+      "asset": "osexpert-sol-v7_2-evidence-compact-writer-t2-v1.tar.gz",
+      "bytes": 58159303,
+      "sha256": "fcf4bd52423366b2d69cd4dd53741e11ce9b9ddb45be89cd4bf37511936ec197",
+      "files": 713,
+      "manifest": "experiments/manifests/osexpert-sol-v7_2-evidence-compact-writer-t2-v1.json"
+    },
+    {
+      "experiment": "osexpert-sol-v7_2-evidence-views-writer-t2-analysis-v1",
+      "asset": "osexpert-sol-v7_2-evidence-views-writer-t2-analysis-v1.tar.gz",
+      "bytes": 14298,
+      "sha256": "5a68f35c6592b9441432cb700ee668f2be2343e6b8bc415f47e0576b13e33779",
+      "files": 4,
+      "manifest": "experiments/manifests/osexpert-sol-v7_2-evidence-views-writer-t2-analysis-v1.json"
+    },
+    {
+      "experiment": "osexpert-sol-v7_2-evidence-views-writer-t2-v1",
+      "asset": "osexpert-sol-v7_2-evidence-views-writer-t2-v1.tar.gz",
+      "bytes": 55181265,
+      "sha256": "db0f1e367d75a8bf7ac00e411ed907f826927117f769ca9860b52b3b161989ca",
+      "files": 670,
+      "manifest": "experiments/manifests/osexpert-sol-v7_2-evidence-views-writer-t2-v1.json"
+    },
+    {
+      "experiment": "osexpert-sol-v7_2-evidence-writer-t2-analysis-v1",
+      "asset": "osexpert-sol-v7_2-evidence-writer-t2-analysis-v1.tar.gz",
+      "bytes": 4299,
+      "sha256": "7765d1b609fff665eeff46914ab0297974e483538e9e15e808237e962c066cd4",
+      "files": 2,
+      "manifest": "experiments/manifests/osexpert-sol-v7_2-evidence-writer-t2-analysis-v1.json"
+    },
+    {
+      "experiment": "osexpert-sol-v7_2-evidence-writer-t2-v1",
+      "asset": "osexpert-sol-v7_2-evidence-writer-t2-v1.tar.gz",
+      "bytes": 70156496,
+      "sha256": "6ee656905d937eda4d2a340ff3e9b9ecec6b305685ecde0be3ac5d0aa8eccb1d",
+      "files": 712,
+      "manifest": "experiments/manifests/osexpert-sol-v7_2-evidence-writer-t2-v1.json"
+    },
+    {
+      "experiment": "osexpert-sol-v7_2-nav-writer-t2-analysis-v1",
+      "asset": "osexpert-sol-v7_2-nav-writer-t2-analysis-v1.tar.gz",
+      "bytes": 8796,
+      "sha256": "872650510424046de0cc8d4025fa022ef747ff5381c98a084bd0a810cd2e8020",
+      "files": 4,
+      "manifest": "experiments/manifests/osexpert-sol-v7_2-nav-writer-t2-analysis-v1.json"
+    },
+    {
+      "experiment": "osexpert-sol-v7_2-nav-writer-t2-v1",
+      "asset": "osexpert-sol-v7_2-nav-writer-t2-v1.tar.gz",
+      "bytes": 62246975,
+      "sha256": "120bb688660bfcceb9b57cde30cac804ccf096aa05a8036146c6454a845613e2",
+      "files": 673,
+      "manifest": "experiments/manifests/osexpert-sol-v7_2-nav-writer-t2-v1.json"
+    },
+    {
+      "experiment": "osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error",
+      "asset": "osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error.tar.gz",
+      "bytes": 1898836,
+      "sha256": "dbe95fe319f775cff9686fc8c6d830b16cba9e767761b4b0e298ef4bd700bbef",
+      "files": 66,
+      "manifest": "experiments/manifests/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error.json"
+    },
+    {
+      "experiment": "osexpert-sol-writer-t2-factorial-v1",
+      "asset": "osexpert-sol-writer-t2-factorial-v1.tar.gz",
+      "bytes": 213422780,
+      "sha256": "95deb7e8550de3d43ec7fafc78c50bc72eb153ba2b76039add7a5c6dffc05d63",
+      "files": 2797,
+      "manifest": "experiments/manifests/osexpert-sol-writer-t2-factorial-v1.json"
+    },
+    {
+      "experiment": "osexpert-sol-writer-t2-factorial-v1-analysis",
+      "asset": "osexpert-sol-writer-t2-factorial-v1-analysis.tar.gz",
+      "bytes": 40238,
+      "sha256": "e333e8dbe5613d2d08c1c76d275378dbdde5f55c4b2b27432cf1d5e21fa94804",
+      "files": 9,
+      "manifest": "experiments/manifests/osexpert-sol-writer-t2-factorial-v1-analysis.json"
+    }
+  ]
+}

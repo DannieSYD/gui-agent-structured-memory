@@ -1,0 +1,758 @@
+{
+  "state": "finished",
+  "processed": 3,
+  "planned": 3,
+  "wall_seconds": 1611.0818670300068,
+  "results": [
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T4",
+      "status": "completed",
+      "score": 1.0,
+      "model": "gpt-6.1-sol",
+      "native_grader_changed": false,
+      "settings": {
+        "model": "gpt-6.1-sol",
+        "max_iterations": 75,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "additional_retries": 10,
+        "reasoning_effort": "medium",
+        "service_tier": "default",
+        "task_wall_deadline": null,
+        "desktop_step_limit": null,
+        "maximum_parallel_tasks": 1,
+        "experience_library": null
+      },
+      "inference_status": "completed",
+      "agent_error": null,
+      "model_requests": 75,
+      "physical_attempts": 75,
+      "desktop_batches": 46,
+      "fatal_api_error": null,
+      "prediction": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: layout: Every sentence split after three words with a tab and right tab stop at text margin, preserving source text. [bind_target is required for fixed view main, not every original required view has sufficient evidence]; table: Empty seven column five row table follows all text. [bind_target is required for fixed view main, not every original required view has sufficient evidence]",
+      "model_verification": {
+        "status": "ended_with_unverified_requirements",
+        "requirements": [
+          {
+            "node_id": "layout",
+            "requirement_id": "goal",
+            "proposition": "Split sentences using right aligned tab stops",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "table",
+            "requirement_id": "goal",
+            "proposition": "Append empty seven by five table",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "layout",
+            "proposition": "Every sentence split after three words with a tab and right tab stop at text margin, preserving source text.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "bind_target is required for fixed view main",
+              "not every original required view has sufficient evidence"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "Empty seven column five row table follows all text.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "bind_target is required for fixed view main",
+              "not every original required view has sufficient evidence"
+            ]
+          },
+          {
+            "node_id": "page_settings_inspection",
+            "requirement_id": "goal",
+            "proposition": "Inspect page geometry through working dialog navigation",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "geometry_retry",
+            "requirement_id": "goal",
+            "proposition": "Resolve Page tab navigation and inspect dimensions",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          }
+        ],
+        "unverified_requirements": [
+          {
+            "node_id": "task",
+            "requirement_id": "layout",
+            "proposition": "Every sentence split after three words with a tab and right tab stop at text margin, preserving source text.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "bind_target is required for fixed view main",
+              "not every original required view has sufficient evidence"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "Empty seven column five row table follows all text.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "bind_target is required for fixed view main",
+              "not every original required view has sufficient evidence"
+            ]
+          }
+        ],
+        "unresolved_reviews": [],
+        "user_visible_text": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: layout: Every sentence split after three words with a tab and right tab stop at text margin, preserving source text. [bind_target is required for fixed view main, not every original required view has sufficient evidence]; table: Empty seven column five row table follows all text. [bind_target is required for fixed view main, not every original required view has sufficient evidence]",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false
+      },
+      "terminal_executed": true,
+      "finish_receipt": {
+        "summary": "The saved document shows all ten sentences split after the first three words using tabs, with the remaining text right-aligned, and an empty 7-column × 5-row table after the text. Both child outcomes were visually verified. Full root-level verification remains incomplete because required evidence bindings were not established.",
+        "state_version": 14,
+        "facts_digest": "61204f3a0eec8d7f547698e699167573b75762451509d0402f8eb8fc181df2fb",
+        "status": "ended_with_unverified_requirements",
+        "requirements": [
+          {
+            "node_id": "layout",
+            "requirement_id": "goal",
+            "proposition": "Split sentences using right aligned tab stops",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "table",
+            "requirement_id": "goal",
+            "proposition": "Append empty seven by five table",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "layout",
+            "proposition": "Every sentence split after three words with a tab and right tab stop at text margin, preserving source text.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "bind_target is required for fixed view main",
+              "not every original required view has sufficient evidence"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "Empty seven column five row table follows all text.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "bind_target is required for fixed view main",
+              "not every original required view has sufficient evidence"
+            ]
+          },
+          {
+            "node_id": "page_settings_inspection",
+            "requirement_id": "goal",
+            "proposition": "Inspect page geometry through working dialog navigation",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "geometry_retry",
+            "requirement_id": "goal",
+            "proposition": "Resolve Page tab navigation and inspect dimensions",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          }
+        ],
+        "unverified_requirements": [
+          {
+            "node_id": "task",
+            "requirement_id": "layout",
+            "proposition": "Every sentence split after three words with a tab and right tab stop at text margin, preserving source text.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "bind_target is required for fixed view main",
+              "not every original required view has sufficient evidence"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "Empty seven column five row table follows all text.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "bind_target is required for fixed view main",
+              "not every original required view has sufficient evidence"
+            ]
+          }
+        ],
+        "unresolved_reviews": [],
+        "user_visible_text": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: layout: Every sentence split after three words with a tab and right tab stop at text margin, preserving source text. [bind_target is required for fixed view main, not every original required view has sufficient evidence]; table: Empty seven column five row table follows all text. [bind_target is required for fixed view main, not every original required view has sufficient evidence]",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false,
+        "meaning": "ending does not certify unresolved requirements"
+      },
+      "claim_assurance_counts": {
+        "M": 4,
+        "P": 0
+      },
+      "model_stop_reason": "evidence_limit",
+      "terminal_control": "DONE",
+      "wall_seconds": 573.662,
+      "budget_delta": {
+        "physical_attempts": 75,
+        "known_usage_cost_upper_usd": 1.0904262,
+        "unknown_usage_attempts": 0,
+        "inflight_reservations": 0,
+        "cost_exposure_upper_usd": 1.0904262,
+        "input_tokens_known": 751373,
+        "output_tokens_known": 9588
+      },
+      "arm": "new",
+      "repeat": 1,
+      "memory_version": "v7.2-compact-repair-calc",
+      "experience_version": "writer-regex-v3",
+      "task_memory_turns": 17
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T4",
+      "status": "completed",
+      "score": 0.0,
+      "model": "gpt-6.1-sol",
+      "native_grader_changed": false,
+      "settings": {
+        "model": "gpt-6.1-sol",
+        "max_iterations": 75,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "additional_retries": 10,
+        "reasoning_effort": "medium",
+        "service_tier": "default",
+        "task_wall_deadline": null,
+        "desktop_step_limit": null,
+        "maximum_parallel_tasks": 1,
+        "experience_library": null
+      },
+      "inference_status": "completed",
+      "agent_error": null,
+      "model_requests": 75,
+      "physical_attempts": 75,
+      "desktop_batches": 47,
+      "fatal_api_error": null,
+      "prediction": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Format original sentences using right tab stops [unassessed or invalidated requirement]; goal: Append empty seven by five table [unassessed or invalidated requirement]; layout: Each sentence preserves original text with a tab after three words and a right-aligned tab at the text right margin. [unassessed or invalidated requirement]; table: Empty seven column five row table follows all original text. [unassessed or invalidated requirement]",
+      "model_verification": {
+        "status": "ended_with_unverified_requirements",
+        "requirements": [
+          {
+            "node_id": "layout",
+            "requirement_id": "goal",
+            "proposition": "Format original sentences using right tab stops",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "table",
+            "requirement_id": "goal",
+            "proposition": "Append empty seven by five table",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "layout",
+            "proposition": "Each sentence preserves original text with a tab after three words and a right-aligned tab at the text right margin.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "Empty seven column five row table follows all original text.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          }
+        ],
+        "unverified_requirements": [
+          {
+            "node_id": "layout",
+            "requirement_id": "goal",
+            "proposition": "Format original sentences using right tab stops",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "table",
+            "requirement_id": "goal",
+            "proposition": "Append empty seven by five table",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "layout",
+            "proposition": "Each sentence preserves original text with a tab after three words and a right-aligned tab at the text right margin.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "Empty seven column five row table follows all original text.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          }
+        ],
+        "unresolved_reviews": [],
+        "user_visible_text": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Format original sentences using right tab stops [unassessed or invalidated requirement]; goal: Append empty seven by five table [unassessed or invalidated requirement]; layout: Each sentence preserves original text with a tab after three words and a right-aligned tab at the text right margin. [unassessed or invalidated requirement]; table: Empty seven column five row table follows all original text. [unassessed or invalidated requirement]",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false
+      },
+      "terminal_executed": true,
+      "finish_receipt": {
+        "summary": "The document was saved, but the requested result is incomplete. The visible sentence remainders are not consistently right-aligned, and the empty 7-column by 5-row table has not been added. Neither original requirement has been verified as complete.",
+        "state_version": 15,
+        "facts_digest": "812a4c7cdb49c69da0aa6bfdebf13aea941dad3344dbc00d26a68a0692de5017",
+        "status": "ended_with_unverified_requirements",
+        "requirements": [
+          {
+            "node_id": "layout",
+            "requirement_id": "goal",
+            "proposition": "Format original sentences using right tab stops",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "table",
+            "requirement_id": "goal",
+            "proposition": "Append empty seven by five table",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "layout",
+            "proposition": "Each sentence preserves original text with a tab after three words and a right-aligned tab at the text right margin.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "Empty seven column five row table follows all original text.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          }
+        ],
+        "unverified_requirements": [
+          {
+            "node_id": "layout",
+            "requirement_id": "goal",
+            "proposition": "Format original sentences using right tab stops",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "table",
+            "requirement_id": "goal",
+            "proposition": "Append empty seven by five table",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "layout",
+            "proposition": "Each sentence preserves original text with a tab after three words and a right-aligned tab at the text right margin.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "Empty seven column five row table follows all original text.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          }
+        ],
+        "unresolved_reviews": [],
+        "user_visible_text": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Format original sentences using right tab stops [unassessed or invalidated requirement]; goal: Append empty seven by five table [unassessed or invalidated requirement]; layout: Each sentence preserves original text with a tab after three words and a right-aligned tab at the text right margin. [unassessed or invalidated requirement]; table: Empty seven column five row table follows all original text. [unassessed or invalidated requirement]",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false,
+        "meaning": "ending does not certify unresolved requirements"
+      },
+      "claim_assurance_counts": {
+        "M": 0,
+        "P": 0
+      },
+      "model_stop_reason": "budget_limit",
+      "terminal_control": "DONE",
+      "wall_seconds": 498.595,
+      "budget_delta": {
+        "physical_attempts": 75,
+        "known_usage_cost_upper_usd": 0.9240135,
+        "unknown_usage_attempts": 0,
+        "inflight_reservations": 0,
+        "cost_exposure_upper_usd": 0.9240135,
+        "input_tokens_known": 702406,
+        "output_tokens_known": 6934
+      },
+      "arm": "new",
+      "repeat": 2,
+      "memory_version": "v7.2-compact-repair-calc",
+      "experience_version": "writer-regex-v3",
+      "task_memory_turns": 12
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T4",
+      "status": "completed",
+      "score": 0.0,
+      "model": "gpt-6.1-sol",
+      "native_grader_changed": false,
+      "settings": {
+        "model": "gpt-6.1-sol",
+        "max_iterations": 75,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "additional_retries": 10,
+        "reasoning_effort": "medium",
+        "service_tier": "default",
+        "task_wall_deadline": null,
+        "desktop_step_limit": null,
+        "maximum_parallel_tasks": 1,
+        "experience_library": null
+      },
+      "inference_status": "completed",
+      "agent_error": null,
+      "model_requests": 73,
+      "physical_attempts": 73,
+      "desktop_batches": 41,
+      "fatal_api_error": null,
+      "prediction": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Split sentence layout with right tab stops preserving original text [unassessed or invalidated requirement]; goal: Append empty seven-column five-row table after text [unassessed or invalidated requirement]; layout: Preserve sentence text with a tab after the first three words and a right-aligned tab at the right text margin. [unassessed or invalidated requirement]; table: An empty seven-column five-row table follows all original text. [unassessed or invalidated requirement]; goal: Insert requested empty table independently of text alignment [unassessed or invalidated requirement]",
+      "model_verification": {
+        "status": "ended_with_unverified_requirements",
+        "requirements": [
+          {
+            "node_id": "layout",
+            "requirement_id": "goal",
+            "proposition": "Split sentence layout with right tab stops preserving original text",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "table",
+            "requirement_id": "goal",
+            "proposition": "Append empty seven-column five-row table after text",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "layout",
+            "proposition": "Preserve sentence text with a tab after the first three words and a right-aligned tab at the right text margin.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "An empty seven-column five-row table follows all original text.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "append",
+            "requirement_id": "goal",
+            "proposition": "Insert requested empty table independently of text alignment",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          }
+        ],
+        "unverified_requirements": [
+          {
+            "node_id": "layout",
+            "requirement_id": "goal",
+            "proposition": "Split sentence layout with right tab stops preserving original text",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "table",
+            "requirement_id": "goal",
+            "proposition": "Append empty seven-column five-row table after text",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "layout",
+            "proposition": "Preserve sentence text with a tab after the first three words and a right-aligned tab at the right text margin.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "An empty seven-column five-row table follows all original text.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "append",
+            "requirement_id": "goal",
+            "proposition": "Insert requested empty table independently of text alignment",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          }
+        ],
+        "unresolved_reviews": [],
+        "user_visible_text": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Split sentence layout with right tab stops preserving original text [unassessed or invalidated requirement]; goal: Append empty seven-column five-row table after text [unassessed or invalidated requirement]; layout: Preserve sentence text with a tab after the first three words and a right-aligned tab at the right text margin. [unassessed or invalidated requirement]; table: An empty seven-column five-row table follows all original text. [unassessed or invalidated requirement]; goal: Insert requested empty table independently of text alignment [unassessed or invalidated requirement]",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false
+      },
+      "terminal_executed": true,
+      "finish_receipt": {
+        "summary": "The saved document visibly contains an empty 7-column by 5-row table after the text. The requested sentence alignment is incomplete: several separators remain spaces and the remaining sentence text is not right-aligned. Formal verification was not completed.",
+        "state_version": 16,
+        "facts_digest": "b52e1c9b9b4d358a96ebd3b1bf5851d7c58a6c593f6a290c828e868ab7dd409b",
+        "status": "ended_with_unverified_requirements",
+        "requirements": [
+          {
+            "node_id": "layout",
+            "requirement_id": "goal",
+            "proposition": "Split sentence layout with right tab stops preserving original text",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "table",
+            "requirement_id": "goal",
+            "proposition": "Append empty seven-column five-row table after text",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "layout",
+            "proposition": "Preserve sentence text with a tab after the first three words and a right-aligned tab at the right text margin.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "An empty seven-column five-row table follows all original text.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "append",
+            "requirement_id": "goal",
+            "proposition": "Insert requested empty table independently of text alignment",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          }
+        ],
+        "unverified_requirements": [
+          {
+            "node_id": "layout",
+            "requirement_id": "goal",
+            "proposition": "Split sentence layout with right tab stops preserving original text",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "table",
+            "requirement_id": "goal",
+            "proposition": "Append empty seven-column five-row table after text",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "layout",
+            "proposition": "Preserve sentence text with a tab after the first three words and a right-aligned tab at the right text margin.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "table",
+            "proposition": "An empty seven-column five-row table follows all original text.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "append",
+            "requirement_id": "goal",
+            "proposition": "Insert requested empty table independently of text alignment",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          }
+        ],
+        "unresolved_reviews": [],
+        "user_visible_text": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Split sentence layout with right tab stops preserving original text [unassessed or invalidated requirement]; goal: Append empty seven-column five-row table after text [unassessed or invalidated requirement]; layout: Preserve sentence text with a tab after the first three words and a right-aligned tab at the right text margin. [unassessed or invalidated requirement]; table: An empty seven-column five-row table follows all original text. [unassessed or invalidated requirement]; goal: Insert requested empty table independently of text alignment [unassessed or invalidated requirement]",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false,
+        "meaning": "ending does not certify unresolved requirements"
+      },
+      "claim_assurance_counts": {
+        "M": 0,
+        "P": 0
+      },
+      "model_stop_reason": "budget_limit",
+      "terminal_control": "DONE",
+      "wall_seconds": 506.56,
+      "budget_delta": {
+        "physical_attempts": 73,
+        "known_usage_cost_upper_usd": 0.9762392,
+        "unknown_usage_attempts": 0,
+        "inflight_reservations": 0,
+        "cost_exposure_upper_usd": 0.9762392,
+        "input_tokens_known": 707575,
+        "output_tokens_known": 9112
+      },
+      "arm": "new",
+      "repeat": 3,
+      "memory_version": "v7.2-compact-repair-calc",
+      "experience_version": "writer-regex-v3",
+      "task_memory_turns": 16
+    }
+  ],
+  "old_control_reference": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-harness-repair-v3"
+}

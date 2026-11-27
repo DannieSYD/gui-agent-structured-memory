@@ -1,0 +1,40 @@
+{
+  "task": "control/libreoffice_impress/libreoffice_impress_T2",
+  "original_task": "libreoffice_impress/libreoffice_impress_T2",
+  "variant": "control",
+  "fold": "development",
+  "audit_exclusion": null,
+  "instruction": "Set the background color to yellow for any slide that contains one or more images of real people, and set the title of slide 2 as \"Let's start\". Set the color of titles in slides 2, 3, and 5 as black(000000) and underline them.",
+  "score": 1.0,
+  "setup_seconds": 29.7745,
+  "lesson_ids": [],
+  "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+  "prediction": "Done",
+  "steps": 27,
+  "usage": {
+    "total": {
+      "prompt_tokens": 1547093,
+      "completion_tokens": 8211,
+      "total_tokens": 1555304,
+      "prompt_tokens_details": {
+        "cached_tokens": 1454080
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6165
+      },
+      "cached_tokens": 1454080
+    }
+  },
+  "agent_error": null,
+  "api": {
+    "requests": 31,
+    "attempts": 31,
+    "seconds": 546.1463,
+    "http_seconds": 546.005,
+    "retry_wait_seconds": 0.1413
+  },
+  "desktop_seconds": 103.9799,
+  "status": "completed",
+  "grading_seconds": 5.0315,
+  "seconds": 685.92
+}

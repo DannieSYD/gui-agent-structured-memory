@@ -1,0 +1,139 @@
+{
+  "task": "evolved/libreoffice_impress/libreoffice_impress_T4",
+  "fold": "development",
+  "summary": {
+    "task": "evolved/libreoffice_impress/libreoffice_impress_T4",
+    "original_task": "libreoffice_impress/libreoffice_impress_T4",
+    "variant": "evolved",
+    "fold": "development",
+    "audit_exclusion": null,
+    "instruction": "Align the first top textbox on slide 3 to the right, on slide 4 to the center, and on slide 5 to the left. Ensure that the alignment is applied correctly to each respective slide. Then, change the biggest real plant picture’s height to 5.00″ and 12.00″ on slides 3 and 5, respectively.",
+    "score": 0.0,
+    "setup_seconds": 22.6627,
+    "lesson_ids": [
+      "pyautogui_method_limits",
+      "impress_tab_select_objects",
+      "save_finish_zoom_once"
+    ],
+    "system_prompt_sha256": "886804558bc467e85143d783ce51c8773a7ddb8c7160fe4e6c27daf8a2589173",
+    "prediction": "Error: Unable to get response from the server.",
+    "steps": 39,
+    "usage": {
+      "total": {
+        "prompt_tokens": 2668450,
+        "completion_tokens": 12013,
+        "total_tokens": 2680463,
+        "prompt_tokens_details": {
+          "cached_tokens": 2536448
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 10001
+        },
+        "cached_tokens": 2536448
+      }
+    },
+    "agent_error": "Task rollout time budget exhausted",
+    "api": {
+      "requests": 40,
+      "attempts": 40,
+      "seconds": 777.522,
+      "http_seconds": 774.8458,
+      "retry_wait_seconds": 2.6762
+    },
+    "desktop_seconds": 124.8062,
+    "status": "budget_exhausted",
+    "grading_seconds": 2.5994,
+    "seconds": 928.53
+  },
+  "native_components": [
+    {
+      "function": "compare_pptx_files",
+      "score": 0.0
+    },
+    {
+      "function": "compare_pptx_files",
+      "score": 0.0
+    }
+  ],
+  "five_requested_property_checks": [
+    {
+      "slide": 3,
+      "property": "alignment",
+      "candidate": [
+        "RIGHT",
+        "RIGHT"
+      ],
+      "gold": [
+        "RIGHT",
+        "RIGHT"
+      ],
+      "matches_gold": true
+    },
+    {
+      "slide": 4,
+      "property": "alignment",
+      "candidate": [
+        "CENTER",
+        "CENTER"
+      ],
+      "gold": [
+        "CENTER",
+        "CENTER"
+      ],
+      "matches_gold": true
+    },
+    {
+      "slide": 5,
+      "property": "alignment",
+      "candidate": [
+        "LEFT",
+        "LEFT",
+        "LEFT"
+      ],
+      "gold": [
+        "LEFT",
+        "LEFT",
+        "LEFT"
+      ],
+      "matches_gold": true
+    },
+    {
+      "slide": 3,
+      "property": "height",
+      "candidate": 4572000,
+      "gold": 4572000,
+      "matches_gold": true
+    },
+    {
+      "slide": 5,
+      "property": "height",
+      "candidate": 10286280,
+      "gold": 10972800,
+      "matches_gold": false
+    }
+  ],
+  "picture_height_changes_from_input": [
+    {
+      "slide": 3,
+      "shape": "Google Shape;130;p16",
+      "before_inches": 5.9145669291338585,
+      "after_inches": 5.0,
+      "delta_inches": -0.9145669291338583
+    }
+  ],
+  "scope": "Five requested properties, not complete visual equivalence; slide3 photo target identified by its embedded real-plant image, despite auto-shape storage.",
+  "failed_tool_calls": 0,
+  "no_action_length_responses": 0,
+  "http_status_counts": {
+    "200": 39,
+    "transport_error": 1
+  },
+  "done_called": false,
+  "last_screenshot": {
+    "path": "runs/osexpert-self-evolve-paired-v1/evolved/libreoffice_impress/libreoffice_impress_T4/0039.png",
+    "sha256": "a883decd0fbf577c7d5e7f319084abf6b47c675e2f8f736d560aa2840b196262",
+    "visually_observed_selected_shape": "Google Shape;162;p18",
+    "description": "Slide5 supporting-caption text box selected, rather than target plant picture."
+  },
+  "interpretation": "Native zero retained: four of five requested properties correct, slide5 plant photo remains 11.2492 rather than12in. Same-run control satisfies all five and scores1 with DONE, forming a development regression. See impress_t4_pair_verification.json."
+}

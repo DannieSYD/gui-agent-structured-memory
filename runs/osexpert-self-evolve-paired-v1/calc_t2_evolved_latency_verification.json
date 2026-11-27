@@ -1,0 +1,119 @@
+{
+  "task": "evolved/libreoffice_calc/libreoffice_calc_T2",
+  "audit_exclusion_declared_before_run": "sheet_print requires absent CSV artifacts",
+  "included_in_primary": false,
+  "summary": {
+    "task": "evolved/libreoffice_calc/libreoffice_calc_T2",
+    "original_task": "libreoffice_calc/libreoffice_calc_T2",
+    "variant": "evolved",
+    "fold": "transfer",
+    "audit_exclusion": "sheet_print requires absent CSV artifacts",
+    "instruction": "Work out the monthly total sales in a new row called “Total” and then create a line chart to show the results (x-axis be Months). At the same time, format the newly calculated “Total” values to 2 decimal places in the original value cells without adding a thousands separator. And highlight the highest calculated result with green (#00ff00) font.",
+    "score": 0.0,
+    "setup_seconds": 21.4565,
+    "lesson_ids": [
+      "pyautogui_method_limits",
+      "calc_hide_rows_safely",
+      "save_finish_zoom_once"
+    ],
+    "system_prompt_sha256": "4131e1d41954438696aa25b29a42a07be6b8833eccd1ccc79a73a5e72089e786",
+    "prediction": "Error: Unable to get response from the server.",
+    "steps": 5,
+    "usage": {
+      "total": {
+        "prompt_tokens": 104033,
+        "completion_tokens": 25386,
+        "total_tokens": 129419,
+        "completion_tokens_details": {
+          "reasoning_tokens": 24591
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 70144
+        },
+        "cached_tokens": 70144
+      }
+    },
+    "agent_error": "Task rollout time budget exhausted",
+    "api": {
+      "requests": 12,
+      "attempts": 12,
+      "seconds": 870.4462,
+      "http_seconds": 867.9692,
+      "retry_wait_seconds": 2.4769
+    },
+    "desktop_seconds": 31.8556,
+    "status": "budget_exhausted",
+    "grading_seconds": 1.6463,
+    "seconds": 925.61
+  },
+  "native_components": [
+    {
+      "function": "compare_table",
+      "score": 0.0
+    }
+  ],
+  "no_action_truncations": [
+    {
+      "request": 1,
+      "seconds": 130.5958,
+      "finish_reason": "length",
+      "tool_calls": 0,
+      "content_characters": 0,
+      "completion_tokens": 4096,
+      "reasoning_tokens": 4096
+    },
+    {
+      "request": 2,
+      "seconds": 132.5369,
+      "finish_reason": "length",
+      "tool_calls": 0,
+      "content_characters": 0,
+      "completion_tokens": 4096,
+      "reasoning_tokens": 4096
+    },
+    {
+      "request": 4,
+      "seconds": 142.7634,
+      "finish_reason": "length",
+      "tool_calls": 0,
+      "content_characters": 0,
+      "completion_tokens": 4096,
+      "reasoning_tokens": 4096
+    },
+    {
+      "request": 6,
+      "seconds": 138.3793,
+      "finish_reason": "length",
+      "tool_calls": 0,
+      "content_characters": 0,
+      "completion_tokens": 4096,
+      "reasoning_tokens": 4096
+    },
+    {
+      "request": 8,
+      "seconds": 121.7593,
+      "finish_reason": "length",
+      "tool_calls": 0,
+      "content_characters": 0,
+      "completion_tokens": 4096,
+      "reasoning_tokens": 4096
+    },
+    {
+      "request": 10,
+      "seconds": 144.1386,
+      "finish_reason": "length",
+      "tool_calls": 0,
+      "content_characters": 0,
+      "completion_tokens": 4096,
+      "reasoning_tokens": 4096
+    }
+  ],
+  "their_request_seconds": 810.1732999999999,
+  "fraction_of_rollout_budget": 0.9001925555555554,
+  "http_status_counts": {
+    "200": 11,
+    "transport_error": 1
+  },
+  "failed_tool_calls": 0,
+  "interpretation": "Retain released raw zero and full costs; excluded from primary by frozen missing-CSV rule. Six successful HTTP responses exhaust 4096 reasoning tokens each before any tool call. This is request-wall evidence, not a decomposition of server queue/prefill/generation or a valid model-success label."
+}

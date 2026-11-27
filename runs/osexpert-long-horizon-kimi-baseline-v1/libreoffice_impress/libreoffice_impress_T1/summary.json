@@ -1,0 +1,34 @@
+{
+  "task": "libreoffice_impress/libreoffice_impress_T1",
+  "instruction": "Please make the background blue on all my slides. I was stuck by finding the entrance to do that for a while, could you show me where to change it and apply it across the whole deck? Could you help me add the slide transition \u201cdissolve\u201d to my first page?",
+  "score": 1.0,
+  "setup_seconds": 27.9984,
+  "prediction": "Error: Unable to get response from the server.",
+  "steps": 26,
+  "usage": {
+    "total": {
+      "prompt_tokens": 1248403,
+      "completion_tokens": 14150,
+      "total_tokens": 1262553,
+      "prompt_tokens_details": {
+        "cached_tokens": 1162752
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 12319
+      },
+      "cached_tokens": 1162752
+    }
+  },
+  "agent_error": "Task rollout time budget exhausted",
+  "api": {
+    "requests": 28,
+    "attempts": 28,
+    "seconds": 778.1157,
+    "http_seconds": 774.3653,
+    "retry_wait_seconds": 3.7504
+  },
+  "desktop_seconds": 125.2382,
+  "status": "budget_exhausted",
+  "grading_seconds": 2.114,
+  "seconds": 934.04
+}

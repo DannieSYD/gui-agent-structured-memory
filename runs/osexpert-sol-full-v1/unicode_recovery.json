@@ -1,0 +1,12 @@
+{
+  "source_sha256": {
+    "desktop_sol_full_eval.py": "a75dcac354ca88a67b28010dcb5396937599acb4eeb7294ac5bbb0c7dcf80c4d",
+    "desktop_sol_computer.py": "b6b005cabb5d73261754cc9b65d2b23ae40ae6ee690f1ad874a21df3de1dcc21"
+  },
+  "resumed_at_epoch": 1794193051.961896,
+  "retried_tasks": [
+    "libreoffice_writer/libreoffice_writer_T5",
+    "libreoffice_writer/libreoffice_writer_T6",
+    "libreoffice_writer/libreoffice_writer_T8"
+  ]
+}

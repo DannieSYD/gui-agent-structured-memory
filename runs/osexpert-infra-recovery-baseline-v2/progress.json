@@ -1,0 +1,15 @@
+{
+  "state": "finished",
+  "current_task": null,
+  "finished": 9,
+  "total": 9,
+  "remaining_task_names": [],
+  "wall_seconds": 6484.71,
+  "metrics": {
+    "processed": 9,
+    "valid": 9,
+    "passed": 3,
+    "infrastructure_errors": 0,
+    "missing_graders": 0
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "control": {
+    "image_shape": [
+      894,
+      530,
+      3
+    ],
+    "horizontal_mirror_ssim": 0.9852910930331626,
+    "rgb_sha256": "8c6fc1ba3b564ff25e5a2266bc667520c64cfb7f58b5c9f161584bfad5525d2a",
+    "native_components": [
+      {
+        "function": "check_file_exists_and_structure_sim",
+        "score": 0.0
+      },
+      {
+        "function": "check_image_mirror",
+        "score": 0.0
+      }
+    ]
+  },
+  "evolved": {
+    "image_shape": [
+      894,
+      530,
+      3
+    ],
+    "horizontal_mirror_ssim": 0.9852910930331626,
+    "rgb_sha256": "8c6fc1ba3b564ff25e5a2266bc667520c64cfb7f58b5c9f161584bfad5525d2a",
+    "native_components": [
+      {
+        "function": "check_file_exists_and_structure_sim",
+        "score": 0.0
+      },
+      {
+        "function": "check_image_mirror",
+        "score": 0.0
+      }
+    ]
+  }
+}

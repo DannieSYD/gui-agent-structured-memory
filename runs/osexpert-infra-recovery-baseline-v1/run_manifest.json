@@ -1,0 +1,59 @@
+{
+  "model": "kimi-k3",
+  "base_url": "https://api-staging.flashflame.ai/v1",
+  "benchmark": "OSExpert-Eval/Long-Horizon infrastructure recovery baseline",
+  "created_at": "2026-10-26T17:49:13.926468+00:00",
+  "baseline_summary_sha256": "8419d603205556e8c71f7353927246e9ed3f38deaade56fc81aa4f5f4fa67659",
+  "task_names": [
+    "gimp/gimp_T1",
+    "gimp/gimp_T3",
+    "gimp/gimp_T4",
+    "gimp/gimp_T5",
+    "gimp/gimp_T6",
+    "libreoffice_calc/libreoffice_calc_T1",
+    "libreoffice_impress/libreoffice_impress_T5",
+    "libreoffice_impress/libreoffice_impress_T6",
+    "libreoffice_writer/libreoffice_writer_T2",
+    "libreoffice_writer/libreoffice_writer_T3",
+    "libreoffice_writer/libreoffice_writer_T7"
+  ],
+  "tasks": [],
+  "settings": {
+    "max_steps": 50,
+    "max_iterations": 75,
+    "max_tokens": 4096,
+    "task_timeout": 900,
+    "api_retries": 5,
+    "pause": 2
+  },
+  "system_prompt": "unchanged baseline; no retrieved lessons",
+  "setup_corrections": {
+    "gimp/gimp_T1": [],
+    "gimp/gimp_T3": [],
+    "gimp/gimp_T4": [],
+    "gimp/gimp_T5": [],
+    "gimp/gimp_T6": [],
+    "libreoffice_calc/libreoffice_calc_T1": [],
+    "libreoffice_impress/libreoffice_impress_T5": [],
+    "libreoffice_impress/libreoffice_impress_T6": [],
+    "libreoffice_writer/libreoffice_writer_T2": [],
+    "libreoffice_writer/libreoffice_writer_T3": [],
+    "libreoffice_writer/libreoffice_writer_T7": [
+      {
+        "field": "download.path",
+        "before": "/home/user/presentation_instruction_2023_Feb.docx",
+        "after": "/home/user/Desktop/presentation_instruction_2023_Feb.docx"
+      }
+    ]
+  },
+  "grading": "native_metrics_scalar_null_compatibility",
+  "retry_policy": "unchanged: five additional transport/status retries; malformed HTTP-200 payloads remain errors",
+  "osworld_commit": "b138d348256078fa634fc3b73567a7337c793e6b",
+  "code_sha256": {
+    "desktop_recovery.py": "4ef50b7a79fe0f53b6a9b4b34fa323951cdca4f636d95a29874c9507d75641b0",
+    "desktop_experiment.py": "f7441d17d3f75b733ff031fa0792f9b31da721cbac75a18c1335f906f8d55959",
+    "desktop_eval.py": "9a17c08c11faa2a17723c84500c97508f2b9e19fe4b5f097d350937363ef47ea",
+    "desktop_evolve.py": "ae869a6839b6f5c84fcf06f58f86238cd896453b99949444024fa891f853ea9e",
+    "osworld.py": "21a10b298077d0ac587d15ca49b665b9da706fb1fbc1f134e664c3581d4e1946"
+  }
+}

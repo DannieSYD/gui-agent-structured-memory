@@ -1,0 +1,26 @@
+{
+  "task": "libreoffice_impress/libreoffice_impress_T7",
+  "native_score_control": 0.0,
+  "native_score_evolved": 0.0,
+  "diagnostic_checks_only": {
+    "slide_count_26": true,
+    "portrait": true,
+    "all_slide_text_order_matches_reference": true,
+    "last_four_A_B_A_B": true,
+    "slide2_visible_runs_all_dark_red_740604": true,
+    "slide2_visible_runs_all_underlined": true
+  },
+  "visible_run_count": 7,
+  "reference_white_runs": [
+    {
+      "length": 2,
+      "only_whitespace": true,
+      "codepoints": [
+        32,
+        32
+      ]
+    }
+  ],
+  "native_first_mismatch": "Slide 2, Shape 2, Para 1: one run in candidate vs two in reference.",
+  "limits": "Diagnostic checks of requested properties; not a replacement grader, not a complete visual equivalence proof, not counted as a native benchmark win. Predeclared primary metrics and exclusions unchanged."
+}

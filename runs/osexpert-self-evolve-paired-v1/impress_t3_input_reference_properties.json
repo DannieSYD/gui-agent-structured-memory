@@ -1,0 +1,134 @@
+{
+  "task": "libreoffice_impress/libreoffice_impress_T3",
+  "scope": "Direct saved PPTX properties; None/inherited styling is retained as unknown, not converted to a failure. No reference information is sent to the agent.",
+  "documents": {
+    "input": {
+      "path": "runs/osexpert-self-evolve-paired-v1/cache/control/osexpert_libreoffice_impress_libreoffice_impress_T3/31b41f73-e675-5bfd-94b4-6ce90da63f72_33_1.pptx",
+      "sha256": "5c65149ef9a50d76862812b1b445c8923c92122bbf603afc854451ad07cf4c9c",
+      "slide_count": 5,
+      "slide1_text_shapes": [
+        {
+          "name": "Google Shape;90;p13",
+          "shape_id": 47,
+          "text": "VIRTUAL QUIZ",
+          "runs": [
+            {
+              "text": "VIRTUAL QUIZ",
+              "bold": false,
+              "size_pt": 118.7,
+              "underline": "None"
+            }
+          ]
+        },
+        {
+          "name": "Google Shape;96;p13",
+          "shape_id": 53,
+          "text": "START",
+          "runs": [
+            {
+              "text": "START",
+              "bold": false,
+              "size_pt": 46.1,
+              "underline": "None"
+            }
+          ]
+        }
+      ],
+      "slide4_tables": [
+        {
+          "name": "Google Shape;351;p24",
+          "rows": [
+            [
+              "Table 1",
+              "Table 2",
+              "Table 3",
+              "Table 4"
+            ],
+            [
+              "42",
+              "49",
+              "74",
+              "12"
+            ],
+            [
+              "89",
+              "166",
+              "196",
+              "432"
+            ],
+            [
+              "275",
+              "395",
+              "397",
+              "653"
+            ]
+          ]
+        }
+      ]
+    },
+    "gold": {
+      "path": "runs/osexpert-self-evolve-paired-v1/cache/control/osexpert_libreoffice_impress_libreoffice_impress_T3/libreoffice_impressT3.pptx",
+      "sha256": "18aafe624b3ab07614bcb4df1caa3390f026bc34373ba84621c084ee769f098f",
+      "slide_count": 5,
+      "slide1_text_shapes": [
+        {
+          "name": "Google Shape;90;p13",
+          "shape_id": 47,
+          "text": "VIRTUAL QUIZ",
+          "runs": [
+            {
+              "text": "VIRTUAL QUIZ",
+              "bold": true,
+              "size_pt": 44.0,
+              "underline": "True"
+            }
+          ]
+        },
+        {
+          "name": "Google Shape;96;p13",
+          "shape_id": 53,
+          "text": "START",
+          "runs": [
+            {
+              "text": "START",
+              "bold": true,
+              "size_pt": 46.1,
+              "underline": "None"
+            }
+          ]
+        }
+      ],
+      "slide4_tables": [
+        {
+          "name": "Google Shape;351;p24",
+          "rows": [
+            [
+              "T1",
+              "T2",
+              "T3",
+              "T4"
+            ],
+            [
+              "42",
+              "49",
+              "74",
+              "12"
+            ],
+            [
+              "89",
+              "166",
+              "196",
+              "432"
+            ],
+            [
+              "275",
+              "395",
+              "397",
+              "653"
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

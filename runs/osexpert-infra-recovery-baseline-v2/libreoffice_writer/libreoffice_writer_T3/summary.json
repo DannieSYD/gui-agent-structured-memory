@@ -1,0 +1,43 @@
+{
+  "task": "libreoffice_writer/libreoffice_writer_T3",
+  "original_task": "libreoffice_writer/libreoffice_writer_T3",
+  "variant": "baseline_recovery",
+  "fold": "transfer",
+  "audit_exclusion": "find_default_font receives DOCX instead of registry XML",
+  "instruction": "I'm editing a document in LibreOffice Writer and need help with a few formatting changes. Could you please center-align the heading, insert a blank page right after this one, and set Times New Roman as the default font for the document?",
+  "score": 0.0,
+  "setup_seconds": 26.7717,
+  "lesson_ids": [],
+  "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+  "prediction": "Error: Unable to get response from the server.",
+  "steps": 18,
+  "usage": {
+    "total": {
+      "prompt_tokens": 806539,
+      "completion_tokens": 29213,
+      "total_tokens": 835752,
+      "prompt_tokens_details": {
+        "cached_tokens": 748032
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 28033
+      },
+      "cached_tokens": 748032
+    }
+  },
+  "agent_error": "Task rollout time budget exhausted",
+  "api": {
+    "requests": 21,
+    "attempts": 22,
+    "seconds": 820.5056,
+    "http_seconds": 752.9441,
+    "retry_wait_seconds": 67.5615,
+    "client_wait_seconds": 67.4285,
+    "http429": 1,
+    "non_http_time_includes": "project pacing, retry backoff and minor client overhead"
+  },
+  "desktop_seconds": 79.2941,
+  "status": "budget_exhausted",
+  "grading_seconds": 1.652,
+  "seconds": 928.68
+}

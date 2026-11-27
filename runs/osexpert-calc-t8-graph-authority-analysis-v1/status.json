@@ -1,0 +1,37 @@
+{
+  "state": "complete",
+  "started_epoch": 1793238836.411086,
+  "old_B_preserved": true,
+  "new_run": "osexpert-calc-t8-graph-authority-b-v1",
+  "hardcoded_benchmark_facts_allowed": false,
+  "same_API_project": true,
+  "additional_retries": 10,
+  "report_after_completion": true,
+  "updated_epoch": 1793244699.1602123,
+  "native_artifact_score": 1.0,
+  "agent_status": "budget_exhausted",
+  "monitor_automatically_stopped": true,
+  "offline_browser_checks": 12,
+  "old_results_unchanged": true,
+  "files_scanned_for_key_prefix": 995,
+  "raw_integrity_checks": [
+    {
+      "receipt": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-graph-authority-analysis-v1/ab_integrity_before.json",
+      "receipt_sha256": "cb1d36ba32a0b515e1854e4f5d81af3541bbda1d66a55b69dd7326e42aab70c1",
+      "files_verified": 1560,
+      "all_unchanged": true
+    },
+    {
+      "receipt": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-graph-authority-analysis-v1/v4_integrity_before.json",
+      "receipt_sha256": "60b0db9be4651e14af34a14cfea0351a2f6d5f22cf679f1c623a1e1515ec666f",
+      "files_verified": 207,
+      "all_unchanged": true
+    },
+    {
+      "receipt": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-graph-authority-analysis-v1/new_raw_integrity_after.json",
+      "receipt_sha256": "c129189eb1d56aeb12a3ce8c1681b279d0e840ddd850301fcf57329aac06b409",
+      "files_verified": 959,
+      "all_unchanged": true
+    }
+  ]
+}

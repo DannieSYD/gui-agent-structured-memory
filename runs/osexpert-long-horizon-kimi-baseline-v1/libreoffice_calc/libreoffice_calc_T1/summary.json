@@ -1,0 +1,34 @@
+{
+  "task": "libreoffice_calc/libreoffice_calc_T1",
+  "instruction": "Compute and fill the missing totals for the rows and columns. Also zoom out slightly\u2014the cells are too large and it\u2019s hard to click the correct one.",
+  "score": 0.0,
+  "setup_seconds": 21.9012,
+  "prediction": "Error: Unable to get response from the server.",
+  "steps": 5,
+  "usage": {
+    "total": {
+      "prompt_tokens": 52822,
+      "completion_tokens": 4002,
+      "total_tokens": 56824,
+      "completion_tokens_details": {
+        "reasoning_tokens": 3685
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 23040
+      },
+      "cached_tokens": 23040
+    }
+  },
+  "agent_error": "Model request failed: 503 all serving engines are over capacity this heartbeat generation",
+  "api": {
+    "requests": 6,
+    "attempts": 12,
+    "seconds": 378.427,
+    "http_seconds": 292.8202,
+    "retry_wait_seconds": 85.6068
+  },
+  "desktop_seconds": 25.9654,
+  "status": "inference_error",
+  "grading_seconds": 1.6628,
+  "seconds": 428.13
+}

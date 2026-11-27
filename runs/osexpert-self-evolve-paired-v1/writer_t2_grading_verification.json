@@ -1,0 +1,20 @@
+{
+  "task": "evolved/libreoffice_writer/libreoffice_writer_T2",
+  "status": "budget_exhausted",
+  "score": 1.0,
+  "components": [
+    {
+      "function": "has_page_numbers_in_footers",
+      "score": 1.0
+    },
+    {
+      "function": "compare_font_names",
+      "score": 1.0
+    },
+    {
+      "function": "is_first_line_centered",
+      "score": 1.0
+    }
+  ],
+  "evidence": "Actual VM result graded with the original three metric functions; mixed null expected getters no longer raise TypeError."
+}

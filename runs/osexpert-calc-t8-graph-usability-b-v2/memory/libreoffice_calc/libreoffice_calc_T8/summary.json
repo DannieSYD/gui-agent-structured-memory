@@ -1,0 +1,199 @@
+{
+  "arm": "memory",
+  "task": "libreoffice_calc/libreoffice_calc_T8",
+  "score": 0.0,
+  "status": "budget_exhausted",
+  "settings": {
+    "max_iterations": 75,
+    "max_tokens": 4096,
+    "api_retries": 10,
+    "request_timeout": 180,
+    "task_timeout": null,
+    "max_steps": null,
+    "pause": 2,
+    "strict_turn_limit": true,
+    "minimum_request_start_interval_seconds": 60
+  },
+  "fresh_inference": true,
+  "native_grader_changed": false,
+  "system_prompt_sha256": "ba4030af061e6995cbab0f133d96f359ed2358b75e5c3dfa4db298884ddc9d15",
+  "prediction": "Native evaluation after inference: 0.0. Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: hide_na: All rows in Sheet1's table containing #N/A entries are hidden (rows not visible), with no cells deleted and no filter applied; other data rows remain visible. [unassessed or invalidated requirement]; highlight_weekends: Every cell in Sheet2's partial calendar that corresponds to a Saturday or Sunday has background color exactly #ff0000; non-weekend cells are unchanged. [unassessed or invalidated requirement]; preserve: No cells outside the required edits (the hidden N/A rows in Sheet1 and the weekend background coloring in Sheet2) are modified; workbook is saved in xlsx format preserving everything else. [unassessed or invalidated requirement]; goal: In Sheet2's partial calendar, every Saturday and Sunday cell has background exactly #ff0000 and no non-weekend cell is recolored. [unassessed or invalidated requirement]; goal: Workbook Date_Budget_Variance_HideNA.xlsx is saved in xlsx format containing the Sheet1 hidden rows and Sheet2 weekend highlighting, with no other changes. [unassessed or invalidated requirement]\nOpen graph repair/review nodes: {\"repairs\": [], \"reviews\": [\"task\", \"sheet2_weekends\"]}",
+  "agent_error": "Reached max_iterations (75) without a final answer.",
+  "steps": 17,
+  "api": {
+    "requests": 75,
+    "attempts": 78,
+    "seconds": 5029.6864,
+    "http_seconds": 2551.7772,
+    "retry_wait_seconds": 2477.9091,
+    "client_wait_seconds": 2476.4559,
+    "http429": 3,
+    "non_http_time_includes": "project pacing, retry backoff and minor client overhead"
+  },
+  "usage": {
+    "total": {
+      "prompt_tokens": 1090005,
+      "completion_tokens": 127735,
+      "total_tokens": 1217740,
+      "prompt_tokens_details": {
+        "cached_tokens": 454656
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 107772
+      },
+      "cached_tokens": 454656
+    }
+  },
+  "raw_model_prediction": "Error: Reached the iteration limit without a final answer.",
+  "user_visible_conclusion": {
+    "status": "ended_with_unverified_requirements",
+    "requirements": [
+      {
+        "node_id": "task",
+        "requirement_id": "hide_na",
+        "proposition": "All rows in Sheet1's table containing #N/A entries are hidden (rows not visible), with no cells deleted and no filter applied; other data rows remain visible.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "highlight_weekends",
+        "proposition": "Every cell in Sheet2's partial calendar that corresponds to a Saturday or Sunday has background color exactly #ff0000; non-weekend cells are unchanged.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "preserve",
+        "proposition": "No cells outside the required edits (the hidden N/A rows in Sheet1 and the weekend background coloring in Sheet2) are modified; workbook is saved in xlsx format preserving everything else.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "sheet1_hide",
+        "requirement_id": "goal",
+        "proposition": "In Sheet1, every data row containing #N/A is hidden from view; no cells deleted, no filter used; all other rows remain visible.",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "sheet2_weekends",
+        "requirement_id": "goal",
+        "proposition": "In Sheet2's partial calendar, every Saturday and Sunday cell has background exactly #ff0000 and no non-weekend cell is recolored.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "save_book",
+        "requirement_id": "goal",
+        "proposition": "Workbook Date_Budget_Variance_HideNA.xlsx is saved in xlsx format containing the Sheet1 hidden rows and Sheet2 weekend highlighting, with no other changes.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      }
+    ],
+    "unverified_requirements": [
+      {
+        "node_id": "task",
+        "requirement_id": "hide_na",
+        "proposition": "All rows in Sheet1's table containing #N/A entries are hidden (rows not visible), with no cells deleted and no filter applied; other data rows remain visible.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "highlight_weekends",
+        "proposition": "Every cell in Sheet2's partial calendar that corresponds to a Saturday or Sunday has background color exactly #ff0000; non-weekend cells are unchanged.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "preserve",
+        "proposition": "No cells outside the required edits (the hidden N/A rows in Sheet1 and the weekend background coloring in Sheet2) are modified; workbook is saved in xlsx format preserving everything else.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "sheet2_weekends",
+        "requirement_id": "goal",
+        "proposition": "In Sheet2's partial calendar, every Saturday and Sunday cell has background exactly #ff0000 and no non-weekend cell is recolored.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "save_book",
+        "requirement_id": "goal",
+        "proposition": "Workbook Date_Budget_Variance_HideNA.xlsx is saved in xlsx format containing the Sheet1 hidden rows and Sheet2 weekend highlighting, with no other changes.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      }
+    ],
+    "unresolved_reviews": [],
+    "user_visible_text": "Native evaluation after inference: 0.0. Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: hide_na: All rows in Sheet1's table containing #N/A entries are hidden (rows not visible), with no cells deleted and no filter applied; other data rows remain visible. [unassessed or invalidated requirement]; highlight_weekends: Every cell in Sheet2's partial calendar that corresponds to a Saturday or Sunday has background color exactly #ff0000; non-weekend cells are unchanged. [unassessed or invalidated requirement]; preserve: No cells outside the required edits (the hidden N/A rows in Sheet1 and the weekend background coloring in Sheet2) are modified; workbook is saved in xlsx format preserving everything else. [unassessed or invalidated requirement]; goal: In Sheet2's partial calendar, every Saturday and Sunday cell has background exactly #ff0000 and no non-weekend cell is recolored. [unassessed or invalidated requirement]; goal: Workbook Date_Budget_Variance_HideNA.xlsx is saved in xlsx format containing the Sheet1 hidden rows and Sheet2 weekend highlighting, with no other changes. [unassessed or invalidated requirement]\nOpen graph repair/review nodes: {\"repairs\": [], \"reviews\": [\"task\", \"sheet2_weekends\"]}",
+    "external_verification": false,
+    "open_repair_nodes": [],
+    "pending_goal_review_nodes": [
+      "task",
+      "sheet2_weekends"
+    ],
+    "environment_restoration_claimed": false,
+    "raw_model_prediction": "Error: Reached the iteration limit without a final answer.",
+    "native_score_after_inference": 0.0,
+    "agent_error": "Reached max_iterations (75) without a final answer.",
+    "rendering_policy": "always disclose unresolved items; raw trajectory answer retained separately"
+  },
+  "memory_evidence": {
+    "snapshots": 104,
+    "records": 104,
+    "model_requests_with_memory_input": 75,
+    "reference_read_operations": 7,
+    "reference_kinds_actually_read": [
+      "image",
+      "mermaid",
+      "text"
+    ],
+    "crop_files": 7,
+    "actual_reference_usage_verified": true,
+    "subtask_completion_is_model_verified": true,
+    "model_assessments_are_independent_validation": false,
+    "logical_parallelism_only": true,
+    "desktop_operations_serial": true,
+    "claim_assurance_counts": {
+      "M": 1,
+      "P": 0
+    },
+    "unconfirmed_claims": 5
+  },
+  "seconds": 5172.6
+}

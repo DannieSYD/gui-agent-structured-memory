@@ -1,0 +1,117 @@
+{
+  "evolved": {
+    "status": "completed",
+    "score": 1.0,
+    "seconds": 620.32,
+    "steps": 17,
+    "api": {
+      "requests": 21,
+      "attempts": 34,
+      "seconds": 537.6913,
+      "http_seconds": 428.3433,
+      "retry_wait_seconds": 109.3481
+    },
+    "usage": {
+      "total": {
+        "prompt_tokens": 694372,
+        "completion_tokens": 5421,
+        "total_tokens": 699793,
+        "completion_tokens_details": {
+          "reasoning_tokens": 4019
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 623104
+        },
+        "cached_tokens": 623104
+      }
+    },
+    "desktop_seconds": 70.328,
+    "grading_seconds": 4.2637,
+    "agent_error": null,
+    "grading_components": [
+      {
+        "function": "compare_docx_files",
+        "score": 1.0
+      },
+      {
+        "function": "compare_subscript_contains",
+        "score": 1.0
+      },
+      {
+        "function": "compare_docx_images",
+        "score": 1.0
+      },
+      {
+        "function": "compare_line_spacing",
+        "score": 1.0
+      }
+    ],
+    "tool_errors": [
+      {
+        "turn": 16,
+        "error": {
+          "code": "tool_execution_error",
+          "message": "coords result in empty crop"
+        }
+      }
+    ]
+  },
+  "control": {
+    "status": "budget_exhausted",
+    "score": 0.0,
+    "seconds": 938.95,
+    "steps": 8,
+    "api": {
+      "requests": 11,
+      "attempts": 26,
+      "seconds": 861.6157,
+      "http_seconds": 711.1146,
+      "retry_wait_seconds": 150.5011
+    },
+    "usage": {
+      "total": {
+        "prompt_tokens": 217529,
+        "completion_tokens": 12186,
+        "total_tokens": 229715,
+        "completion_tokens_details": {
+          "reasoning_tokens": 10924
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 181760
+        },
+        "cached_tokens": 181760
+      }
+    },
+    "desktop_seconds": 40.5352,
+    "grading_seconds": 4.1706,
+    "agent_error": "Task rollout time budget exhausted",
+    "grading_components": [
+      {
+        "function": "compare_docx_files",
+        "score": 1.0
+      },
+      {
+        "function": "compare_subscript_contains",
+        "score": 1.0
+      },
+      {
+        "function": "compare_docx_images",
+        "score": 0.0
+      },
+      {
+        "function": "compare_line_spacing",
+        "score": 0.0
+      }
+    ],
+    "tool_errors": [
+      {
+        "turn": 9,
+        "error": {
+          "code": "invalid_tool_arguments",
+          "message": "Use only pyautogui calls with literal arguments and time.sleep"
+        }
+      }
+    ]
+  },
+  "interpretation": "Development task used for lesson induction. This pair demonstrates an observed gain under a shared wall-clock budget; not independent transfer evidence. Both service latency and strategy affect the outcome."
+}

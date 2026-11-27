@@ -1,0 +1,16 @@
+{
+  "offline_tests": "144 passed, 60 subtests passed",
+  "ruff": "passed E9,F63,F7,F82",
+  "actual_agent_loop": "passed; qualified completion with pinned semantic failure in actual prepared final input",
+  "generic_engine_benchmark_constants": false,
+  "source_sha256": {
+    "OpenVLHarness/examples/desktop_task_graph.py": "5573add22ff70d5300b7d4303f0838007ed527d2b324836726aa6797eaa02448",
+    "OpenVLHarness/examples/desktop_graph_context.py": "92804b1ed835ba3662a1658ce5d36688141a9f4120e3042a326e6d44c05aa595",
+    "OpenVLHarness/examples/desktop_graph_eval.py": "1882e4ad0a2d0fe05a85392146e16147a1749a091e6cfe4009ad07863d239c4b",
+    "OpenVLHarness/examples/desktop_working_context.py": "dffca2de97d2fcaac3f75eaf793fc5fb57acb503ca46a9f21e4b645652827bb0",
+    "OpenVLHarness/openvlharness/agent/agent.py": "6b9ffcb311a43bdb85d0ff0817199e318d4aabd79c062e4cd39dc4a5d37fd1ff",
+    "OpenVLHarness/tests/test_desktop_task_graph.py": "d6dcae088eff515ef4ff3c984c6a354718910f8d7ee9150cba0fef3e641f89fc",
+    "OpenVLHarness/tests/test_agent_memory_governance.py": "bb979be5e9a933494b66c4ff4c2cd35a38a1032d46e615d6c12e11648db6b682",
+    "OpenVLHarness/docs/desktop_task_graph.md": "2f7ff46f1f07aff420d1c24e48742fe5ccd18f46b4e128a2b4345f14bb034a14"
+  }
+}

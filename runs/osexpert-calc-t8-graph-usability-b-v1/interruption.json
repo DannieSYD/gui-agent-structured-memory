@@ -1,0 +1,10 @@
+{
+  "reason": "generic post-commit receipt incorrectly retained legacy task_facts_unchanged flag",
+  "last_completed_request": 13,
+  "next_prepared_request": 14,
+  "next_request_sent": false,
+  "all_current_HTTP_requests_finished": true,
+  "stopped_for_implementation_correctness_not_score_selection": true,
+  "signal": "SIGINT for environment cleanup",
+  "stopped_at_epoch": 1793299620.5793893
+}

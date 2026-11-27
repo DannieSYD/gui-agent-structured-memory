@@ -1,0 +1,275 @@
+{
+  "source_directory": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1",
+  "files": [
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/README.md",
+      "bytes": 1585,
+      "sha256": "41464ba6af6b677d682b6b6f0de6c79c2b1165e6c1e9bd9cc1613503dc604275",
+      "source_sha256": "41464ba6af6b677d682b6b6f0de6c79c2b1165e6c1e9bd9cc1613503dc604275"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/analyze.py",
+      "bytes": 25917,
+      "sha256": "d97a3b4404d22cf73894db4357b801b7221196f6c0de087a814aa9925b914dab",
+      "source_sha256": "d97a3b4404d22cf73894db4357b801b7221196f6c0de087a814aa9925b914dab"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/artifact_dates.py",
+      "bytes": 3231,
+      "sha256": "3525e1e8827581a9d8b7a57c1a0a2c09d89603b4f57d350db1b534f22f817384",
+      "source_sha256": "3525e1e8827581a9d8b7a57c1a0a2c09d89603b4f57d350db1b534f22f817384"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/artifact_input_diffs.py",
+      "bytes": 1731,
+      "sha256": "acd251a9024a24d58ecaec82aad411cc4b0fabe7c9704a87fe1c5c1ee51c1d5d",
+      "source_sha256": "acd251a9024a24d58ecaec82aad411cc4b0fabe7c9704a87fe1c5c1ee51c1d5d"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/bundle-verification.json",
+      "bytes": 386,
+      "sha256": "70896e9891b589bf13724bb59779073d05dc15223ac26e36ad8b373d8f3410c2",
+      "source_sha256": "70896e9891b589bf13724bb59779073d05dc15223ac26e36ad8b373d8f3410c2"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/date_representation_audit.json",
+      "bytes": 250,
+      "sha256": "5d5f9fa610b88bab248b27e14dc7a717729820ff8a7987f4ede6426f6060ab78",
+      "source_sha256": "5d5f9fa610b88bab248b27e14dc7a717729820ff8a7987f4ede6426f6060ab78"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/font-validation.json",
+      "bytes": 203,
+      "sha256": "451c9351ef7d47cb53ce894d6f47667885810a76ce3259d85cecdfe02fdd7129",
+      "source_sha256": "451c9351ef7d47cb53ce894d6f47667885810a76ce3259d85cecdfe02fdd7129"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/graph_audit.py",
+      "bytes": 13164,
+      "sha256": "46a9b20a0b944c0807e0b5e40af3af3ca642b8424cafd6eb637bbe8c65f9adce",
+      "source_sha256": "46a9b20a0b944c0807e0b5e40af3af3ca642b8424cafd6eb637bbe8c65f9adce"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/launch.py",
+      "bytes": 2705,
+      "sha256": "637ff47290277d87f7e659c7400514499a65806354f7fd3695fd85346c63bcc6",
+      "source_sha256": "637ff47290277d87f7e659c7400514499a65806354f7fd3695fd85346c63bcc6"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/metrics.py",
+      "bytes": 12027,
+      "sha256": "64f215dfd055fe00ef56a5e6103e834b54f1c11aa75a4336aae97192b072a236",
+      "source_sha256": "64f215dfd055fe00ef56a5e6103e834b54f1c11aa75a4336aae97192b072a236"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/new_raw_integrity_after.json",
+      "bytes": 155406,
+      "sha256": "dbe3e237da73398169533a25a78b504166699673e5ef15b6cd6a7cac82ba0016",
+      "source_sha256": "dbe3e237da73398169533a25a78b504166699673e5ef15b6cd6a7cac82ba0016"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/offline_tests.txt",
+      "bytes": 99,
+      "sha256": "473a757d8e892db68ca44c01a1d2dc44d55b363cdbb103845d5315fe9da84169",
+      "source_sha256": "473a757d8e892db68ca44c01a1d2dc44d55b363cdbb103845d5315fe9da84169"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/osexpert-calc-t8-context-ab-analysis-v1.integrity-before.json",
+      "bytes": 4400,
+      "sha256": "42c5aacbc63596502f6fabdb0d6bccc5fdc87da2ea7ccfef68eec1e8cee3ebd0",
+      "source_sha256": "42c5aacbc63596502f6fabdb0d6bccc5fdc87da2ea7ccfef68eec1e8cee3ebd0"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/osexpert-calc-t8-context-ab-v1.integrity-before.json",
+      "bytes": 384095,
+      "sha256": "1864df615ce4414b93751a5f737815937360698929482d3dbd68554783e6c7e3",
+      "source_sha256": "1864df615ce4414b93751a5f737815937360698929482d3dbd68554783e6c7e3"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/osexpert-calc-t8-graph-authority-analysis-v1.integrity-before.json",
+      "bytes": 5830,
+      "sha256": "287f3df85ad3cf55f9f8ce1a0a381d68aa416991a29bc252e04fbd948031ae2c",
+      "source_sha256": "287f3df85ad3cf55f9f8ce1a0a381d68aa416991a29bc252e04fbd948031ae2c"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/osexpert-calc-t8-graph-authority-b-v1.integrity-before.json",
+      "bytes": 216225,
+      "sha256": "c129189eb1d56aeb12a3ce8c1681b279d0e840ddd850301fcf57329aac06b409",
+      "source_sha256": "c129189eb1d56aeb12a3ce8c1681b279d0e840ddd850301fcf57329aac06b409"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/osexpert-calc-t8-graph-usability-analysis-v1.integrity-before.json",
+      "bytes": 13707,
+      "sha256": "e1b455e0f7a2797aad5745d77f2adef9b52be98ae63b177d93d19b64dc212cc4",
+      "source_sha256": "e1b455e0f7a2797aad5745d77f2adef9b52be98ae63b177d93d19b64dc212cc4"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/osexpert-calc-t8-graph-usability-b-v1.integrity-before.json",
+      "bytes": 41567,
+      "sha256": "c2b9ac3066664ce1af176a4074f3faebf768c561901fb1819b418371e42dc418",
+      "source_sha256": "c2b9ac3066664ce1af176a4074f3faebf768c561901fb1819b418371e42dc418"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/osexpert-calc-t8-graph-usability-b-v2.integrity-before.json",
+      "bytes": 179117,
+      "sha256": "ab5dff798465425499605276aa286447837b3d522f5fb61d0865bf5ed1c77ace",
+      "source_sha256": "ab5dff798465425499605276aa286447837b3d522f5fb61d0865bf5ed1c77ace"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/osexpert-calc-t8-structured-memory-analysis-v4-sufficiency-v1.integrity-before.json",
+      "bytes": 3749,
+      "sha256": "9d32ceb7cddd1d11d3ee67135c2102f80e04350d363e82954c53107085240686",
+      "source_sha256": "9d32ceb7cddd1d11d3ee67135c2102f80e04350d363e82954c53107085240686"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/osexpert-calc-t8-structured-memory-v4-sufficiency-v1.integrity-before.json",
+      "bytes": 38759,
+      "sha256": "c0f1f6303c1f91c9a2dcfcfbbeb459286d62463e400ab413acf5f68d9a42e16e",
+      "source_sha256": "c0f1f6303c1f91c9a2dcfcfbbeb459286d62463e400ab413acf5f68d9a42e16e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/package.py",
+      "bytes": 5661,
+      "sha256": "22de1b97d600c05ac5a7b52b9b8e90f47b52df60f5d63e067b2685ac35ba5697",
+      "source_sha256": "22de1b97d600c05ac5a7b52b9b8e90f47b52df60f5d63e067b2685ac35ba5697"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/progress_reports.jsonl",
+      "bytes": 7767,
+      "sha256": "3d42d44cd9b45a4f0e2837250c2ee8da8c63f2d9b441602e538ca107853aa296",
+      "source_sha256": "3d42d44cd9b45a4f0e2837250c2ee8da8c63f2d9b441602e538ca107853aa296"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/proof_audit.py",
+      "bytes": 4572,
+      "sha256": "a35c370e60cc3d96cc1f8068f9635b7bb1eb79f9f49ad842fb04347bcf3b5a05",
+      "source_sha256": "a35c370e60cc3d96cc1f8068f9635b7bb1eb79f9f49ad842fb04347bcf3b5a05"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/qa-report.png",
+      "bytes": 138546,
+      "sha256": "c50310286871746551fb7c308d142e08a9e39e95ff077200d3b4a2b18f017e8b",
+      "source_sha256": "c50310286871746551fb7c308d142e08a9e39e95ff077200d3b4a2b18f017e8b"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/qa.json",
+      "bytes": 579,
+      "sha256": "adbcfdd7b9a524a0c5ec7a4240e1a8db7a9bdb924d9917f531e22529449cd20a",
+      "source_sha256": "adbcfdd7b9a524a0c5ec7a4240e1a8db7a9bdb924d9917f531e22529449cd20a"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/qa_report.mjs",
+      "bytes": 6997,
+      "sha256": "8d6d3e50e657cb7a276eeeda2109c13dcf897ade7ecb16cf9fb3c2d48a089930",
+      "source_sha256": "8d6d3e50e657cb7a276eeeda2109c13dcf897ade7ecb16cf9fb3c2d48a089930"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/qualitative_review.md",
+      "bytes": 5192,
+      "sha256": "e96fca970d40b27132451495cb04e407abf050869120ba3527544df1f3210024",
+      "source_sha256": "e96fca970d40b27132451495cb04e407abf050869120ba3527544df1f3210024"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/report-font-OFL.txt",
+      "bytes": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+      "source_sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/report-font.otf",
+      "bytes": 178892,
+      "sha256": "a668c06ab4f791700eb4a196a621a92d86b80674e37b48fe40c70bf853244c55",
+      "source_sha256": "a668c06ab4f791700eb4a196a621a92d86b80674e37b48fe40c70bf853244c55"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/report.html",
+      "bytes": 1951314,
+      "sha256": "52763a189e4d7e9795b5e56e7ba1749b380e35805e07122fbd0131804225e261",
+      "source_sha256": "52763a189e4d7e9795b5e56e7ba1749b380e35805e07122fbd0131804225e261"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/report.json",
+      "bytes": 677253,
+      "sha256": "2b7e538ab3fa819aaff756c2ae1bb424a1e2138ed8c5117987dc5eace1a8182b",
+      "source_sha256": "2b7e538ab3fa819aaff756c2ae1bb424a1e2138ed8c5117987dc5eace1a8182b"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/report.md",
+      "bytes": 10654,
+      "sha256": "e33ca2170ac4d140bcd97d8a388b449773ad0581b6aff604f1467be86fbf1062",
+      "source_sha256": "e33ca2170ac4d140bcd97d8a388b449773ad0581b6aff604f1467be86fbf1062"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/status.json",
+      "bytes": 2695,
+      "sha256": "1889168b3a9dbdba41d816a0653f842be7de69a1ce843e2cf026d5dbb7f01756",
+      "source_sha256": "1889168b3a9dbdba41d816a0653f842be7de69a1ce843e2cf026d5dbb7f01756"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/validation.json",
+      "bytes": 1297,
+      "sha256": "280b3453a28e0d4a60e309e61e23d411b2797096bc4cbc38e7cab7606182bc17",
+      "source_sha256": "280b3453a28e0d4a60e309e61e23d411b2797096bc4cbc38e7cab7606182bc17"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/watch.py",
+      "bytes": 2154,
+      "sha256": "cb92f52b7ddb67c9e807d65bf245233aaa4b2152ac5844fbfdfe1940946ca0e3",
+      "source_sha256": "cb92f52b7ddb67c9e807d65bf245233aaa4b2152ac5844fbfdfe1940946ca0e3"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/validated_sources/OpenVLHarness/docs/desktop_graph_v7.md",
+      "bytes": 5269,
+      "sha256": "64b2ec791f31fc9a37fea6d19c4765aff4a0f45fa90f877f6e72c5c6578953fc",
+      "source_sha256": "64b2ec791f31fc9a37fea6d19c4765aff4a0f45fa90f877f6e72c5c6578953fc"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/validated_sources/OpenVLHarness/examples/desktop_event_log.py",
+      "bytes": 9117,
+      "sha256": "5aa39d4144cf4b396747898690325f8256c58da6abe196b365a976f10bd67c44",
+      "source_sha256": "5aa39d4144cf4b396747898690325f8256c58da6abe196b365a976f10bd67c44"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/validated_sources/OpenVLHarness/examples/desktop_graph_v7_context.py",
+      "bytes": 5368,
+      "sha256": "d60ea498ff2543911bb9d446eb06d29ebceac93bdd51bbf42f5df55ba3557167",
+      "source_sha256": "d60ea498ff2543911bb9d446eb06d29ebceac93bdd51bbf42f5df55ba3557167"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/validated_sources/OpenVLHarness/examples/desktop_graph_v7_eval.py",
+      "bytes": 7684,
+      "sha256": "76c9ef01ea2f975aac74f9de6576c8b84d12322b7d75618e23c5da91be926c20",
+      "source_sha256": "76c9ef01ea2f975aac74f9de6576c8b84d12322b7d75618e23c5da91be926c20"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/validated_sources/OpenVLHarness/examples/desktop_task_graph_v7.py",
+      "bytes": 31559,
+      "sha256": "21bed91a952ebfce7a021d238b98542e2ea7a3695e710c3d70f732fc52676948",
+      "source_sha256": "21bed91a952ebfce7a021d238b98542e2ea7a3695e710c3d70f732fc52676948"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/validated_sources/OpenVLHarness/openvlharness/agent/agent.py",
+      "bytes": 14118,
+      "sha256": "9390d026ac70b992d6118b1803f3cc675d674a2ae21049d7f582aa6b477119c0",
+      "source_sha256": "9390d026ac70b992d6118b1803f3cc675d674a2ae21049d7f582aa6b477119c0"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/validated_sources/OpenVLHarness/tests/test_desktop_event_log.py",
+      "bytes": 3664,
+      "sha256": "513b5cf0412fb57b5842b704f25bcd2cc17afb60e1c2265ca03e68423b591ac9",
+      "source_sha256": "513b5cf0412fb57b5842b704f25bcd2cc17afb60e1c2265ca03e68423b591ac9"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/validated_sources/OpenVLHarness/tests/test_desktop_graph_v7_eval.py",
+      "bytes": 1708,
+      "sha256": "1f94bfb2a737ed9fb5280700a8beb99a9d632728461bdb3931ec44a628348f5f",
+      "source_sha256": "1f94bfb2a737ed9fb5280700a8beb99a9d632728461bdb3931ec44a628348f5f"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-event-belief-v7-analysis-v1/validated_sources/OpenVLHarness/tests/test_desktop_task_graph_v7.py",
+      "bytes": 24148,
+      "sha256": "cffcc9e86cc52bf9a64104245eae03d1f1c21f3a692f7baff56457ca598c3859",
+      "source_sha256": "cffcc9e86cc52bf9a64104245eae03d1f1c21f3a692f7baff56457ca598c3859"
+    }
+  ]
+}

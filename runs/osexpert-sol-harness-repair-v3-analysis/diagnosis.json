@@ -1,0 +1,86 @@
+{
+  "calc_t3_memory_operations": {
+    "old": {
+      "decompose": 4,
+      "verify": 22,
+      "add_tracking_anchors": 5,
+      "inspect": 2,
+      "finish_review": 3,
+      "recall": 1,
+      "recover": 1
+    },
+    "new": {
+      "decompose": 5,
+      "recall": 14,
+      "verify": 33,
+      "add_tracking_anchors": 8,
+      "recover": 3,
+      "inspect": 8,
+      "finish_review": 4
+    }
+  },
+  "calc_t3_failed_memory_calls": {
+    "old": {
+      "verify": 5,
+      "add_tracking_anchors": 2,
+      "finish_review": 2,
+      "decompose": 1
+    },
+    "new": {
+      "verify": 10,
+      "finish_review": 4,
+      "decompose": 2,
+      "add_tracking_anchors": 1
+    }
+  },
+  "writer_t4_observed_failures": [
+    {
+      "repeat": 2,
+      "turn": 67,
+      "typed_position": "16 cm",
+      "saved_tab_position_inches": 6.299305555555556,
+      "usable_text_width_inches": 6.5,
+      "issue": "estimated position was inside the text right margin"
+    },
+    {
+      "repeat": 3,
+      "turn": 34,
+      "source": "Support Contact: service blcup.com",
+      "typed_replacement": "Support Contact: service.blcup.com",
+      "issue": "source punctuation changed and required tab missing"
+    }
+  ],
+  "repair_scope": [
+    "Expose actual supported child claims and their exact evidence in compact context",
+    "Keep verification proof details in compact tool results and expose root coverage review needed",
+    "Teach in-place text formatting and literal source preservation",
+    "Use actual GUI page dimensions and margins when setting right tab stops",
+    "Checked Calc navigation preserves proofs for actual unchanged content"
+  ],
+  "limitations": [
+    "The observed extra memory calls have multiple causes; the experiment tests the combined repaired harness",
+    "Both tasks are development retests after inspecting their prior trajectories"
+  ],
+  "calc_additional_cause": {
+    "mechanism": "Writer-only view comparison was unavailable in Calc, so menu/layout inspection could invalidate all existing claims",
+    "diagnostic_case": "harness-repair-v2/repeat_1/new/Calc-T3",
+    "example_requests": [
+      34,
+      42,
+      44,
+      48,
+      51,
+      53,
+      55,
+      58
+    ],
+    "fix": "Check Writer or Calc content before and after candidate navigation; preserve proofs only for an unchanged document; unsupported checks and actual edits still invalidate",
+    "edit_buffer_boundary": "Committed document state is compared; typing and commit gestures keep the existing mutation-scope checks"
+  },
+  "diagnostic_run": {
+    "completed_rollouts": 3,
+    "cost_usd": 2.6266259,
+    "status": "drained before a complete repetition experiment"
+  },
+  "formal_run": "osexpert-sol-harness-repair-v3"
+}

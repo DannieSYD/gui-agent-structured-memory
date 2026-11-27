@@ -1,0 +1,40 @@
+{
+  "task": "control/libreoffice_calc/libreoffice_calc_T7",
+  "original_task": "libreoffice_calc/libreoffice_calc_T7",
+  "variant": "control",
+  "fold": "transfer",
+  "audit_exclusion": null,
+  "instruction": "In Sheet1, I have a lookup table listing the officers for each branch, and I also have another table where I need you to fill with the officer names based on the head office (branch name)—please help me complete this. Then, in Sheet2, fill all the blank cells in B1:E30 with the value in the cell above it. Finish the work and don’t touch any irrelevant regions, even if they are blank.",
+  "score": 1.0,
+  "setup_seconds": 22.5224,
+  "lesson_ids": [],
+  "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+  "prediction": "Done",
+  "steps": 9,
+  "usage": {
+    "total": {
+      "prompt_tokens": 282045,
+      "completion_tokens": 12705,
+      "total_tokens": 294750,
+      "prompt_tokens_details": {
+        "cached_tokens": 247296
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 11028
+      },
+      "cached_tokens": 247296
+    }
+  },
+  "agent_error": null,
+  "api": {
+    "requests": 14,
+    "attempts": 14,
+    "seconds": 370.0421,
+    "http_seconds": 369.9787,
+    "retry_wait_seconds": 0.0634
+  },
+  "desktop_seconds": 48.3227,
+  "status": "completed",
+  "grading_seconds": 1.6689,
+  "seconds": 442.99
+}

@@ -1,0 +1,761 @@
+{
+  "generated_at": "2026-10-23T19:19:39.322984+00:00",
+  "task": "libreoffice_writer/libreoffice_writer_T3",
+  "pair_complete": true,
+  "predeclared_exclusion": "find_default_font receives DOCX instead of registry XML",
+  "native_source_sha256": "3e414ebae04231c6c83f5d264198e058f7c5b120f81f34a3bf30134f60ee8c3c",
+  "native_function_implementation": "Unchanged functions extracted from the recorded native source by AST.",
+  "native_errors": "Error: not well-formed (invalid token): line 1, column 2\nError: not well-formed (invalid token): line 1, column 2\n",
+  "arms": {
+    "evolved": {
+      "summary": {
+        "task": "evolved/libreoffice_writer/libreoffice_writer_T3",
+        "original_task": "libreoffice_writer/libreoffice_writer_T3",
+        "variant": "evolved",
+        "fold": "transfer",
+        "audit_exclusion": "find_default_font receives DOCX instead of registry XML",
+        "instruction": "I'm editing a document in LibreOffice Writer and need help with a few formatting changes. Could you please center-align the heading, insert a blank page right after this one, and set Times New Roman as the default font for the document?",
+        "score": 0.0,
+        "setup_seconds": 21.4505,
+        "lesson_ids": [
+          "pyautogui_method_limits",
+          "writer_regex_find_all",
+          "writer_autocorrect_off",
+          "save_finish_zoom_once"
+        ],
+        "system_prompt_sha256": "130af21d56b1df0cb3f014b11075f1c26a80d82ac759203161f3860315282d3e",
+        "prediction": "Done",
+        "steps": 20,
+        "usage": {
+          "total": {
+            "prompt_tokens": 836589,
+            "completion_tokens": 11170,
+            "total_tokens": 847759,
+            "completion_tokens_details": {
+              "reasoning_tokens": 9929
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 751616
+            },
+            "cached_tokens": 751616
+          }
+        },
+        "agent_error": null,
+        "api": {
+          "requests": 21,
+          "attempts": 25,
+          "seconds": 601.9513,
+          "http_seconds": 583.0286,
+          "retry_wait_seconds": 18.9227
+        },
+        "desktop_seconds": 97.3886,
+        "status": "completed",
+        "grading_seconds": 1.6341,
+        "seconds": 722.9
+      },
+      "input": {
+        "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/cache/evolved/osexpert_libreoffice_writer_libreoffice_writer_T3/ba728a03-7def-537f-acc1-25b15552a3a0_Constitution_Template_With_Guidelines.docx",
+        "sha256": "29c478b49fbc9f460ad4a9c4d1b23b71513167c118f0ed5fec3de98c28ba5251",
+        "body_text_nodes": [
+          "Guidelines on drawing up a Constitution",
+          "· Societies may draft their own constitution or choose to use or modify ROS' Guide Constitution. ",
+          "· Basically, a society's constitution should have rules to cover:",
+          "#",
+          "Clause",
+          "Purpose",
+          "1.",
+          "Name",
+          "Spells out the official name of the society.",
+          "2.",
+          "Place of Business",
+          "Spells out the place of business of the society.",
+          "3.",
+          "Objects",
+          "Spells out the main aims or objects in order of priority for which the society is formed, or which it may pursue, or for which its funds or any of them may be used.",
+          "4.",
+          "Membership Qualification and Rights",
+          "Spells out the society's membership criteria e.g. ",
+          "· The characteristics of person qualified to become a member and the class of membership, if any",
+          "· Whether membership is restricted by sex, age, interest, experience, academic performance, etc",
+          "· Voting rights of members and their rights to hold office",
+          "5.",
+          "Application for Membership",
+          "Spells out the procedure of applying for membership, the method of conferment of membership.",
+          "6.",
+          "Entrance Fees, Subscription and Other Dues",
+          "Specifies the sources from which the society shall derive its income, including the rates and method of payment of such entrance fees and periodical subscriptions as may be decided upon.",
+          "7.",
+          "Supreme Authority and General Meetings",
+          "Provides that the supreme authority over the society lies with the General Meeting of members and the quorum required for the transaction of business at any General Meeting of the society.",
+          "8.",
+          "Management and Committee",
+          "Lists the titles of the office-bearers and the method of appointment of the committee or governing body entrusted with the day-to-day administration of the society.",
+          "9.",
+          "Duties of Office-Bearers",
+          "Specifies the functions, powers and responsibilities of each office-bearer including the authority or authorities for expenditure from the funds of the society.",
+          "10.",
+          "Audit and Financial Year",
+          "Specifies the election/appointment of auditors and the keeping of accounts of the income and expenditure of the society and the publication of such accounts to its members annually.",
+          "11. ",
+          "Trustees",
+          "Applicable to societies with or likely to have immovable properties.",
+          "12.",
+          "Visitors and Guests",
+          "Imposes limitation as to the number of guests a member may bring in and the number of visits a guest can make within a specified timeframe.",
+          "13.",
+          "Prohibitions",
+          "Spells out the activities the society must not engage in.  The prohibition clauses listed from 13.1 to 13.4 in ROS' Guide Constitution are compulsory. ",
+          "14.",
+          "Amendments to Constitution",
+          "Spells out the manner by which the constitution or rules of the society may be amended.",
+          "15.",
+          "Interpretation",
+          "Spells out the power of the Committee in dealing with any matter pertaining to the day-to-day administration of the society which is not expressly provided for in the Rules and the authority of the General Meeting to reverse the decision of the Committee under such circumstances.",
+          "16.",
+          "Disputes",
+          "Spells out the manner by which disputes should be handled by members of the society.",
+          "17.",
+          "Dissolution",
+          "Spells out the rules for the voluntary dissolution of the society and the manner by which the assets of the society is to be disposed upon dissolution."
+        ],
+        "run_page_breaks": 0,
+        "direct_page_break_before_count": 0,
+        "section_properties_count": 1,
+        "body_blocks": [
+          {
+            "index": 0,
+            "kind": "p",
+            "text_preview": "Guidelines on drawing up a Constitution",
+            "run_page_breaks": 0
+          },
+          {
+            "index": 1,
+            "kind": "p",
+            "text_preview": "",
+            "run_page_breaks": 0
+          },
+          {
+            "index": 2,
+            "kind": "p",
+            "text_preview": "· Societies may draft their own constitution or choose to use or modify ROS' Guide Constitution. · B",
+            "run_page_breaks": 0
+          },
+          {
+            "index": 3,
+            "kind": "p",
+            "text_preview": "",
+            "run_page_breaks": 0
+          },
+          {
+            "index": 4,
+            "kind": "tbl",
+            "text_preview": "#ClausePurpose1.NameSpells out the official name of the society.2.Place of BusinessSpells out the pl",
+            "run_page_breaks": 0
+          },
+          {
+            "index": 5,
+            "kind": "p",
+            "text_preview": "",
+            "run_page_breaks": 0
+          },
+          {
+            "index": 6,
+            "kind": "sectPr",
+            "text_preview": "",
+            "run_page_breaks": 0
+          }
+        ],
+        "body_paragraph_alignments": [
+          {
+            "index": 0,
+            "text_preview": "Guidelines on drawing up a Constitution",
+            "direct_alignment": "None",
+            "immediate_style_alignment": "None"
+          },
+          {
+            "index": 1,
+            "text_preview": "",
+            "direct_alignment": "None",
+            "immediate_style_alignment": "None"
+          },
+          {
+            "index": 2,
+            "text_preview": "· Societies may draft their own constitution or choose to use or modify ROS' Guide Constitution. \n· ",
+            "direct_alignment": "None",
+            "immediate_style_alignment": "None"
+          },
+          {
+            "index": 3,
+            "text_preview": "",
+            "direct_alignment": "None",
+            "immediate_style_alignment": "None"
+          },
+          {
+            "index": 4,
+            "text_preview": "",
+            "direct_alignment": "CENTER (1)",
+            "immediate_style_alignment": "None"
+          }
+        ],
+        "document_default_font_attributes": {},
+        "font_scope": "DOCX defaults only; does not establish application registry settings.",
+        "layout_scope": "Saved XML structure; native page-break presence is not a rendered blank-page check."
+      },
+      "result": {
+        "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/cache/evolved/osexpert_libreoffice_writer_libreoffice_writer_T3/Constitution_Template_With_Guidelines.docx",
+        "sha256": "3a529c6abf86c75ee4f786e337378d0df2fd36ca3048ae89cd4e437275886850",
+        "body_text_nodes": [
+          "Guidelines on drawing up a Constitution",
+          "· Societies may draft their own constitution or choose to use or modify ROS' Guide Constitution. ",
+          "· Basically, a society's constitution should have rules to cover:",
+          "#",
+          "Clause",
+          "Purpose",
+          "1.",
+          "Name",
+          "Spells out the official name of the society.",
+          "2.",
+          "Place of Business",
+          "Spells out the place of business of the society.",
+          "3.",
+          "Objects",
+          "Spells out the main aims or objects in order of priority for which the society is formed, or which it may pursue, or for which its funds or any of them may be used.",
+          "4.",
+          "Membership Qualification and Rights",
+          "Spells out the society's membership criteria e.g. ",
+          "· The characteristics of person qualified to become a member and the class of membership, if any",
+          "· Whether membership is restricted by sex, age, interest, experience, academic performance, etc",
+          "· Voting rights of members and their rights to hold office",
+          "5.",
+          "Application for Membership",
+          "Spells out the procedure of applying for membership, the method of conferment of membership.",
+          "6.",
+          "Entrance Fees, Subscription and Other Dues",
+          "Specifies the sources from which the society shall derive its income, including the rates and method of payment of such entrance fees and periodical subscriptions as may be decided upon.",
+          "7.",
+          "Supreme Authority and General Meetings",
+          "Provides that the supreme authority over the society lies with the General Meeting of members and the quorum required for the transaction of business at any General Meeting of the society.",
+          "8.",
+          "Management and Committee",
+          "Lists the titles of the office-bearers and the method of appointment of the committee or governing body entrusted with the day-to-day administration of the society.",
+          "9.",
+          "Duties of Office-Bearers",
+          "Specifies the functions, powers and responsibilities of each office-bearer including the authority or authorities for expenditure from the funds of the society.",
+          "10.",
+          "Audit and Financial Year",
+          "Specifies the election/appointment of auditors and the keeping of accounts of the income and expenditure of the society and the publication of such accounts to its members annually.",
+          "11. ",
+          "Trustees",
+          "Applicable to societies with or likely to have immovable properties.",
+          "12.",
+          "Visitors and Guests",
+          "Imposes limitation as to the number of guests a member may bring in and the number of visits a guest can make within a specified timeframe.",
+          "13.",
+          "Prohibitions",
+          "Spells out the activities the society must not engage in.  The prohibition clauses listed from 13.1 to 13.4 in ROS' Guide Constitution are compulsory. ",
+          "14.",
+          "Amendments to Constitution",
+          "Spells out the manner by which the constitution or rules of the society may be amended.",
+          "15.",
+          "Interpretation",
+          "Spells out the power of the Committee in dealing with any matter pertaining to the day-to-day administration of the society which is not expressly provided for in the Rules and the authority of the General Meeting to reverse the decision of the Committee under such circumstances.",
+          "16.",
+          "Disputes",
+          "Spells out the manner by which disputes should be handled by members of the society.",
+          "17.",
+          "Dissolution",
+          "Spells out the rules for the voluntary dissolution of the society and the manner by which the assets of the society is to be disposed upon dissolution."
+        ],
+        "run_page_breaks": 1,
+        "direct_page_break_before_count": 0,
+        "section_properties_count": 1,
+        "body_blocks": [
+          {
+            "index": 0,
+            "kind": "p",
+            "text_preview": "Guidelines on drawing up a Constitution",
+            "run_page_breaks": 0
+          },
+          {
+            "index": 1,
+            "kind": "p",
+            "text_preview": "",
+            "run_page_breaks": 0
+          },
+          {
+            "index": 2,
+            "kind": "p",
+            "text_preview": "· Societies may draft their own constitution or choose to use or modify ROS' Guide Constitution. · B",
+            "run_page_breaks": 0
+          },
+          {
+            "index": 3,
+            "kind": "p",
+            "text_preview": "",
+            "run_page_breaks": 0
+          },
+          {
+            "index": 4,
+            "kind": "tbl",
+            "text_preview": "#ClausePurpose1.NameSpells out the official name of the society.2.Place of BusinessSpells out the pl",
+            "run_page_breaks": 0
+          },
+          {
+            "index": 5,
+            "kind": "p",
+            "text_preview": "",
+            "run_page_breaks": 1
+          },
+          {
+            "index": 6,
+            "kind": "p",
+            "text_preview": "",
+            "run_page_breaks": 0
+          },
+          {
+            "index": 7,
+            "kind": "sectPr",
+            "text_preview": "",
+            "run_page_breaks": 0
+          }
+        ],
+        "body_paragraph_alignments": [
+          {
+            "index": 0,
+            "text_preview": "Guidelines on drawing up a Constitution",
+            "direct_alignment": "CENTER (1)",
+            "immediate_style_alignment": "LEFT (0)"
+          },
+          {
+            "index": 1,
+            "text_preview": "",
+            "direct_alignment": "None",
+            "immediate_style_alignment": "LEFT (0)"
+          },
+          {
+            "index": 2,
+            "text_preview": "· Societies may draft their own constitution or choose to use or modify ROS' Guide Constitution. \n· ",
+            "direct_alignment": "None",
+            "immediate_style_alignment": "LEFT (0)"
+          },
+          {
+            "index": 3,
+            "text_preview": "",
+            "direct_alignment": "None",
+            "immediate_style_alignment": "LEFT (0)"
+          },
+          {
+            "index": 4,
+            "text_preview": "",
+            "direct_alignment": "CENTER (1)",
+            "immediate_style_alignment": "LEFT (0)"
+          },
+          {
+            "index": 5,
+            "text_preview": "",
+            "direct_alignment": "CENTER (1)",
+            "immediate_style_alignment": "LEFT (0)"
+          }
+        ],
+        "document_default_font_attributes": {
+          "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}ascii": "Times New Roman",
+          "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}hAnsi": "Times New Roman",
+          "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}eastAsia": "Noto Serif CJK SC",
+          "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}cs": "Lohit Devanagari"
+        },
+        "font_scope": "DOCX defaults only; does not establish application registry settings.",
+        "layout_scope": "Saved XML structure; native page-break presence is not a rendered blank-page check."
+      },
+      "native_components_reproduced": [
+        {
+          "function": "is_first_line_centered",
+          "score": 1.0
+        },
+        {
+          "function": "contains_page_break",
+          "score": 1.0
+        },
+        {
+          "function": "find_default_font",
+          "score": 0.0
+        }
+      ],
+      "all_body_text_nodes_preserved": true,
+      "result_byte_identical_to_input": false,
+      "agent_ctrl_s_action_steps": [
+        16,
+        19
+      ],
+      "literal_done_called": true,
+      "failed_tool_calls": 0,
+      "http_status_counts": {
+        "200": 21,
+        "503": 4
+      },
+      "length_responses_without_action": 0
+    },
+    "control": {
+      "summary": {
+        "task": "control/libreoffice_writer/libreoffice_writer_T3",
+        "original_task": "libreoffice_writer/libreoffice_writer_T3",
+        "variant": "control",
+        "fold": "transfer",
+        "audit_exclusion": "find_default_font receives DOCX instead of registry XML",
+        "instruction": "I'm editing a document in LibreOffice Writer and need help with a few formatting changes. Could you please center-align the heading, insert a blank page right after this one, and set Times New Roman as the default font for the document?",
+        "score": 0.0,
+        "setup_seconds": 21.8191,
+        "lesson_ids": [],
+        "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+        "prediction": "Error: Unable to get response from the server.",
+        "steps": 4,
+        "usage": {
+          "total": {
+            "prompt_tokens": 86963,
+            "completion_tokens": 19286,
+            "total_tokens": 106249,
+            "completion_tokens_details": {
+              "reasoning_tokens": 18794
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 69632
+            },
+            "cached_tokens": 69632
+          }
+        },
+        "agent_error": "Task rollout time budget exhausted",
+        "api": {
+          "requests": 9,
+          "attempts": 9,
+          "seconds": 885.105,
+          "http_seconds": 882.8618,
+          "retry_wait_seconds": 2.2432
+        },
+        "desktop_seconds": 16.8797,
+        "status": "budget_exhausted",
+        "grading_seconds": 1.6334,
+        "seconds": 925.79
+      },
+      "input": {
+        "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/cache/control/osexpert_libreoffice_writer_libreoffice_writer_T3/ba728a03-7def-537f-acc1-25b15552a3a0_Constitution_Template_With_Guidelines.docx",
+        "sha256": "29c478b49fbc9f460ad4a9c4d1b23b71513167c118f0ed5fec3de98c28ba5251",
+        "body_text_nodes": [
+          "Guidelines on drawing up a Constitution",
+          "· Societies may draft their own constitution or choose to use or modify ROS' Guide Constitution. ",
+          "· Basically, a society's constitution should have rules to cover:",
+          "#",
+          "Clause",
+          "Purpose",
+          "1.",
+          "Name",
+          "Spells out the official name of the society.",
+          "2.",
+          "Place of Business",
+          "Spells out the place of business of the society.",
+          "3.",
+          "Objects",
+          "Spells out the main aims or objects in order of priority for which the society is formed, or which it may pursue, or for which its funds or any of them may be used.",
+          "4.",
+          "Membership Qualification and Rights",
+          "Spells out the society's membership criteria e.g. ",
+          "· The characteristics of person qualified to become a member and the class of membership, if any",
+          "· Whether membership is restricted by sex, age, interest, experience, academic performance, etc",
+          "· Voting rights of members and their rights to hold office",
+          "5.",
+          "Application for Membership",
+          "Spells out the procedure of applying for membership, the method of conferment of membership.",
+          "6.",
+          "Entrance Fees, Subscription and Other Dues",
+          "Specifies the sources from which the society shall derive its income, including the rates and method of payment of such entrance fees and periodical subscriptions as may be decided upon.",
+          "7.",
+          "Supreme Authority and General Meetings",
+          "Provides that the supreme authority over the society lies with the General Meeting of members and the quorum required for the transaction of business at any General Meeting of the society.",
+          "8.",
+          "Management and Committee",
+          "Lists the titles of the office-bearers and the method of appointment of the committee or governing body entrusted with the day-to-day administration of the society.",
+          "9.",
+          "Duties of Office-Bearers",
+          "Specifies the functions, powers and responsibilities of each office-bearer including the authority or authorities for expenditure from the funds of the society.",
+          "10.",
+          "Audit and Financial Year",
+          "Specifies the election/appointment of auditors and the keeping of accounts of the income and expenditure of the society and the publication of such accounts to its members annually.",
+          "11. ",
+          "Trustees",
+          "Applicable to societies with or likely to have immovable properties.",
+          "12.",
+          "Visitors and Guests",
+          "Imposes limitation as to the number of guests a member may bring in and the number of visits a guest can make within a specified timeframe.",
+          "13.",
+          "Prohibitions",
+          "Spells out the activities the society must not engage in.  The prohibition clauses listed from 13.1 to 13.4 in ROS' Guide Constitution are compulsory. ",
+          "14.",
+          "Amendments to Constitution",
+          "Spells out the manner by which the constitution or rules of the society may be amended.",
+          "15.",
+          "Interpretation",
+          "Spells out the power of the Committee in dealing with any matter pertaining to the day-to-day administration of the society which is not expressly provided for in the Rules and the authority of the General Meeting to reverse the decision of the Committee under such circumstances.",
+          "16.",
+          "Disputes",
+          "Spells out the manner by which disputes should be handled by members of the society.",
+          "17.",
+          "Dissolution",
+          "Spells out the rules for the voluntary dissolution of the society and the manner by which the assets of the society is to be disposed upon dissolution."
+        ],
+        "run_page_breaks": 0,
+        "direct_page_break_before_count": 0,
+        "section_properties_count": 1,
+        "body_blocks": [
+          {
+            "index": 0,
+            "kind": "p",
+            "text_preview": "Guidelines on drawing up a Constitution",
+            "run_page_breaks": 0
+          },
+          {
+            "index": 1,
+            "kind": "p",
+            "text_preview": "",
+            "run_page_breaks": 0
+          },
+          {
+            "index": 2,
+            "kind": "p",
+            "text_preview": "· Societies may draft their own constitution or choose to use or modify ROS' Guide Constitution. · B",
+            "run_page_breaks": 0
+          },
+          {
+            "index": 3,
+            "kind": "p",
+            "text_preview": "",
+            "run_page_breaks": 0
+          },
+          {
+            "index": 4,
+            "kind": "tbl",
+            "text_preview": "#ClausePurpose1.NameSpells out the official name of the society.2.Place of BusinessSpells out the pl",
+            "run_page_breaks": 0
+          },
+          {
+            "index": 5,
+            "kind": "p",
+            "text_preview": "",
+            "run_page_breaks": 0
+          },
+          {
+            "index": 6,
+            "kind": "sectPr",
+            "text_preview": "",
+            "run_page_breaks": 0
+          }
+        ],
+        "body_paragraph_alignments": [
+          {
+            "index": 0,
+            "text_preview": "Guidelines on drawing up a Constitution",
+            "direct_alignment": "None",
+            "immediate_style_alignment": "None"
+          },
+          {
+            "index": 1,
+            "text_preview": "",
+            "direct_alignment": "None",
+            "immediate_style_alignment": "None"
+          },
+          {
+            "index": 2,
+            "text_preview": "· Societies may draft their own constitution or choose to use or modify ROS' Guide Constitution. \n· ",
+            "direct_alignment": "None",
+            "immediate_style_alignment": "None"
+          },
+          {
+            "index": 3,
+            "text_preview": "",
+            "direct_alignment": "None",
+            "immediate_style_alignment": "None"
+          },
+          {
+            "index": 4,
+            "text_preview": "",
+            "direct_alignment": "CENTER (1)",
+            "immediate_style_alignment": "None"
+          }
+        ],
+        "document_default_font_attributes": {},
+        "font_scope": "DOCX defaults only; does not establish application registry settings.",
+        "layout_scope": "Saved XML structure; native page-break presence is not a rendered blank-page check."
+      },
+      "result": {
+        "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/cache/control/osexpert_libreoffice_writer_libreoffice_writer_T3/Constitution_Template_With_Guidelines.docx",
+        "sha256": "29c478b49fbc9f460ad4a9c4d1b23b71513167c118f0ed5fec3de98c28ba5251",
+        "body_text_nodes": [
+          "Guidelines on drawing up a Constitution",
+          "· Societies may draft their own constitution or choose to use or modify ROS' Guide Constitution. ",
+          "· Basically, a society's constitution should have rules to cover:",
+          "#",
+          "Clause",
+          "Purpose",
+          "1.",
+          "Name",
+          "Spells out the official name of the society.",
+          "2.",
+          "Place of Business",
+          "Spells out the place of business of the society.",
+          "3.",
+          "Objects",
+          "Spells out the main aims or objects in order of priority for which the society is formed, or which it may pursue, or for which its funds or any of them may be used.",
+          "4.",
+          "Membership Qualification and Rights",
+          "Spells out the society's membership criteria e.g. ",
+          "· The characteristics of person qualified to become a member and the class of membership, if any",
+          "· Whether membership is restricted by sex, age, interest, experience, academic performance, etc",
+          "· Voting rights of members and their rights to hold office",
+          "5.",
+          "Application for Membership",
+          "Spells out the procedure of applying for membership, the method of conferment of membership.",
+          "6.",
+          "Entrance Fees, Subscription and Other Dues",
+          "Specifies the sources from which the society shall derive its income, including the rates and method of payment of such entrance fees and periodical subscriptions as may be decided upon.",
+          "7.",
+          "Supreme Authority and General Meetings",
+          "Provides that the supreme authority over the society lies with the General Meeting of members and the quorum required for the transaction of business at any General Meeting of the society.",
+          "8.",
+          "Management and Committee",
+          "Lists the titles of the office-bearers and the method of appointment of the committee or governing body entrusted with the day-to-day administration of the society.",
+          "9.",
+          "Duties of Office-Bearers",
+          "Specifies the functions, powers and responsibilities of each office-bearer including the authority or authorities for expenditure from the funds of the society.",
+          "10.",
+          "Audit and Financial Year",
+          "Specifies the election/appointment of auditors and the keeping of accounts of the income and expenditure of the society and the publication of such accounts to its members annually.",
+          "11. ",
+          "Trustees",
+          "Applicable to societies with or likely to have immovable properties.",
+          "12.",
+          "Visitors and Guests",
+          "Imposes limitation as to the number of guests a member may bring in and the number of visits a guest can make within a specified timeframe.",
+          "13.",
+          "Prohibitions",
+          "Spells out the activities the society must not engage in.  The prohibition clauses listed from 13.1 to 13.4 in ROS' Guide Constitution are compulsory. ",
+          "14.",
+          "Amendments to Constitution",
+          "Spells out the manner by which the constitution or rules of the society may be amended.",
+          "15.",
+          "Interpretation",
+          "Spells out the power of the Committee in dealing with any matter pertaining to the day-to-day administration of the society which is not expressly provided for in the Rules and the authority of the General Meeting to reverse the decision of the Committee under such circumstances.",
+          "16.",
+          "Disputes",
+          "Spells out the manner by which disputes should be handled by members of the society.",
+          "17.",
+          "Dissolution",
+          "Spells out the rules for the voluntary dissolution of the society and the manner by which the assets of the society is to be disposed upon dissolution."
+        ],
+        "run_page_breaks": 0,
+        "direct_page_break_before_count": 0,
+        "section_properties_count": 1,
+        "body_blocks": [
+          {
+            "index": 0,
+            "kind": "p",
+            "text_preview": "Guidelines on drawing up a Constitution",
+            "run_page_breaks": 0
+          },
+          {
+            "index": 1,
+            "kind": "p",
+            "text_preview": "",
+            "run_page_breaks": 0
+          },
+          {
+            "index": 2,
+            "kind": "p",
+            "text_preview": "· Societies may draft their own constitution or choose to use or modify ROS' Guide Constitution. · B",
+            "run_page_breaks": 0
+          },
+          {
+            "index": 3,
+            "kind": "p",
+            "text_preview": "",
+            "run_page_breaks": 0
+          },
+          {
+            "index": 4,
+            "kind": "tbl",
+            "text_preview": "#ClausePurpose1.NameSpells out the official name of the society.2.Place of BusinessSpells out the pl",
+            "run_page_breaks": 0
+          },
+          {
+            "index": 5,
+            "kind": "p",
+            "text_preview": "",
+            "run_page_breaks": 0
+          },
+          {
+            "index": 6,
+            "kind": "sectPr",
+            "text_preview": "",
+            "run_page_breaks": 0
+          }
+        ],
+        "body_paragraph_alignments": [
+          {
+            "index": 0,
+            "text_preview": "Guidelines on drawing up a Constitution",
+            "direct_alignment": "None",
+            "immediate_style_alignment": "None"
+          },
+          {
+            "index": 1,
+            "text_preview": "",
+            "direct_alignment": "None",
+            "immediate_style_alignment": "None"
+          },
+          {
+            "index": 2,
+            "text_preview": "· Societies may draft their own constitution or choose to use or modify ROS' Guide Constitution. \n· ",
+            "direct_alignment": "None",
+            "immediate_style_alignment": "None"
+          },
+          {
+            "index": 3,
+            "text_preview": "",
+            "direct_alignment": "None",
+            "immediate_style_alignment": "None"
+          },
+          {
+            "index": 4,
+            "text_preview": "",
+            "direct_alignment": "CENTER (1)",
+            "immediate_style_alignment": "None"
+          }
+        ],
+        "document_default_font_attributes": {},
+        "font_scope": "DOCX defaults only; does not establish application registry settings.",
+        "layout_scope": "Saved XML structure; native page-break presence is not a rendered blank-page check."
+      },
+      "native_components_reproduced": [
+        {
+          "function": "is_first_line_centered",
+          "score": 0.0
+        },
+        {
+          "function": "contains_page_break",
+          "score": 0.0
+        },
+        {
+          "function": "find_default_font",
+          "score": 0.0
+        }
+      ],
+      "all_body_text_nodes_preserved": true,
+      "result_byte_identical_to_input": true,
+      "agent_ctrl_s_action_steps": [],
+      "literal_done_called": false,
+      "failed_tool_calls": 1,
+      "http_status_counts": {
+        "200": 8,
+        "transport_error": 1
+      },
+      "length_responses_without_action": 2
+    }
+  },
+  "interpretation": "Retain raw scores and original exclusion. The default-font function parses DOCX as registry XML; its zero cannot establish failed font setting. Other native components and saved structures are reported separately. No primary win or regression is credited on this pre-excluded task."
+}

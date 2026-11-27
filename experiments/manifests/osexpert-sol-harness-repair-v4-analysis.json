@@ -1,0 +1,71 @@
+{
+  "source_directory": "runs/osexpert-sol-harness-repair-v4-analysis",
+  "files": [
+    {
+      "path": "runs/osexpert-sol-harness-repair-v4-analysis/build_comparison.py",
+      "bytes": 3976,
+      "sha256": "a8dfc92760ed5b48d93a18f194223eaa61f91c25062c72768a6214a6ffb4bc99",
+      "source_sha256": "a8dfc92760ed5b48d93a18f194223eaa61f91c25062c72768a6214a6ffb4bc99"
+    },
+    {
+      "path": "runs/osexpert-sol-harness-repair-v4-analysis/comparison_with_control.json",
+      "bytes": 124714,
+      "sha256": "eac18181c767b97bf21fd461c866e3db2b4099a3bd2474c74db3d76f3274c92b",
+      "source_sha256": "eac18181c767b97bf21fd461c866e3db2b4099a3bd2474c74db3d76f3274c92b"
+    },
+    {
+      "path": "runs/osexpert-sol-harness-repair-v4-analysis/desktop_task_graph_v7_2_compact_writer.py",
+      "bytes": 1766,
+      "sha256": "d16ad9582d1bff7b5b3ac7e5cb830a40f9848b7803b77d5c261d3c1359d21926",
+      "source_sha256": "d16ad9582d1bff7b5b3ac7e5cb830a40f9848b7803b77d5c261d3c1359d21926"
+    },
+    {
+      "path": "runs/osexpert-sol-harness-repair-v4-analysis/test_desktop_task_graph_v7_2_compact_writer.py",
+      "bytes": 3555,
+      "sha256": "4f42f125baced7d71bdccdc869cbb531a349dae0918f1bdb3c77909bbef1ec98",
+      "source_sha256": "4f42f125baced7d71bdccdc869cbb531a349dae0918f1bdb3c77909bbef1ec98"
+    },
+    {
+      "path": "runs/osexpert-sol-harness-repair-v4-analysis/writer_flow.txt",
+      "bytes": 873,
+      "sha256": "cab215422aa5b479ee9b34e4637d3c34aa6aa70c8a3322731ae473216d80d075",
+      "source_sha256": "cab215422aa5b479ee9b34e4637d3c34aa6aa70c8a3322731ae473216d80d075"
+    },
+    {
+      "path": "runs/osexpert-sol-harness-repair-v4-analysis/writer_regex_smoke.docx",
+      "bytes": 9728,
+      "sha256": "248a6f4ecafa3f0e6c7ef4909ee38a21f07dbdec310379a6653042f199cedf12",
+      "source_sha256": "248a6f4ecafa3f0e6c7ef4909ee38a21f07dbdec310379a6653042f199cedf12"
+    },
+    {
+      "path": "runs/osexpert-sol-harness-repair-v4-analysis/writer_regex_smoke.json",
+      "bytes": 247,
+      "sha256": "b3463d1524da26de09e41b035f0c0fb2e26bee7249f9a89e7cb68cdb6248dafd",
+      "source_sha256": "b3463d1524da26de09e41b035f0c0fb2e26bee7249f9a89e7cb68cdb6248dafd"
+    },
+    {
+      "path": "runs/osexpert-sol-harness-repair-v4-analysis/writer_regex_smoke.png",
+      "bytes": 186421,
+      "sha256": "65110d7d1260fbead87de9c0a1b997c1bff8581db2a682c9fdf8bb3ffdc679bd",
+      "source_sha256": "65110d7d1260fbead87de9c0a1b997c1bff8581db2a682c9fdf8bb3ffdc679bd"
+    },
+    {
+      "path": "runs/osexpert-sol-harness-repair-v4-analysis/repeat_1/preflight.json",
+      "bytes": 5960,
+      "sha256": "c9fe40c098b1842b2a5dc80ff70027f67155fd0a7f293e87b2217dac3216ad89",
+      "source_sha256": "c9fe40c098b1842b2a5dc80ff70027f67155fd0a7f293e87b2217dac3216ad89"
+    },
+    {
+      "path": "runs/osexpert-sol-harness-repair-v4-analysis/repeat_2/preflight.json",
+      "bytes": 5960,
+      "sha256": "c9fe40c098b1842b2a5dc80ff70027f67155fd0a7f293e87b2217dac3216ad89",
+      "source_sha256": "c9fe40c098b1842b2a5dc80ff70027f67155fd0a7f293e87b2217dac3216ad89"
+    },
+    {
+      "path": "runs/osexpert-sol-harness-repair-v4-analysis/repeat_3/preflight.json",
+      "bytes": 5960,
+      "sha256": "c9fe40c098b1842b2a5dc80ff70027f67155fd0a7f293e87b2217dac3216ad89",
+      "source_sha256": "c9fe40c098b1842b2a5dc80ff70027f67155fd0a7f293e87b2217dac3216ad89"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "task": "evolved/gimp/gimp_T6",
+  "original_task": "gimp/gimp_T6",
+  "variant": "evolved",
+  "fold": "transfer",
+  "audit_exclusion": null,
+  "instruction": "I have two images, please upload image dog_with_background.png as the background layer, upload and set Triangle_On_The_Side.png on top layer, resize the top image so its width and height are both 160, and move it to the upper-right corner of the background image.",
+  "score": null,
+  "status": "blocked_preflight",
+  "errors": [
+    "Missing upstream evaluator: check_rect_overlay_position_and_size"
+  ],
+  "seconds": 0
+}

@@ -1,0 +1,13 @@
+{
+  "response_models": {
+    "gpt-6.1-sol": 133
+  },
+  "response_service_tiers": {
+    "default": 133
+  },
+  "response_statuses": {
+    "completed": 133
+  },
+  "responses_with_usage": 133,
+  "audit_only_no_model_requests": true
+}

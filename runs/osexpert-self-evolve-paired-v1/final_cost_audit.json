@@ -1,0 +1,150 @@
+{
+  "verified_at": "2026-10-23T20:24:32.786574+00:00",
+  "summary_sha256": "e6dcdc4573ec129137c1e862bec3d2ce4b5188b8f5670bcd2ba9cc9c739323b8",
+  "complete": true,
+  "response_token_totals_match_episode_records": true,
+  "token_mismatches": [],
+  "responses_without_usage": [],
+  "all_episodes": {
+    "records": 60,
+    "episode_seconds": 41678.06,
+    "model_and_retry_seconds": 35747.2744,
+    "retry_wait_including_client_overhead_seconds": 953.1502,
+    "desktop_seconds": 4405.9988,
+    "desktop_steps": 999,
+    "model_requests": 1212,
+    "http_attempts": 1326,
+    "tokens_reported": {
+      "prompt_tokens": 49073285,
+      "completion_tokens": 676943,
+      "total_tokens": 49750228,
+      "reasoning_tokens": 588073,
+      "cached_tokens": 44962304
+    },
+    "http_status_counts": {
+      "200": 1185,
+      "503": 111,
+      "transport_error": 23,
+      "520": 1,
+      "429": 6
+    },
+    "fraction_episode_seconds_in_model_and_retry": 0.857700056096661,
+    "fraction_episode_seconds_in_desktop": 0.10571506447277058
+  },
+  "arms": {
+    "control": {
+      "records": 30,
+      "episode_seconds": 20103.98,
+      "model_and_retry_seconds": 17291.0799,
+      "retry_wait_including_client_overhead_seconds": 603.2147,
+      "desktop_seconds": 2048.5604,
+      "desktop_steps": 470,
+      "model_requests": 571,
+      "http_attempts": 635,
+      "tokens_reported": {
+        "prompt_tokens": 22008690,
+        "completion_tokens": 331085,
+        "total_tokens": 22339775,
+        "reasoning_tokens": 288241,
+        "cached_tokens": 20133888
+      },
+      "http_status_counts": {
+        "503": 60,
+        "200": 557,
+        "transport_error": 11,
+        "520": 1,
+        "429": 6
+      }
+    },
+    "evolved": {
+      "records": 30,
+      "episode_seconds": 21574.08,
+      "model_and_retry_seconds": 18456.1945,
+      "retry_wait_including_client_overhead_seconds": 349.9355,
+      "desktop_seconds": 2357.4384,
+      "desktop_steps": 529,
+      "model_requests": 641,
+      "http_attempts": 691,
+      "tokens_reported": {
+        "prompt_tokens": 27064595,
+        "completion_tokens": 345858,
+        "total_tokens": 27410453,
+        "reasoning_tokens": 299832,
+        "cached_tokens": 24828416
+      },
+      "http_status_counts": {
+        "200": 628,
+        "503": 51,
+        "transport_error": 12
+      }
+    }
+  },
+  "same_valid_transfer_pair_names": [
+    "gimp/gimp_T3",
+    "gimp/gimp_T4",
+    "libreoffice_calc/libreoffice_calc_T1",
+    "libreoffice_calc/libreoffice_calc_T5",
+    "libreoffice_calc/libreoffice_calc_T7",
+    "libreoffice_impress/libreoffice_impress_T3",
+    "libreoffice_impress/libreoffice_impress_T5",
+    "libreoffice_impress/libreoffice_impress_T6",
+    "libreoffice_impress/libreoffice_impress_T7",
+    "libreoffice_writer/libreoffice_writer_T2",
+    "libreoffice_writer/libreoffice_writer_T4",
+    "libreoffice_writer/libreoffice_writer_T6",
+    "libreoffice_writer/libreoffice_writer_T7",
+    "libreoffice_writer/libreoffice_writer_T8"
+  ],
+  "same_valid_transfer_pair_costs": {
+    "control": {
+      "records": 14,
+      "episode_seconds": 10349.17,
+      "model_and_retry_seconds": 8731.6174,
+      "retry_wait_including_client_overhead_seconds": 238.6388,
+      "desktop_seconds": 1237.3402,
+      "desktop_steps": 274,
+      "model_requests": 325,
+      "http_attempts": 359,
+      "tokens_reported": {
+        "prompt_tokens": 13191988,
+        "completion_tokens": 169700,
+        "total_tokens": 13361688,
+        "reasoning_tokens": 143774,
+        "cached_tokens": 12130304
+      },
+      "http_status_counts": {
+        "200": 319,
+        "503": 34,
+        "transport_error": 6
+      }
+    },
+    "evolved": {
+      "records": 14,
+      "episode_seconds": 11100.6,
+      "model_and_retry_seconds": 9531.5693,
+      "retry_wait_including_client_overhead_seconds": 146.5249,
+      "desktop_seconds": 1173.9633,
+      "desktop_steps": 264,
+      "model_requests": 329,
+      "http_attempts": 349,
+      "tokens_reported": {
+        "prompt_tokens": 13821423,
+        "completion_tokens": 173810,
+        "total_tokens": 13995233,
+        "reasoning_tokens": 148826,
+        "cached_tokens": 12692480
+      },
+      "http_status_counts": {
+        "200": 321,
+        "503": 20,
+        "transport_error": 8
+      }
+    }
+  },
+  "distillation_seconds_including_rejected_candidates": 661.5159,
+  "full_distillation_token_cost_known": false,
+  "scope": "Reported response tokens verified against episode totals. Reasoning is a subset of completion; cached tokens are a subset of prompt. Request/HTTP time overlaps and does not separate provider queue/prefill/generation. Same-valid-pair costs are descriptive, without causal isolation.",
+  "monitor_time_fields": {
+    "elapsed_seconds": 41720.8
+  }
+}

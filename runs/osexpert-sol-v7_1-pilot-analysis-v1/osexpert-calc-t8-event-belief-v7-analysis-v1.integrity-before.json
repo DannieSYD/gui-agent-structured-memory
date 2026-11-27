@@ -1,0 +1,185 @@
+{
+  "root": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-event-belief-v7-analysis-v1",
+  "files": {
+    "README.md": {
+      "sha256": "41464ba6af6b677d682b6b6f0de6c79c2b1165e6c1e9bd9cc1613503dc604275",
+      "bytes": 1585
+    },
+    "analyze.py": {
+      "sha256": "d97a3b4404d22cf73894db4357b801b7221196f6c0de087a814aa9925b914dab",
+      "bytes": 25917
+    },
+    "artifact_dates.py": {
+      "sha256": "3525e1e8827581a9d8b7a57c1a0a2c09d89603b4f57d350db1b534f22f817384",
+      "bytes": 3231
+    },
+    "artifact_input_diffs.py": {
+      "sha256": "acd251a9024a24d58ecaec82aad411cc4b0fabe7c9704a87fe1c5c1ee51c1d5d",
+      "bytes": 1731
+    },
+    "bundle-verification.json": {
+      "sha256": "70896e9891b589bf13724bb59779073d05dc15223ac26e36ad8b373d8f3410c2",
+      "bytes": 386
+    },
+    "date_representation_audit.json": {
+      "sha256": "5d5f9fa610b88bab248b27e14dc7a717729820ff8a7987f4ede6426f6060ab78",
+      "bytes": 250
+    },
+    "font-validation.json": {
+      "sha256": "451c9351ef7d47cb53ce894d6f47667885810a76ce3259d85cecdfe02fdd7129",
+      "bytes": 203
+    },
+    "graph_audit.py": {
+      "sha256": "46a9b20a0b944c0807e0b5e40af3af3ca642b8424cafd6eb637bbe8c65f9adce",
+      "bytes": 13164
+    },
+    "launch.py": {
+      "sha256": "637ff47290277d87f7e659c7400514499a65806354f7fd3695fd85346c63bcc6",
+      "bytes": 2705
+    },
+    "metrics.py": {
+      "sha256": "64f215dfd055fe00ef56a5e6103e834b54f1c11aa75a4336aae97192b072a236",
+      "bytes": 12027
+    },
+    "new_raw_integrity_after.json": {
+      "sha256": "dbe3e237da73398169533a25a78b504166699673e5ef15b6cd6a7cac82ba0016",
+      "bytes": 155406
+    },
+    "offline_tests.txt": {
+      "sha256": "473a757d8e892db68ca44c01a1d2dc44d55b363cdbb103845d5315fe9da84169",
+      "bytes": 99
+    },
+    "osexpert-calc-t8-context-ab-analysis-v1.integrity-before.json": {
+      "sha256": "42c5aacbc63596502f6fabdb0d6bccc5fdc87da2ea7ccfef68eec1e8cee3ebd0",
+      "bytes": 4400
+    },
+    "osexpert-calc-t8-context-ab-v1.integrity-before.json": {
+      "sha256": "1864df615ce4414b93751a5f737815937360698929482d3dbd68554783e6c7e3",
+      "bytes": 384095
+    },
+    "osexpert-calc-t8-graph-authority-analysis-v1.integrity-before.json": {
+      "sha256": "287f3df85ad3cf55f9f8ce1a0a381d68aa416991a29bc252e04fbd948031ae2c",
+      "bytes": 5830
+    },
+    "osexpert-calc-t8-graph-authority-b-v1.integrity-before.json": {
+      "sha256": "c129189eb1d56aeb12a3ce8c1681b279d0e840ddd850301fcf57329aac06b409",
+      "bytes": 216225
+    },
+    "osexpert-calc-t8-graph-usability-analysis-v1.integrity-before.json": {
+      "sha256": "e1b455e0f7a2797aad5745d77f2adef9b52be98ae63b177d93d19b64dc212cc4",
+      "bytes": 13707
+    },
+    "osexpert-calc-t8-graph-usability-b-v1.integrity-before.json": {
+      "sha256": "c2b9ac3066664ce1af176a4074f3faebf768c561901fb1819b418371e42dc418",
+      "bytes": 41567
+    },
+    "osexpert-calc-t8-graph-usability-b-v2.integrity-before.json": {
+      "sha256": "ab5dff798465425499605276aa286447837b3d522f5fb61d0865bf5ed1c77ace",
+      "bytes": 179117
+    },
+    "osexpert-calc-t8-structured-memory-analysis-v4-sufficiency-v1.integrity-before.json": {
+      "sha256": "9d32ceb7cddd1d11d3ee67135c2102f80e04350d363e82954c53107085240686",
+      "bytes": 3749
+    },
+    "osexpert-calc-t8-structured-memory-v4-sufficiency-v1.integrity-before.json": {
+      "sha256": "c0f1f6303c1f91c9a2dcfcfbbeb459286d62463e400ab413acf5f68d9a42e16e",
+      "bytes": 38759
+    },
+    "package.py": {
+      "sha256": "22de1b97d600c05ac5a7b52b9b8e90f47b52df60f5d63e067b2685ac35ba5697",
+      "bytes": 5661
+    },
+    "progress_reports.jsonl": {
+      "sha256": "3d42d44cd9b45a4f0e2837250c2ee8da8c63f2d9b441602e538ca107853aa296",
+      "bytes": 7767
+    },
+    "proof_audit.py": {
+      "sha256": "a35c370e60cc3d96cc1f8068f9635b7bb1eb79f9f49ad842fb04347bcf3b5a05",
+      "bytes": 4572
+    },
+    "qa-report.png": {
+      "sha256": "c50310286871746551fb7c308d142e08a9e39e95ff077200d3b4a2b18f017e8b",
+      "bytes": 138546
+    },
+    "qa.json": {
+      "sha256": "adbcfdd7b9a524a0c5ec7a4240e1a8db7a9bdb924d9917f531e22529449cd20a",
+      "bytes": 579
+    },
+    "qa_report.mjs": {
+      "sha256": "8d6d3e50e657cb7a276eeeda2109c13dcf897ade7ecb16cf9fb3c2d48a089930",
+      "bytes": 6997
+    },
+    "qualitative_review.md": {
+      "sha256": "e96fca970d40b27132451495cb04e407abf050869120ba3527544df1f3210024",
+      "bytes": 5192
+    },
+    "report-font-OFL.txt": {
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+      "bytes": 4388
+    },
+    "report-font.otf": {
+      "sha256": "a668c06ab4f791700eb4a196a621a92d86b80674e37b48fe40c70bf853244c55",
+      "bytes": 178892
+    },
+    "report.html": {
+      "sha256": "52763a189e4d7e9795b5e56e7ba1749b380e35805e07122fbd0131804225e261",
+      "bytes": 1951314
+    },
+    "report.json": {
+      "sha256": "2b7e538ab3fa819aaff756c2ae1bb424a1e2138ed8c5117987dc5eace1a8182b",
+      "bytes": 677253
+    },
+    "report.md": {
+      "sha256": "e33ca2170ac4d140bcd97d8a388b449773ad0581b6aff604f1467be86fbf1062",
+      "bytes": 10654
+    },
+    "status.json": {
+      "sha256": "1889168b3a9dbdba41d816a0653f842be7de69a1ce843e2cf026d5dbb7f01756",
+      "bytes": 2695
+    },
+    "validated_sources/OpenVLHarness/docs/desktop_graph_v7.md": {
+      "sha256": "64b2ec791f31fc9a37fea6d19c4765aff4a0f45fa90f877f6e72c5c6578953fc",
+      "bytes": 5269
+    },
+    "validated_sources/OpenVLHarness/examples/desktop_event_log.py": {
+      "sha256": "5aa39d4144cf4b396747898690325f8256c58da6abe196b365a976f10bd67c44",
+      "bytes": 9117
+    },
+    "validated_sources/OpenVLHarness/examples/desktop_graph_v7_context.py": {
+      "sha256": "d60ea498ff2543911bb9d446eb06d29ebceac93bdd51bbf42f5df55ba3557167",
+      "bytes": 5368
+    },
+    "validated_sources/OpenVLHarness/examples/desktop_graph_v7_eval.py": {
+      "sha256": "76c9ef01ea2f975aac74f9de6576c8b84d12322b7d75618e23c5da91be926c20",
+      "bytes": 7684
+    },
+    "validated_sources/OpenVLHarness/examples/desktop_task_graph_v7.py": {
+      "sha256": "21bed91a952ebfce7a021d238b98542e2ea7a3695e710c3d70f732fc52676948",
+      "bytes": 31559
+    },
+    "validated_sources/OpenVLHarness/openvlharness/agent/agent.py": {
+      "sha256": "9390d026ac70b992d6118b1803f3cc675d674a2ae21049d7f582aa6b477119c0",
+      "bytes": 14118
+    },
+    "validated_sources/OpenVLHarness/tests/test_desktop_event_log.py": {
+      "sha256": "513b5cf0412fb57b5842b704f25bcd2cc17afb60e1c2265ca03e68423b591ac9",
+      "bytes": 3664
+    },
+    "validated_sources/OpenVLHarness/tests/test_desktop_graph_v7_eval.py": {
+      "sha256": "1f94bfb2a737ed9fb5280700a8beb99a9d632728461bdb3931ec44a628348f5f",
+      "bytes": 1708
+    },
+    "validated_sources/OpenVLHarness/tests/test_desktop_task_graph_v7.py": {
+      "sha256": "cffcc9e86cc52bf9a64104245eae03d1f1c21f3a692f7baff56457ca598c3859",
+      "bytes": 24148
+    },
+    "validation.json": {
+      "sha256": "280b3453a28e0d4a60e309e61e23d411b2797096bc4cbc38e7cab7606182bc17",
+      "bytes": 1297
+    },
+    "watch.py": {
+      "sha256": "cb92f52b7ddb67c9e807d65bf245233aaa4b2152ac5844fbfdfe1940946ca0e3",
+      "bytes": 2154
+    }
+  }
+}

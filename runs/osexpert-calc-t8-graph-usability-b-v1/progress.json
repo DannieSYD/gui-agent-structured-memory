@@ -1,0 +1,8 @@
+{
+  "state": "interrupted_for_implementation_correctness",
+  "finished": 0,
+  "total": 1,
+  "completed_model_responses": 13,
+  "native_score": null,
+  "not_a_model_failure_score": true
+}

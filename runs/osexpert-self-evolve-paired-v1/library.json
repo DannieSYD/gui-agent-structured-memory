@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "method": "trajectory_distillation",
+  "teacher": "kimi-k3",
+  "development_tasks": [
+    "gimp/gimp_T1",
+    "gimp/gimp_T2",
+    "libreoffice_calc/libreoffice_calc_T4",
+    "libreoffice_calc/libreoffice_calc_T8",
+    "libreoffice_impress/libreoffice_impress_T2",
+    "libreoffice_impress/libreoffice_impress_T4",
+    "libreoffice_writer/libreoffice_writer_T1",
+    "libreoffice_writer/libreoffice_writer_T5"
+  ],
+  "transfer_tasks": [
+    "gimp/gimp_T3",
+    "gimp/gimp_T4",
+    "gimp/gimp_T5",
+    "gimp/gimp_T6",
+    "libreoffice_calc/libreoffice_calc_T1",
+    "libreoffice_calc/libreoffice_calc_T2",
+    "libreoffice_calc/libreoffice_calc_T3",
+    "libreoffice_calc/libreoffice_calc_T5",
+    "libreoffice_calc/libreoffice_calc_T6",
+    "libreoffice_calc/libreoffice_calc_T7",
+    "libreoffice_calc/libreoffice_calc_T9",
+    "libreoffice_impress/libreoffice_impress_T1",
+    "libreoffice_impress/libreoffice_impress_T3",
+    "libreoffice_impress/libreoffice_impress_T5",
+    "libreoffice_impress/libreoffice_impress_T6",
+    "libreoffice_impress/libreoffice_impress_T7",
+    "libreoffice_writer/libreoffice_writer_T2",
+    "libreoffice_writer/libreoffice_writer_T3",
+    "libreoffice_writer/libreoffice_writer_T4",
+    "libreoffice_writer/libreoffice_writer_T6",
+    "libreoffice_writer/libreoffice_writer_T7",
+    "libreoffice_writer/libreoffice_writer_T8"
+  ],
+  "split_caveat": "Retrospective split after baseline: analyst saw all baseline outcomes. Not an untouched external test.",
+  "corpus_sha256": "c74ac60d866f13f9513429881df84a7948d72877a58be0e4002afc51a56f4aa6",
+  "teacher_prompt_sha256": "c92307612d316a7b1a3c529b70dcb3b340f06e7bb3192b2106e18627f7163efa",
+  "contract_evidence": {
+    "supported_pyautogui_methods": [
+      "click",
+      "doubleClick",
+      "dragRel",
+      "dragTo",
+      "hotkey",
+      "hscroll",
+      "keyDown",
+      "keyUp",
+      "mouseDown",
+      "mouseUp",
+      "moveRel",
+      "moveTo",
+      "press",
+      "rightClick",
+      "scroll",
+      "sleep",
+      "typewrite",
+      "vscroll",
+      "write"
+    ],
+    "executable_probes": [
+      {
+        "command": "pyautogui.typewrite('text', interval=0.05)",
+        "accepted": true
+      },
+      {
+        "command": "pyautogui.write('text')",
+        "accepted": true
+      },
+      {
+        "command": "pyautogui.click(10, 20, clicks=3)",
+        "accepted": true
+      },
+      {
+        "command": "pyautogui.tripleClick(10, 20)",
+        "accepted": false
+      },
+      {
+        "command": "pyautogui.screenshot()",
+        "accepted": false
+      }
+    ],
+    "facts": [
+      "Literal keyword arguments and pyautogui.write ARE supported.",
+      "A rejected multi-call sequence rejects the entire command; do not blame an accepted subcall.",
+      "A timeout does not force score zero; 6 original tasks passed at timeout.",
+      "Only completed edits and the native evaluator determine the score; DONE is the intended stop protocol.",
+      "Zoom padding must be at least 50; Zoom coordinates use 0-1000, desktop clicks use screenshot pixels."
+    ]
+  },
+  "refined_candidate_sha256": "b93913733b3fd20baa33c27cc37be2e94b08e8190f9d77342e52468ca39784ef",
+  "teacher_usage": {
+    "prompt_tokens": 19687,
+    "completion_tokens": 4491,
+    "total_tokens": 24178,
+    "completion_tokens_details": {
+      "reasoning_tokens": 3422
+    }
+  },
+  "teacher_api": {
+    "requests": 1,
+    "attempts": 1,
+    "seconds": 203.8441,
+    "http_seconds": 203.8379,
+    "retry_wait_seconds": 0.0062
+  },
+  "lessons": [
+    {
+      "id": "pyautogui_method_limits",
+      "scope": "general",
+      "text": "Desktop_Action accepts only the listed pyautogui methods with literal arguments plus time.sleep: tripleClick and screenshot are unavailable, while keyword arguments (e.g. interval=0.05) and pyautogui.write are valid. To overwrite a dialog field, click it, hotkey('ctrl','a'), then typewrite. A rejected batch fails as a whole — replace only the unsupported call (e.g. tripleClick) instead of rewriting accepted subcalls.",
+      "evidence": [
+        {
+          "task": "gimp/gimp_T2",
+          "turn": 4
+        },
+        {
+          "task": "libreoffice_impress/libreoffice_impress_T4",
+          "turn": 17
+        }
+      ]
+    },
+    {
+      "id": "impress_tab_select_objects",
+      "scope": "libreoffice_impress",
+      "text": "To select slide objects reliably: click an empty canvas area first so keyboard focus is on the canvas, press Escape, then Tab to cycle objects one by one, identifying each via the status bar. Enter (or double-click) opens text edit mode; Ctrl+A then Ctrl+R/Ctrl+E/Ctrl+L applies right/center/left alignment; Escape twice exits. For exact dimensions use the F4 Position and Size dialog. This beats pixel-clicking overlapping or grouped objects.",
+      "evidence": [
+        {
+          "task": "libreoffice_impress/libreoffice_impress_T4",
+          "turn": 19
+        },
+        {
+          "task": "libreoffice_impress/libreoffice_impress_T4",
+          "turn": 30
+        }
+      ]
+    },
+    {
+      "id": "writer_regex_find_all",
+      "scope": "libreoffice_writer",
+      "text": "To restyle many scattered matches in one pass (e.g. subscripting a digit inside a repeated token): open Find & Replace (Ctrl+H), enable 'Regular expressions', use a lookbehind/lookahead pattern that matches only the target character, click 'Find All', close the dialog (the matches stay selected), then apply the formatting once via a shortcut such as Ctrl+Shift+B for subscript. One pass replaces dozens of fragile manual selections.",
+      "evidence": [
+        {
+          "task": "libreoffice_writer/libreoffice_writer_T1",
+          "turn": 3
+        },
+        {
+          "task": "libreoffice_writer/libreoffice_writer_T1",
+          "turn": 4
+        }
+      ]
+    },
+    {
+      "id": "calc_hide_rows_safely",
+      "scope": "libreoffice_calc",
+      "text": "Hide rows without deleting content: click the first row header, Ctrl-click the other target headers (non-adjacent is fine), right-click a selected header, choose 'Hide Rows'. Avoid dragging across populated ranges — misdrags can move or overwrite cell values. If you must undo, press Ctrl+Z once and re-inspect before continuing; large undo batches can silently revert earlier completed work such as the rows you already hid.",
+      "evidence": [
+        {
+          "task": "libreoffice_calc/libreoffice_calc_T8",
+          "turn": 5
+        },
+        {
+          "task": "libreoffice_calc/libreoffice_calc_T8",
+          "turn": 13
+        }
+      ]
+    },
+    {
+      "id": "writer_autocorrect_off",
+      "scope": "libreoffice_writer",
+      "text": "Before typing long literal strings containing special characters (DOIs, dashes, ampersands), disable Tools > AutoCorrect > 'While Typing' so text is not rewritten or auto-hyperlinked. Toolbar font-color/highlight buttons reuse the last-chosen color when clicked directly and can silently recolor a selection; if that happens, fix it deliberately via Format > Character > Font Effects (Font color: Automatic) rather than blind repeated toolbar clicks.",
+      "evidence": [
+        {
+          "task": "libreoffice_writer/libreoffice_writer_T5",
+          "turn": 19
+        },
+        {
+          "task": "libreoffice_writer/libreoffice_writer_T5",
+          "turn": 27
+        }
+      ]
+    },
+    {
+      "id": "save_finish_zoom_once",
+      "scope": "general",
+      "text": "Turns are limited: never send empty/no-op turns and avoid re-verifying the same region. Complete every requirement, press Ctrl+S once, confirm a 'Keep format' dialog if it appears, and check the status-bar modified indicator instead of saving repeatedly; then output DONE. A timeout alone does not zero the score — finished, saved artifacts can still pass. For verification zooms, padding must be at least 50 and Zoom coordinates use the 0-1000 normalized scale, while desktop clicks use screenshot pixels.",
+      "evidence": [
+        {
+          "task": "libreoffice_calc/libreoffice_calc_T4",
+          "turn": 4
+        },
+        {
+          "task": "libreoffice_impress/libreoffice_impress_T2",
+          "turn": 34
+        }
+      ]
+    }
+  ]
+}

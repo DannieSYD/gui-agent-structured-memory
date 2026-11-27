@@ -1,0 +1,340 @@
+{
+  "task": "libreoffice_writer/libreoffice_writer_T6",
+  "fold": "transfer",
+  "native_paired_outcome": "control 0, evolved 0: tie",
+  "gold_native_selfcheck": [
+    {
+      "function": "evaluate_colored_words_in_tables",
+      "score": 0.0
+    },
+    {
+      "function": "compare_docx_images",
+      "score": 1.0
+    },
+    {
+      "function": "check_italic_font_size_14",
+      "score": 1.0
+    }
+  ],
+  "arms": {
+    "control": {
+      "summary": {
+        "task": "control/libreoffice_writer/libreoffice_writer_T6",
+        "original_task": "libreoffice_writer/libreoffice_writer_T6",
+        "variant": "control",
+        "fold": "transfer",
+        "audit_exclusion": null,
+        "instruction": "Can you help me edit this document? I'm creating a word list for a dyslexic child, and doing the formatting manually is taking forever. Please color-code the words so that words starting with a vowel are red, and words starting with a non-vowel are blue. Also, copy the image Kids.png from the Desktop and insert it at the very beginning of the document. Finally, since italic text is hard for me to distinguish at the current size (13.5), please change only the italicized words’ font size to 14 to make them easier to read.",
+        "score": 0.0,
+        "setup_seconds": 21.4127,
+        "lesson_ids": [],
+        "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+        "prediction": "Error: Unable to get response from the server.",
+        "steps": 22,
+        "usage": {
+          "total": {
+            "prompt_tokens": 917448,
+            "completion_tokens": 16966,
+            "total_tokens": 934414,
+            "completion_tokens_details": {
+              "reasoning_tokens": 15350
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 822272
+            },
+            "cached_tokens": 822272
+          }
+        },
+        "agent_error": "Task rollout time budget exhausted",
+        "api": {
+          "requests": 27,
+          "attempts": 27,
+          "seconds": 789.0794,
+          "http_seconds": 786.6755,
+          "retry_wait_seconds": 2.4039
+        },
+        "desktop_seconds": 112.9712,
+        "status": "budget_exhausted",
+        "grading_seconds": 1.6953,
+        "seconds": 925.61
+      },
+      "native_components_reproduced": [
+        {
+          "function": "evaluate_colored_words_in_tables",
+          "score": 0.0
+        },
+        {
+          "function": "compare_docx_images",
+          "score": 1.0
+        },
+        {
+          "function": "check_italic_font_size_14",
+          "score": 0.0
+        }
+      ],
+      "table_cells_preserved": true,
+      "body_text_preserved": true,
+      "word_target_actual_rgb_counts": {
+        "FF0000/FF0000": 11,
+        "0000FF/2A3139": 41
+      },
+      "referenced_images": [
+        {
+          "member": "word/media/image1.png",
+          "size": [
+            896,
+            442
+          ],
+          "rgba_sha256": "c66b8fdc1c0ad7bf181f850dab821d436d27b4d7788d8df821cd109da2fa96a8"
+        }
+      ],
+      "first_content_is_image": true,
+      "italic_runs": [
+        {
+          "text": "pre-primer list",
+          "italic": true,
+          "size": 13.5,
+          "rgb": "4D5968"
+        },
+        {
+          "text": "pre-primer list",
+          "italic": true,
+          "size": 13.5,
+          "rgb": "4D5968"
+        },
+        {
+          "text": "common ",
+          "italic": true,
+          "size": 13.5,
+          "rgb": "4D5968"
+        },
+        {
+          "text": "English",
+          "italic": true,
+          "size": 13.5,
+          "rgb": "FF0000"
+        },
+        {
+          "text": " words",
+          "italic": true,
+          "size": 13.5,
+          "rgb": "4D5968"
+        }
+      ],
+      "no_action_truncations": [
+        {
+          "request": 3,
+          "seconds": 148.365,
+          "usage": {
+            "prompt_tokens": 6893,
+            "completion_tokens": 4096,
+            "total_tokens": 10989,
+            "prompt_tokens_details": {
+              "cached_tokens": 3584
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 4096
+            },
+            "cached_tokens": 3584
+          }
+        },
+        {
+          "request": 8,
+          "seconds": 145.246,
+          "usage": {
+            "prompt_tokens": 19117,
+            "completion_tokens": 4096,
+            "total_tokens": 23213,
+            "prompt_tokens_details": {
+              "cached_tokens": 15872
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 4096
+            },
+            "cached_tokens": 15872
+          }
+        }
+      ],
+      "truncation_seconds": 293.611,
+      "http_status_counts": {
+        "200": 26,
+        "transport_error": 1
+      },
+      "failed_tool_calls": 2,
+      "done_called": false,
+      "decoded_regex_inputs": [
+        {
+          "step": 7,
+          "decoded_value": "\\<[aeiouAEIOU][A-Za-z]*\\>",
+          "backslash_characters": 2
+        },
+        {
+          "step": 19,
+          "decoded_value": "\\<[bcdfghjklmnpqrstvwxyzBCDFGHJKLMNPQRSTVWXYZ][A-Za-z]*\\>",
+          "backslash_characters": 2
+        }
+      ],
+      "tool_errors": [
+        {
+          "turn": 1,
+          "errors": [
+            {
+              "code": "invalid_tool_arguments",
+              "message": "Use only pyautogui calls with literal arguments and time.sleep"
+            }
+          ]
+        },
+        {
+          "turn": 14,
+          "errors": [
+            {
+              "code": "invalid_tool_arguments",
+              "message": "Use only pyautogui calls with literal arguments and time.sleep"
+            }
+          ]
+        }
+      ]
+    },
+    "evolved": {
+      "summary": {
+        "task": "evolved/libreoffice_writer/libreoffice_writer_T6",
+        "original_task": "libreoffice_writer/libreoffice_writer_T6",
+        "variant": "evolved",
+        "fold": "transfer",
+        "audit_exclusion": null,
+        "instruction": "Can you help me edit this document? I'm creating a word list for a dyslexic child, and doing the formatting manually is taking forever. Please color-code the words so that words starting with a vowel are red, and words starting with a non-vowel are blue. Also, copy the image Kids.png from the Desktop and insert it at the very beginning of the document. Finally, since italic text is hard for me to distinguish at the current size (13.5), please change only the italicized words’ font size to 14 to make them easier to read.",
+        "score": 0.0,
+        "setup_seconds": 21.4969,
+        "lesson_ids": [
+          "pyautogui_method_limits",
+          "writer_regex_find_all",
+          "writer_autocorrect_off",
+          "save_finish_zoom_once"
+        ],
+        "system_prompt_sha256": "130af21d56b1df0cb3f014b11075f1c26a80d82ac759203161f3860315282d3e",
+        "prediction": "Error: Unable to get response from the server.",
+        "steps": 23,
+        "usage": {
+          "total": {
+            "prompt_tokens": 1311153,
+            "completion_tokens": 14706,
+            "total_tokens": 1325859,
+            "prompt_tokens_details": {
+              "cached_tokens": 1183744
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 12873
+            },
+            "cached_tokens": 1183744
+          }
+        },
+        "agent_error": "Task rollout time budget exhausted",
+        "api": {
+          "requests": 29,
+          "attempts": 29,
+          "seconds": 789.4178,
+          "http_seconds": 786.0214,
+          "retry_wait_seconds": 3.3964
+        },
+        "desktop_seconds": 112.9397,
+        "status": "budget_exhausted",
+        "grading_seconds": 1.6753,
+        "seconds": 926.62
+      },
+      "native_components_reproduced": [
+        {
+          "function": "evaluate_colored_words_in_tables",
+          "score": 0.0
+        },
+        {
+          "function": "compare_docx_images",
+          "score": 0.0
+        },
+        {
+          "function": "check_italic_font_size_14",
+          "score": 0.0
+        }
+      ],
+      "table_cells_preserved": true,
+      "body_text_preserved": true,
+      "word_target_actual_rgb_counts": {
+        "FF0000/FF0000": 11,
+        "0000FF/0033CC": 41
+      },
+      "referenced_images": [],
+      "first_content_is_image": false,
+      "italic_runs": [
+        {
+          "text": "pre-primer list",
+          "italic": true,
+          "size": 13.5,
+          "rgb": "4D5968"
+        },
+        {
+          "text": "pre-primer list",
+          "italic": true,
+          "size": 13.5,
+          "rgb": "4D5968"
+        },
+        {
+          "text": "common English words",
+          "italic": true,
+          "size": 13.5,
+          "rgb": "4D5968"
+        }
+      ],
+      "no_action_truncations": [
+        {
+          "request": 1,
+          "seconds": 166.0099,
+          "usage": {
+            "prompt_tokens": 3962,
+            "completion_tokens": 4096,
+            "total_tokens": 8058,
+            "prompt_tokens_details": {
+              "cached_tokens": 512
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 4096
+            },
+            "cached_tokens": 512
+          }
+        }
+      ],
+      "truncation_seconds": 166.0099,
+      "http_status_counts": {
+        "200": 28,
+        "transport_error": 1
+      },
+      "failed_tool_calls": 0,
+      "done_called": false,
+      "decoded_regex_inputs": [
+        {
+          "step": 10,
+          "decoded_value": "^[aeiou]\\w*",
+          "backslash_characters": 1
+        },
+        {
+          "step": 11,
+          "decoded_value": "\\b[aeiou]\\w*",
+          "backslash_characters": 2
+        },
+        {
+          "step": 16,
+          "decoded_value": "\\b[bcdfghjklmnpqrstvwxyz]\\w*",
+          "backslash_characters": 2
+        }
+      ],
+      "tool_errors": []
+    }
+  },
+  "control_picture_layout": {
+    "inline_count": 0,
+    "anchor_count": 1,
+    "position_v": [
+      "<ns0:positionV xmlns:ns0=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" relativeFrom=\"paragraph\"><ns0:posOffset>635</ns0:posOffset></ns0:positionV>"
+    ],
+    "scope": "Image anchor precedes first text in XML; floating visual layout is not a full rendering audit."
+  },
+  "interpretation": "Both original whole-task scores remain zero, with different partial outcomes. Control inserts the reference-matching image but leaves non-vowels gray; evolved colors non-vowels blue shade 0033CC but omits image. Both leave target italics at 13.5pt. Gold blue 2A6099 also fails native pure-blue threshold; preserve scores/exclusions. No new full-task win/regression credited. Control has two unsupported-call rejections (screenshot, tripleClick), evolved has none; this is separate from whole-task success."
+}

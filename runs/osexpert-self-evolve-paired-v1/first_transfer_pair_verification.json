@@ -1,0 +1,69 @@
+{
+  "task": "libreoffice_calc/libreoffice_calc_T5",
+  "fold": "transfer",
+  "rows": [
+    {
+      "variant": "control",
+      "status": "completed",
+      "score": 1.0,
+      "seconds": 495.71,
+      "steps": 15,
+      "api": {
+        "requests": 16,
+        "attempts": 18,
+        "seconds": 412.658,
+        "http_seconds": 405.7547,
+        "retry_wait_seconds": 6.9032
+      },
+      "usage": {
+        "total": {
+          "prompt_tokens": 464627,
+          "completion_tokens": 6456,
+          "total_tokens": 471083,
+          "completion_tokens_details": {
+            "reasoning_tokens": 5043
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 395776
+          },
+          "cached_tokens": 395776
+        }
+      },
+      "lesson_ids": []
+    },
+    {
+      "variant": "evolved",
+      "status": "completed",
+      "score": 1.0,
+      "seconds": 530.55,
+      "steps": 12,
+      "api": {
+        "requests": 14,
+        "attempts": 16,
+        "seconds": 463.5347,
+        "http_seconds": 451.3355,
+        "retry_wait_seconds": 12.1992
+      },
+      "usage": {
+        "total": {
+          "prompt_tokens": 356919,
+          "completion_tokens": 7765,
+          "total_tokens": 364684,
+          "completion_tokens_details": {
+            "reasoning_tokens": 6735
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 310272
+          },
+          "cached_tokens": 310272
+        }
+      },
+      "lesson_ids": [
+        "pyautogui_method_limits",
+        "calc_hide_rows_safely",
+        "save_finish_zoom_once"
+      ]
+    }
+  ],
+  "interpretation": "Both arms passed. Evolved used fewer GUI steps but more wall-clock time. One retrospective transfer pair is insufficient for a general improvement claim."
+}

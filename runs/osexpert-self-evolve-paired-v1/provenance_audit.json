@@ -1,0 +1,22 @@
+{
+  "all_checks_passed_for_current_records": true,
+  "experiment_complete": true,
+  "matching_task_asset_entries": 56,
+  "completed_records": 60,
+  "required_records": 60,
+  "status_counts": {
+    "completed": 29,
+    "budget_exhausted": 24,
+    "inference_error": 2,
+    "blocked_preflight": 4,
+    "setup_or_evaluation_error": 1
+  },
+  "provenance": "Library, development corpus, original trajectories, frozen source, original control prompt, task instructions, evaluators, permitted setup correction, randomized paired schedule, both arms' input/reference bytes versus the download manifest.",
+  "outcome_checks": "All recorded policies, API counts/retry caps, native score aggregation and independent paired counts.",
+  "limitations": [
+    "Retrospective development split.",
+    "Teacher received the aggregate count of deadline successes.",
+    "Checks do not prove that every native evaluator is semantically correct.",
+    "A passing partial audit does not establish completion of the full experiment."
+  ]
+}

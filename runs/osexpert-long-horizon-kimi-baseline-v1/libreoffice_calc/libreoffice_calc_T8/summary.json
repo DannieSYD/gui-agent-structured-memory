@@ -1,0 +1,34 @@
+{
+  "task": "libreoffice_calc/libreoffice_calc_T8",
+  "instruction": "In Sheet1, some data are missed by now and are filled by 'N/A' temporarily. Please hide them in the table for now. Do not delete any cells and filter is not needed. Then in Sheet2, given a partial calendar, please highlight all weekends (Saturday & Sunday) by setting the cell background to red (#ff0000). Finish the work and don\u2019t touch irrelevant regions, even if they are blank.",
+  "score": 0.0,
+  "setup_seconds": 28.7547,
+  "prediction": "Error: Unable to get response from the server.",
+  "steps": 11,
+  "usage": {
+    "total": {
+      "prompt_tokens": 423383,
+      "completion_tokens": 22089,
+      "total_tokens": 445472,
+      "prompt_tokens_details": {
+        "cached_tokens": 381952
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 20035
+      },
+      "cached_tokens": 381952
+    }
+  },
+  "agent_error": "Task rollout time budget exhausted",
+  "api": {
+    "requests": 16,
+    "attempts": 17,
+    "seconds": 847.6027,
+    "http_seconds": 838.4065,
+    "retry_wait_seconds": 9.1962
+  },
+  "desktop_seconds": 58.2587,
+  "status": "budget_exhausted",
+  "grading_seconds": 1.6745,
+  "seconds": 936.71
+}

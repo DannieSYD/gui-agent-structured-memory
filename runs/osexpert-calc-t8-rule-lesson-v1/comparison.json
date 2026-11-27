@@ -1,0 +1,125 @@
+{
+  "original": {
+    "status": "budget_exhausted",
+    "score": 0.0,
+    "prediction": "Error: Unable to get response from the server.",
+    "steps": 11,
+    "seconds": 936.71,
+    "api": {
+      "requests": 16,
+      "attempts": 17,
+      "seconds": 847.6027,
+      "http_seconds": 838.4065,
+      "retry_wait_seconds": 9.1962
+    },
+    "turns_mentioning_condition_or_weekday": [
+      2
+    ],
+    "done_called": false,
+    "maximum_drags_in_one_action": 22,
+    "workbook": {
+      "Sheet1": {
+        "changed_cell_contents": 0,
+        "example_changes": [],
+        "hidden_rows": [
+          3,
+          6,
+          8,
+          9,
+          12,
+          14,
+          18,
+          19,
+          20,
+          24,
+          27,
+          32,
+          33
+        ],
+        "autofilter": null,
+        "direct_red_cells": [],
+        "conditional_formats": []
+      },
+      "Sheet2": {
+        "changed_cell_contents": 70,
+        "example_changes": [
+          {
+            "cell": "B10",
+            "before": "2022-06-08 00:00:00",
+            "after": "2022-06-05 00:00:00"
+          },
+          {
+            "cell": "B11",
+            "before": "2022-06-09 00:00:00",
+            "after": "2022-06-07 00:00:00"
+          },
+          {
+            "cell": "B12",
+            "before": "2022-06-10 00:00:00",
+            "after": "2022-06-08 00:00:00"
+          },
+          {
+            "cell": "B13",
+            "before": "2022-06-11 00:00:00",
+            "after": "2022-06-09 00:00:00"
+          },
+          {
+            "cell": "B14",
+            "before": "2022-06-12 00:00:00",
+            "after": "2022-06-10 00:00:00"
+          }
+        ],
+        "hidden_rows": [],
+        "autofilter": null,
+        "direct_red_cells": [],
+        "conditional_formats": []
+      }
+    },
+    "native_diagnostic": [
+      {
+        "function": "compare_table",
+        "score": 0.0,
+        "rules": [
+          {
+            "rule": {
+              "type": "sheet_data",
+              "sheet_idx0": 0,
+              "sheet_idx1": "EI0"
+            },
+            "score": 1.0
+          },
+          {
+            "rule": {
+              "type": "row_props",
+              "sheet_idx0": 0,
+              "sheet_idx1": "EI0",
+              "props": [
+                "hidden"
+              ]
+            },
+            "score": 1.0
+          },
+          {
+            "rule": {
+              "type": "sheet_data",
+              "sheet_idx0": "RNSheet2",
+              "sheet_idx1": "ENSheet2"
+            },
+            "score": 0.0
+          },
+          {
+            "rule": {
+              "type": "style",
+              "sheet_idx0": "RNSheet2",
+              "sheet_idx1": "ENSheet2",
+              "props": [
+                "bgcolor"
+              ]
+            },
+            "score": 0.0
+          }
+        ]
+      }
+    ]
+  }
+}

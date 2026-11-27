@@ -1,0 +1,16 @@
+{
+  "checks": [
+    "Report initialized offline",
+    "Every actual arm available",
+    "Input, cache, image and snapshot curves rendered",
+    "Bounded arm selector works",
+    "Curve coordinates valid",
+    "Unknown failed-request usage retained",
+    "Embedded Chinese font loads offline",
+    "Mobile layout without horizontal overflow",
+    "No browser execution errors"
+  ],
+  "errors": [],
+  "passed": true,
+  "local_GPU": false
+}

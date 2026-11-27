@@ -1,0 +1,44 @@
+{
+  "task": "evolved/libreoffice_calc/libreoffice_calc_T1",
+  "original_task": "libreoffice_calc/libreoffice_calc_T1",
+  "variant": "evolved",
+  "fold": "transfer",
+  "audit_exclusion": null,
+  "instruction": "Compute and fill the missing totals for the rows and columns. Also zoom out slightly—the cells are too large and it’s hard to click the correct one.",
+  "score": 1.0,
+  "setup_seconds": 20.5858,
+  "lesson_ids": [
+    "pyautogui_method_limits",
+    "calc_hide_rows_safely",
+    "save_finish_zoom_once"
+  ],
+  "system_prompt_sha256": "4131e1d41954438696aa25b29a42a07be6b8833eccd1ccc79a73a5e72089e786",
+  "prediction": "Done",
+  "steps": 14,
+  "usage": {
+    "total": {
+      "prompt_tokens": 677048,
+      "completion_tokens": 13996,
+      "total_tokens": 691044,
+      "completion_tokens_details": {
+        "reasoning_tokens": 11600
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 603648
+      },
+      "cached_tokens": 603648
+    }
+  },
+  "agent_error": null,
+  "api": {
+    "requests": 19,
+    "attempts": 19,
+    "seconds": 751.199,
+    "http_seconds": 751.1035,
+    "retry_wait_seconds": 0.0955
+  },
+  "desktop_seconds": 62.9697,
+  "status": "completed",
+  "grading_seconds": 1.6181,
+  "seconds": 836.91
+}

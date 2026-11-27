@@ -1,0 +1,614 @@
+{
+  "gimp/gimp_T1": [
+    {
+      "function": "check_config_status",
+      "error": "ValueError: Offline artifact resolver does not support gimp_config_file"
+    },
+    {
+      "function": "check_config_status",
+      "error": "ValueError: Offline artifact resolver does not support gimp_config_file"
+    },
+    {
+      "function": "check_config_status",
+      "error": "ValueError: Offline artifact resolver does not support gimp_config_file"
+    }
+  ],
+  "gimp/gimp_T2": [
+    {
+      "function": "check_config_status",
+      "error": "ValueError: Offline artifact resolver does not support gimp_config_file"
+    },
+    {
+      "function": "check_include_exclude",
+      "error": "ValueError: Offline artifact resolver does not support vm_command_line"
+    }
+  ],
+  "gimp/gimp_T3": [
+    {
+      "function": "check_structure_sim",
+      "score": 1.0
+    },
+    {
+      "function": "check_brightness_decrease_and_structure_sim",
+      "score": 0.0
+    },
+    {
+      "function": "check_contrast_increase_and_structure_sim",
+      "score": 0.0
+    }
+  ],
+  "gimp/gimp_T4": [
+    {
+      "function": "check_file_exists_and_structure_sim",
+      "score": 1.0
+    },
+    {
+      "function": "check_image_mirror",
+      "score": 0.0
+    }
+  ],
+  "libreoffice_calc/libreoffice_calc_T1": [
+    {
+      "function": "compare_table",
+      "score": 1.0,
+      "rules": [
+        {
+          "rule": {
+            "type": "zoom",
+            "sheet_idx": 0,
+            "method": "lt",
+            "ref": 260
+          },
+          "score": 1.0
+        },
+        {
+          "rule": {
+            "type": "sheet_data",
+            "sheet_idx0": 0,
+            "sheet_idx1": "EI0"
+          },
+          "score": 1.0
+        }
+      ]
+    }
+  ],
+  "libreoffice_calc/libreoffice_calc_T2": [
+    {
+      "function": "compare_table",
+      "score": 0.0,
+      "rules": [
+        {
+          "rule": {
+            "type": "sheet_data",
+            "sheet_idx0": 0,
+            "sheet_idx1": "EI0"
+          },
+          "score": 1.0
+        },
+        {
+          "rule": {
+            "type": "chart",
+            "sheet_idx0": 0,
+            "sheet_idx1": "EI0",
+            "chart_props": [
+              "type"
+            ]
+          },
+          "score": 1.0
+        },
+        {
+          "rule": {
+            "type": "sheet_print",
+            "sheet_idx0": "RNSheet1",
+            "sheet_idx1": "ENSheet1"
+          },
+          "score": 0.0
+        },
+        {
+          "rule": {
+            "type": "style",
+            "sheet_idx0": 0,
+            "sheet_idx1": "EI0",
+            "props": [
+              "font_color"
+            ]
+          },
+          "score": 1.0
+        }
+      ]
+    }
+  ],
+  "libreoffice_calc/libreoffice_calc_T3": [
+    {
+      "function": "compare_table",
+      "score": 1.0,
+      "rules": [
+        {
+          "rule": {
+            "type": "pivot_table",
+            "sheet_idx0": "RNSheet2",
+            "sheet_idx1": "ENSheet2",
+            "pivot_props": [
+              "col_fields",
+              "filter",
+              "row_fields",
+              "data_fields"
+            ]
+          },
+          "score": 1.0
+        },
+        {
+          "rule": {
+            "type": "sheet_data",
+            "sheet_idx0": "RNSheet1",
+            "sheet_idx1": "RNSheet3",
+            "precision": 4
+          },
+          "score": 1.0
+        }
+      ]
+    }
+  ],
+  "libreoffice_calc/libreoffice_calc_T4": [
+    {
+      "function": "compare_table",
+      "score": 1.0,
+      "rules": [
+        {
+          "rule": {
+            "type": "sheet_data",
+            "sheet_idx0": "RNSheet2",
+            "sheet_idx1": "ENSheet2"
+          },
+          "score": 1.0
+        },
+        {
+          "rule": {
+            "type": "sheet_data",
+            "sheet_idx0": "RNSheet1",
+            "sheet_idx1": "ENSheet1"
+          },
+          "score": 1.0
+        }
+      ]
+    }
+  ],
+  "libreoffice_calc/libreoffice_calc_T5": [
+    {
+      "function": "compare_table",
+      "score": 1.0,
+      "rules": [
+        {
+          "rule": {
+            "type": "freeze",
+            "sheet_idx0": 0,
+            "sheet_idx1": "EI0"
+          },
+          "score": 1.0
+        },
+        {
+          "rule": {
+            "type": "sheet_data",
+            "sheet_idx0": 0,
+            "sheet_idx1": "EI0"
+          },
+          "score": 1.0
+        },
+        {
+          "rule": {
+            "type": "sheet_data",
+            "sheet_idx0": "RNSheet2",
+            "sheet_idx1": "ENSheet2"
+          },
+          "score": 1.0
+        }
+      ]
+    }
+  ],
+  "libreoffice_calc/libreoffice_calc_T6": [
+    {
+      "function": "compare_table",
+      "score": 1.0,
+      "rules": [
+        {
+          "rule": {
+            "type": "sheet_data",
+            "sheet_idx0": 0,
+            "sheet_idx1": "EI0"
+          },
+          "score": 1.0
+        },
+        {
+          "rule": {
+            "type": "chart",
+            "sheet_idx0": 0,
+            "sheet_idx1": "EI0",
+            "chart_props": [
+              "type"
+            ]
+          },
+          "score": 1.0
+        },
+        {
+          "rule": {
+            "type": "check_cell",
+            "sheet_idx": "RNSheet2",
+            "coordinate": "A1",
+            "props": {
+              "value": {
+                "method": "eq",
+                "ref": "Investment Summary"
+              }
+            }
+          },
+          "score": 1.0
+        },
+        {
+          "rule": {
+            "type": "check_cell",
+            "sheet_idx": "RNSheet2",
+            "coordinate": "B1",
+            "props": {
+              "merge": {
+                "method": "eq",
+                "ref": true
+              }
+            }
+          },
+          "score": 1.0
+        },
+        {
+          "rule": {
+            "type": "check_cell",
+            "sheet_idx": "RNSheet2",
+            "coordinate": "C1",
+            "props": {
+              "merge": {
+                "method": "eq",
+                "ref": true
+              }
+            }
+          },
+          "score": 1.0
+        },
+        {
+          "rule": {
+            "type": "check_cell",
+            "sheet_idx": "RNSheet2",
+            "coordinate": "D1",
+            "props": {
+              "merge": {
+                "method": "eq",
+                "ref": false
+              }
+            }
+          },
+          "score": 1.0
+        },
+        {
+          "rule": {
+            "type": "check_cell",
+            "sheet_idx": "RNSheet2",
+            "coordinate": "A2",
+            "props": {
+              "value": {
+                "method": "eq",
+                "ref": "High Interest Rate"
+              }
+            }
+          },
+          "score": 1.0
+        },
+        {
+          "rule": {
+            "type": "check_cell",
+            "sheet_idx": "RNSheet2",
+            "coordinate": "B2",
+            "props": {
+              "merge": {
+                "method": "eq",
+                "ref": true
+              }
+            }
+          },
+          "score": 1.0
+        },
+        {
+          "rule": {
+            "type": "check_cell",
+            "sheet_idx": "RNSheet2",
+            "coordinate": "C2",
+            "props": {
+              "value": {
+                "method": "eq",
+                "ref": "Low Interest Rate"
+              }
+            }
+          },
+          "score": 1.0
+        },
+        {
+          "rule": {
+            "type": "check_cell",
+            "sheet_idx": "RNSheet2",
+            "coordinate": "D2",
+            "props": {
+              "merge": {
+                "method": "eq",
+                "ref": true
+              }
+            }
+          },
+          "score": 1.0
+        },
+        {
+          "rule": {
+            "type": "check_cell",
+            "sheet_idx": "RNSheet2",
+            "coordinate": "E2",
+            "props": {
+              "merge": {
+                "method": "eq",
+                "ref": false
+              }
+            }
+          },
+          "score": 1.0
+        }
+      ]
+    }
+  ],
+  "libreoffice_calc/libreoffice_calc_T7": [
+    {
+      "function": "compare_table",
+      "score": 1.0,
+      "rules": [
+        {
+          "rule": {
+            "type": "sheet_data",
+            "sheet_idx0": 0,
+            "sheet_idx1": "EI0"
+          },
+          "score": 1.0
+        },
+        {
+          "rule": {
+            "type": "sheet_data",
+            "sheet_idx0": "RNSheet2",
+            "sheet_idx1": "ENSheet2",
+            "precision": 4
+          },
+          "score": 1.0
+        }
+      ]
+    }
+  ],
+  "libreoffice_calc/libreoffice_calc_T8": [
+    {
+      "function": "compare_table",
+      "score": 1.0,
+      "rules": [
+        {
+          "rule": {
+            "type": "sheet_data",
+            "sheet_idx0": 0,
+            "sheet_idx1": "EI0"
+          },
+          "score": 1.0
+        },
+        {
+          "rule": {
+            "type": "row_props",
+            "sheet_idx0": 0,
+            "sheet_idx1": "EI0",
+            "props": [
+              "hidden"
+            ]
+          },
+          "score": 1.0
+        },
+        {
+          "rule": {
+            "type": "sheet_data",
+            "sheet_idx0": "RNSheet2",
+            "sheet_idx1": "ENSheet2"
+          },
+          "score": 1.0
+        },
+        {
+          "rule": {
+            "type": "style",
+            "sheet_idx0": "RNSheet2",
+            "sheet_idx1": "ENSheet2",
+            "props": [
+              "bgcolor"
+            ]
+          },
+          "score": 1.0
+        }
+      ]
+    }
+  ],
+  "libreoffice_calc/libreoffice_calc_T9": [
+    {
+      "function": "compare_table",
+      "score": 0.0,
+      "rules": [
+        {
+          "rule": {
+            "type": "sheet_data",
+            "sheet_idx0": 0,
+            "sheet_idx1": "EI0"
+          },
+          "score": 1.0
+        },
+        {
+          "rule": {
+            "type": "sheet_print",
+            "sheet_idx0": "RNSheet2",
+            "sheet_idx1": "ENSheet2"
+          },
+          "score": 0.0
+        }
+      ]
+    }
+  ],
+  "libreoffice_impress/libreoffice_impress_T1": [
+    {
+      "function": "evaluate_presentation_fill_to_rgb_distance",
+      "skipped": "No file reference for a reference-against-itself check"
+    },
+    {
+      "function": "check_transition",
+      "skipped": "No file reference for a reference-against-itself check"
+    }
+  ],
+  "libreoffice_impress/libreoffice_impress_T2": [
+    {
+      "function": "compare_pptx_files",
+      "score": 1.0
+    }
+  ],
+  "libreoffice_impress/libreoffice_impress_T3": [
+    {
+      "function": "compare_pptx_files",
+      "score": 1.0
+    }
+  ],
+  "libreoffice_impress/libreoffice_impress_T4": [
+    {
+      "function": "compare_pptx_files",
+      "score": 1.0
+    },
+    {
+      "function": "compare_pptx_files",
+      "score": 1.0
+    }
+  ],
+  "libreoffice_impress/libreoffice_impress_T5": [
+    {
+      "function": "compare_pptx_files",
+      "score": 1.0
+    }
+  ],
+  "libreoffice_impress/libreoffice_impress_T6": [
+    {
+      "function": "compare_pptx_files",
+      "score": 1.0
+    }
+  ],
+  "libreoffice_impress/libreoffice_impress_T7": [
+    {
+      "function": "compare_pptx_files",
+      "score": 1.0
+    }
+  ],
+  "libreoffice_writer/libreoffice_writer_T1": [
+    {
+      "function": "compare_docx_files",
+      "score": 1.0
+    },
+    {
+      "function": "compare_subscript_contains",
+      "score": 1.0
+    },
+    {
+      "function": "compare_docx_images",
+      "score": 1.0
+    },
+    {
+      "function": "compare_line_spacing",
+      "score": 1.0
+    }
+  ],
+  "libreoffice_writer/libreoffice_writer_T2": [
+    {
+      "function": "has_page_numbers_in_footers",
+      "skipped": "No file reference for a reference-against-itself check"
+    },
+    {
+      "function": "compare_font_names",
+      "skipped": "No file reference for a reference-against-itself check"
+    },
+    {
+      "function": "is_first_line_centered",
+      "skipped": "No file reference for a reference-against-itself check"
+    }
+  ],
+  "libreoffice_writer/libreoffice_writer_T3": [
+    {
+      "function": "is_first_line_centered",
+      "skipped": "No file reference for a reference-against-itself check"
+    },
+    {
+      "function": "contains_page_break",
+      "skipped": "No file reference for a reference-against-itself check"
+    },
+    {
+      "function": "find_default_font",
+      "skipped": "No file reference for a reference-against-itself check"
+    }
+  ],
+  "libreoffice_writer/libreoffice_writer_T4": [
+    {
+      "function": "check_tabstops",
+      "score": 0.0
+    },
+    {
+      "function": "compare_docx_tables",
+      "score": 1.0
+    }
+  ],
+  "libreoffice_writer/libreoffice_writer_T5": [
+    {
+      "function": "check_highlighted_words",
+      "error": "KeyError: \"There is no item named 'META-INF/manifest.xml' in the archive\""
+    },
+    {
+      "function": "evaluate_strike_through_last_paragraph",
+      "score": 0.0
+    },
+    {
+      "function": "compare_docx_files",
+      "score": 1.0
+    }
+  ],
+  "libreoffice_writer/libreoffice_writer_T6": [
+    {
+      "function": "evaluate_colored_words_in_tables",
+      "score": 0.0
+    },
+    {
+      "function": "compare_docx_images",
+      "score": 1.0
+    },
+    {
+      "function": "check_italic_font_size_14",
+      "score": 1.0
+    }
+  ],
+  "libreoffice_writer/libreoffice_writer_T7": [
+    {
+      "function": "compare_docx_files",
+      "score": 1.0
+    },
+    {
+      "function": "compare_docx_tables",
+      "score": 1.0
+    },
+    {
+      "function": "compare_line_spacing",
+      "score": 1.0
+    }
+  ],
+  "libreoffice_writer/libreoffice_writer_T8": [
+    {
+      "function": "compare_docx_files",
+      "score": 1.0
+    },
+    {
+      "function": "compare_line_spacing",
+      "score": 1.0
+    }
+  ]
+}

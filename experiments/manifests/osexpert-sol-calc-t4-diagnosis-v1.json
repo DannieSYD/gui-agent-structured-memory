@@ -1,0 +1,167 @@
+{
+  "source_directory": "runs/osexpert-sol-calc-t4-diagnosis-v1",
+  "files": [
+    {
+      "path": "runs/osexpert-sol-calc-t4-diagnosis-v1/replay.py",
+      "bytes": 4286,
+      "sha256": "6e4ea4a7d6e57c21c40c96773333b508da29a7797c16940bb9debb6683f69b98",
+      "source_sha256": "6e4ea4a7d6e57c21c40c96773333b508da29a7797c16940bb9debb6683f69b98"
+    },
+    {
+      "path": "runs/osexpert-sol-calc-t4-diagnosis-v1/replay/0000.png",
+      "bytes": 75132,
+      "sha256": "12f0b0f91a9aebddb1001e49a32a59054690c142eec1a435490dac377913f1a4",
+      "source_sha256": "12f0b0f91a9aebddb1001e49a32a59054690c142eec1a435490dac377913f1a4"
+    },
+    {
+      "path": "runs/osexpert-sol-calc-t4-diagnosis-v1/replay/0001.png",
+      "bytes": 177191,
+      "sha256": "69bce4c50dfb98a067c0f4c8e64f7523a4e501e550e331bf97812160ced7e1e5",
+      "source_sha256": "69bce4c50dfb98a067c0f4c8e64f7523a4e501e550e331bf97812160ced7e1e5"
+    },
+    {
+      "path": "runs/osexpert-sol-calc-t4-diagnosis-v1/replay/0002.png",
+      "bytes": 149478,
+      "sha256": "8a4e66c56f7739336dbbe219b07587ebe300d3979dff370782d7f8bd7921a30e",
+      "source_sha256": "8a4e66c56f7739336dbbe219b07587ebe300d3979dff370782d7f8bd7921a30e"
+    },
+    {
+      "path": "runs/osexpert-sol-calc-t4-diagnosis-v1/replay/0003.png",
+      "bytes": 178397,
+      "sha256": "f290a03c873423b27732a4bfae832faec3e0a3bad5e3dd59ddf5c7ead3803bf0",
+      "source_sha256": "f290a03c873423b27732a4bfae832faec3e0a3bad5e3dd59ddf5c7ead3803bf0"
+    },
+    {
+      "path": "runs/osexpert-sol-calc-t4-diagnosis-v1/replay/0004.png",
+      "bytes": 171266,
+      "sha256": "a024f5443bc0bb7877c1c8aff8fe2620f0a15c671a2c1212cd5fbcf6a181f655",
+      "source_sha256": "a024f5443bc0bb7877c1c8aff8fe2620f0a15c671a2c1212cd5fbcf6a181f655"
+    },
+    {
+      "path": "runs/osexpert-sol-calc-t4-diagnosis-v1/replay/0005.png",
+      "bytes": 169194,
+      "sha256": "dbfc08689a56af2a553eced6baafc8fa0efbd3fc0b1115174cf9241f1ac61628",
+      "source_sha256": "dbfc08689a56af2a553eced6baafc8fa0efbd3fc0b1115174cf9241f1ac61628"
+    },
+    {
+      "path": "runs/osexpert-sol-calc-t4-diagnosis-v1/replay/0006.png",
+      "bytes": 173117,
+      "sha256": "ccd9bb7ed35f6814b500c1fd013bb2da8050e5d727c3628169bd739dd9d38db2",
+      "source_sha256": "ccd9bb7ed35f6814b500c1fd013bb2da8050e5d727c3628169bd739dd9d38db2"
+    },
+    {
+      "path": "runs/osexpert-sol-calc-t4-diagnosis-v1/replay/0007.png",
+      "bytes": 172171,
+      "sha256": "a0fd1a4a497050ce0ab7ab9475a6c0db3f60a5f6ede28ab28f744d5e870db538",
+      "source_sha256": "a0fd1a4a497050ce0ab7ab9475a6c0db3f60a5f6ede28ab28f744d5e870db538"
+    },
+    {
+      "path": "runs/osexpert-sol-calc-t4-diagnosis-v1/replay/0008.png",
+      "bytes": 178380,
+      "sha256": "edefff9aa6eb4b161f10ad2aa7b35173848eeeb9810c656c0792c29921a40a37",
+      "source_sha256": "edefff9aa6eb4b161f10ad2aa7b35173848eeeb9810c656c0792c29921a40a37"
+    },
+    {
+      "path": "runs/osexpert-sol-calc-t4-diagnosis-v1/replay/0009.png",
+      "bytes": 233134,
+      "sha256": "8ae5ebb037959c1302bce27aae3ad1a1e8e023e32a2bd9528e3c537da42bd81f",
+      "source_sha256": "8ae5ebb037959c1302bce27aae3ad1a1e8e023e32a2bd9528e3c537da42bd81f"
+    },
+    {
+      "path": "runs/osexpert-sol-calc-t4-diagnosis-v1/replay/0010.png",
+      "bytes": 186306,
+      "sha256": "643be51b466565a76245974ddbcd371a38992c5477be0d5e7aa2449d6da80d48",
+      "source_sha256": "643be51b466565a76245974ddbcd371a38992c5477be0d5e7aa2449d6da80d48"
+    },
+    {
+      "path": "runs/osexpert-sol-calc-t4-diagnosis-v1/replay/0011.png",
+      "bytes": 183154,
+      "sha256": "55efa4223c56fa368781b3b3e5d87278b41c99824b517eb3150c09d6b4927f70",
+      "source_sha256": "55efa4223c56fa368781b3b3e5d87278b41c99824b517eb3150c09d6b4927f70"
+    },
+    {
+      "path": "runs/osexpert-sol-calc-t4-diagnosis-v1/replay/0012.png",
+      "bytes": 168470,
+      "sha256": "817af86fab10254d0e559fa6a62253f56b73775ae629dfc9b65ed8ea95402939",
+      "source_sha256": "817af86fab10254d0e559fa6a62253f56b73775ae629dfc9b65ed8ea95402939"
+    },
+    {
+      "path": "runs/osexpert-sol-calc-t4-diagnosis-v1/replay/0013.png",
+      "bytes": 181916,
+      "sha256": "1661323583bd050629265611c8e2b5234c7315c316b921498aec4ae452696d66",
+      "source_sha256": "1661323583bd050629265611c8e2b5234c7315c316b921498aec4ae452696d66"
+    },
+    {
+      "path": "runs/osexpert-sol-calc-t4-diagnosis-v1/replay/0014.png",
+      "bytes": 181740,
+      "sha256": "9108d05eaa87d094e7ea4221ef397f2ee46eb9d98e692be6cf01157de1fe0744",
+      "source_sha256": "9108d05eaa87d094e7ea4221ef397f2ee46eb9d98e692be6cf01157de1fe0744"
+    },
+    {
+      "path": "runs/osexpert-sol-calc-t4-diagnosis-v1/replay/0015.png",
+      "bytes": 181740,
+      "sha256": "9108d05eaa87d094e7ea4221ef397f2ee46eb9d98e692be6cf01157de1fe0744",
+      "source_sha256": "9108d05eaa87d094e7ea4221ef397f2ee46eb9d98e692be6cf01157de1fe0744"
+    },
+    {
+      "path": "runs/osexpert-sol-calc-t4-diagnosis-v1/replay/0016.png",
+      "bytes": 168321,
+      "sha256": "f0e80ea4b9ae344eabdb0de2c76bec28ff5dc418ac1c3326822a07388b13c9a1",
+      "source_sha256": "f0e80ea4b9ae344eabdb0de2c76bec28ff5dc418ac1c3326822a07388b13c9a1"
+    },
+    {
+      "path": "runs/osexpert-sol-calc-t4-diagnosis-v1/replay/0017.png",
+      "bytes": 168321,
+      "sha256": "f0e80ea4b9ae344eabdb0de2c76bec28ff5dc418ac1c3326822a07388b13c9a1",
+      "source_sha256": "f0e80ea4b9ae344eabdb0de2c76bec28ff5dc418ac1c3326822a07388b13c9a1"
+    },
+    {
+      "path": "runs/osexpert-sol-calc-t4-diagnosis-v1/replay/0018.png",
+      "bytes": 181738,
+      "sha256": "f1c3e903d80c515b25da0d4627053ad1893c6831f58275bbd3b6ad1c1e7331df",
+      "source_sha256": "f1c3e903d80c515b25da0d4627053ad1893c6831f58275bbd3b6ad1c1e7331df"
+    },
+    {
+      "path": "runs/osexpert-sol-calc-t4-diagnosis-v1/replay/0019.png",
+      "bytes": 181738,
+      "sha256": "f1c3e903d80c515b25da0d4627053ad1893c6831f58275bbd3b6ad1c1e7331df",
+      "source_sha256": "f1c3e903d80c515b25da0d4627053ad1893c6831f58275bbd3b6ad1c1e7331df"
+    },
+    {
+      "path": "runs/osexpert-sol-calc-t4-diagnosis-v1/replay/result.json",
+      "bytes": 1203,
+      "sha256": "378b738fcbfde5005641c13cd9bfabd5e9a7394782e06ad8c25e5782e99a66d3",
+      "source_sha256": "378b738fcbfde5005641c13cd9bfabd5e9a7394782e06ad8c25e5782e99a66d3"
+    },
+    {
+      "path": "runs/osexpert-sol-calc-t4-diagnosis-v1/replay/artifact_only/grading_components.json",
+      "bytes": 61,
+      "sha256": "e3e5a01b4167790153fe7c1eaec1635fa02568d8c0582a64f1601c610afcb9ed",
+      "source_sha256": "e3e5a01b4167790153fe7c1eaec1635fa02568d8c0582a64f1601c610afcb9ed"
+    },
+    {
+      "path": "runs/osexpert-sol-calc-t4-diagnosis-v1/replay/cache/osexpert_libreoffice_calc_libreoffice_calc_T4/SmallBalanceSheet.xlsx",
+      "bytes": 8623,
+      "sha256": "cdc5a9b8a0920f613581676a25f96359feb71937ed8ca1c87cb7381ade209f02",
+      "source_sha256": "cdc5a9b8a0920f613581676a25f96359feb71937ed8ca1c87cb7381ade209f02"
+    },
+    {
+      "path": "runs/osexpert-sol-calc-t4-diagnosis-v1/replay/cache/osexpert_libreoffice_calc_libreoffice_calc_T4/feabe989-3486-5876-ac6d-8a933ee71149_SmallBalanceSheet.xlsx",
+      "bytes": 11976,
+      "sha256": "4249084517378a0c24a0ff20b5e7b771942f2bf96dce95fbee22598d337fcc5a",
+      "source_sha256": "4249084517378a0c24a0ff20b5e7b771942f2bf96dce95fbee22598d337fcc5a"
+    },
+    {
+      "path": "runs/osexpert-sol-calc-t4-diagnosis-v1/replay/cache/osexpert_libreoffice_calc_libreoffice_calc_T4/libreoffice_calcT4.xlsx",
+      "bytes": 8703,
+      "sha256": "39ec6c41b6d5323af2e16d44d043fe720408333df87b5b9d9e661d51ad995b55",
+      "source_sha256": "39ec6c41b6d5323af2e16d44d043fe720408333df87b5b9d9e661d51ad995b55"
+    },
+    {
+      "path": "runs/osexpert-sol-calc-t4-diagnosis-v1/replay/native_exit/grading_components.json",
+      "bytes": 61,
+      "sha256": "115ae5ba6e1aced2e9f369c5a1a2b6ebefb305bb478b7540ea71d0f77033a9b0",
+      "source_sha256": "115ae5ba6e1aced2e9f369c5a1a2b6ebefb305bb478b7540ea71d0f77033a9b0"
+    }
+  ]
+}

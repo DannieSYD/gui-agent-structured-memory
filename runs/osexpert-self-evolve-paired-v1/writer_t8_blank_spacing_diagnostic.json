@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-10-23T19:54:08.663008+00:00",
+  "task": "control/libreoffice_writer/libreoffice_writer_T8",
+  "scope": "Diagnostic copy only; no model/VM/network call. Original raw score0 and all pair/exclusion rules remain unchanged. Native score1 on an analyst-edited copy is not a model pass or a replacement benchmark result.",
+  "original": {
+    "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/cache/control/osexpert_libreoffice_writer_libreoffice_writer_T8/CCCH9003_Tutorial_guidelines.docx",
+    "sha256_before": "0e7882f953596b656fe0f18d04430cfc6d16fd9f5f1ba1dc9738b305eb0e4e0e",
+    "sha256_after": "0e7882f953596b656fe0f18d04430cfc6d16fd9f5f1ba1dc9738b305eb0e4e0e",
+    "native_components": [
+      1.0,
+      0.0
+    ]
+  },
+  "copy": {
+    "path": "runs/osexpert-self-evolve-paired-v1/diagnostic_copies/writer_t8_control_blank22_only_zip.docx",
+    "sha256": "0e966df7b6e67ef793fd4a2661fca38585642fbf1bc6ec3b6450b9984924aa57",
+    "native_components": [
+      1.0,
+      1.0
+    ]
+  },
+  "change": {
+    "paragraph_index": 22,
+    "paragraph_text": "",
+    "original_spacing": 1.15,
+    "reference_spacing": 1.0791666666666666
+  },
+  "native_source_sha256": "3e414ebae04231c6c83f5d264198e058f7c5b120f81f34a3bf30134f60ee8c3c",
+  "interpretation": "Changing only the empty separator paragraph spacing is sufficient for both original native metrics to pass. Does not certify full visual equivalence or change the primary0/0 pair.",
+  "copy_content_check": {
+    "changed_zip_members": [
+      "word/document.xml"
+    ],
+    "all_other_zip_member_contents_byte_identical": true,
+    "document_xml_equal_after_only_blank22_line_attribute_change": true,
+    "new_ooxml_line_value": "259"
+  },
+  "secondary_reserialized_copy": {
+    "path": "runs/osexpert-self-evolve-paired-v1/diagnostic_copies/writer_t8_control_blank22_matched.docx",
+    "sha256": "02154e35faebaf16b66b1447f53824f90f94e56cb90958203b64eaa29ba3c5fa",
+    "native_components": [
+      1.0,
+      1.0
+    ],
+    "serialization_check": {
+      "changed_zip_members": [
+        "[Content_Types].xml",
+        "_rels/.rels",
+        "docProps/core.xml",
+        "word/_rels/document.xml.rels",
+        "word/document.xml",
+        "word/numbering.xml",
+        "word/settings.xml",
+        "word/styles.xml"
+      ],
+      "document_xml_equal_after_only_blank22_line_attribute_change": true,
+      "new_ooxml_line_value": "259"
+    }
+  }
+}

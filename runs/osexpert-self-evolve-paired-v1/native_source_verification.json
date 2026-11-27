@@ -1,0 +1,28 @@
+{
+  "verified_at": "2026-10-23T20:21:03.613886+00:00",
+  "scope": "Current HEAD and tracked trees after completion; untracked experiment files and dependency versions are not a lock or continuous history audit.",
+  "repositories": {
+    "osworld": {
+      "path": "/xuanwu-tank/center/dannie/projects/26summer/projects/self-evolving-agents/harness-repro/benchmarks/OSWorld",
+      "head": "b138d348256078fa634fc3b73567a7337c793e6b",
+      "expected_head": "b138d348256078fa634fc3b73567a7337c793e6b",
+      "head_matches_declared_commit": true,
+      "tracked_changes": [],
+      "tracked_tree_clean": true
+    },
+    "osexpert": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/OSExpert",
+      "head": "ed8673d900293967388615b95301596eb4a1cc15",
+      "expected_head": "ed8673d900293967388615b95301596eb4a1cc15",
+      "head_matches_declared_commit": true,
+      "tracked_changes": [],
+      "tracked_tree_clean": true
+    }
+  },
+  "framework_checkout": {
+    "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/OpenVLHarness",
+    "head": "abd465d1b7271b024d94ff0f0ce8ee7c4242a79a",
+    "tracked_changes": []
+  },
+  "all_declared_native_sources_match": true
+}

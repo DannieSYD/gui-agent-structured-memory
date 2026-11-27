@@ -1,0 +1,63 @@
+{
+  "audited_at": "2026-10-23T20:30:38.897723+00:00",
+  "objective": "Detailed error analysis, implement a self-evolve prototype, rerun and report actual results.",
+  "all_requirements_verified": true,
+  "checks": {
+    "analysis_and_prototype_deliverables_exist": true,
+    "original_analysis_covers_all30_tasks": true,
+    "prototype_six_frozen_lessons_eight_development_tasks": true,
+    "all60_unique_records_and_finished": true,
+    "independent_provenance_audit_complete": true,
+    "original_baseline_82_assets_and_frozen_runtime_verified": true,
+    "native_source_commits_and_tracked_trees_match": true,
+    "all56_vm_lifecycles_cleanly_closed": true,
+    "all60_literal_DONE_and_FAIL_audited": true,
+    "all60_latency_and_gui_candidate_audits_complete": true,
+    "all_reported_response_usage_matches_episode_totals": true,
+    "last_case_double_error_diagnosed_without_score_change": true,
+    "final_report_and_statistics_use_complete_authoritative_pairs": true,
+    "paired_counts_lead_report_without_pending_task_prose": true,
+    "diagnostic_copy_scores_never_replace_model_scores": true,
+    "final_monitor_receipt_delivered_and_runner_terminal": true,
+    "final_local_links_and_document_hashes_current": true,
+    "37_offline_tests_and_CI_ruff_passed": true
+  },
+  "process_observation": {
+    "method": "Host ps on2012944,2014638,2018842 during finalization returned headeronly/exit1; allthree absent before final report regeneration.",
+    "runner_terminal": true,
+    "monitor_terminal": true,
+    "old_finalizer_terminal": true
+  },
+  "final_report_sha256": "9b4976fc4163204e7b182ef0d2dad3a638e69a377b041b741bd326753e5f518b",
+  "final_reporter_source_sha256": "12efce2c8235c1b4d2c5dbfc0c59370d6f8d0fa6246338c4efb9edc6069ab41b",
+  "primary_pair_results": {
+    "valid_pairs": 14,
+    "wins": [],
+    "regressions": [
+      "libreoffice_writer/libreoffice_writer_T4"
+    ],
+    "net_successes": -1,
+    "control_passed": 7,
+    "evolved_passed": 6
+  },
+  "limitations": [
+    "Retrospective split, analyst access to original outcomes, teacher aggregate deadline information and noisy WriterT5 feedback.",
+    "One small paired trial with uncontrolled service latency; no generalization or equivalence claim.",
+    "Native scores and predefined exclusions retained despite newly diagnosed grader fragility.",
+    "GUI-mediated guest terminal use possible; candidate scan is heuristic.",
+    "Full distillation token cost unknown after lost usage in rejected first attempt.",
+    "Post-run source/dependency observation is not a complete environment lock."
+  ],
+  "evidence_files": [
+    "provenance_audit.json",
+    "frozen_integrity_verification.json",
+    "native_source_verification.json",
+    "vm_reset_verification.json",
+    "termination_audit.json",
+    "response_latency_diagnostics.json",
+    "gui_terminal_input_audit.json",
+    "final_cost_audit.json",
+    "calc_t3_pair_verification.json",
+    "report_link_validation.json"
+  ]
+}

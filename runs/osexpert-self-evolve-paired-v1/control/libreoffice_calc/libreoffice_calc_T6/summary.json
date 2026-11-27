@@ -1,0 +1,40 @@
+{
+  "task": "control/libreoffice_calc/libreoffice_calc_T6",
+  "original_task": "libreoffice_calc/libreoffice_calc_T6",
+  "variant": "control",
+  "fold": "transfer",
+  "audit_exclusion": "gold chart is discarded by native openpyxl reader",
+  "instruction": "Sort the data in Sheet1 according to column A in ascending order and then create a line chart with the “Date Time” column on the X-axis and quantity on the Y-axis. Then create a new sheet named “Sheet2” to the right of “Sheet1” and merge cells A1:C1 to write the header “Investment Summary”. Beneath that, merge cells A2:B2 to write “High Interest Rate” and merge cells C2:D2 to form “Low Interest Rate”.",
+  "score": 0.0,
+  "setup_seconds": 21.4746,
+  "lesson_ids": [],
+  "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+  "prediction": "Error: Unable to get response from the server.",
+  "steps": 28,
+  "usage": {
+    "total": {
+      "prompt_tokens": 1388448,
+      "completion_tokens": 7871,
+      "total_tokens": 1396319,
+      "prompt_tokens_details": {
+        "cached_tokens": 1292288
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5916
+      },
+      "cached_tokens": 1292288
+    }
+  },
+  "agent_error": "Model request failed: 503 all serving engines are over capacity this heartbeat generation",
+  "api": {
+    "requests": 32,
+    "attempts": 38,
+    "seconds": 679.241,
+    "http_seconds": 571.2639,
+    "retry_wait_seconds": 107.9771
+  },
+  "desktop_seconds": 115.7456,
+  "status": "inference_error",
+  "grading_seconds": 1.662,
+  "seconds": 818.73
+}

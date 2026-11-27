@@ -1,0 +1,9 @@
+{
+  "integration_tests_passed": 82,
+  "integration_subtests_passed": 237,
+  "report_tests_passed": 2,
+  "ruff_passed": true,
+  "preflight_defined_tasks": 30,
+  "preflight_runnable_tasks": 28,
+  "preflight_assets_downloaded": 54
+}

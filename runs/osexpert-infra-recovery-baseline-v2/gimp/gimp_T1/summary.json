@@ -1,0 +1,43 @@
+{
+  "task": "gimp/gimp_T1",
+  "original_task": "gimp/gimp_T1",
+  "variant": "baseline_recovery",
+  "fold": "transfer",
+  "audit_exclusion": null,
+  "instruction": "I'm customizing GIMP to better fit my workflow. Could you help me set the minimum number of undo steps to 100, help change GIMP’s theme from dark to light, and remove the dock on the left side of the screen in GIMP?",
+  "score": 0.0,
+  "setup_seconds": 1.6138,
+  "lesson_ids": [],
+  "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+  "prediction": "Done",
+  "steps": 22,
+  "usage": {
+    "total": {
+      "prompt_tokens": 1203437,
+      "completion_tokens": 14524,
+      "total_tokens": 1217961,
+      "completion_tokens_details": {
+        "reasoning_tokens": 12959
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 1126400
+      },
+      "cached_tokens": 1126400
+    }
+  },
+  "agent_error": null,
+  "api": {
+    "requests": 29,
+    "attempts": 32,
+    "seconds": 588.0457,
+    "http_seconds": 343.9423,
+    "retry_wait_seconds": 244.1034,
+    "client_wait_seconds": 243.8709,
+    "http429": 3,
+    "non_http_time_includes": "project pacing, retry backoff and minor client overhead"
+  },
+  "desktop_seconds": 100.0569,
+  "status": "completed",
+  "grading_seconds": 3.056,
+  "seconds": 693.71
+}

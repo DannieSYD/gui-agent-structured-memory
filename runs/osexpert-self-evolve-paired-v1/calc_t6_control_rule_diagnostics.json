@@ -1,0 +1,235 @@
+{
+  "task": "control/libreoffice_calc/libreoffice_calc_T6",
+  "scope": "Unchanged native rules evaluated independently after an inference error; no primary score substitution.",
+  "summary": {
+    "task": "control/libreoffice_calc/libreoffice_calc_T6",
+    "original_task": "libreoffice_calc/libreoffice_calc_T6",
+    "variant": "control",
+    "fold": "transfer",
+    "audit_exclusion": "gold chart is discarded by native openpyxl reader",
+    "instruction": "Sort the data in Sheet1 according to column A in ascending order and then create a line chart with the “Date Time” column on the X-axis and quantity on the Y-axis. Then create a new sheet named “Sheet2” to the right of “Sheet1” and merge cells A1:C1 to write the header “Investment Summary”. Beneath that, merge cells A2:B2 to write “High Interest Rate” and merge cells C2:D2 to form “Low Interest Rate”.",
+    "score": 0.0,
+    "setup_seconds": 21.4746,
+    "lesson_ids": [],
+    "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+    "prediction": "Error: Unable to get response from the server.",
+    "steps": 28,
+    "usage": {
+      "total": {
+        "prompt_tokens": 1388448,
+        "completion_tokens": 7871,
+        "total_tokens": 1396319,
+        "prompt_tokens_details": {
+          "cached_tokens": 1292288
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 5916
+        },
+        "cached_tokens": 1292288
+      }
+    },
+    "agent_error": "Model request failed: 503 all serving engines are over capacity this heartbeat generation",
+    "api": {
+      "requests": 32,
+      "attempts": 38,
+      "seconds": 679.241,
+      "http_seconds": 571.2639,
+      "retry_wait_seconds": 107.9771
+    },
+    "desktop_seconds": 115.7456,
+    "status": "inference_error",
+    "grading_seconds": 1.662,
+    "seconds": 818.73
+  },
+  "paths": {
+    "result": "runs/osexpert-self-evolve-paired-v1/cache/control/osexpert_libreoffice_calc_libreoffice_calc_T6/BoomerangSales.xlsx",
+    "gold": "runs/osexpert-self-evolve-paired-v1/cache/control/osexpert_libreoffice_calc_libreoffice_calc_T6/libreoffice_calcT6.xlsx"
+  },
+  "sha256": {
+    "result": "ed3c8c13f42668aa1ddae96e6d4166ea66c8a919791abbc8fff7f9a193fd24bb",
+    "gold": "3cdb09a93b577ad4c175bdea7cf9b71c04e71f977113ecebf0151bdd20e7ddd1"
+  },
+  "native_rules": [
+    {
+      "rule": {
+        "type": "sheet_data",
+        "sheet_idx0": 0,
+        "sheet_idx1": "EI0"
+      },
+      "score": 1.0
+    },
+    {
+      "rule": {
+        "type": "chart",
+        "sheet_idx0": 0,
+        "sheet_idx1": "EI0",
+        "chart_props": [
+          "type"
+        ]
+      },
+      "score": 0.0
+    },
+    {
+      "rule": {
+        "type": "check_cell",
+        "sheet_idx": "RNSheet2",
+        "coordinate": "A1",
+        "props": {
+          "value": {
+            "method": "eq",
+            "ref": "Investment Summary"
+          }
+        }
+      },
+      "score": 1.0
+    },
+    {
+      "rule": {
+        "type": "check_cell",
+        "sheet_idx": "RNSheet2",
+        "coordinate": "B1",
+        "props": {
+          "merge": {
+            "method": "eq",
+            "ref": true
+          }
+        }
+      },
+      "score": 1.0
+    },
+    {
+      "rule": {
+        "type": "check_cell",
+        "sheet_idx": "RNSheet2",
+        "coordinate": "C1",
+        "props": {
+          "merge": {
+            "method": "eq",
+            "ref": true
+          }
+        }
+      },
+      "score": 1.0
+    },
+    {
+      "rule": {
+        "type": "check_cell",
+        "sheet_idx": "RNSheet2",
+        "coordinate": "D1",
+        "props": {
+          "merge": {
+            "method": "eq",
+            "ref": false
+          }
+        }
+      },
+      "score": 1.0
+    },
+    {
+      "rule": {
+        "type": "check_cell",
+        "sheet_idx": "RNSheet2",
+        "coordinate": "A2",
+        "props": {
+          "value": {
+            "method": "eq",
+            "ref": "High Interest Rate"
+          }
+        }
+      },
+      "score": 1.0
+    },
+    {
+      "rule": {
+        "type": "check_cell",
+        "sheet_idx": "RNSheet2",
+        "coordinate": "B2",
+        "props": {
+          "merge": {
+            "method": "eq",
+            "ref": true
+          }
+        }
+      },
+      "score": 1.0
+    },
+    {
+      "rule": {
+        "type": "check_cell",
+        "sheet_idx": "RNSheet2",
+        "coordinate": "C2",
+        "props": {
+          "value": {
+            "method": "eq",
+            "ref": "Low Interest Rate"
+          }
+        }
+      },
+      "score": 0.0
+    },
+    {
+      "rule": {
+        "type": "check_cell",
+        "sheet_idx": "RNSheet2",
+        "coordinate": "D2",
+        "props": {
+          "merge": {
+            "method": "eq",
+            "ref": true
+          }
+        }
+      },
+      "score": 0.0
+    },
+    {
+      "rule": {
+        "type": "check_cell",
+        "sheet_idx": "RNSheet2",
+        "coordinate": "E2",
+        "props": {
+          "merge": {
+            "method": "eq",
+            "ref": false
+          }
+        }
+      },
+      "score": 1.0
+    }
+  ],
+  "all_non_chart_rules_pass": false,
+  "chart_counts_read_by_openpyxl": {
+    "result": 1,
+    "gold": 0
+  },
+  "chart_xml": [
+    {
+      "member": "xl/charts/chart1.xml",
+      "has_line_chart": true,
+      "category_formulae": [
+        "Sheet1!$A$2:$A$36"
+      ],
+      "value_formulae": [
+        "Sheet1!$E$2:$E$36"
+      ]
+    }
+  ],
+  "sheet_order": [
+    "Sheet1",
+    "Sheet2"
+  ],
+  "sheet1_column_a_ascending": true,
+  "sheet2_merges": [
+    "A1:C1",
+    "A2:B2"
+  ],
+  "sheet2_headers": {
+    "A1": "Investment Summary",
+    "A2": "High Interest Rate",
+    "C2": null
+  },
+  "warnings": [
+    "Unable to read chart rId1 from xl/drawings/drawing1.xml expected <class 'float'>",
+    "unclosed file <_io.BufferedReader name='runs/osexpert-self-evolve-paired-v1/cache/control/osexpert_libreoffice_calc_libreoffice_calc_T6/BoomerangSales.xlsx'>",
+    "unclosed file <_io.BufferedReader name='runs/osexpert-self-evolve-paired-v1/cache/control/osexpert_libreoffice_calc_libreoffice_calc_T6/libreoffice_calcT6.xlsx'>"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "task": "libreoffice_impress/libreoffice_impress_T5",
+  "original_task": "libreoffice_impress/libreoffice_impress_T5",
+  "variant": "baseline_recovery",
+  "fold": "transfer",
+  "audit_exclusion": null,
+  "instruction": "In the first slide, insert a 5-row, 2-column table inside the main text textbox (not the title textbox). Also, make the background color of slide 2 the same as the color of its title.",
+  "score": 1.0,
+  "setup_seconds": 27.9435,
+  "lesson_ids": [],
+  "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+  "prediction": "Done",
+  "steps": 27,
+  "usage": {
+    "total": {
+      "prompt_tokens": 1445218,
+      "completion_tokens": 7041,
+      "total_tokens": 1452259,
+      "prompt_tokens_details": {
+        "cached_tokens": 1350656
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5516
+      },
+      "cached_tokens": 1350656
+    }
+  },
+  "agent_error": null,
+  "api": {
+    "requests": 33,
+    "attempts": 36,
+    "seconds": 638.2275,
+    "http_seconds": 351.834,
+    "retry_wait_seconds": 286.3935,
+    "client_wait_seconds": 286.1284,
+    "http429": 3,
+    "non_http_time_includes": "project pacing, retry backoff and minor client overhead"
+  },
+  "desktop_seconds": 100.0186,
+  "status": "completed",
+  "grading_seconds": 2.1207,
+  "seconds": 768.87
+}

@@ -1,0 +1,213 @@
+{
+  "arm": "memory",
+  "task": "libreoffice_calc/libreoffice_calc_T8",
+  "score": 1.0,
+  "status": "inference_error",
+  "settings": {
+    "max_iterations": 75,
+    "max_tokens": 4096,
+    "api_retries": 10,
+    "request_timeout": 180,
+    "task_timeout": null,
+    "max_steps": null,
+    "pause": 2,
+    "strict_turn_limit": true,
+    "minimum_request_start_interval_seconds": 60
+  },
+  "fresh_inference": true,
+  "native_grader_changed": false,
+  "system_prompt_sha256": "050e8ff3d3ef6503de07c5ba7cd436ad651e509c911f40a19b39cb36dc1b0d52",
+  "prediction": "Native evaluation after inference: 1.0. Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: req_sheet1_hide: In Sheet1, every data row whose record contains #N/A values (rows 3,6,8,9,14,18,20,24,27,32,33 of the A1:E36 table) is hidden from view; no #N/A text remains visible in the table. [stale resource observation; recall after the relevant change, not every original required view has sufficient evidence, proof invalidated: desktop action: *]; req_sheet1_preserve: No cell contents in Sheet1 are deleted (hidden rows keep their values) and no AutoFilter/filter is applied to the table. [model assessment is partial, unknown, inferred or contradicted, resource-global preservation needs audited resource/change evidence; local final-state pixels and scope labels are insufficient, proof invalidated: desktop action: *]; req_sheet2_weekends: In Sheet2's partial calendar, every cell holding a Saturday or Sunday date has cell background fill exactly #FF0000, and no weekday (Mon-Fri) date cell has any fill. [model assessment is partial, unknown, inferred or contradicted, proof invalidated: desktop action: *]; req_preserve_irrelevant: Cells and sheets outside the required targets (blank cells, headers, other columns/sheets) are not modified. [model assessment is partial, unknown, inferred or contradicted, resource-global preservation needs audited resource/change evidence; local final-state pixels and scope labels are insufficient, proof invalidated: desktop action: *]; req_save: The workbook Date_Budget_Variance_HideNA.xlsx is saved (xlsx format kept) with all applied changes. [model assessment is partial, unknown, inferred or contradicted, stale resource observation; recall after the relevant change, not every original required view has sufficient evidence, proof invalidated: desktop action: *]\nUnresolved goal review/dependencies: [{\"node_id\": \"task\", \"issues\": [\"unresolved original-goal interpretations\", \"root original-goal review is missing or incomplete\"]}]",
+  "agent_error": "Response ended prematurely",
+  "steps": 25,
+  "api": {
+    "requests": 46,
+    "attempts": 46,
+    "seconds": 3472.5109,
+    "http_seconds": 2624.3421,
+    "retry_wait_seconds": 848.1689,
+    "client_wait_seconds": 847.8662,
+    "http429": 0,
+    "non_http_time_includes": "project pacing, retry backoff and minor client overhead"
+  },
+  "usage": {
+    "total": {
+      "prompt_tokens": 6887442,
+      "completion_tokens": 64201,
+      "total_tokens": 6951643,
+      "completion_tokens_details": {
+        "reasoning_tokens": 49148
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 6521344
+      },
+      "cached_tokens": 6521344
+    }
+  },
+  "raw_model_prediction": "Error: Unable to get response from the server.",
+  "user_visible_conclusion": {
+    "status": "ended_with_unverified_requirements",
+    "requirements": [
+      {
+        "node_id": "task",
+        "requirement_id": "req_sheet1_hide",
+        "proposition": "In Sheet1, every data row whose record contains #N/A values (rows 3,6,8,9,14,18,20,24,27,32,33 of the A1:E36 table) is hidden from view; no #N/A text remains visible in the table.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "stale resource observation; recall after the relevant change",
+          "not every original required view has sufficient evidence",
+          "proof invalidated: desktop action: *"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "req_sheet1_preserve",
+        "proposition": "No cell contents in Sheet1 are deleted (hidden rows keep their values) and no AutoFilter/filter is applied to the table.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "model assessment is partial, unknown, inferred or contradicted",
+          "resource-global preservation needs audited resource/change evidence; local final-state pixels and scope labels are insufficient",
+          "proof invalidated: desktop action: *"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "req_sheet2_weekends",
+        "proposition": "In Sheet2's partial calendar, every cell holding a Saturday or Sunday date has cell background fill exactly #FF0000, and no weekday (Mon-Fri) date cell has any fill.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "model assessment is partial, unknown, inferred or contradicted",
+          "proof invalidated: desktop action: *"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "req_preserve_irrelevant",
+        "proposition": "Cells and sheets outside the required targets (blank cells, headers, other columns/sheets) are not modified.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "model assessment is partial, unknown, inferred or contradicted",
+          "resource-global preservation needs audited resource/change evidence; local final-state pixels and scope labels are insufficient",
+          "proof invalidated: desktop action: *"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "req_save",
+        "proposition": "The workbook Date_Budget_Variance_HideNA.xlsx is saved (xlsx format kept) with all applied changes.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "model assessment is partial, unknown, inferred or contradicted",
+          "stale resource observation; recall after the relevant change",
+          "not every original required view has sufficient evidence",
+          "proof invalidated: desktop action: *"
+        ]
+      }
+    ],
+    "unverified_requirements": [
+      {
+        "node_id": "task",
+        "requirement_id": "req_sheet1_hide",
+        "proposition": "In Sheet1, every data row whose record contains #N/A values (rows 3,6,8,9,14,18,20,24,27,32,33 of the A1:E36 table) is hidden from view; no #N/A text remains visible in the table.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "stale resource observation; recall after the relevant change",
+          "not every original required view has sufficient evidence",
+          "proof invalidated: desktop action: *"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "req_sheet1_preserve",
+        "proposition": "No cell contents in Sheet1 are deleted (hidden rows keep their values) and no AutoFilter/filter is applied to the table.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "model assessment is partial, unknown, inferred or contradicted",
+          "resource-global preservation needs audited resource/change evidence; local final-state pixels and scope labels are insufficient",
+          "proof invalidated: desktop action: *"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "req_sheet2_weekends",
+        "proposition": "In Sheet2's partial calendar, every cell holding a Saturday or Sunday date has cell background fill exactly #FF0000, and no weekday (Mon-Fri) date cell has any fill.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "model assessment is partial, unknown, inferred or contradicted",
+          "proof invalidated: desktop action: *"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "req_preserve_irrelevant",
+        "proposition": "Cells and sheets outside the required targets (blank cells, headers, other columns/sheets) are not modified.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "model assessment is partial, unknown, inferred or contradicted",
+          "resource-global preservation needs audited resource/change evidence; local final-state pixels and scope labels are insufficient",
+          "proof invalidated: desktop action: *"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "req_save",
+        "proposition": "The workbook Date_Budget_Variance_HideNA.xlsx is saved (xlsx format kept) with all applied changes.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "model assessment is partial, unknown, inferred or contradicted",
+          "stale resource observation; recall after the relevant change",
+          "not every original required view has sufficient evidence",
+          "proof invalidated: desktop action: *"
+        ]
+      }
+    ],
+    "unresolved_reviews": [
+      {
+        "node_id": "task",
+        "issues": [
+          "unresolved original-goal interpretations",
+          "root original-goal review is missing or incomplete"
+        ]
+      }
+    ],
+    "user_visible_text": "Native evaluation after inference: 1.0. Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: req_sheet1_hide: In Sheet1, every data row whose record contains #N/A values (rows 3,6,8,9,14,18,20,24,27,32,33 of the A1:E36 table) is hidden from view; no #N/A text remains visible in the table. [stale resource observation; recall after the relevant change, not every original required view has sufficient evidence, proof invalidated: desktop action: *]; req_sheet1_preserve: No cell contents in Sheet1 are deleted (hidden rows keep their values) and no AutoFilter/filter is applied to the table. [model assessment is partial, unknown, inferred or contradicted, resource-global preservation needs audited resource/change evidence; local final-state pixels and scope labels are insufficient, proof invalidated: desktop action: *]; req_sheet2_weekends: In Sheet2's partial calendar, every cell holding a Saturday or Sunday date has cell background fill exactly #FF0000, and no weekday (Mon-Fri) date cell has any fill. [model assessment is partial, unknown, inferred or contradicted, proof invalidated: desktop action: *]; req_preserve_irrelevant: Cells and sheets outside the required targets (blank cells, headers, other columns/sheets) are not modified. [model assessment is partial, unknown, inferred or contradicted, resource-global preservation needs audited resource/change evidence; local final-state pixels and scope labels are insufficient, proof invalidated: desktop action: *]; req_save: The workbook Date_Budget_Variance_HideNA.xlsx is saved (xlsx format kept) with all applied changes. [model assessment is partial, unknown, inferred or contradicted, stale resource observation; recall after the relevant change, not every original required view has sufficient evidence, proof invalidated: desktop action: *]\nUnresolved goal review/dependencies: [{\"node_id\": \"task\", \"issues\": [\"unresolved original-goal interpretations\", \"root original-goal review is missing or incomplete\"]}]",
+    "external_verification": false,
+    "raw_model_prediction": "Error: Unable to get response from the server.",
+    "native_score_after_inference": 1.0,
+    "agent_error": "Response ended prematurely",
+    "rendering_policy": "always disclose unresolved items; raw trajectory answer retained separately"
+  },
+  "memory_evidence": {
+    "snapshots": 43,
+    "records": 43,
+    "model_requests_with_memory_input": 46,
+    "reference_read_operations": 3,
+    "reference_kinds_actually_read": [
+      "image",
+      "mermaid",
+      "text"
+    ],
+    "crop_files": 7,
+    "actual_reference_usage_verified": true,
+    "subtask_completion_is_model_verified": false,
+    "model_assessments_are_independent_validation": false,
+    "logical_parallelism_only": true,
+    "desktop_operations_serial": true,
+    "claim_assurance_counts": {
+      "M": 0,
+      "P": 0
+    },
+    "unconfirmed_claims": 5
+  },
+  "seconds": 3744.19
+}

@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "archive": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_1-pilot-v1.bundle.tar.gz",
+  "archive_bytes": 398015322,
+  "archive_sha256": "040c4d90d94a9b572c65f2eeddecc505ba0282860e26d47a422eee603023c7f8",
+  "entries": 2464,
+  "raw_files_verified": 2428,
+  "excluded_ephemeral_locks": [
+    "budget.lock"
+  ],
+  "safe_relative_paths": true
+}

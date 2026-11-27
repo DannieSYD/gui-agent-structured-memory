@@ -1,0 +1,54 @@
+{
+  "generated_at": "2026-11-08T10:59:25.947110-08:00",
+  "state": "finished",
+  "metrics": {
+    "processed": 5,
+    "planned": 5,
+    "valid_native_tasks": 5,
+    "passed": 2,
+    "success_rate": 0.4,
+    "infrastructure_or_api_errors": 0,
+    "api_error_tasks": 0,
+    "unprocessed": 0,
+    "cost_truncated": 0,
+    "mean_native_score": 0.5999358974358975,
+    "partial_credit_tasks": 1,
+    "full_success_definition": "Native score equals exactly 1; fractional credit is reported separately."
+  },
+  "wall_seconds": 1791.4722683338914,
+  "settings": {
+    "model": "gpt-6.1-sol",
+    "max_iterations": 75,
+    "max_output_tokens": 4096,
+    "request_timeout": 180,
+    "additional_retries": 10,
+    "reasoning_effort": "medium",
+    "service_tier": "default",
+    "task_wall_deadline": null,
+    "desktop_step_limit": null,
+    "maximum_parallel_tasks": 1,
+    "experience_library": null
+  },
+  "budget": {
+    "limit_usd": 100.0,
+    "known_usage_cost_upper_usd": 6.4786765,
+    "cost_exposure_upper_usd": 6.4786765,
+    "physical_attempts": 282,
+    "exact_priced_attempts": 282,
+    "unknown_usage_attempts": 0,
+    "inflight_reservations": 0,
+    "input_tokens": 3396835,
+    "output_tokens": 49578
+  },
+  "status_counts": {
+    "completed": 5
+  },
+  "stop_reason": null,
+  "limits": [
+    "Five previously inspected development tasks; not a held-out test.",
+    "Full success requires native score exactly 1; fractional native scores remain partial credit. Mean native score is also reported.",
+    "Native grading is separate from model verification.",
+    "OSWorld scores an explicit FAIL as zero before evaluating artifact metrics. Those cases have no artifact-level diagnosis in this run.",
+    "Usage-derived prices are not an account invoice; unknown usage retains a conservative reserve."
+  ]
+}

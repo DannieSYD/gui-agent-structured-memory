@@ -1,0 +1,10 @@
+{
+  "bundle": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-graph-usability-audit-v1.tar.gz",
+  "bytes": 23894980,
+  "sha256": "abd66a0e686c34aff94b7f086076867b92b509f0091eaf321e836b237e242828",
+  "raw_files_verified_in_archive": 982,
+  "preserved_roots_verified": 8,
+  "stage_sources_verified": 22,
+  "offline_browser_checks": 12,
+  "files_scanned": 1072
+}

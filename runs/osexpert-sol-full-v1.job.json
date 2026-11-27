@@ -1,0 +1,25 @@
+{
+  "pid": 4076927,
+  "launched_at": 1794193051.377415,
+  "command": [
+    "/xuanwu-tank/center/dannie/projects/26summer/projects/self-evolving-agents/harness-repro/benchmarks/OSWorld/.venv/bin/python",
+    "-u",
+    "-m",
+    "examples.desktop_sol_full_eval",
+    "--prepared",
+    "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon",
+    "--osworld-repo",
+    "/xuanwu-tank/center/dannie/projects/26summer/projects/self-evolving-agents/harness-repro/benchmarks/OSWorld",
+    "--vm",
+    "/xuanwu-tank/center/dannie/projects/26summer/projects/self-evolving-agents/harness-repro/benchmarks/OSWorld/docker_vm_data/Ubuntu.qcow2",
+    "--output-dir",
+    "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-full-v1",
+    "--prior-exposure-nanos",
+    "8094721400",
+    "--recover-unicode"
+  ],
+  "uses_local_gpu": false,
+  "prior_exposure_usd": 8.0947214,
+  "combined_budget_limit_usd": 100,
+  "resumed": true
+}

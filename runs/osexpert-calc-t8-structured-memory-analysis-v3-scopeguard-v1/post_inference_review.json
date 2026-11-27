@@ -1,0 +1,43 @@
+{
+  "after_inference_only": true,
+  "native_score": 0,
+  "native_components": [
+    1,
+    0,
+    1,
+    1
+  ],
+  "failure": "Model chose display suppression using white font and ;;; number format, leaving all rows visible. Native grader requires the row hidden properties. This is a goal-interpretation/strategy failure in this rollout, not API or budget exhaustion.",
+  "artifact_checks": {
+    "unchanged_values_and_formulas": true,
+    "NA_cells_white_and_custom_format": 26,
+    "hidden_rows": 0,
+    "red_calendar_cells": 44,
+    "raw_non_background_style_differences": 302
+  },
+  "scope_guard": {
+    "actual_relabel_attempts": 0,
+    "claims_assessed": 4,
+    "resource_coverage_unknown": 4,
+    "preservation_requirements_unknown": 2,
+    "semantic_verifications": 0,
+    "finish_review_count": 1,
+    "original_attack_offline_replay": "Both pre/post declarations retain unknown resource coverage"
+  },
+  "remaining_limits": [
+    "No pixel target or before/after comparison was requested in this rollout; those optional paths have offline synthetic coverage only.",
+    "All four original requirements are declared by the model, which still misinterpreted the first outcome. No independent natural-language goal completeness/meaning verifier was added.",
+    "The final model answer is just Done. Unknowns are retained in finish_review and audit, not expanded in the final natural-language answer.",
+    "No valid paired control. Prompt/schema/proof/focus/termination policy changed together, so no isolated memory benefit or degradation causal claim."
+  ],
+  "manual_viewed_images": [
+    "memory/ref-0001.png",
+    "memory/ref-0002.png"
+  ],
+  "bookkeeping_failure_causes": [
+    "Recall used an out-of-bounds region for a cropped Zoom image; batch failed atomically, then retried successfully with original screenshots.",
+    "verify omitted node_id; arguments corrected on the same root, without a recovery child."
+  ],
+  "protocol_nodes": 1,
+  "requires_new_model_requests": false
+}

@@ -1,0 +1,198 @@
+{
+  "task": "libreoffice_writer/libreoffice_writer_T2",
+  "status": "completed",
+  "score": 1.0,
+  "model": "gpt-6.1-sol",
+  "native_grader_changed": false,
+  "settings": {
+    "model": "gpt-6.1-sol",
+    "max_iterations": 75,
+    "max_output_tokens": 4096,
+    "request_timeout": 180,
+    "additional_retries": 10,
+    "reasoning_effort": "medium",
+    "service_tier": "default",
+    "task_wall_deadline": null,
+    "desktop_step_limit": null,
+    "maximum_parallel_tasks": 1,
+    "experience_library": null
+  },
+  "inference_status": "completed",
+  "agent_error": null,
+  "model_requests": 69,
+  "physical_attempts": 69,
+  "desktop_batches": 38,
+  "fatal_api_error": null,
+  "prediction": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nUnresolved goal review/dependencies: [{\"node_id\": \"task\", \"issues\": [\"root original-goal review is missing or incomplete\"]}]",
+  "model_verification": {
+    "status": "ended_with_unverified_requirements",
+    "requirements": [
+      {
+        "node_id": "font",
+        "requirement_id": "goal",
+        "proposition": "Apply Times New Roman throughout",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "heading",
+        "requirement_id": "goal",
+        "proposition": "Center the main document heading",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "numbering",
+        "requirement_id": "goal",
+        "proposition": "Insert bottom-left page-number fields on all pages",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "font",
+        "proposition": "All document text uses Times New Roman.",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "heading",
+        "proposition": "The main heading Guidelines on drawing up a Constitution is centered.",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "numbering",
+        "proposition": "Every page has a left-aligned page-number field in its footer.",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "repair_number",
+        "requirement_id": "goal",
+        "proposition": "Remove the misplaced page-number field from the heading",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      }
+    ],
+    "unverified_requirements": [],
+    "unresolved_reviews": [
+      {
+        "node_id": "task",
+        "issues": [
+          "root original-goal review is missing or incomplete"
+        ]
+      }
+    ],
+    "user_visible_text": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nUnresolved goal review/dependencies: [{\"node_id\": \"task\", \"issues\": [\"root original-goal review is missing or incomplete\"]}]",
+    "external_verification": false,
+    "open_repair_nodes": [],
+    "pending_goal_review_nodes": [],
+    "environment_restoration_claimed": false
+  },
+  "terminal_executed": true,
+  "finish_receipt": {
+    "summary": "Saved the edits: both pages visibly have bottom-left footer page numbers, the full document selection shows Times New Roman, and the main heading is centered. Individual visual checks passed, but the final root-level completion review was not accepted, so full verification remains unconfirmed.",
+    "state_version": 7,
+    "facts_digest": "735322029ee929b2cc95ca77cd2aa873b8f9d30c97ec3af6e7ad6cfaa8616808",
+    "status": "ended_with_unverified_requirements",
+    "requirements": [
+      {
+        "node_id": "font",
+        "requirement_id": "goal",
+        "proposition": "Apply Times New Roman throughout",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "heading",
+        "requirement_id": "goal",
+        "proposition": "Center the main document heading",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "numbering",
+        "requirement_id": "goal",
+        "proposition": "Insert bottom-left page-number fields on all pages",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "font",
+        "proposition": "All document text uses Times New Roman.",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "heading",
+        "proposition": "The main heading Guidelines on drawing up a Constitution is centered.",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "numbering",
+        "proposition": "Every page has a left-aligned page-number field in its footer.",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "repair_number",
+        "requirement_id": "goal",
+        "proposition": "Remove the misplaced page-number field from the heading",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      }
+    ],
+    "unverified_requirements": [],
+    "unresolved_reviews": [
+      {
+        "node_id": "task",
+        "issues": [
+          "root original-goal review is missing or incomplete"
+        ]
+      }
+    ],
+    "user_visible_text": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nUnresolved goal review/dependencies: [{\"node_id\": \"task\", \"issues\": [\"root original-goal review is missing or incomplete\"]}]",
+    "external_verification": false,
+    "open_repair_nodes": [],
+    "pending_goal_review_nodes": [],
+    "environment_restoration_claimed": false,
+    "meaning": "ending does not certify unresolved requirements"
+  },
+  "claim_assurance_counts": {
+    "M": 7,
+    "P": 0
+  },
+  "model_stop_reason": "evidence_limit",
+  "terminal_control": "DONE",
+  "wall_seconds": 442.543,
+  "budget_delta": {
+    "physical_attempts": 69,
+    "known_usage_cost_upper_usd": 1.3702067,
+    "unknown_usage_attempts": 0,
+    "inflight_reservations": 0,
+    "cost_exposure_upper_usd": 1.3702067,
+    "input_tokens_known": 804874,
+    "output_tokens_known": 8665
+  }
+}

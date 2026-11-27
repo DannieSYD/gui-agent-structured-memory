@@ -1,0 +1,8 @@
+# Judge and answer extractor. The paper judged with Qwen3-VL-8B-Instruct, and with
+# GPT-4o on the search and deep-research benchmarks (set the variables accordingly).
+judge_config_version: paper_v1
+model_name: ${JUDGE_MODEL}
+api_base: ${JUDGE_API_BASE}
+key: ${JUDGE_API_KEY}
+retry: 3
+nproc: 4

@@ -1,0 +1,39 @@
+{
+  "task": "libreoffice_impress/libreoffice_impress_T2",
+  "status": "completed",
+  "score": 1.0,
+  "model": "gpt-6.1-sol",
+  "native_grader_changed": false,
+  "settings": {
+    "model": "gpt-6.1-sol",
+    "max_iterations": 75,
+    "max_output_tokens": 4096,
+    "request_timeout": 180,
+    "additional_retries": 10,
+    "reasoning_effort": "medium",
+    "service_tier": "default",
+    "task_wall_deadline": null,
+    "desktop_step_limit": null,
+    "maximum_parallel_tasks": 1,
+    "experience_library": null
+  },
+  "inference_status": "completed",
+  "agent_error": null,
+  "model_requests": 11,
+  "physical_attempts": 11,
+  "desktop_batches": 10,
+  "fatal_api_error": null,
+  "prediction": "Done",
+  "terminal_executed": true,
+  "terminal_control": "DONE",
+  "wall_seconds": 104.342,
+  "budget_delta": {
+    "physical_attempts": 11,
+    "known_usage_cost_upper_usd": 0.09630749999999999,
+    "unknown_usage_attempts": 0,
+    "inflight_reservations": 0,
+    "cost_exposure_upper_usd": 0.09630749999999999,
+    "input_tokens_known": 180924,
+    "output_tokens_known": 621
+  }
+}

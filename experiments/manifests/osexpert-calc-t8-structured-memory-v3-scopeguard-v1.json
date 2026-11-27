@@ -1,0 +1,1517 @@
+{
+  "source_directory": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1",
+  "files": [
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/environment.log",
+      "bytes": 26927,
+      "sha256": "1d3cb7678130171b175a625c03be2cad5f5aa8cd6dda171717a07a75d6bffcfd",
+      "source_sha256": "1d3cb7678130171b175a625c03be2cad5f5aa8cd6dda171717a07a75d6bffcfd"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/manifest.json",
+      "bytes": 7557,
+      "sha256": "ce053e14a486cf8ab0852dc7911b1c8e7890aafe7fbe3b2aa6a7902652e7824e",
+      "source_sha256": "ce053e14a486cf8ab0852dc7911b1c8e7890aafe7fbe3b2aa6a7902652e7824e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/progress.json",
+      "bytes": 83,
+      "sha256": "d2015e858483187796c22f5eb478e10430f2d37a0b78b38d7081cf10a4fbb87e",
+      "source_sha256": "d2015e858483187796c22f5eb478e10430f2d37a0b78b38d7081cf10a4fbb87e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/summary.json",
+      "bytes": 11179,
+      "sha256": "b28ad0476933c3d4b8415282b81976608eb39ed82bedce680da587fe6915a94d",
+      "source_sha256": "b28ad0476933c3d4b8415282b81976608eb39ed82bedce680da587fe6915a94d"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/task.json",
+      "bytes": 3089,
+      "sha256": "ce6a1df7b0a0ae9d9baa9415e2f0852f830a5e411220911f157a78fd34b0e9ed",
+      "source_sha256": "ce6a1df7b0a0ae9d9baa9415e2f0852f830a5e411220911f157a78fd34b0e9ed"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/cache/memory/osexpert_libreoffice_calc_libreoffice_calc_T8/7a5fa42a-955e-5cf1-b561-0ceb80f3f239_Date_Budget_Variance_HideNA.xlsx",
+      "bytes": 12879,
+      "sha256": "a7620492c4de46012c92a06ea59ac1d6df4a2c49cb474cdb70dbae46f0675866",
+      "source_sha256": "a7620492c4de46012c92a06ea59ac1d6df4a2c49cb474cdb70dbae46f0675866"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/cache/memory/osexpert_libreoffice_calc_libreoffice_calc_T8/Date_Budget_Variance_HideNA.xlsx",
+      "bytes": 9021,
+      "sha256": "709c80cb4192f74c2f078ec344e9a8473609648147be1f2924be81f770c5051c",
+      "source_sha256": "709c80cb4192f74c2f078ec344e9a8473609648147be1f2924be81f770c5051c"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/cache/memory/osexpert_libreoffice_calc_libreoffice_calc_T8/libreoffice_calcT8.xlsx",
+      "bytes": 13246,
+      "sha256": "758f53e8e7f78707a064749370ad79f1b80cb5cf4c0b1ff5a790c8a2d96be3b1",
+      "source_sha256": "758f53e8e7f78707a064749370ad79f1b80cb5cf4c0b1ff5a790c8a2d96be3b1"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0000.png",
+      "bytes": 76168,
+      "sha256": "5be3f54411ba08761c03b44c0ccabb7c694665d39c0f496cc64c144fdb35fb29",
+      "source_sha256": "5be3f54411ba08761c03b44c0ccabb7c694665d39c0f496cc64c144fdb35fb29"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0001.png",
+      "bytes": 248014,
+      "sha256": "8f7f39f292455644cc5157325940939d320d06926edeb34cf5a3b60a053aae54",
+      "source_sha256": "8f7f39f292455644cc5157325940939d320d06926edeb34cf5a3b60a053aae54"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0002.png",
+      "bytes": 245415,
+      "sha256": "507ef5ea9974329b8c8946d1a6cc9a3d04d6293774a3ef9add06f0c7a1bc9bea",
+      "source_sha256": "507ef5ea9974329b8c8946d1a6cc9a3d04d6293774a3ef9add06f0c7a1bc9bea"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0003.png",
+      "bytes": 287709,
+      "sha256": "d6af5d7922c733c94ddf9d9edb9d44ab22f2a647a89a75100ae2bdcc2a671cb1",
+      "source_sha256": "d6af5d7922c733c94ddf9d9edb9d44ab22f2a647a89a75100ae2bdcc2a671cb1"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0004.png",
+      "bytes": 290497,
+      "sha256": "d3592624326c5efbfe5c9320bf43aed3b783ad689f3e679087747eb315f827ef",
+      "source_sha256": "d3592624326c5efbfe5c9320bf43aed3b783ad689f3e679087747eb315f827ef"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0005.png",
+      "bytes": 292237,
+      "sha256": "e1e382bc63b7d11b231df25b619fe9dc49e4e078678dd869e2038e2a778b5e10",
+      "source_sha256": "e1e382bc63b7d11b231df25b619fe9dc49e4e078678dd869e2038e2a778b5e10"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0006.png",
+      "bytes": 245079,
+      "sha256": "5291bc1242933fc3a0b5c8b35f57160b9e2422c24f0a44aeb0a54af2509239b6",
+      "source_sha256": "5291bc1242933fc3a0b5c8b35f57160b9e2422c24f0a44aeb0a54af2509239b6"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0007.png",
+      "bytes": 248254,
+      "sha256": "a312caad54808a2f79c8388b02423cb45cbb6552259290d0b512f9b37e792033",
+      "source_sha256": "a312caad54808a2f79c8388b02423cb45cbb6552259290d0b512f9b37e792033"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0008.png",
+      "bytes": 295905,
+      "sha256": "8e651c555bd8c1ee2b1b177b76aa5dc4c519f21f3ff8f359e082b2d5274c2554",
+      "source_sha256": "8e651c555bd8c1ee2b1b177b76aa5dc4c519f21f3ff8f359e082b2d5274c2554"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0009.png",
+      "bytes": 295291,
+      "sha256": "06500187268c986ba022666048badc942f318f897ce7c06afbe1ff9f26d19cc1",
+      "source_sha256": "06500187268c986ba022666048badc942f318f897ce7c06afbe1ff9f26d19cc1"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0010.png",
+      "bytes": 287852,
+      "sha256": "05ec3aee1943a173b93c1554f5268c79a1ec7e156d62a7b75672bb3eb8b318a8",
+      "source_sha256": "05ec3aee1943a173b93c1554f5268c79a1ec7e156d62a7b75672bb3eb8b318a8"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0011.png",
+      "bytes": 287840,
+      "sha256": "1bc861f80d09566e0045eabd09d831a5cb623d8939b386a46548fe1ad24ad51e",
+      "source_sha256": "1bc861f80d09566e0045eabd09d831a5cb623d8939b386a46548fe1ad24ad51e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0012.png",
+      "bytes": 235176,
+      "sha256": "0864c064651aa1388534e2009540398c95c8174bd0c342d0659b2de6e0d49557",
+      "source_sha256": "0864c064651aa1388534e2009540398c95c8174bd0c342d0659b2de6e0d49557"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0013.png",
+      "bytes": 213381,
+      "sha256": "aa099f23893037e34ef1791a2fc49d81909b224da4cfbe8d0c19487703a9d23c",
+      "source_sha256": "aa099f23893037e34ef1791a2fc49d81909b224da4cfbe8d0c19487703a9d23c"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0014.png",
+      "bytes": 213597,
+      "sha256": "0250a352d30757da25ca9463c3a6f22757ccf85d23b73f1f0f8c14b398773682",
+      "source_sha256": "0250a352d30757da25ca9463c3a6f22757ccf85d23b73f1f0f8c14b398773682"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0015.png",
+      "bytes": 218952,
+      "sha256": "c9398ceb955ca32423ca476f7217bc9fff8a453f3f39172d0143eeac0194ede6",
+      "source_sha256": "c9398ceb955ca32423ca476f7217bc9fff8a453f3f39172d0143eeac0194ede6"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0016.png",
+      "bytes": 232189,
+      "sha256": "8441ed926b2a7719e775490d58ec820f398a0d12b0ea12b62ca2886fdda80d28",
+      "source_sha256": "8441ed926b2a7719e775490d58ec820f398a0d12b0ea12b62ca2886fdda80d28"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0017.png",
+      "bytes": 231634,
+      "sha256": "7fdc63531114c5603247ff7ace3d371776e8ae96f0e533901a0a9fcbea0ee675",
+      "source_sha256": "7fdc63531114c5603247ff7ace3d371776e8ae96f0e533901a0a9fcbea0ee675"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0018.png",
+      "bytes": 236521,
+      "sha256": "2c0d681327ca99d804f5c036dfdccff1eeb5fa9d6a8612b829488f0d383b9c20",
+      "source_sha256": "2c0d681327ca99d804f5c036dfdccff1eeb5fa9d6a8612b829488f0d383b9c20"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0019.png",
+      "bytes": 231135,
+      "sha256": "f0bdc60d8296eb2a264a4c31918f5723e6f3e9870eadb21cd0e97faba19fe8f1",
+      "source_sha256": "f0bdc60d8296eb2a264a4c31918f5723e6f3e9870eadb21cd0e97faba19fe8f1"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0020.png",
+      "bytes": 231032,
+      "sha256": "39b501d0d79f69114c567145bd1d1e41f224a2ff24735a0d73c4bc7821120c3f",
+      "source_sha256": "39b501d0d79f69114c567145bd1d1e41f224a2ff24735a0d73c4bc7821120c3f"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0021.png",
+      "bytes": 222369,
+      "sha256": "c2cd893ca25a456ef69adf77eb6648a0e68074232fbb852ae59cdfc1e664925b",
+      "source_sha256": "c2cd893ca25a456ef69adf77eb6648a0e68074232fbb852ae59cdfc1e664925b"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0022.png",
+      "bytes": 229939,
+      "sha256": "4c5a61859c5db74bb9766aedd288b2fb76f8e5e54418e5a61d38cea5b26f4585",
+      "source_sha256": "4c5a61859c5db74bb9766aedd288b2fb76f8e5e54418e5a61d38cea5b26f4585"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0023.png",
+      "bytes": 229616,
+      "sha256": "f614c4f1a54a5de25857233539fc66716f19d99716cefdfae7d18f7e5689ca35",
+      "source_sha256": "f614c4f1a54a5de25857233539fc66716f19d99716cefdfae7d18f7e5689ca35"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0024.png",
+      "bytes": 233601,
+      "sha256": "5dff5f923e4098dd7f2b5cd62c1fc3c4474fbe4c14343a73975c9cdee4d38472",
+      "source_sha256": "5dff5f923e4098dd7f2b5cd62c1fc3c4474fbe4c14343a73975c9cdee4d38472"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0025.png",
+      "bytes": 227369,
+      "sha256": "2ab45ba2db173a858ab4462a1558f7b36068db512a005902eb40d73915c2c6d9",
+      "source_sha256": "2ab45ba2db173a858ab4462a1558f7b36068db512a005902eb40d73915c2c6d9"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0026.png",
+      "bytes": 227797,
+      "sha256": "46dfeaaeee90e10b0f7a00176e5e91a9b2c85e7708db3b962470a153dae6c8b5",
+      "source_sha256": "46dfeaaeee90e10b0f7a00176e5e91a9b2c85e7708db3b962470a153dae6c8b5"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0027.png",
+      "bytes": 234306,
+      "sha256": "520e00efd96f1c19f0bb2d3291c0edf4b9117992f0251e452a5d5691c8fa9b0a",
+      "source_sha256": "520e00efd96f1c19f0bb2d3291c0edf4b9117992f0251e452a5d5691c8fa9b0a"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0028.png",
+      "bytes": 227585,
+      "sha256": "9b5478ea0ee05156be0f901debbd9313a72c497fb3f31729b93c2a9c44f2814b",
+      "source_sha256": "9b5478ea0ee05156be0f901debbd9313a72c497fb3f31729b93c2a9c44f2814b"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0029.png",
+      "bytes": 230444,
+      "sha256": "d116ae48e06dedaefa17eb00949d0a7ca1b8fed1f7a42b77c7e0666c37379e1e",
+      "source_sha256": "d116ae48e06dedaefa17eb00949d0a7ca1b8fed1f7a42b77c7e0666c37379e1e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0030.png",
+      "bytes": 230463,
+      "sha256": "9c89bb0e20a8b2baa0d390583641327ac807cf505b1c6b73f4359114d9a36b91",
+      "source_sha256": "9c89bb0e20a8b2baa0d390583641327ac807cf505b1c6b73f4359114d9a36b91"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0031.png",
+      "bytes": 277604,
+      "sha256": "fd18394f502e88b9216208a9083e3eb0a8efb890d53298d5ccf5764946a7f876",
+      "source_sha256": "fd18394f502e88b9216208a9083e3eb0a8efb890d53298d5ccf5764946a7f876"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0032.png",
+      "bytes": 251110,
+      "sha256": "033beb19c8f5c0eaac6dcbac10f9cf735df71da98c7d5962681b4a4b726dfbb9",
+      "source_sha256": "033beb19c8f5c0eaac6dcbac10f9cf735df71da98c7d5962681b4a4b726dfbb9"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0033.png",
+      "bytes": 274144,
+      "sha256": "f67f9acaff97d2992609bcf7e004031f9f5ab61fbf3e4b27087dc0aa0dc1c06b",
+      "source_sha256": "f67f9acaff97d2992609bcf7e004031f9f5ab61fbf3e4b27087dc0aa0dc1c06b"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0034.png",
+      "bytes": 236134,
+      "sha256": "a5d078d101bf639629f078a9d495bcb4b3cfd958da09f41ff7fd2288ed14d2e7",
+      "source_sha256": "a5d078d101bf639629f078a9d495bcb4b3cfd958da09f41ff7fd2288ed14d2e7"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0035.png",
+      "bytes": 235210,
+      "sha256": "cc80e07c3506bd2fe806b00e5e1ee75246c7b8aecb1673f31659690b3da0c383",
+      "source_sha256": "cc80e07c3506bd2fe806b00e5e1ee75246c7b8aecb1673f31659690b3da0c383"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0036.png",
+      "bytes": 234877,
+      "sha256": "f738fefbe35684e3ba51c0a397a8f692535ff548ab6cf3533039576b2c70b6e6",
+      "source_sha256": "f738fefbe35684e3ba51c0a397a8f692535ff548ab6cf3533039576b2c70b6e6"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0037.png",
+      "bytes": 235085,
+      "sha256": "7a37f25b3337020625c915cdb9da6fe106fdff9f6fa6cb13b7b0bfd0acc49281",
+      "source_sha256": "7a37f25b3337020625c915cdb9da6fe106fdff9f6fa6cb13b7b0bfd0acc49281"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/0038.png",
+      "bytes": 235091,
+      "sha256": "3cf7623e63babdfd767432857dc166695cc803ce15dd5e636cc99f9852efaac9",
+      "source_sha256": "3cf7623e63babdfd767432857dc166695cc803ce15dd5e636cc99f9852efaac9"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/actions.jsonl",
+      "bytes": 24204,
+      "sha256": "59e5e8121e5958b5c90e907c27e55304b7d8214fe6584b9129c7754d395e45f4",
+      "source_sha256": "59e5e8121e5958b5c90e907c27e55304b7d8214fe6584b9129c7754d395e45f4"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/agent_policy.json",
+      "bytes": 27586,
+      "sha256": "7b85a6e60d3c8e9478bf34037dba9d3f316fda52813cf31f2f09894b70568135",
+      "source_sha256": "7b85a6e60d3c8e9478bf34037dba9d3f316fda52813cf31f2f09894b70568135"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/api_parameters.json",
+      "bytes": 71,
+      "sha256": "00cc0c6053cd8ff82f87a39148d9d58423fced5930a1af8fa55e358f7a599a76",
+      "source_sha256": "00cc0c6053cd8ff82f87a39148d9d58423fced5930a1af8fa55e358f7a599a76"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/api_requests.jsonl",
+      "bytes": 38797,
+      "sha256": "59492c5db3583f3a115edb8bec198f2210fd0ba66d97fd4c5114d642f433ed50",
+      "source_sha256": "59492c5db3583f3a115edb8bec198f2210fd0ba66d97fd4c5114d642f433ed50"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/artifact_diagnostics.json",
+      "bytes": 42769,
+      "sha256": "152552c0666f1f8f29830065297adbbb07446ced8224359b752f599b805ec9b6",
+      "source_sha256": "152552c0666f1f8f29830065297adbbb07446ced8224359b752f599b805ec9b6"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/grading_components.json",
+      "bytes": 61,
+      "sha256": "115ae5ba6e1aced2e9f369c5a1a2b6ebefb305bb478b7540ea71d0f77033a9b0",
+      "source_sha256": "115ae5ba6e1aced2e9f369c5a1a2b6ebefb305bb478b7540ea71d0f77033a9b0"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory_evidence.json",
+      "bytes": 378,
+      "sha256": "379d97cece4b78af6001ee592f7921d0615ea5085dc1e3c40fd0a09750fc60ec",
+      "source_sha256": "379d97cece4b78af6001ee592f7921d0615ea5085dc1e3c40fd0a09750fc60ec"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/result.txt",
+      "bytes": 3,
+      "sha256": "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7",
+      "source_sha256": "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/summary.json",
+      "bytes": 1665,
+      "sha256": "ecd5aeae821cef42b305896111910e5ba578a96b8cbfc6a00dc7254340e08a71",
+      "source_sha256": "ecd5aeae821cef42b305896111910e5ba578a96b8cbfc6a00dc7254340e08a71"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/trajectory.json",
+      "bytes": 14961103,
+      "sha256": "6e6455c605b0570b40aa3965aa51e9892d07526b4ec2a6ee289806988157b7e5",
+      "source_sha256": "6e6455c605b0570b40aa3965aa51e9892d07526b4ec2a6ee289806988157b7e5"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/bounded_evidence_reads.jsonl",
+      "bytes": 7843,
+      "sha256": "53831cb8888a3212bef2afa87f8d8e9f3947b55ba638732fac457e305647ee38",
+      "source_sha256": "53831cb8888a3212bef2afa87f8d8e9f3947b55ba638732fac457e305647ee38"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/claim_verifications.jsonl",
+      "bytes": 8986,
+      "sha256": "75656353905a11156ac9bcdea9b0cf870e337efb0cfc3d4a3a71650f0e035a71",
+      "source_sha256": "75656353905a11156ac9bcdea9b0cf870e337efb0cfc3d4a3a71650f0e035a71"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/evidence_reads.jsonl",
+      "bytes": 7111,
+      "sha256": "4486c0959e60c8dba79118db1b80ef0016a7604c4c3d4ee902bc5a5c087c4ae9",
+      "source_sha256": "4486c0959e60c8dba79118db1b80ef0016a7604c4c3d4ee902bc5a5c087c4ae9"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/finish_reviews.jsonl",
+      "bytes": 3609,
+      "sha256": "45f015b74c0684bdb5ca89d95a556ce8266f4e1daf6647e10ef031c7d9102579",
+      "source_sha256": "45f015b74c0684bdb5ca89d95a556ce8266f4e1daf6647e10ef031c7d9102579"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/invalidations.jsonl",
+      "bytes": 3214,
+      "sha256": "bdc92b7726fe083cfa97c409f2c892ec7a34468cfd517b560381157b27c371e6",
+      "source_sha256": "bdc92b7726fe083cfa97c409f2c892ec7a34468cfd517b560381157b27c371e6"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0001.json",
+      "bytes": 1595,
+      "sha256": "b216fbe67c05693b8c2bd1e194265c8ace8bbc37dd2c0e869787e1affa46e4ce",
+      "source_sha256": "b216fbe67c05693b8c2bd1e194265c8ace8bbc37dd2c0e869787e1affa46e4ce"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0002.json",
+      "bytes": 5936,
+      "sha256": "f17a09f6837752613578ebdc0bb6fb891cdadf8ed1265065116d880c2f9c9ae2",
+      "source_sha256": "f17a09f6837752613578ebdc0bb6fb891cdadf8ed1265065116d880c2f9c9ae2"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0003.json",
+      "bytes": 13492,
+      "sha256": "5491567c2141f178d53a4b49561a89f9a604dbad577f67cd60112d26c8e2213a",
+      "source_sha256": "5491567c2141f178d53a4b49561a89f9a604dbad577f67cd60112d26c8e2213a"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0004.json",
+      "bytes": 11694,
+      "sha256": "898b8024c1a39beab2fee81464022ba82b67237533588f7645f526c3cff4eb94",
+      "source_sha256": "898b8024c1a39beab2fee81464022ba82b67237533588f7645f526c3cff4eb94"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0005.json",
+      "bytes": 6026,
+      "sha256": "d0c5e87488fb0bebb723e51d458bb0c3bb90d01b1b5a4d0c6fbdab9c0027d02c",
+      "source_sha256": "d0c5e87488fb0bebb723e51d458bb0c3bb90d01b1b5a4d0c6fbdab9c0027d02c"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0006.json",
+      "bytes": 6142,
+      "sha256": "2a1a773519e06a383654a8b4073f762921589f37a8cd888aeab5641a5426cdf2",
+      "source_sha256": "2a1a773519e06a383654a8b4073f762921589f37a8cd888aeab5641a5426cdf2"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0007.json",
+      "bytes": 6170,
+      "sha256": "5b0f83b7a4228cecbe1e3ad05f517106a8475eea8fbfdf355d8c461fca9c8c71",
+      "source_sha256": "5b0f83b7a4228cecbe1e3ad05f517106a8475eea8fbfdf355d8c461fca9c8c71"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0008.json",
+      "bytes": 6466,
+      "sha256": "e4b062e9347d2e4f7173c21b0eea243661dc7b78ad36573610d1aa15915baf63",
+      "source_sha256": "e4b062e9347d2e4f7173c21b0eea243661dc7b78ad36573610d1aa15915baf63"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0009.json",
+      "bytes": 6580,
+      "sha256": "6538d807779bb10209480481f2b5a06280d426cb0efcd650883b1cb91a6992b1",
+      "source_sha256": "6538d807779bb10209480481f2b5a06280d426cb0efcd650883b1cb91a6992b1"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0010.json",
+      "bytes": 6468,
+      "sha256": "ba81c75ac799aefe59f9e50b445c770d675f4e96cc706eb69fe966489f4f0d3e",
+      "source_sha256": "ba81c75ac799aefe59f9e50b445c770d675f4e96cc706eb69fe966489f4f0d3e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0011.json",
+      "bytes": 7878,
+      "sha256": "a3295eb5f3c756d3b1a2bd3de01fe2c5553568e4a6ac6ca7400dc2d1f9b9875f",
+      "source_sha256": "a3295eb5f3c756d3b1a2bd3de01fe2c5553568e4a6ac6ca7400dc2d1f9b9875f"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0012.json",
+      "bytes": 7747,
+      "sha256": "16b73e7764d21952f4980da27e68059c05022e252a8359ce774436fe2aa21bd5",
+      "source_sha256": "16b73e7764d21952f4980da27e68059c05022e252a8359ce774436fe2aa21bd5"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0013.json",
+      "bytes": 6182,
+      "sha256": "e69db20861e41b782ff2f8813cf587d713240080be79a1509555841019a02dc4",
+      "source_sha256": "e69db20861e41b782ff2f8813cf587d713240080be79a1509555841019a02dc4"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0014.json",
+      "bytes": 6355,
+      "sha256": "d096106605d55fd1a7d769827d4a57054fa17b0b9590403bb525e72746d6aeba",
+      "source_sha256": "d096106605d55fd1a7d769827d4a57054fa17b0b9590403bb525e72746d6aeba"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0015.json",
+      "bytes": 6578,
+      "sha256": "1c7336104bd9638627ac577af0dbcaac1203a3c0335c3e38375593c344a1b246",
+      "source_sha256": "1c7336104bd9638627ac577af0dbcaac1203a3c0335c3e38375593c344a1b246"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0016.json",
+      "bytes": 6452,
+      "sha256": "c006063c3b2c7e90dd404b0b01e29b138e92413dc3b9494a43c1318fad290a7b",
+      "source_sha256": "c006063c3b2c7e90dd404b0b01e29b138e92413dc3b9494a43c1318fad290a7b"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0017.json",
+      "bytes": 6483,
+      "sha256": "00aa56c73d1f1b79acb016ac87394583fcc04d9ed60781d60320c5a4919ef961",
+      "source_sha256": "00aa56c73d1f1b79acb016ac87394583fcc04d9ed60781d60320c5a4919ef961"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0018.json",
+      "bytes": 6606,
+      "sha256": "9b9b0a2d48f82f4e86e98d8d543747cbe31fa7f57b7212c0a6a6fd3c080402fe",
+      "source_sha256": "9b9b0a2d48f82f4e86e98d8d543747cbe31fa7f57b7212c0a6a6fd3c080402fe"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0019.json",
+      "bytes": 6629,
+      "sha256": "14324d18f0f25c46c322ed1ba764bcbc2ab6782d4851e12d20571a34a711191d",
+      "source_sha256": "14324d18f0f25c46c322ed1ba764bcbc2ab6782d4851e12d20571a34a711191d"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0020.json",
+      "bytes": 7064,
+      "sha256": "560591bf98307ece8f487de3f16446b14c8a6d3b8c7460f0e0f887cc2433d09a",
+      "source_sha256": "560591bf98307ece8f487de3f16446b14c8a6d3b8c7460f0e0f887cc2433d09a"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0021.json",
+      "bytes": 10352,
+      "sha256": "79aa5732b5ee6d4e65d0fd377c140613a17f828f047313084cc452f34ecd69cf",
+      "source_sha256": "79aa5732b5ee6d4e65d0fd377c140613a17f828f047313084cc452f34ecd69cf"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0022.json",
+      "bytes": 13456,
+      "sha256": "9f89231438429f8c61664f799fc8cea9478995101baee149ac527e879a368e63",
+      "source_sha256": "9f89231438429f8c61664f799fc8cea9478995101baee149ac527e879a368e63"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0023.json",
+      "bytes": 11046,
+      "sha256": "baedb22c23488528c6ca1ff7e73f54d664c87b8a2b45f5d880ab5064d0f48e18",
+      "source_sha256": "baedb22c23488528c6ca1ff7e73f54d664c87b8a2b45f5d880ab5064d0f48e18"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0024.json",
+      "bytes": 7324,
+      "sha256": "6ce61f2fd5da7be04c39b248e94e86d3d4f9385cd1a951423ac5dd2fb8608a8a",
+      "source_sha256": "6ce61f2fd5da7be04c39b248e94e86d3d4f9385cd1a951423ac5dd2fb8608a8a"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0025.json",
+      "bytes": 6543,
+      "sha256": "483487cc3e8f44df12396b3f3779e936a63d807950043fbb50e76a8da2b5f609",
+      "source_sha256": "483487cc3e8f44df12396b3f3779e936a63d807950043fbb50e76a8da2b5f609"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0026.json",
+      "bytes": 6523,
+      "sha256": "07729c40f00b287673259ef6851c3375b6d410c2ad4e59d7dc89756e5546c54d",
+      "source_sha256": "07729c40f00b287673259ef6851c3375b6d410c2ad4e59d7dc89756e5546c54d"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0027.json",
+      "bytes": 6652,
+      "sha256": "ee7ecf55e29d136ec2b82a17edbd14507fb444512cda70cb266b44d38f6eb484",
+      "source_sha256": "ee7ecf55e29d136ec2b82a17edbd14507fb444512cda70cb266b44d38f6eb484"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0028.json",
+      "bytes": 6680,
+      "sha256": "3656883c4ce8433acba5dd72f520f5adf8c086ee49e61de81b568040fc57591b",
+      "source_sha256": "3656883c4ce8433acba5dd72f520f5adf8c086ee49e61de81b568040fc57591b"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0029.json",
+      "bytes": 7265,
+      "sha256": "a45db024b2c51a0b941a55b0d2d7ce44f253724757b47c54a07d84b8b9f4f1f5",
+      "source_sha256": "a45db024b2c51a0b941a55b0d2d7ce44f253724757b47c54a07d84b8b9f4f1f5"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0030.json",
+      "bytes": 7292,
+      "sha256": "598e20e7d2829d74a16f54f50532b54913970435444c620e0f2c52ed93d29298",
+      "source_sha256": "598e20e7d2829d74a16f54f50532b54913970435444c620e0f2c52ed93d29298"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0031.json",
+      "bytes": 7375,
+      "sha256": "b854e20d16f6bb23662eb83c6047f1b1fbe1811e0e9df5ec34a625888df2ea8f",
+      "source_sha256": "b854e20d16f6bb23662eb83c6047f1b1fbe1811e0e9df5ec34a625888df2ea8f"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0032.json",
+      "bytes": 7593,
+      "sha256": "e74ac8a236ac2a4671989aac4c08db51d35fe1dafff94221d99e9d1bb4e4b319",
+      "source_sha256": "e74ac8a236ac2a4671989aac4c08db51d35fe1dafff94221d99e9d1bb4e4b319"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0033.json",
+      "bytes": 6804,
+      "sha256": "70c7667ff8d31545db4d17d30d800d2ab59ba636f61b2a801c3051b8e22935ab",
+      "source_sha256": "70c7667ff8d31545db4d17d30d800d2ab59ba636f61b2a801c3051b8e22935ab"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0034.json",
+      "bytes": 7891,
+      "sha256": "0ccc5124c7861689c2995790b71d9c19d4f30b45a623daf4a968051de7f09119",
+      "source_sha256": "0ccc5124c7861689c2995790b71d9c19d4f30b45a623daf4a968051de7f09119"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0035.json",
+      "bytes": 8857,
+      "sha256": "fa55cea9ad2a83a2390ebdd76ef63f2a8b18309253febc0939573f382c5f72a5",
+      "source_sha256": "fa55cea9ad2a83a2390ebdd76ef63f2a8b18309253febc0939573f382c5f72a5"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0036.json",
+      "bytes": 9416,
+      "sha256": "cefd77e2cc380ada76afd6edafa4c7c5d20666781d12350ea9993cec51da8840",
+      "source_sha256": "cefd77e2cc380ada76afd6edafa4c7c5d20666781d12350ea9993cec51da8840"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0037.json",
+      "bytes": 9524,
+      "sha256": "16a4b67ed3b90b893161c2d17fc9b20a0b8d6810db3492f0ce996d6d730358e6",
+      "source_sha256": "16a4b67ed3b90b893161c2d17fc9b20a0b8d6810db3492f0ce996d6d730358e6"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0038.json",
+      "bytes": 8139,
+      "sha256": "5657d0fa1bcbfa229bd5c81a2b9089a2b231620ace8793983a411a8c81b87f5d",
+      "source_sha256": "5657d0fa1bcbfa229bd5c81a2b9089a2b231620ace8793983a411a8c81b87f5d"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0039.json",
+      "bytes": 6946,
+      "sha256": "8d348493c845e74cce938b22ac3c023e834c69c12f28569136d5405c9456df34",
+      "source_sha256": "8d348493c845e74cce938b22ac3c023e834c69c12f28569136d5405c9456df34"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0040.json",
+      "bytes": 8478,
+      "sha256": "bf652b9254942af33bb14ea02e7d6365d723a887454a7950eb7ce7d59e93b346",
+      "source_sha256": "bf652b9254942af33bb14ea02e7d6365d723a887454a7950eb7ce7d59e93b346"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0041.json",
+      "bytes": 8705,
+      "sha256": "a2b7abea84017048f59472e25d4c8efca3307e6b13a8cb6dc0fceb0d59b8f35a",
+      "source_sha256": "a2b7abea84017048f59472e25d4c8efca3307e6b13a8cb6dc0fceb0d59b8f35a"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0042.json",
+      "bytes": 7049,
+      "sha256": "01c7cbf0c3647e9fa873c0abb58d5f7d355b14f5f59a7007865f6ab683f74341",
+      "source_sha256": "01c7cbf0c3647e9fa873c0abb58d5f7d355b14f5f59a7007865f6ab683f74341"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0043.json",
+      "bytes": 7070,
+      "sha256": "34e8cab8295cfa770b3fff00bb490b1afac4f340f4007f983fd943354b106e2a",
+      "source_sha256": "34e8cab8295cfa770b3fff00bb490b1afac4f340f4007f983fd943354b106e2a"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0044.json",
+      "bytes": 7403,
+      "sha256": "a666d7fbcbe230b183fdc0ad4f821e902578c166947d9c34b48d35e4b6c28db9",
+      "source_sha256": "a666d7fbcbe230b183fdc0ad4f821e902578c166947d9c34b48d35e4b6c28db9"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0045.json",
+      "bytes": 7236,
+      "sha256": "671e9dcb9e7abfb64675f8cb5314c52972ee3e1dc689975da83598153ff88f1d",
+      "source_sha256": "671e9dcb9e7abfb64675f8cb5314c52972ee3e1dc689975da83598153ff88f1d"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0046.json",
+      "bytes": 6957,
+      "sha256": "0a0339eb3a74379bacea1c7b4a9e0805c4016f131c4cd12f69b79b587f887a8e",
+      "source_sha256": "0a0339eb3a74379bacea1c7b4a9e0805c4016f131c4cd12f69b79b587f887a8e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0047.json",
+      "bytes": 7180,
+      "sha256": "85f597889b83fb9b173de3438c1e6338122a08db1f9dbcf6af6cdc4d8ff958ab",
+      "source_sha256": "85f597889b83fb9b173de3438c1e6338122a08db1f9dbcf6af6cdc4d8ff958ab"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0048.json",
+      "bytes": 7299,
+      "sha256": "99e0d9f04816b5a5938d19bf07962d5a0ab4a3746a9f3c8a610776b31d1775c4",
+      "source_sha256": "99e0d9f04816b5a5938d19bf07962d5a0ab4a3746a9f3c8a610776b31d1775c4"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0049.json",
+      "bytes": 7299,
+      "sha256": "5d102616e57211af6ce33968ca905cec965a721e632fc79608a55b06f1234cb4",
+      "source_sha256": "5d102616e57211af6ce33968ca905cec965a721e632fc79608a55b06f1234cb4"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0050.json",
+      "bytes": 12977,
+      "sha256": "ffa93050d2623d77fc08bb2acd16b66ee62301c736c349cfaaf20ec4578319ec",
+      "source_sha256": "ffa93050d2623d77fc08bb2acd16b66ee62301c736c349cfaaf20ec4578319ec"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0051.json",
+      "bytes": 17192,
+      "sha256": "c839e263091cba6b14a32efb8ffa1539cdc125855438f7f0ad82c4ca94f45147",
+      "source_sha256": "c839e263091cba6b14a32efb8ffa1539cdc125855438f7f0ad82c4ca94f45147"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0052.json",
+      "bytes": 36542,
+      "sha256": "08ccdb0b2d084c649ac756f6c9edda17dcf288c9ebe2476b1c13d38ee067bb79",
+      "source_sha256": "08ccdb0b2d084c649ac756f6c9edda17dcf288c9ebe2476b1c13d38ee067bb79"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0053.json",
+      "bytes": 37155,
+      "sha256": "6b32b13e80f0aec8482b81a967cd099851f6437928988961bb34f62243e9e9b3",
+      "source_sha256": "6b32b13e80f0aec8482b81a967cd099851f6437928988961bb34f62243e9e9b3"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model-view-snapshot_0054.json",
+      "bytes": 23321,
+      "sha256": "980e0d78672ecf5dd15b9dca01c8bca985ef8ec6e887f3b9cb89f7bb0d20c759",
+      "source_sha256": "980e0d78672ecf5dd15b9dca01c8bca985ef8ec6e887f3b9cb89f7bb0d20c759"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model_input_reads.jsonl",
+      "bytes": 35387,
+      "sha256": "2f72636e8ef56d1d8671e6fa4cec616151272f0f8338155231e1bcc7752e25c6",
+      "source_sha256": "2f72636e8ef56d1d8671e6fa4cec616151272f0f8338155231e1bcc7752e25c6"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/model_view_reads.jsonl",
+      "bytes": 42922,
+      "sha256": "a8d9ab4654df03769f1ce1a33196dca1555735355b8d7af544d0ff227f56ae84",
+      "source_sha256": "a8d9ab4654df03769f1ce1a33196dca1555735355b8d7af544d0ff227f56ae84"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/records.jsonl",
+      "bytes": 95996,
+      "sha256": "33912052acc0ea01e76773ec2f103203ee34037ab8a8fd4648fbc34fdfe7b4d3",
+      "source_sha256": "33912052acc0ea01e76773ec2f103203ee34037ab8a8fd4648fbc34fdfe7b4d3"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/ref-0000.png",
+      "bytes": 76168,
+      "sha256": "5be3f54411ba08761c03b44c0ccabb7c694665d39c0f496cc64c144fdb35fb29",
+      "source_sha256": "5be3f54411ba08761c03b44c0ccabb7c694665d39c0f496cc64c144fdb35fb29"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/ref-0001.png",
+      "bytes": 235210,
+      "sha256": "cc80e07c3506bd2fe806b00e5e1ee75246c7b8aecb1673f31659690b3da0c383",
+      "source_sha256": "cc80e07c3506bd2fe806b00e5e1ee75246c7b8aecb1673f31659690b3da0c383"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/ref-0002.png",
+      "bytes": 236134,
+      "sha256": "a5d078d101bf639629f078a9d495bcb4b3cfd958da09f41ff7fd2288ed14d2e7",
+      "source_sha256": "a5d078d101bf639629f078a9d495bcb4b3cfd958da09f41ff7fd2288ed14d2e7"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/reference_reads.jsonl",
+      "bytes": 3776,
+      "sha256": "478d4856cc6fa7989c8489d40fecf3fa07e01899504fa90b7e8022fed1c16fb2",
+      "source_sha256": "478d4856cc6fa7989c8489d40fecf3fa07e01899504fa90b7e8022fed1c16fb2"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0001.json",
+      "bytes": 916,
+      "sha256": "ab703f49081876f7476d330b1875ef5c80d4d941e87ccd7ff4a42d05417053c5",
+      "source_sha256": "ab703f49081876f7476d330b1875ef5c80d4d941e87ccd7ff4a42d05417053c5"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0001.mmd",
+      "bytes": 152,
+      "sha256": "67258ae751a04e06de867bbf1a1fe3a1e5f96e2efa69defcaffbe29620073b3a",
+      "source_sha256": "67258ae751a04e06de867bbf1a1fe3a1e5f96e2efa69defcaffbe29620073b3a"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0002.json",
+      "bytes": 3370,
+      "sha256": "dfefb1b4fe9a343813ba1b9bd807465a42ea16e6668a598d8ec2ae20aa43b922",
+      "source_sha256": "dfefb1b4fe9a343813ba1b9bd807465a42ea16e6668a598d8ec2ae20aa43b922"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0002.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0003.json",
+      "bytes": 3501,
+      "sha256": "852f156d09629641ec6445df622e370396b4aeeee13e6e707969e93d062372a4",
+      "source_sha256": "852f156d09629641ec6445df622e370396b4aeeee13e6e707969e93d062372a4"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0003.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0004.json",
+      "bytes": 3543,
+      "sha256": "56f8f5391745a2b113b84c5ba3c84fa74867b8403567875e5b5e73833b505eff",
+      "source_sha256": "56f8f5391745a2b113b84c5ba3c84fa74867b8403567875e5b5e73833b505eff"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0004.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0005.json",
+      "bytes": 3573,
+      "sha256": "8aaed8982ae10e0ad4b42663524797263baf00040dc9c23b0e16b18a35691b5f",
+      "source_sha256": "8aaed8982ae10e0ad4b42663524797263baf00040dc9c23b0e16b18a35691b5f"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0005.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0006.json",
+      "bytes": 3603,
+      "sha256": "67c4b6f59995b2e6471011864baaf0e9ea8194da9343c4def7ea982a698e99d7",
+      "source_sha256": "67c4b6f59995b2e6471011864baaf0e9ea8194da9343c4def7ea982a698e99d7"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0006.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0007.json",
+      "bytes": 3633,
+      "sha256": "dbf10d030bb9c4d60043e20b8489ea03ae519b02abcb57e35bedd36b8f7a23a8",
+      "source_sha256": "dbf10d030bb9c4d60043e20b8489ea03ae519b02abcb57e35bedd36b8f7a23a8"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0007.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0008.json",
+      "bytes": 3663,
+      "sha256": "c940a1639ec93ade1bf8dd6c1c2471552880422c6a80123942f40209940269d6",
+      "source_sha256": "c940a1639ec93ade1bf8dd6c1c2471552880422c6a80123942f40209940269d6"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0008.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0009.json",
+      "bytes": 3693,
+      "sha256": "6c2999795a90465f0f5debc6f0420d6c8700fe1a29fd31dd2edf2abd031b3595",
+      "source_sha256": "6c2999795a90465f0f5debc6f0420d6c8700fe1a29fd31dd2edf2abd031b3595"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0009.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0010.json",
+      "bytes": 3694,
+      "sha256": "7dc910e8b2e67ca8e86f10020251438fb8edd43fbfd2a5954f383021e02e8e0b",
+      "source_sha256": "7dc910e8b2e67ca8e86f10020251438fb8edd43fbfd2a5954f383021e02e8e0b"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0010.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0011.json",
+      "bytes": 3724,
+      "sha256": "00dc53f74af5b20d2b5760477c304535d456532d3f23f77f9a19e3dd2db17bcc",
+      "source_sha256": "00dc53f74af5b20d2b5760477c304535d456532d3f23f77f9a19e3dd2db17bcc"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0011.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0012.json",
+      "bytes": 3754,
+      "sha256": "206543374e05900d6c808afe580b57c84d8c3c9fc077d76be1ea575a0f372b79",
+      "source_sha256": "206543374e05900d6c808afe580b57c84d8c3c9fc077d76be1ea575a0f372b79"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0012.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0013.json",
+      "bytes": 3754,
+      "sha256": "08c72e5a89877f7d800c18a540a915baa6c29b7063d94efabbfd5c022f502d18",
+      "source_sha256": "08c72e5a89877f7d800c18a540a915baa6c29b7063d94efabbfd5c022f502d18"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0013.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0014.json",
+      "bytes": 3785,
+      "sha256": "93f3ec746d0487fe8e37b0f108f26412eb8c31676f003928297d0cd487cb0e0c",
+      "source_sha256": "93f3ec746d0487fe8e37b0f108f26412eb8c31676f003928297d0cd487cb0e0c"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0014.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0015.json",
+      "bytes": 3820,
+      "sha256": "b718fe2fe6fc513c5d580947f73352e939eb178588859110995d641d843a30f8",
+      "source_sha256": "b718fe2fe6fc513c5d580947f73352e939eb178588859110995d641d843a30f8"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0015.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0016.json",
+      "bytes": 3851,
+      "sha256": "0887b94380b0999ad97ce1eaa37873b2f307fb646161df5b75729f7f5d6bfad7",
+      "source_sha256": "0887b94380b0999ad97ce1eaa37873b2f307fb646161df5b75729f7f5d6bfad7"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0016.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0017.json",
+      "bytes": 3882,
+      "sha256": "70930023d715669fbac02f80a245b11dbb4141655c89c15a4d5f28f22869c536",
+      "source_sha256": "70930023d715669fbac02f80a245b11dbb4141655c89c15a4d5f28f22869c536"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0017.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0018.json",
+      "bytes": 3913,
+      "sha256": "bf9a0725b841da7149651e192d4a87ee844dd0319ca8b4cbd19ccc8309802c46",
+      "source_sha256": "bf9a0725b841da7149651e192d4a87ee844dd0319ca8b4cbd19ccc8309802c46"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0018.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0019.json",
+      "bytes": 3944,
+      "sha256": "57be76a70d4ccabbd102367e39de5b00a13b766d3895a7e610beb79fe7b640d6",
+      "source_sha256": "57be76a70d4ccabbd102367e39de5b00a13b766d3895a7e610beb79fe7b640d6"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0019.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0020.json",
+      "bytes": 3975,
+      "sha256": "f854d515d6e638b43e0bb1e1cef3375cdac0c9bd0061de6ced66fbd569d7bedc",
+      "source_sha256": "f854d515d6e638b43e0bb1e1cef3375cdac0c9bd0061de6ced66fbd569d7bedc"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0020.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0021.json",
+      "bytes": 4006,
+      "sha256": "a264f53a97075bf290cb9ff36930bbdff3e2de149a52daf85bf3281b98b9abae",
+      "source_sha256": "a264f53a97075bf290cb9ff36930bbdff3e2de149a52daf85bf3281b98b9abae"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0021.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0022.json",
+      "bytes": 4037,
+      "sha256": "a5651dbc366c5f5dc761e250945f505cebf9f2e8854bdcb62ad25ac5324b55eb",
+      "source_sha256": "a5651dbc366c5f5dc761e250945f505cebf9f2e8854bdcb62ad25ac5324b55eb"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0022.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0023.json",
+      "bytes": 4068,
+      "sha256": "05dbf118414f2b7f8037d9fdc02f8f65f17849ee116959bd7f6b2dc60a824f41",
+      "source_sha256": "05dbf118414f2b7f8037d9fdc02f8f65f17849ee116959bd7f6b2dc60a824f41"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0023.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0024.json",
+      "bytes": 4068,
+      "sha256": "6a996a4fbe5f8cffccb14332094b2424c0a103640530b6ec426223691e1eca68",
+      "source_sha256": "6a996a4fbe5f8cffccb14332094b2424c0a103640530b6ec426223691e1eca68"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0024.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0025.json",
+      "bytes": 4099,
+      "sha256": "5102912f7cabc7fb9023c3f5834d5b4cce3db31ad88a8f099d43567ccaf0939c",
+      "source_sha256": "5102912f7cabc7fb9023c3f5834d5b4cce3db31ad88a8f099d43567ccaf0939c"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0025.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0026.json",
+      "bytes": 4130,
+      "sha256": "716675d60bc2d9a7c1bf9607eddba13eb4b2246172037cf771db3ae2c89abca4",
+      "source_sha256": "716675d60bc2d9a7c1bf9607eddba13eb4b2246172037cf771db3ae2c89abca4"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0026.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0027.json",
+      "bytes": 4161,
+      "sha256": "0e4d651960f5c01b4f71d1767ceedc3a84de65d37811a7f1749da0ab9c19b929",
+      "source_sha256": "0e4d651960f5c01b4f71d1767ceedc3a84de65d37811a7f1749da0ab9c19b929"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0027.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0028.json",
+      "bytes": 4192,
+      "sha256": "5ce3a9913087f2c4993f4ec323cb29dce60a6ca357499e6b26907bdd167899d9",
+      "source_sha256": "5ce3a9913087f2c4993f4ec323cb29dce60a6ca357499e6b26907bdd167899d9"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0028.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0029.json",
+      "bytes": 4223,
+      "sha256": "63c6c7bc4e2a8e7d25045503b12ae924894fe350d25e5375c255d1ab4989b43d",
+      "source_sha256": "63c6c7bc4e2a8e7d25045503b12ae924894fe350d25e5375c255d1ab4989b43d"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0029.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0030.json",
+      "bytes": 4254,
+      "sha256": "6ffa104ffea93c984672961853720fa5e2120c09d2cf4f3303d603a732373e23",
+      "source_sha256": "6ffa104ffea93c984672961853720fa5e2120c09d2cf4f3303d603a732373e23"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0030.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0031.json",
+      "bytes": 4285,
+      "sha256": "83fe3a14bd8687bcfc0781edd67ea69d6a2dbf76dd74fee4da31ba6e60c302d2",
+      "source_sha256": "83fe3a14bd8687bcfc0781edd67ea69d6a2dbf76dd74fee4da31ba6e60c302d2"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0031.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0032.json",
+      "bytes": 4316,
+      "sha256": "a70bfe158a57c0a05d59d1a6b1ab3b4b4a14822c0ac09674e0758ddbab200d10",
+      "source_sha256": "a70bfe158a57c0a05d59d1a6b1ab3b4b4a14822c0ac09674e0758ddbab200d10"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0032.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0033.json",
+      "bytes": 4347,
+      "sha256": "cd0c60de1083765b18e90bcc7b7cd23371f696d37a06f15f3c3c3e70d6402ae1",
+      "source_sha256": "cd0c60de1083765b18e90bcc7b7cd23371f696d37a06f15f3c3c3e70d6402ae1"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0033.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0034.json",
+      "bytes": 4378,
+      "sha256": "2a95223011693b18d36ea2a90ae52e24430a33355b3b69939dbc6594693dbcbc",
+      "source_sha256": "2a95223011693b18d36ea2a90ae52e24430a33355b3b69939dbc6594693dbcbc"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0034.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0035.json",
+      "bytes": 4409,
+      "sha256": "16a384c6dd7daf91165580dc660d854da121f08451b16f7a0c7b5b7e18ef04ec",
+      "source_sha256": "16a384c6dd7daf91165580dc660d854da121f08451b16f7a0c7b5b7e18ef04ec"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0035.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0036.json",
+      "bytes": 4440,
+      "sha256": "a28407d955f09e0d7bef6f7515d6076c175572faccf4bcad7a19d224a4daf43e",
+      "source_sha256": "a28407d955f09e0d7bef6f7515d6076c175572faccf4bcad7a19d224a4daf43e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0036.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0037.json",
+      "bytes": 4471,
+      "sha256": "645212131773855c843145c13144991376053f0b963b3d9c95080a62080eaa9f",
+      "source_sha256": "645212131773855c843145c13144991376053f0b963b3d9c95080a62080eaa9f"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0037.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0038.json",
+      "bytes": 4502,
+      "sha256": "0f84d4c5ae81d42bc8b18274005859ec7d3727e28ec2e1072fb6908857b83580",
+      "source_sha256": "0f84d4c5ae81d42bc8b18274005859ec7d3727e28ec2e1072fb6908857b83580"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0038.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0039.json",
+      "bytes": 4533,
+      "sha256": "535104c13ff53c74f8a8c1e6f03e5582b26833c98ce9b775386096f9eecca58f",
+      "source_sha256": "535104c13ff53c74f8a8c1e6f03e5582b26833c98ce9b775386096f9eecca58f"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0039.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0040.json",
+      "bytes": 4564,
+      "sha256": "a2f9ddd8174635ef4155a1816c55f738f48e7df810964723f324b7dad5d467dd",
+      "source_sha256": "a2f9ddd8174635ef4155a1816c55f738f48e7df810964723f324b7dad5d467dd"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0040.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0041.json",
+      "bytes": 4595,
+      "sha256": "a076d8fe810612a2449e1e8343feb48374119cdfec48482cd02e5bf0b123d3a6",
+      "source_sha256": "a076d8fe810612a2449e1e8343feb48374119cdfec48482cd02e5bf0b123d3a6"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0041.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0042.json",
+      "bytes": 4626,
+      "sha256": "e4c720058396c178821b51ee0b69db8da1fd987bfafc77b2a7682b4d6d2fc9d2",
+      "source_sha256": "e4c720058396c178821b51ee0b69db8da1fd987bfafc77b2a7682b4d6d2fc9d2"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0042.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0043.json",
+      "bytes": 4657,
+      "sha256": "bdb3e4a00732b5325f90358fa6894ab315e64f5a49156fb48b9d6c0d5dd257c4",
+      "source_sha256": "bdb3e4a00732b5325f90358fa6894ab315e64f5a49156fb48b9d6c0d5dd257c4"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0043.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0044.json",
+      "bytes": 4688,
+      "sha256": "d28f2b1bd20bd3ce9a4d83cd8886c7f7183308891b86c446181b38fdb2360d47",
+      "source_sha256": "d28f2b1bd20bd3ce9a4d83cd8886c7f7183308891b86c446181b38fdb2360d47"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0044.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0045.json",
+      "bytes": 4719,
+      "sha256": "c71db9c9074a96b0a7ab5b5a5727983dda65acda1655b2b7199799b98274d72c",
+      "source_sha256": "c71db9c9074a96b0a7ab5b5a5727983dda65acda1655b2b7199799b98274d72c"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0045.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0046.json",
+      "bytes": 4750,
+      "sha256": "c6a61d56421252446e534b9b554b314f2aed96160575c32c93ddb18bed10b98e",
+      "source_sha256": "c6a61d56421252446e534b9b554b314f2aed96160575c32c93ddb18bed10b98e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0046.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0047.json",
+      "bytes": 4781,
+      "sha256": "eabb080d7812972af7c82fc2db1bb63c880b06a6dd35a438fc766ad5f99e7744",
+      "source_sha256": "eabb080d7812972af7c82fc2db1bb63c880b06a6dd35a438fc766ad5f99e7744"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0047.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0048.json",
+      "bytes": 4812,
+      "sha256": "37d8c32a7127f0f33961a11e421e71e15491a08e354cf6548384f0a8316387ff",
+      "source_sha256": "37d8c32a7127f0f33961a11e421e71e15491a08e354cf6548384f0a8316387ff"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0048.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0049.json",
+      "bytes": 4812,
+      "sha256": "a57e2328e5348495d20d562205e413ee588f7159a3f7a270f081a9c354c13033",
+      "source_sha256": "a57e2328e5348495d20d562205e413ee588f7159a3f7a270f081a9c354c13033"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0049.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0050.json",
+      "bytes": 4940,
+      "sha256": "b37d1a67022749b7dc1a87ed8bcc6eda5fd07ff0b3b944c7c7e8106b9c9e89bd",
+      "source_sha256": "b37d1a67022749b7dc1a87ed8bcc6eda5fd07ff0b3b944c7c7e8106b9c9e89bd"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0050.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0051.json",
+      "bytes": 4940,
+      "sha256": "6559b77159c6b0f58ce219d25852d5cab33b395d9d4ea4c909c370d0686a7a0b",
+      "source_sha256": "6559b77159c6b0f58ce219d25852d5cab33b395d9d4ea4c909c370d0686a7a0b"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0051.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0052.json",
+      "bytes": 17600,
+      "sha256": "4aae85ed336b27474e4dce6c41896cc1cc93ed3ec63116434fb11fb74db0e850",
+      "source_sha256": "4aae85ed336b27474e4dce6c41896cc1cc93ed3ec63116434fb11fb74db0e850"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0052.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0053.json",
+      "bytes": 17600,
+      "sha256": "1c34aa6803355fe70152f52b27e10bd20a0e91ea0a96f7b75e63c1084e31cff6",
+      "source_sha256": "1c34aa6803355fe70152f52b27e10bd20a0e91ea0a96f7b75e63c1084e31cff6"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0053.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0054.json",
+      "bytes": 17631,
+      "sha256": "6945b64c8e49f49cca296e2400268f3f85fddddd7e8c0efbb57ea237f3335ebb",
+      "source_sha256": "6945b64c8e49f49cca296e2400268f3f85fddddd7e8c0efbb57ea237f3335ebb"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0054.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0055.json",
+      "bytes": 17730,
+      "sha256": "4c2f523e626ec241247716a4f8188e3f9114aeac28835199ce19c027789723bd",
+      "source_sha256": "4c2f523e626ec241247716a4f8188e3f9114aeac28835199ce19c027789723bd"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/snapshot_0055.mmd",
+      "bytes": 150,
+      "sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e",
+      "source_sha256": "19143ed174d23fb7b7780f526d78081183d49b6b0a1a8fa1afef22782d3a8f7e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/source_snapshot/desktop_eval.py",
+      "bytes": 3832,
+      "sha256": "dc3ae46d11f08d1e9375b0ebd4d4d57c9fad62b9238c685b4b80876f3f1b3905",
+      "source_sha256": "dc3ae46d11f08d1e9375b0ebd4d4d57c9fad62b9238c685b4b80876f3f1b3905"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/source_snapshot/desktop_evolve.py",
+      "bytes": 10359,
+      "sha256": "ae869a6839b6f5c84fcf06f58f86238cd896453b99949444024fa891f853ea9e",
+      "source_sha256": "ae869a6839b6f5c84fcf06f58f86238cd896453b99949444024fa891f853ea9e"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/source_snapshot/desktop_experiment.py",
+      "bytes": 16362,
+      "sha256": "48ac85b85603d7e72576a58182d2edeaff31e5772f1995308f8ace22477ce833",
+      "source_sha256": "48ac85b85603d7e72576a58182d2edeaff31e5772f1995308f8ace22477ce833"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/source_snapshot/desktop_grading_repairs.py",
+      "bytes": 8375,
+      "sha256": "6f41a56cd65e075edf605d018bc4da2ba7e03125c0ae5e58404777d09c91af06",
+      "source_sha256": "6f41a56cd65e075edf605d018bc4da2ba7e03125c0ae5e58404777d09c91af06"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/source_snapshot/desktop_memory_eval.py",
+      "bytes": 15990,
+      "sha256": "49501ff30301545292f844403f0de6871a896279a8213c18547819a0b19556bf",
+      "source_sha256": "49501ff30301545292f844403f0de6871a896279a8213c18547819a0b19556bf"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/source_snapshot/desktop_memory_eval_v2.py",
+      "bytes": 11018,
+      "sha256": "de4b57cb16d2ff7007daea4b3d2715bf1c2f1cd03ee5a9cb26698246bc472490",
+      "source_sha256": "de4b57cb16d2ff7007daea4b3d2715bf1c2f1cd03ee5a9cb26698246bc472490"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/source_snapshot/desktop_missing_graders.py",
+      "bytes": 8601,
+      "sha256": "b55b21911405d94e47dec59d5a68bccd7e602cda3ba60085822a0ee8b2f17f2a",
+      "source_sha256": "b55b21911405d94e47dec59d5a68bccd7e602cda3ba60085822a0ee8b2f17f2a"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/source_snapshot/desktop_parallel_recovery.py",
+      "bytes": 13335,
+      "sha256": "0aec903d1629d6a035ef9baa74a7d0a92186fa5f146c830e735ff63fb2ea82b9",
+      "source_sha256": "0aec903d1629d6a035ef9baa74a7d0a92186fa5f146c830e735ff63fb2ea82b9"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/source_snapshot/desktop_quota_queue.py",
+      "bytes": 1801,
+      "sha256": "76add1f4ea5fad17e06e7724d3effe8d8c58687c9072ad36eac0612b5cf6fea7",
+      "source_sha256": "76add1f4ea5fad17e06e7724d3effe8d8c58687c9072ad36eac0612b5cf6fea7"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/source_snapshot/desktop_rate_limit.py",
+      "bytes": 8544,
+      "sha256": "520828130b39df079e7cb6bc8d1fc7b93e2f7b40d99b09efa654f53ab5453df1",
+      "source_sha256": "520828130b39df079e7cb6bc8d1fc7b93e2f7b40d99b09efa654f53ab5453df1"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/source_snapshot/desktop_recovery.py",
+      "bytes": 15533,
+      "sha256": "991328f8a51f7871662264b6016c7f6aa5b6401e2942ca250f8a3d5398d53370",
+      "source_sha256": "991328f8a51f7871662264b6016c7f6aa5b6401e2942ca250f8a3d5398d53370"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/source_snapshot/desktop_structured_memory.py",
+      "bytes": 21803,
+      "sha256": "6beb1472a02da3f7157adf95fc0d410caa01ff76f305b3e93f813d5d6a8f95fa",
+      "source_sha256": "6beb1472a02da3f7157adf95fc0d410caa01ff76f305b3e93f813d5d6a8f95fa"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/source_snapshot/desktop_structured_memory_v2.py",
+      "bytes": 34894,
+      "sha256": "da876f61e3836229836833df7c91c717c2d1668bcb2271f4f69e8ed3eb4f7270",
+      "source_sha256": "da876f61e3836229836833df7c91c717c2d1668bcb2271f4f69e8ed3eb4f7270"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/source_snapshot/desktop_structured_memory_v2_1.py",
+      "bytes": 1748,
+      "sha256": "c2a9cd769e8e1f44ce3c129f4c0bca5d5075d06998ae0f14025c8bd32ce2d39d",
+      "source_sha256": "c2a9cd769e8e1f44ce3c129f4c0bca5d5075d06998ae0f14025c8bd32ce2d39d"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/source_snapshot/desktop_structured_memory_v2_2.py",
+      "bytes": 10832,
+      "sha256": "d63a3834d6692f7ec4f60b7cfb1c4ec0b9cdd7678a8035947584651a77b8035a",
+      "source_sha256": "d63a3834d6692f7ec4f60b7cfb1c4ec0b9cdd7678a8035947584651a77b8035a"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/source_snapshot/desktop_structured_memory_v3.py",
+      "bytes": 23049,
+      "sha256": "7f2551b2b82634061de4b73526d84e573147754661569969ef95b432d9474924",
+      "source_sha256": "7f2551b2b82634061de4b73526d84e573147754661569969ef95b432d9474924"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1/source_snapshot/osworld.py",
+      "bytes": 21113,
+      "sha256": "b8d4b1da0b57e02aa23a657d02e8293de0ab38587ec15380e83ab83c44571b17",
+      "source_sha256": "b8d4b1da0b57e02aa23a657d02e8293de0ab38587ec15380e83ab83c44571b17"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1.log",
+      "bytes": 30551,
+      "sha256": "5afa9f1201b00f5577460a408de64f2070fecba45ed1dc34a944989f16842881",
+      "source_sha256": "5afa9f1201b00f5577460a408de64f2070fecba45ed1dc34a944989f16842881"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-v3-scopeguard-v1.job.json",
+      "bytes": 2479,
+      "sha256": "8fa33c4f21e03a24ebb62c40a73956568cd878dd60aa1c94877b01d8c0aef286",
+      "source_sha256": "8fa33c4f21e03a24ebb62c40a73956568cd878dd60aa1c94877b01d8c0aef286"
+    }
+  ]
+}

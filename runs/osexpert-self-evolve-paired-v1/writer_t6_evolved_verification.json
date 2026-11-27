@@ -1,0 +1,92 @@
+{
+  "task": "evolved/libreoffice_writer/libreoffice_writer_T6",
+  "fold": "transfer",
+  "native_score": 0,
+  "native_components_reproduced": [
+    {
+      "function": "evaluate_colored_words_in_tables",
+      "score": 0.0
+    },
+    {
+      "function": "compare_docx_images",
+      "score": 0.0
+    },
+    {
+      "function": "check_italic_font_size_14",
+      "score": 0.0
+    }
+  ],
+  "table_cells_preserved": true,
+  "body_text_preserved": true,
+  "word_target_actual_rgb_counts": {
+    "FF0000/FF0000": 11,
+    "0000FF/0033CC": 41
+  },
+  "gold_native_selfcheck": [
+    {
+      "function": "evaluate_colored_words_in_tables",
+      "score": 0.0
+    },
+    {
+      "function": "compare_docx_images",
+      "score": 1.0
+    },
+    {
+      "function": "check_italic_font_size_14",
+      "score": 1.0
+    }
+  ],
+  "candidate_blue_delta_e": 7.394205844348146,
+  "gold_blue_delta_e": 21.092856676461157,
+  "native_threshold": 3.5,
+  "referenced_image_count": 0,
+  "body_italic_runs": [
+    {
+      "text": "pre-primer list",
+      "italic": true,
+      "size": 13.5,
+      "rgb": "4D5968"
+    },
+    {
+      "text": "pre-primer list",
+      "italic": true,
+      "size": 13.5,
+      "rgb": "4D5968"
+    },
+    {
+      "text": "common English words",
+      "italic": true,
+      "size": 13.5,
+      "rgb": "4D5968"
+    }
+  ],
+  "no_action_truncations": [
+    {
+      "request": 1,
+      "seconds": 166.0099,
+      "usage": {
+        "prompt_tokens": 3962,
+        "completion_tokens": 4096,
+        "total_tokens": 8058,
+        "prompt_tokens_details": {
+          "cached_tokens": 512
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 4096
+        },
+        "cached_tokens": 512
+      }
+    }
+  ],
+  "http_status_counts": {
+    "200": 28,
+    "transport_error": 1
+  },
+  "done_called": false,
+  "last_screenshot": {
+    "path": "runs/osexpert-self-evolve-paired-v1/evolved/libreoffice_writer/libreoffice_writer_T6/0023.png",
+    "sha256": "5dba074035ea7d3630aeb84ff5e452e13eac3a328228bca7db517a0bd0573410",
+    "visually_observed_find_format": "bold"
+  },
+  "interpretation": "Saved color grouping, but native near-pure-blue threshold rejects both candidate blue and gold blue. Image absent and target italic size unchanged. Same-run control also scores zero with different partial outcomes; see writer_t6_pair_verification.json. No new full-task win/regression."
+}

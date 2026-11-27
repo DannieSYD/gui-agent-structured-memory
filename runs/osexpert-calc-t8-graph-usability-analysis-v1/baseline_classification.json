@@ -1,0 +1,380 @@
+{
+  "failed_responses": 34,
+  "distinct_failed_turns": 32,
+  "by_category": {
+    "format_json": {
+      "responses": 1,
+      "distinct_turns": 1
+    },
+    "function_batch_limit": {
+      "responses": 3,
+      "distinct_turns": 1
+    },
+    "graph_consistency_or_review_contract": {
+      "responses": 18,
+      "distinct_turns": 18
+    },
+    "reference_or_operation_prerequisite": {
+      "responses": 3,
+      "distinct_turns": 3
+    },
+    "restricted_code_interface": {
+      "responses": 4,
+      "distinct_turns": 4
+    },
+    "valid_evidence_boundary_guard": {
+      "responses": 4,
+      "distinct_turns": 4
+    },
+    "zoom_parameter": {
+      "responses": 1,
+      "distinct_turns": 1
+    }
+  },
+  "rows": [
+    {
+      "turn": 1,
+      "tool": "Task_Memory",
+      "category": "format_json",
+      "code": "invalid_tool_arguments_json",
+      "message": "Tool call arguments are not valid JSON.",
+      "interface_fault_claimed": true
+    },
+    {
+      "turn": 2,
+      "tool": "Task_Memory",
+      "category": "graph_consistency_or_review_contract",
+      "code": "retryable_graph_protocol",
+      "message": "Graph update required before execution: Unknown requirement ref: task/req1",
+      "interface_fault_claimed": false,
+      "subcategory": "graph_reference_selection"
+    },
+    {
+      "turn": 5,
+      "tool": "Desktop_Action",
+      "category": "restricted_code_interface",
+      "code": "retryable_desktop_protocol",
+      "message": "Use only pyautogui calls with literal arguments and time.sleep",
+      "interface_fault_claimed": true
+    },
+    {
+      "turn": 6,
+      "tool": "Desktop_Action",
+      "category": "restricted_code_interface",
+      "code": "retryable_desktop_protocol",
+      "message": "Use only pyautogui calls with literal arguments and time.sleep",
+      "interface_fault_claimed": true
+    },
+    {
+      "turn": 7,
+      "tool": "Desktop_Action",
+      "category": "restricted_code_interface",
+      "code": "retryable_desktop_protocol",
+      "message": "Use only pyautogui calls with literal arguments and time.sleep",
+      "interface_fault_claimed": true
+    },
+    {
+      "turn": 15,
+      "tool": "Desktop_Action",
+      "category": "graph_consistency_or_review_contract",
+      "code": "retryable_graph_protocol",
+      "message": "Graph update required before execution: Execute on an unfinished leaf, including its repair branch",
+      "interface_fault_claimed": false,
+      "subcategory": "valid_execution_readiness_guard"
+    },
+    {
+      "turn": 16,
+      "tool": "Desktop_Action",
+      "category": "graph_consistency_or_review_contract",
+      "code": "retryable_graph_protocol",
+      "message": "Graph update required before execution: Commit contradiction as required repair child nodes, not only prose",
+      "interface_fault_claimed": false,
+      "subcategory": "valid_semantic_review_contract_guard"
+    },
+    {
+      "turn": 17,
+      "tool": "Desktop_Action",
+      "category": "graph_consistency_or_review_contract",
+      "code": "retryable_graph_protocol",
+      "message": "Graph update required before execution: Additional properties are not allowed ('record_id_placeholder' was unexpected)\n\nFailed validating 'additionalProperties' in schema['properties']['review']:\n    {'type': 'object',\n     'properties': {'record_id': {'type': 'string'},\n                    'assessment': {'enum': ['progress',\n                                            'contradiction',\n                                            'uncertain',\n                                            'protocol_only',\n                                            'not_applicable']},\n                    'explanation': {'type': 'string', 'minLength': 8}},\n     'required': ['record_id', 'assessment', 'explanation'],\n     'additionalProperties': False}\n\nOn instance['review']:\n    {'record_id': 'latest',\n     'assessment': 'contradiction',\n     'explanation': \"Find All for exact 'N/A' reported 'Search key not \"\n                    \"found' because cells contain '#N/A' error values. \"\n                    'Creating repair child for corrected search.',\n     'record_id_placeholder': ''}",
+      "interface_fault_claimed": false,
+      "subcategory": "graph_schema_format"
+    },
+    {
+      "turn": 18,
+      "tool": "Desktop_Action",
+      "category": "restricted_code_interface",
+      "code": "retryable_desktop_protocol",
+      "message": "Use only pyautogui calls with literal arguments and time.sleep",
+      "interface_fault_claimed": true
+    },
+    {
+      "turn": 20,
+      "tool": "Desktop_Action",
+      "category": "graph_consistency_or_review_contract",
+      "code": "retryable_graph_protocol",
+      "message": "Graph update required before execution: Commit contradiction as required repair child nodes, not only prose",
+      "interface_fault_claimed": false,
+      "subcategory": "valid_semantic_review_contract_guard"
+    },
+    {
+      "turn": 21,
+      "tool": "Desktop_Action",
+      "category": "graph_consistency_or_review_contract",
+      "code": "retryable_graph_protocol",
+      "message": "Graph update required before execution: Execute on an unfinished leaf, including its repair branch",
+      "interface_fault_claimed": false,
+      "subcategory": "valid_execution_readiness_guard"
+    },
+    {
+      "turn": 22,
+      "tool": "Desktop_Action",
+      "category": "graph_consistency_or_review_contract",
+      "code": "retryable_graph_protocol",
+      "message": "Graph update required before execution: Unknown active goal: fix_find_values",
+      "interface_fault_claimed": false,
+      "subcategory": "graph_reference_selection"
+    },
+    {
+      "turn": 23,
+      "tool": "Desktop_Action",
+      "category": "graph_consistency_or_review_contract",
+      "code": "retryable_graph_protocol",
+      "message": "Graph update required before execution: Execute on an unfinished leaf, including its repair branch",
+      "interface_fault_claimed": false,
+      "subcategory": "valid_execution_readiness_guard"
+    },
+    {
+      "turn": 24,
+      "tool": "Task_Memory",
+      "category": "graph_consistency_or_review_contract",
+      "code": "retryable_graph_protocol",
+      "message": "Graph update required before execution: Commit contradiction as required repair child nodes, not only prose",
+      "interface_fault_claimed": false,
+      "subcategory": "valid_semantic_review_contract_guard"
+    },
+    {
+      "turn": 25,
+      "tool": "Task_Memory",
+      "category": "graph_consistency_or_review_contract",
+      "code": "retryable_graph_protocol",
+      "message": "Graph update required before execution: Commit contradiction as required repair child nodes, not only prose",
+      "interface_fault_claimed": false,
+      "subcategory": "valid_semantic_review_contract_guard"
+    },
+    {
+      "turn": 30,
+      "tool": "Zoom_In_Tool",
+      "category": "graph_consistency_or_review_contract",
+      "code": "retryable_graph_protocol",
+      "message": "Graph update required before execution: Commit contradiction as required repair child nodes, not only prose",
+      "interface_fault_claimed": false,
+      "subcategory": "valid_semantic_review_contract_guard"
+    },
+    {
+      "turn": 36,
+      "tool": "Task_Memory",
+      "category": "reference_or_operation_prerequisite",
+      "code": "retryable_memory_protocol",
+      "message": "; correct this operation or inspect missing evidence. Task facts unchanged; no recovery child is required.",
+      "interface_fault_claimed": false
+    },
+    {
+      "turn": 37,
+      "tool": "Task_Memory",
+      "category": "valid_evidence_boundary_guard",
+      "code": "retryable_memory_protocol",
+      "message": "Anchor matches multiple locations; choose uniquely identifying context; correct this operation or inspect missing evidence. Task facts unchanged; no recovery child is required.",
+      "interface_fault_claimed": false
+    },
+    {
+      "turn": 38,
+      "tool": "Task_Memory",
+      "category": "valid_evidence_boundary_guard",
+      "code": "retryable_memory_protocol",
+      "message": "Flat anchors cannot identify a view; correct this operation or inspect missing evidence. Task facts unchanged; no recovery child is required.",
+      "interface_fault_claimed": false
+    },
+    {
+      "turn": 39,
+      "tool": "Task_Memory",
+      "category": "valid_evidence_boundary_guard",
+      "code": "retryable_memory_protocol",
+      "message": "Anchor matches multiple locations; choose uniquely identifying context; correct this operation or inspect missing evidence. Task facts unchanged; no recovery child is required.",
+      "interface_fault_claimed": false
+    },
+    {
+      "turn": 41,
+      "tool": "Task_Memory",
+      "category": "reference_or_operation_prerequisite",
+      "code": "retryable_memory_protocol",
+      "message": "'ev_req1_num'; correct this operation or inspect missing evidence. Task facts unchanged; no recovery child is required.",
+      "interface_fault_claimed": false
+    },
+    {
+      "turn": 42,
+      "tool": "Task_Memory",
+      "category": "reference_or_operation_prerequisite",
+      "code": "retryable_memory_protocol",
+      "message": "'task/req1/main'; correct this operation or inspect missing evidence. Task facts unchanged; no recovery child is required.",
+      "interface_fault_claimed": false
+    },
+    {
+      "turn": 46,
+      "tool": "Task_Memory",
+      "category": "graph_consistency_or_review_contract",
+      "code": "retryable_graph_protocol",
+      "message": "Graph update required before execution: Tool ok is not a goal assessment; inspect actual result and compare with goal",
+      "interface_fault_claimed": false,
+      "subcategory": "valid_semantic_review_contract_guard"
+    },
+    {
+      "turn": 49,
+      "tool": "Task_Memory",
+      "category": "function_batch_limit",
+      "code": "multiple_tool_calls_not_allowed",
+      "message": "Multiple tool calls in one assistant message are not allowed. Call at most one tool per turn.",
+      "interface_fault_claimed": true
+    },
+    {
+      "turn": 49,
+      "tool": "Task_Memory",
+      "category": "function_batch_limit",
+      "code": "multiple_tool_calls_not_allowed",
+      "message": "Multiple tool calls in one assistant message are not allowed. Call at most one tool per turn.",
+      "interface_fault_claimed": true
+    },
+    {
+      "turn": 49,
+      "tool": "Task_Memory",
+      "category": "function_batch_limit",
+      "code": "multiple_tool_calls_not_allowed",
+      "message": "Multiple tool calls in one assistant message are not allowed. Call at most one tool per turn.",
+      "interface_fault_claimed": true
+    },
+    {
+      "turn": 50,
+      "tool": "Task_Memory",
+      "category": "graph_consistency_or_review_contract",
+      "code": "retryable_graph_protocol",
+      "message": "Graph update required before execution: Tool ok is not a goal assessment; inspect actual result and compare with goal",
+      "interface_fault_claimed": false,
+      "subcategory": "valid_semantic_review_contract_guard"
+    },
+    {
+      "turn": 51,
+      "tool": "Task_Memory",
+      "category": "graph_consistency_or_review_contract",
+      "code": "retryable_graph_protocol",
+      "message": "Graph update required before execution: Review must reference an actual pending node IO record",
+      "interface_fault_claimed": false,
+      "subcategory": "graph_reference_selection"
+    },
+    {
+      "turn": 52,
+      "tool": "Task_Memory",
+      "category": "graph_consistency_or_review_contract",
+      "code": "retryable_graph_protocol",
+      "message": "Graph update required before execution: Review must reference an actual pending node IO record",
+      "interface_fault_claimed": false,
+      "subcategory": "graph_reference_selection"
+    },
+    {
+      "turn": 53,
+      "tool": "Task_Memory",
+      "category": "graph_consistency_or_review_contract",
+      "code": "retryable_graph_protocol",
+      "message": "Graph update required before execution: Review must reference an actual pending node IO record",
+      "interface_fault_claimed": false,
+      "subcategory": "graph_reference_selection"
+    },
+    {
+      "turn": 56,
+      "tool": "Task_Memory",
+      "category": "graph_consistency_or_review_contract",
+      "code": "retryable_graph_protocol",
+      "message": "Graph update required before execution: Review must reference an actual pending node IO record",
+      "interface_fault_claimed": false,
+      "subcategory": "graph_reference_selection"
+    },
+    {
+      "turn": 65,
+      "tool": "Desktop_Action",
+      "category": "graph_consistency_or_review_contract",
+      "code": "retryable_graph_protocol",
+      "message": "Graph update required before execution: 'graph'",
+      "interface_fault_claimed": false,
+      "subcategory": "graph_schema_format"
+    },
+    {
+      "turn": 67,
+      "tool": "Zoom_In_Tool",
+      "category": "zoom_parameter",
+      "code": "tool_execution_error",
+      "message": "padding must be at least 50",
+      "interface_fault_claimed": true
+    },
+    {
+      "turn": 75,
+      "tool": "Task_Memory",
+      "category": "valid_evidence_boundary_guard",
+      "code": "retryable_memory_protocol",
+      "message": "Target already bound and cannot be shrunk/relabelled; inspect it and collect evidence for the same target; correct this operation or inspect missing evidence. Task facts unchanged; no recovery child is required.",
+      "interface_fault_claimed": false
+    }
+  ],
+  "unpassed_claims_in_successful_operations": [
+    {
+      "turn": 44,
+      "requirement_id": "req1",
+      "issues": [
+        "proof invalidated: child verification revised"
+      ],
+      "operation_ok": true
+    },
+    {
+      "turn": 45,
+      "requirement_id": "goal",
+      "issues": [
+        "bind_target is required for fixed view main",
+        "not every original required view has sufficient evidence"
+      ],
+      "operation_ok": true
+    },
+    {
+      "turn": 58,
+      "requirement_id": "goal",
+      "issues": [
+        "proof invalidated: child verification revised"
+      ],
+      "operation_ok": true
+    },
+    {
+      "turn": 59,
+      "requirement_id": "goal",
+      "issues": [
+        "proof invalidated: child verification revised"
+      ],
+      "operation_ok": true
+    },
+    {
+      "turn": 74,
+      "requirement_id": "goal",
+      "issues": [
+        "Context anchors do not agree on a single translation",
+        "not every original required view has sufficient evidence"
+      ],
+      "operation_ok": true
+    }
+  ],
+  "total_known_tokens": 1453113,
+  "old_B_total_known_tokens": 952364,
+  "observed_total_token_increase": 0.5257958091654031,
+  "classification_limit": "Graph consistency and valid scope/anchor refusals are not counted as backend/API faults; independent turns and response multiplicity are separate.",
+  "graph_contract_breakdown": {
+    "graph_reference_selection": 6,
+    "valid_execution_readiness_guard": 3,
+    "valid_semantic_review_contract_guard": 7,
+    "graph_schema_format": 2
+  }
+}

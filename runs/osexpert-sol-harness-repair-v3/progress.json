@@ -1,0 +1,77 @@
+{
+  "state": "finished",
+  "processed": 12,
+  "planned": 12,
+  "queued": 0,
+  "active": [],
+  "wall_seconds": 2640.0,
+  "budget": {
+    "limit_usd": 20.5951272,
+    "physical_attempts": 613,
+    "known_usage_cost_upper_usd": 8.9107264,
+    "exact_priced_attempts": 613,
+    "unknown_usage_attempts": 0,
+    "inflight_reservations": 0,
+    "cost_exposure_upper_usd": 8.9107264,
+    "unreserved_remaining_usd": 11.6844008,
+    "input_tokens_known": 5975175,
+    "output_tokens_known": 87223,
+    "pricing_note": "Default Standard, explicit 30m caching; missing cache writes are conservatively priced. Unknown usage retains a full-context reservation."
+  },
+  "stop_reason": "planned_tasks_finished",
+  "paired": {
+    "valid_pairs": 6,
+    "new_passes": 3,
+    "regressions": 0,
+    "pairs": [
+      {
+        "task": "libreoffice_calc/libreoffice_calc_T3",
+        "repeat": 1,
+        "old_score": 1.0,
+        "new_score": 1.0,
+        "new_pass": false,
+        "regression": false
+      },
+      {
+        "task": "libreoffice_calc/libreoffice_calc_T3",
+        "repeat": 2,
+        "old_score": 1.0,
+        "new_score": 1.0,
+        "new_pass": false,
+        "regression": false
+      },
+      {
+        "task": "libreoffice_calc/libreoffice_calc_T3",
+        "repeat": 3,
+        "old_score": 1.0,
+        "new_score": 1.0,
+        "new_pass": false,
+        "regression": false
+      },
+      {
+        "task": "libreoffice_writer/libreoffice_writer_T4",
+        "repeat": 1,
+        "old_score": 0.9996794871794872,
+        "new_score": 1.0,
+        "new_pass": true,
+        "regression": false
+      },
+      {
+        "task": "libreoffice_writer/libreoffice_writer_T4",
+        "repeat": 2,
+        "old_score": 0.9996794871794872,
+        "new_score": 1.0,
+        "new_pass": true,
+        "regression": false
+      },
+      {
+        "task": "libreoffice_writer/libreoffice_writer_T4",
+        "repeat": 3,
+        "old_score": 0.9996794871794872,
+        "new_score": 1.0,
+        "new_pass": true,
+        "regression": false
+      }
+    ]
+  }
+}

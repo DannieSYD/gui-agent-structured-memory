@@ -1,0 +1,44 @@
+{
+  "task": "evolved/libreoffice_impress/libreoffice_impress_T1",
+  "original_task": "libreoffice_impress/libreoffice_impress_T1",
+  "variant": "evolved",
+  "fold": "transfer",
+  "audit_exclusion": null,
+  "instruction": "Please make the background blue on all my slides. I was stuck by finding the entrance to do that for a while, could you show me where to change it and apply it across the whole deck? Could you help me add the slide transition “dissolve” to my first page?",
+  "score": 1.0,
+  "setup_seconds": 28.5532,
+  "lesson_ids": [
+    "pyautogui_method_limits",
+    "impress_tab_select_objects",
+    "save_finish_zoom_once"
+  ],
+  "system_prompt_sha256": "886804558bc467e85143d783ce51c8773a7ddb8c7160fe4e6c27daf8a2589173",
+  "prediction": "Error: Unable to get response from the server.",
+  "steps": 22,
+  "usage": {
+    "total": {
+      "prompt_tokens": 989996,
+      "completion_tokens": 13946,
+      "total_tokens": 1003942,
+      "prompt_tokens_details": {
+        "cached_tokens": 879616
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 12482
+      },
+      "cached_tokens": 879616
+    }
+  },
+  "agent_error": "Task rollout time budget exhausted",
+  "api": {
+    "requests": 24,
+    "attempts": 29,
+    "seconds": 789.0393,
+    "http_seconds": 759.4173,
+    "retry_wait_seconds": 29.622
+  },
+  "desktop_seconds": 111.868,
+  "status": "budget_exhausted",
+  "grading_seconds": 2.1325,
+  "seconds": 932.15
+}

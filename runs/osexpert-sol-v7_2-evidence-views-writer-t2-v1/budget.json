@@ -1,0 +1,2629 @@
+{
+  "format": 1,
+  "limit_nanos": 48755927600,
+  "model": "gpt-6.1-sol",
+  "attempts": [
+    {
+      "id": 1,
+      "state": "usage_known",
+      "reserved_at": 1794209785.1532338,
+      "exposure_nanos": 22241000,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 1,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794209789.9622061,
+      "usage": {
+        "input_tokens": 7485,
+        "input_tokens_details": {
+          "cache_write_tokens": 7482,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7482
+          },
+          "cached_tokens": 0
+        },
+        "output_tokens": 353,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 7838
+      },
+      "pricing": {
+        "cost_upper_nanos": 22241000,
+        "price_exact": true,
+        "input_tokens": 7485,
+        "output_tokens": 353,
+        "cached_tokens": 0,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 7482,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 2,
+      "state": "usage_known",
+      "reserved_at": 1794209790.0772333,
+      "exposure_nanos": 13822400,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 2,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794209793.9436839,
+      "usage": {
+        "input_tokens": 9403,
+        "input_tokens_details": {
+          "cache_write_tokens": 4936,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 4936
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 103,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 9506
+      },
+      "pricing": {
+        "cost_upper_nanos": 13822400,
+        "price_exact": true,
+        "input_tokens": 9403,
+        "output_tokens": 103,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 4936,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 3,
+      "state": "usage_known",
+      "reserved_at": 1794209797.0988996,
+      "exposure_nanos": 17542400,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 3,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794209803.638138,
+      "usage": {
+        "input_tokens": 10155,
+        "input_tokens_details": {
+          "cache_write_tokens": 5688,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5688
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 287,
+        "output_tokens_details": {
+          "reasoning_tokens": 51
+        },
+        "total_tokens": 10442
+      },
+      "pricing": {
+        "cost_upper_nanos": 17542400,
+        "price_exact": true,
+        "input_tokens": 10155,
+        "output_tokens": 287,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 5688,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 4,
+      "state": "usage_known",
+      "reserved_at": 1794209803.89073,
+      "exposure_nanos": 16967400,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 4,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794209808.0072205,
+      "usage": {
+        "input_tokens": 10209,
+        "input_tokens_details": {
+          "cache_write_tokens": 5742,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5742
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 216,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 10425
+      },
+      "pricing": {
+        "cost_upper_nanos": 16967400,
+        "price_exact": true,
+        "input_tokens": 10209,
+        "output_tokens": 216,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 5742,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 5,
+      "state": "usage_known",
+      "reserved_at": 1794209808.2631586,
+      "exposure_nanos": 17427400,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 5,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794209812.28447,
+      "usage": {
+        "input_tokens": 10433,
+        "input_tokens_details": {
+          "cache_write_tokens": 5966,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5966
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 206,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 10639
+      },
+      "pricing": {
+        "cost_upper_nanos": 17427400,
+        "price_exact": true,
+        "input_tokens": 10433,
+        "output_tokens": 206,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 5966,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 6,
+      "state": "usage_known",
+      "reserved_at": 1794209813.9349475,
+      "exposure_nanos": 17447400,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 6,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794209816.8858318,
+      "usage": {
+        "input_tokens": 11069,
+        "input_tokens_details": {
+          "cache_write_tokens": 6602,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 6602
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 49,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 11118
+      },
+      "pricing": {
+        "cost_upper_nanos": 17447400,
+        "price_exact": true,
+        "input_tokens": 11069,
+        "output_tokens": 49,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 6602,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 7,
+      "state": "usage_known",
+      "reserved_at": 1794209819.9170597,
+      "exposure_nanos": 16049900,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 7,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794209822.787578,
+      "usage": {
+        "input_tokens": 10414,
+        "input_tokens_details": {
+          "cache_write_tokens": 5947,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5947
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 73,
+        "output_tokens_details": {
+          "reasoning_tokens": 16
+        },
+        "total_tokens": 10487
+      },
+      "pricing": {
+        "cost_upper_nanos": 16049900,
+        "price_exact": true,
+        "input_tokens": 10414,
+        "output_tokens": 73,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 5947,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 8,
+      "state": "usage_known",
+      "reserved_at": 1794209825.6947322,
+      "exposure_nanos": 15492400,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 8,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794209831.3467925,
+      "usage": {
+        "input_tokens": 9587,
+        "input_tokens_details": {
+          "cache_write_tokens": 5120,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5120
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 224,
+        "output_tokens_details": {
+          "reasoning_tokens": 15
+        },
+        "total_tokens": 9811
+      },
+      "pricing": {
+        "cost_upper_nanos": 15492400,
+        "price_exact": true,
+        "input_tokens": 9587,
+        "output_tokens": 224,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 5120,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 9,
+      "state": "usage_known",
+      "reserved_at": 1794209831.6394725,
+      "exposure_nanos": 16072400,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 9,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794209835.054202,
+      "usage": {
+        "input_tokens": 9883,
+        "input_tokens_details": {
+          "cache_write_tokens": 5416,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5416
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 208,
+        "output_tokens_details": {
+          "reasoning_tokens": 12
+        },
+        "total_tokens": 10091
+      },
+      "pricing": {
+        "cost_upper_nanos": 16072400,
+        "price_exact": true,
+        "input_tokens": 9883,
+        "output_tokens": 208,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 5416,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 10,
+      "state": "usage_known",
+      "reserved_at": 1794209836.653016,
+      "exposure_nanos": 17354900,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 10,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794209839.7350404,
+      "usage": {
+        "input_tokens": 10900,
+        "input_tokens_details": {
+          "cache_write_tokens": 6433,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 6433
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 82,
+        "output_tokens_details": {
+          "reasoning_tokens": 24
+        },
+        "total_tokens": 10982
+      },
+      "pricing": {
+        "cost_upper_nanos": 17354900,
+        "price_exact": true,
+        "input_tokens": 10900,
+        "output_tokens": 82,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 6433,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 11,
+      "state": "usage_known",
+      "reserved_at": 1794209844.1482406,
+      "exposure_nanos": 15732400,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 11,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794209847.4988449,
+      "usage": {
+        "input_tokens": 10279,
+        "input_tokens_details": {
+          "cache_write_tokens": 5812,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5812
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 75,
+        "output_tokens_details": {
+          "reasoning_tokens": 18
+        },
+        "total_tokens": 10354
+      },
+      "pricing": {
+        "cost_upper_nanos": 15732400,
+        "price_exact": true,
+        "input_tokens": 10279,
+        "output_tokens": 75,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 5812,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 12,
+      "state": "usage_known",
+      "reserved_at": 1794209851.069714,
+      "exposure_nanos": 15559900,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 12,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794209855.406661,
+      "usage": {
+        "input_tokens": 9898,
+        "input_tokens_details": {
+          "cache_write_tokens": 5431,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5431
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 153,
+        "output_tokens_details": {
+          "reasoning_tokens": 25
+        },
+        "total_tokens": 10051
+      },
+      "pricing": {
+        "cost_upper_nanos": 15559900,
+        "price_exact": true,
+        "input_tokens": 9898,
+        "output_tokens": 153,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 5431,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 13,
+      "state": "usage_known",
+      "reserved_at": 1794209855.5778315,
+      "exposure_nanos": 16082400,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 13,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794209857.711538,
+      "usage": {
+        "input_tokens": 10419,
+        "input_tokens_details": {
+          "cache_write_tokens": 5952,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5952
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 75,
+        "output_tokens_details": {
+          "reasoning_tokens": 12
+        },
+        "total_tokens": 10494
+      },
+      "pricing": {
+        "cost_upper_nanos": 16082400,
+        "price_exact": true,
+        "input_tokens": 10419,
+        "output_tokens": 75,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 5952,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 14,
+      "state": "usage_known",
+      "reserved_at": 1794209860.5308554,
+      "exposure_nanos": 18459900,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 14,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794209864.984849,
+      "usage": {
+        "input_tokens": 10742,
+        "input_tokens_details": {
+          "cache_write_tokens": 6275,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 6275
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 232,
+        "output_tokens_details": {
+          "reasoning_tokens": 25
+        },
+        "total_tokens": 10974
+      },
+      "pricing": {
+        "cost_upper_nanos": 18459900,
+        "price_exact": true,
+        "input_tokens": 10742,
+        "output_tokens": 232,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 6275,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 15,
+      "state": "usage_known",
+      "reserved_at": 1794209867.1289382,
+      "exposure_nanos": 18984900,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 15,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794209869.4410856,
+      "usage": {
+        "input_tokens": 11592,
+        "input_tokens_details": {
+          "cache_write_tokens": 7125,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7125
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 72,
+        "output_tokens_details": {
+          "reasoning_tokens": 14
+        },
+        "total_tokens": 11664
+      },
+      "pricing": {
+        "cost_upper_nanos": 18984900,
+        "price_exact": true,
+        "input_tokens": 11592,
+        "output_tokens": 72,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 7125,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 16,
+      "state": "usage_known",
+      "reserved_at": 1794209873.411566,
+      "exposure_nanos": 17297400,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 16,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794209878.015895,
+      "usage": {
+        "input_tokens": 10881,
+        "input_tokens_details": {
+          "cache_write_tokens": 6414,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 6414
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 81,
+        "output_tokens_details": {
+          "reasoning_tokens": 15
+        },
+        "total_tokens": 10962
+      },
+      "pricing": {
+        "cost_upper_nanos": 17297400,
+        "price_exact": true,
+        "input_tokens": 10881,
+        "output_tokens": 81,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 6414,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 17,
+      "state": "usage_known",
+      "reserved_at": 1794209885.2431552,
+      "exposure_nanos": 15059900,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 17,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794209887.817041,
+      "usage": {
+        "input_tokens": 10038,
+        "input_tokens_details": {
+          "cache_write_tokens": 5571,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5571
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 68,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 10106
+      },
+      "pricing": {
+        "cost_upper_nanos": 15059900,
+        "price_exact": true,
+        "input_tokens": 10038,
+        "output_tokens": 68,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 5571,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 18,
+      "state": "usage_known",
+      "reserved_at": 1794209891.1857522,
+      "exposure_nanos": 15504900,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 18,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794209894.6788964,
+      "usage": {
+        "input_tokens": 10104,
+        "input_tokens_details": {
+          "cache_write_tokens": 5637,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5637
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 96,
+        "output_tokens_details": {
+          "reasoning_tokens": 28
+        },
+        "total_tokens": 10200
+      },
+      "pricing": {
+        "cost_upper_nanos": 15504900,
+        "price_exact": true,
+        "input_tokens": 10104,
+        "output_tokens": 96,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 5637,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 19,
+      "state": "usage_known",
+      "reserved_at": 1794209899.3922384,
+      "exposure_nanos": 15489900,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 19,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794209903.0917199,
+      "usage": {
+        "input_tokens": 10150,
+        "input_tokens_details": {
+          "cache_write_tokens": 5683,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5683
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 83,
+        "output_tokens_details": {
+          "reasoning_tokens": 23
+        },
+        "total_tokens": 10233
+      },
+      "pricing": {
+        "cost_upper_nanos": 15489900,
+        "price_exact": true,
+        "input_tokens": 10150,
+        "output_tokens": 83,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 5683,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 20,
+      "state": "usage_known",
+      "reserved_at": 1794209906.6612842,
+      "exposure_nanos": 15637400,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 20,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794209910.9250488,
+      "usage": {
+        "input_tokens": 10181,
+        "input_tokens_details": {
+          "cache_write_tokens": 5714,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5714
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 90,
+        "output_tokens_details": {
+          "reasoning_tokens": 29
+        },
+        "total_tokens": 10271
+      },
+      "pricing": {
+        "cost_upper_nanos": 15637400,
+        "price_exact": true,
+        "input_tokens": 10181,
+        "output_tokens": 90,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 5714,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 21,
+      "state": "usage_known",
+      "reserved_at": 1794209914.5559313,
+      "exposure_nanos": 15624900,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 21,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794209918.154831,
+      "usage": {
+        "input_tokens": 10232,
+        "input_tokens_details": {
+          "cache_write_tokens": 5765,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5765
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 76,
+        "output_tokens_details": {
+          "reasoning_tokens": 11
+        },
+        "total_tokens": 10308
+      },
+      "pricing": {
+        "cost_upper_nanos": 15624900,
+        "price_exact": true,
+        "input_tokens": 10232,
+        "output_tokens": 76,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 5765,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 22,
+      "state": "usage_known",
+      "reserved_at": 1794209921.7209134,
+      "exposure_nanos": 15747400,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 22,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794209925.290279,
+      "usage": {
+        "input_tokens": 10265,
+        "input_tokens_details": {
+          "cache_write_tokens": 5798,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5798
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 80,
+        "output_tokens_details": {
+          "reasoning_tokens": 12
+        },
+        "total_tokens": 10345
+      },
+      "pricing": {
+        "cost_upper_nanos": 15747400,
+        "price_exact": true,
+        "input_tokens": 10265,
+        "output_tokens": 80,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 5798,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 23,
+      "state": "usage_known",
+      "reserved_at": 1794209928.8613813,
+      "exposure_nanos": 16299900,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 23,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794209932.9472475,
+      "usage": {
+        "input_tokens": 10322,
+        "input_tokens_details": {
+          "cache_write_tokens": 5855,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5855
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 121,
+        "output_tokens_details": {
+          "reasoning_tokens": 36
+        },
+        "total_tokens": 10443
+      },
+      "pricing": {
+        "cost_upper_nanos": 16299900,
+        "price_exact": true,
+        "input_tokens": 10322,
+        "output_tokens": 121,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 5855,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 24,
+      "state": "usage_known",
+      "reserved_at": 1794209936.9001815,
+      "exposure_nanos": 16289900,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 24,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794209940.332882,
+      "usage": {
+        "input_tokens": 10450,
+        "input_tokens_details": {
+          "cache_write_tokens": 5983,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5983
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 88,
+        "output_tokens_details": {
+          "reasoning_tokens": 31
+        },
+        "total_tokens": 10538
+      },
+      "pricing": {
+        "cost_upper_nanos": 16289900,
+        "price_exact": true,
+        "input_tokens": 10450,
+        "output_tokens": 88,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 5983,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 25,
+      "state": "usage_known",
+      "reserved_at": 1794209943.8583293,
+      "exposure_nanos": 16404900,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 25,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794209947.665817,
+      "usage": {
+        "input_tokens": 10420,
+        "input_tokens_details": {
+          "cache_write_tokens": 5953,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5953
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 107,
+        "output_tokens_details": {
+          "reasoning_tokens": 38
+        },
+        "total_tokens": 10527
+      },
+      "pricing": {
+        "cost_upper_nanos": 16404900,
+        "price_exact": true,
+        "input_tokens": 10420,
+        "output_tokens": 107,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 5953,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 26,
+      "state": "usage_known",
+      "reserved_at": 1794209951.805156,
+      "exposure_nanos": 16194900,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 26,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794209954.7756793,
+      "usage": {
+        "input_tokens": 10452,
+        "input_tokens_details": {
+          "cache_write_tokens": 5985,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5985
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 78,
+        "output_tokens_details": {
+          "reasoning_tokens": 14
+        },
+        "total_tokens": 10530
+      },
+      "pricing": {
+        "cost_upper_nanos": 16194900,
+        "price_exact": true,
+        "input_tokens": 10452,
+        "output_tokens": 78,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 5985,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 27,
+      "state": "usage_known",
+      "reserved_at": 1794209957.7074869,
+      "exposure_nanos": 19254900,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 27,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794209960.9492037,
+      "usage": {
+        "input_tokens": 11648,
+        "input_tokens_details": {
+          "cache_write_tokens": 7181,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7181
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 85,
+        "output_tokens_details": {
+          "reasoning_tokens": 25
+        },
+        "total_tokens": 11733
+      },
+      "pricing": {
+        "cost_upper_nanos": 19254900,
+        "price_exact": true,
+        "input_tokens": 11648,
+        "output_tokens": 85,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 7181,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 28,
+      "state": "usage_known",
+      "reserved_at": 1794209963.8185873,
+      "exposure_nanos": 19422400,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 28,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794209966.812032,
+      "usage": {
+        "input_tokens": 11675,
+        "input_tokens_details": {
+          "cache_write_tokens": 7208,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7208
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 95,
+        "output_tokens_details": {
+          "reasoning_tokens": 24
+        },
+        "total_tokens": 11770
+      },
+      "pricing": {
+        "cost_upper_nanos": 19422400,
+        "price_exact": true,
+        "input_tokens": 11675,
+        "output_tokens": 95,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 7208,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 29,
+      "state": "usage_known",
+      "reserved_at": 1794209970.4280858,
+      "exposure_nanos": 19432400,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 29,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794209973.6876705,
+      "usage": {
+        "input_tokens": 11743,
+        "input_tokens_details": {
+          "cache_write_tokens": 7276,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7276
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 79,
+        "output_tokens_details": {
+          "reasoning_tokens": 19
+        },
+        "total_tokens": 11822
+      },
+      "pricing": {
+        "cost_upper_nanos": 19432400,
+        "price_exact": true,
+        "input_tokens": 11743,
+        "output_tokens": 79,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 7276,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 30,
+      "state": "usage_known",
+      "reserved_at": 1794209977.3167222,
+      "exposure_nanos": 20114900,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 30,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794209981.3994863,
+      "usage": {
+        "input_tokens": 11776,
+        "input_tokens_details": {
+          "cache_write_tokens": 7309,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7309
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 139,
+        "output_tokens_details": {
+          "reasoning_tokens": 46
+        },
+        "total_tokens": 11915
+      },
+      "pricing": {
+        "cost_upper_nanos": 20114900,
+        "price_exact": true,
+        "input_tokens": 11776,
+        "output_tokens": 139,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 7309,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 31,
+      "state": "usage_known",
+      "reserved_at": 1794209981.8454094,
+      "exposure_nanos": 21449900,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 31,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794209984.6858985,
+      "usage": {
+        "input_tokens": 12590,
+        "input_tokens_details": {
+          "cache_write_tokens": 8123,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 8123
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 69,
+        "output_tokens_details": {
+          "reasoning_tokens": 13
+        },
+        "total_tokens": 12659
+      },
+      "pricing": {
+        "cost_upper_nanos": 21449900,
+        "price_exact": true,
+        "input_tokens": 12590,
+        "output_tokens": 69,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 8123,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 32,
+      "state": "usage_known",
+      "reserved_at": 1794209987.5427525,
+      "exposure_nanos": 22074900,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 32,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794209991.1756089,
+      "usage": {
+        "input_tokens": 12592,
+        "input_tokens_details": {
+          "cache_write_tokens": 8125,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 8125
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 131,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 12723
+      },
+      "pricing": {
+        "cost_upper_nanos": 22074900,
+        "price_exact": true,
+        "input_tokens": 12592,
+        "output_tokens": 131,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 8125,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 33,
+      "state": "usage_known",
+      "reserved_at": 1794209992.4891555,
+      "exposure_nanos": 21024900,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 33,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794209996.0875518,
+      "usage": {
+        "input_tokens": 12252,
+        "input_tokens_details": {
+          "cached_tokens": 4464,
+          "cache_write_tokens": 7785,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 7785,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 111,
+        "output_tokens_details": {
+          "reasoning_tokens": 44
+        },
+        "total_tokens": 12363
+      },
+      "pricing": {
+        "cost_upper_nanos": 21024900,
+        "price_exact": true,
+        "input_tokens": 12252,
+        "output_tokens": 111,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 7785,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 34,
+      "state": "usage_known",
+      "reserved_at": 1794209996.4562237,
+      "exposure_nanos": 21022400,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 34,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794209998.75681,
+      "usage": {
+        "input_tokens": 12427,
+        "input_tokens_details": {
+          "cache_write_tokens": 7960,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7960
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 67,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 12494
+      },
+      "pricing": {
+        "cost_upper_nanos": 21022400,
+        "price_exact": true,
+        "input_tokens": 12427,
+        "output_tokens": 67,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 7960,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 35,
+      "state": "usage_known",
+      "reserved_at": 1794210002.3921502,
+      "exposure_nanos": 17377400,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 35,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794210005.8815768,
+      "usage": {
+        "input_tokens": 10821,
+        "input_tokens_details": {
+          "cache_write_tokens": 6354,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 6354
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 104,
+        "output_tokens_details": {
+          "reasoning_tokens": 33
+        },
+        "total_tokens": 10925
+      },
+      "pricing": {
+        "cost_upper_nanos": 17377400,
+        "price_exact": true,
+        "input_tokens": 10821,
+        "output_tokens": 104,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 6354,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 36,
+      "state": "usage_known",
+      "reserved_at": 1794210009.4480333,
+      "exposure_nanos": 17034900,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 36,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794210012.5353463,
+      "usage": {
+        "input_tokens": 10776,
+        "input_tokens_details": {
+          "cache_write_tokens": 6309,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 6309
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 81,
+        "output_tokens_details": {
+          "reasoning_tokens": 16
+        },
+        "total_tokens": 10857
+      },
+      "pricing": {
+        "cost_upper_nanos": 17034900,
+        "price_exact": true,
+        "input_tokens": 10776,
+        "output_tokens": 81,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 6309,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 37,
+      "state": "usage_known",
+      "reserved_at": 1794210016.1722984,
+      "exposure_nanos": 17022400,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 37,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794210019.3165376,
+      "usage": {
+        "input_tokens": 10779,
+        "input_tokens_details": {
+          "cache_write_tokens": 6312,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 6312
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 79,
+        "output_tokens_details": {
+          "reasoning_tokens": 13
+        },
+        "total_tokens": 10858
+      },
+      "pricing": {
+        "cost_upper_nanos": 17022400,
+        "price_exact": true,
+        "input_tokens": 10779,
+        "output_tokens": 79,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 6312,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 38,
+      "state": "usage_known",
+      "reserved_at": 1794210022.3440557,
+      "exposure_nanos": 20872400,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 38,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794210026.9827392,
+      "usage": {
+        "input_tokens": 12023,
+        "input_tokens_details": {
+          "cache_write_tokens": 7556,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7556
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 153,
+        "output_tokens_details": {
+          "reasoning_tokens": 93
+        },
+        "total_tokens": 12176
+      },
+      "pricing": {
+        "cost_upper_nanos": 20872400,
+        "price_exact": true,
+        "input_tokens": 12023,
+        "output_tokens": 153,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 7556,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 39,
+      "state": "usage_known",
+      "reserved_at": 1794210030.7910285,
+      "exposure_nanos": 21052400,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 39,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794210034.9139352,
+      "usage": {
+        "input_tokens": 12059,
+        "input_tokens_details": {
+          "cache_write_tokens": 7592,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7592
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 162,
+        "output_tokens_details": {
+          "reasoning_tokens": 38
+        },
+        "total_tokens": 12221
+      },
+      "pricing": {
+        "cost_upper_nanos": 21052400,
+        "price_exact": true,
+        "input_tokens": 12059,
+        "output_tokens": 162,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 7592,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 40,
+      "state": "usage_known",
+      "reserved_at": 1794210035.3442905,
+      "exposure_nanos": 21077400,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 40,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794210038.6284664,
+      "usage": {
+        "input_tokens": 12273,
+        "input_tokens_details": {
+          "cache_write_tokens": 7806,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7806
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 111,
+        "output_tokens_details": {
+          "reasoning_tokens": 24
+        },
+        "total_tokens": 12384
+      },
+      "pricing": {
+        "cost_upper_nanos": 21077400,
+        "price_exact": true,
+        "input_tokens": 12273,
+        "output_tokens": 111,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 7806,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 41,
+      "state": "usage_known",
+      "reserved_at": 1794210042.5540683,
+      "exposure_nanos": 22904900,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 41,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794210048.8073204,
+      "usage": {
+        "input_tokens": 12360,
+        "input_tokens_details": {
+          "cache_write_tokens": 7893,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7893
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 272,
+        "output_tokens_details": {
+          "reasoning_tokens": 40
+        },
+        "total_tokens": 12632
+      },
+      "pricing": {
+        "cost_upper_nanos": 22904900,
+        "price_exact": true,
+        "input_tokens": 12360,
+        "output_tokens": 272,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 7893,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 42,
+      "state": "usage_known",
+      "reserved_at": 1794210050.5594828,
+      "exposure_nanos": 24389900,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 42,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794210055.5761597,
+      "usage": {
+        "input_tokens": 13374,
+        "input_tokens_details": {
+          "cache_write_tokens": 8907,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 8907
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 167,
+        "output_tokens_details": {
+          "reasoning_tokens": 61
+        },
+        "total_tokens": 13541
+      },
+      "pricing": {
+        "cost_upper_nanos": 24389900,
+        "price_exact": true,
+        "input_tokens": 13374,
+        "output_tokens": 167,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 8907,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 43,
+      "state": "usage_known",
+      "reserved_at": 1794210056.1152298,
+      "exposure_nanos": 31299900,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 43,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794210059.1571107,
+      "usage": {
+        "input_tokens": 16438,
+        "input_tokens_details": {
+          "cache_write_tokens": 11971,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 11971
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 92,
+        "output_tokens_details": {
+          "reasoning_tokens": 24
+        },
+        "total_tokens": 16530
+      },
+      "pricing": {
+        "cost_upper_nanos": 31299900,
+        "price_exact": true,
+        "input_tokens": 16438,
+        "output_tokens": 92,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 11971,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 44,
+      "state": "usage_known",
+      "reserved_at": 1794210059.6017146,
+      "exposure_nanos": 29104900,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 44,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794210061.579364,
+      "usage": {
+        "input_tokens": 15668,
+        "input_tokens_details": {
+          "cache_write_tokens": 11201,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 11201
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 65,
+        "output_tokens_details": {
+          "reasoning_tokens": 6
+        },
+        "total_tokens": 15733
+      },
+      "pricing": {
+        "cost_upper_nanos": 29104900,
+        "price_exact": true,
+        "input_tokens": 15668,
+        "output_tokens": 65,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 11201,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 45,
+      "state": "usage_known",
+      "reserved_at": 1794210065.311102,
+      "exposure_nanos": 22594900,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 45,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794210068.6539273,
+      "usage": {
+        "input_tokens": 12840,
+        "input_tokens_details": {
+          "cache_write_tokens": 8373,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 8373
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 121,
+        "output_tokens_details": {
+          "reasoning_tokens": 15
+        },
+        "total_tokens": 12961
+      },
+      "pricing": {
+        "cost_upper_nanos": 22594900,
+        "price_exact": true,
+        "input_tokens": 12840,
+        "output_tokens": 121,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 8373,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 46,
+      "state": "usage_known",
+      "reserved_at": 1794210072.5633204,
+      "exposure_nanos": 22617400,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 46,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794210075.7932487,
+      "usage": {
+        "input_tokens": 12901,
+        "input_tokens_details": {
+          "cache_write_tokens": 8434,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 8434
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 108,
+        "output_tokens_details": {
+          "reasoning_tokens": 35
+        },
+        "total_tokens": 13009
+      },
+      "pricing": {
+        "cost_upper_nanos": 22617400,
+        "price_exact": true,
+        "input_tokens": 12901,
+        "output_tokens": 108,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 8434,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 47,
+      "state": "usage_known",
+      "reserved_at": 1794210079.4847682,
+      "exposure_nanos": 22509900,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 47,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794210083.1588533,
+      "usage": {
+        "input_tokens": 12894,
+        "input_tokens_details": {
+          "cache_write_tokens": 8427,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 8427
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 99,
+        "output_tokens_details": {
+          "reasoning_tokens": 19
+        },
+        "total_tokens": 12993
+      },
+      "pricing": {
+        "cost_upper_nanos": 22509900,
+        "price_exact": true,
+        "input_tokens": 12894,
+        "output_tokens": 99,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 8427,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 48,
+      "state": "usage_known",
+      "reserved_at": 1794210086.817255,
+      "exposure_nanos": 23107400,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 48,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794210090.6740131,
+      "usage": {
+        "input_tokens": 12905,
+        "input_tokens_details": {
+          "cache_write_tokens": 8438,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 8438
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 156,
+        "output_tokens_details": {
+          "reasoning_tokens": 23
+        },
+        "total_tokens": 13061
+      },
+      "pricing": {
+        "cost_upper_nanos": 23107400,
+        "price_exact": true,
+        "input_tokens": 12905,
+        "output_tokens": 156,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 8438,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 49,
+      "state": "usage_known",
+      "reserved_at": 1794210093.5736425,
+      "exposure_nanos": 25057400,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 49,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794210097.1788886,
+      "usage": {
+        "input_tokens": 13845,
+        "input_tokens_details": {
+          "cache_write_tokens": 9378,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 9378
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 116,
+        "output_tokens_details": {
+          "reasoning_tokens": 21
+        },
+        "total_tokens": 13961
+      },
+      "pricing": {
+        "cost_upper_nanos": 25057400,
+        "price_exact": true,
+        "input_tokens": 13845,
+        "output_tokens": 116,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 9378,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 50,
+      "state": "usage_known",
+      "reserved_at": 1794210097.7484822,
+      "exposure_nanos": 32402400,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 50,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794210101.2834523,
+      "usage": {
+        "input_tokens": 16891,
+        "input_tokens_details": {
+          "cache_write_tokens": 12424,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 12424
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 89,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 16980
+      },
+      "pricing": {
+        "cost_upper_nanos": 32402400,
+        "price_exact": true,
+        "input_tokens": 16891,
+        "output_tokens": 89,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 12424,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 51,
+      "state": "usage_known",
+      "reserved_at": 1794210102.3688889,
+      "exposure_nanos": 30467400,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 51,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794210105.48605,
+      "usage": {
+        "input_tokens": 16185,
+        "input_tokens_details": {
+          "cache_write_tokens": 11718,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 11718
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 72,
+        "output_tokens_details": {
+          "reasoning_tokens": 14
+        },
+        "total_tokens": 16257
+      },
+      "pricing": {
+        "cost_upper_nanos": 30467400,
+        "price_exact": true,
+        "input_tokens": 16185,
+        "output_tokens": 72,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 11718,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 52,
+      "state": "usage_known",
+      "reserved_at": 1794210108.6075008,
+      "exposure_nanos": 24354900,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 52,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794210112.849019,
+      "usage": {
+        "input_tokens": 13416,
+        "input_tokens_details": {
+          "cache_write_tokens": 8949,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 8949
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 153,
+        "output_tokens_details": {
+          "reasoning_tokens": 18
+        },
+        "total_tokens": 13569
+      },
+      "pricing": {
+        "cost_upper_nanos": 24354900,
+        "price_exact": true,
+        "input_tokens": 13416,
+        "output_tokens": 153,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 8949,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 53,
+      "state": "usage_known",
+      "reserved_at": 1794210115.0325449,
+      "exposure_nanos": 25157400,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 53,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794210119.8093455,
+      "usage": {
+        "input_tokens": 13405,
+        "input_tokens_details": {
+          "cache_write_tokens": 8938,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 8938
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 236,
+        "output_tokens_details": {
+          "reasoning_tokens": 27
+        },
+        "total_tokens": 13641
+      },
+      "pricing": {
+        "cost_upper_nanos": 25157400,
+        "price_exact": true,
+        "input_tokens": 13405,
+        "output_tokens": 236,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 8938,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 54,
+      "state": "usage_known",
+      "reserved_at": 1794210120.3013668,
+      "exposure_nanos": 23972400,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 54,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794210122.4170725,
+      "usage": {
+        "input_tokens": 13707,
+        "input_tokens_details": {
+          "cache_write_tokens": 9240,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 9240
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 42,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 13749
+      },
+      "pricing": {
+        "cost_upper_nanos": 23972400,
+        "price_exact": true,
+        "input_tokens": 13707,
+        "output_tokens": 42,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 9240,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 55,
+      "state": "usage_known",
+      "reserved_at": 1794210122.8513355,
+      "exposure_nanos": 17762400,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 55,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794210125.3509595,
+      "usage": {
+        "input_tokens": 10879,
+        "input_tokens_details": {
+          "cache_write_tokens": 6412,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 6412
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 128,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 11007
+      },
+      "pricing": {
+        "cost_upper_nanos": 17762400,
+        "price_exact": true,
+        "input_tokens": 10879,
+        "output_tokens": 128,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 6412,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 56,
+      "state": "usage_known",
+      "reserved_at": 1794210127.798776,
+      "exposure_nanos": 19862400,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 56,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794210130.634011,
+      "usage": {
+        "input_tokens": 11839,
+        "input_tokens_details": {
+          "cache_write_tokens": 7372,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7372
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 98,
+        "output_tokens_details": {
+          "reasoning_tokens": 11
+        },
+        "total_tokens": 11937
+      },
+      "pricing": {
+        "cost_upper_nanos": 19862400,
+        "price_exact": true,
+        "input_tokens": 11839,
+        "output_tokens": 98,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 7372,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 57,
+      "state": "usage_known",
+      "reserved_at": 1794210131.3625562,
+      "exposure_nanos": 20909900,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 57,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794210134.9867074,
+      "usage": {
+        "input_tokens": 11994,
+        "input_tokens_details": {
+          "cache_write_tokens": 7527,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7527
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 164,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 12158
+      },
+      "pricing": {
+        "cost_upper_nanos": 20909900,
+        "price_exact": true,
+        "input_tokens": 11994,
+        "output_tokens": 164,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 7527,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 58,
+      "state": "usage_known",
+      "reserved_at": 1794210136.069411,
+      "exposure_nanos": 18514900,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 58,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794210139.0009606,
+      "usage": {
+        "input_tokens": 11368,
+        "input_tokens_details": {
+          "cache_write_tokens": 6901,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 6901
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 81,
+        "output_tokens_details": {
+          "reasoning_tokens": 23
+        },
+        "total_tokens": 11449
+      },
+      "pricing": {
+        "cost_upper_nanos": 18514900,
+        "price_exact": true,
+        "input_tokens": 11368,
+        "output_tokens": 81,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 6901,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 59,
+      "state": "usage_known",
+      "reserved_at": 1794210139.4108489,
+      "exposure_nanos": 17109900,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 59,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794210141.6817956,
+      "usage": {
+        "input_tokens": 10898,
+        "input_tokens_details": {
+          "cache_write_tokens": 6431,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 6431
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 58,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 10956
+      },
+      "pricing": {
+        "cost_upper_nanos": 17109900,
+        "price_exact": true,
+        "input_tokens": 10898,
+        "output_tokens": 58,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 6431,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 60,
+      "state": "usage_known",
+      "reserved_at": 1794210144.7945564,
+      "exposure_nanos": 16629900,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 60,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794210148.2152383,
+      "usage": {
+        "input_tokens": 10334,
+        "input_tokens_details": {
+          "cache_write_tokens": 5867,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5867
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 151,
+        "output_tokens_details": {
+          "reasoning_tokens": 14
+        },
+        "total_tokens": 10485
+      },
+      "pricing": {
+        "cost_upper_nanos": 16629900,
+        "price_exact": true,
+        "input_tokens": 10334,
+        "output_tokens": 151,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 5867,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 61,
+      "state": "usage_known",
+      "reserved_at": 1794210149.303087,
+      "exposure_nanos": 18442400,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 61,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794210153.329776,
+      "usage": {
+        "input_tokens": 10687,
+        "input_tokens_details": {
+          "cache_write_tokens": 6220,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 6220
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 244,
+        "output_tokens_details": {
+          "reasoning_tokens": 32
+        },
+        "total_tokens": 10931
+      },
+      "pricing": {
+        "cost_upper_nanos": 18442400,
+        "price_exact": true,
+        "input_tokens": 10687,
+        "output_tokens": 244,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 6220,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 62,
+      "state": "usage_known",
+      "reserved_at": 1794210155.077066,
+      "exposure_nanos": 19759900,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 62,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794210159.2442868,
+      "usage": {
+        "input_tokens": 11258,
+        "input_tokens_details": {
+          "cache_write_tokens": 6791,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 6791
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 233,
+        "output_tokens_details": {
+          "reasoning_tokens": 17
+        },
+        "total_tokens": 11491
+      },
+      "pricing": {
+        "cost_upper_nanos": 19759900,
+        "price_exact": true,
+        "input_tokens": 11258,
+        "output_tokens": 233,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 6791,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 63,
+      "state": "usage_known",
+      "reserved_at": 1794210161.334409,
+      "exposure_nanos": 21004900,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 63,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794210164.3224812,
+      "usage": {
+        "input_tokens": 12448,
+        "input_tokens_details": {
+          "cache_write_tokens": 7981,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7981
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 60,
+        "output_tokens_details": {
+          "reasoning_tokens": 16
+        },
+        "total_tokens": 12508
+      },
+      "pricing": {
+        "cost_upper_nanos": 21004900,
+        "price_exact": true,
+        "input_tokens": 12448,
+        "output_tokens": 60,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 7981,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 64,
+      "state": "usage_known",
+      "reserved_at": 1794210164.7288725,
+      "exposure_nanos": 24842400,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 64,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794210168.2723467,
+      "usage": {
+        "input_tokens": 13867,
+        "input_tokens_details": {
+          "cache_write_tokens": 9400,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 9400
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 89,
+        "output_tokens_details": {
+          "reasoning_tokens": 28
+        },
+        "total_tokens": 13956
+      },
+      "pricing": {
+        "cost_upper_nanos": 24842400,
+        "price_exact": true,
+        "input_tokens": 13867,
+        "output_tokens": 89,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 9400,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 65,
+      "state": "usage_known",
+      "reserved_at": 1794210172.0592175,
+      "exposure_nanos": 21909900,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 65,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794210174.9074767,
+      "usage": {
+        "input_tokens": 12650,
+        "input_tokens_details": {
+          "cache_write_tokens": 8183,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 8183
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 100,
+        "output_tokens_details": {
+          "reasoning_tokens": 15
+        },
+        "total_tokens": 12750
+      },
+      "pricing": {
+        "cost_upper_nanos": 21909900,
+        "price_exact": true,
+        "input_tokens": 12650,
+        "output_tokens": 100,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 8183,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 66,
+      "state": "usage_known",
+      "reserved_at": 1794210178.756962,
+      "exposure_nanos": 22747400,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 66,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794210184.1516454,
+      "usage": {
+        "input_tokens": 12289,
+        "input_tokens_details": {
+          "cache_write_tokens": 7822,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7822
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 274,
+        "output_tokens_details": {
+          "reasoning_tokens": 23
+        },
+        "total_tokens": 12563
+      },
+      "pricing": {
+        "cost_upper_nanos": 22747400,
+        "price_exact": true,
+        "input_tokens": 12289,
+        "output_tokens": 274,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 7822,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 67,
+      "state": "usage_known",
+      "reserved_at": 1794210186.1410058,
+      "exposure_nanos": 21194900,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 67,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794210188.2025132,
+      "usage": {
+        "input_tokens": 12572,
+        "input_tokens_details": {
+          "cache_write_tokens": 8105,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 8105
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 48,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 12620
+      },
+      "pricing": {
+        "cost_upper_nanos": 21194900,
+        "price_exact": true,
+        "input_tokens": 12572,
+        "output_tokens": 48,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 8105,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 68,
+      "state": "usage_known",
+      "reserved_at": 1794210191.3186972,
+      "exposure_nanos": 22884900,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 68,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794210195.2634914,
+      "usage": {
+        "input_tokens": 12796,
+        "input_tokens_details": {
+          "cache_write_tokens": 8329,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 8329
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 161,
+        "output_tokens_details": {
+          "reasoning_tokens": 15
+        },
+        "total_tokens": 12957
+      },
+      "pricing": {
+        "cost_upper_nanos": 22884900,
+        "price_exact": true,
+        "input_tokens": 12796,
+        "output_tokens": 161,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 8329,
+        "write_12h_tokens": 0
+      }
+    },
+    {
+      "id": 69,
+      "state": "usage_known",
+      "reserved_at": 1794210195.6771023,
+      "exposure_nanos": 17667400,
+      "task": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+      "request": 69,
+      "attempt": 1,
+      "status": 200,
+      "error": null,
+      "settled_at": 1794210200.7140203,
+      "usage": {
+        "input_tokens": 10769,
+        "input_tokens_details": {
+          "cache_write_tokens": 6302,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 6302
+          },
+          "cached_tokens": 4464
+        },
+        "output_tokens": 146,
+        "output_tokens_details": {
+          "reasoning_tokens": 33
+        },
+        "total_tokens": 10915
+      },
+      "pricing": {
+        "cost_upper_nanos": 17667400,
+        "price_exact": true,
+        "input_tokens": 10769,
+        "output_tokens": 146,
+        "cached_tokens": 4464,
+        "ordinary_tokens": 3,
+        "write_30m_tokens": 6302,
+        "write_12h_tokens": 0
+      }
+    }
+  ]
+}

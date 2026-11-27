@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gui-agent-structured-memory"
+version = "0.1.0"
+description = "Structured working memory, evidence, and task graphs for long-horizon GUI agents"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY_LICENSES.md", "LICENSES/*"]
+authors = [{name = "Yidan Shi"}]
+dependencies = ["requests>=2.31", "PyYAML>=6.0.1", "numpy>=1.26", "Pillow>=10", "jsonschema>=4"]
+
+[project.urls]
+Source = "https://github.com/DannieSYD/gui-agent-structured-memory"
+
+[project.optional-dependencies]
+test = ["pytest>=8", "httpx>=0.24"]
+analysis = ["tiktoken>=0.7", "openpyxl>=3.1", "pandas>=2.1,<3", "filelock>=3"]
+server = ["fastapi>=0.100", "pydantic>=2", "uvicorn>=0.23", "openai>=1.66,<4", "boto3>=1.28", "matplotlib>=3.8"]
+qwen = ["transformers>=4.57,<6", "jinja2>=3.1"]
+browser = ["playwright>=1.55,<2"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["openvlharness*", "examples*"]
+
+[tool.setuptools.package-data]
+openvlharness = ["prompts/*.txt", "services/model_registry.yaml", "services/tools/**/*.md", "services/tools/**/*.sh", "services/tools/**/*.yml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

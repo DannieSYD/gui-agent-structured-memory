@@ -1,0 +1,35 @@
+{
+  "stages": [
+    {
+      "step": 1,
+      "tests": 13
+    },
+    {
+      "step": 2,
+      "tests": 29
+    },
+    {
+      "step": 3,
+      "tests": 26
+    }
+  ],
+  "integration": "172 passed, 60 subtests passed",
+  "ruff": "passed E9,F63,F7,F82",
+  "generic_engine_has_benchmark_rules": false,
+  "source_sha256": {
+    "OpenVLHarness/openvlharness/agent/agent.py": "9390d026ac70b992d6118b1803f3cc675d674a2ae21049d7f582aa6b477119c0",
+    "OpenVLHarness/tests/test_desktop_graph_v6_recovery.py": "8775ac61bbdb9b83881f53886152e986567658a8f1eccf9bf6365e00f376b13c",
+    "OpenVLHarness/tests/test_desktop_graph_v6_consistency.py": "2f358b6ecba39cfdce94ae524b5ed913367045f7aa4d4b15ce6d78d4b4e34cb2",
+    "OpenVLHarness/tests/test_desktop_graph_v6_tools.py": "0f5e60e44f73c322abfea3bc6251a175b6d2df786019a741652466ece60cfb7f",
+    "OpenVLHarness/examples/desktop_working_context.py": "89f090925b8a11ccab2635ea8b8b5caad46cef309c614967f839b3983d3ab1c2",
+    "OpenVLHarness/examples/desktop_graph_v6_eval.py": "8023f8e67effe7bb4de21d0e942425efe74975b6a499cfe3ecf2eba07d0ac110",
+    "OpenVLHarness/examples/desktop_evidence_recovery.py": "eb5c85218ffaac445ef3e6b596a35777eef5d95554017a64ce4df336d289cc11",
+    "OpenVLHarness/examples/desktop_graph_context_v6.py": "c9b589884f5609ddaead96ff1ce75c0b6fedaeedf0be3d87c38d00ff0898b05c",
+    "OpenVLHarness/examples/desktop_actions.py": "8a1c4317e19a3ccd486de5eb7b1b9e4398cf244819ed44d06c7647b49f0d6107",
+    "OpenVLHarness/examples/desktop_memory_eval.py": "adf67616d9c63d47fcca68ee20cbacc95ebe5a1cfd15c030167c1aad93f34971",
+    "OpenVLHarness/examples/desktop_task_graph_v6.py": "721052adf6e67e7fc8676588563ee7b4a8f2ecb0e250d990e2617caccb315dcd",
+    "OpenVLHarness/docs/desktop_graph_v6.md": "ee1f607a23c668758e476b42595216555dde03111cd02a5529e0ad4d8bfa8225"
+  },
+  "integration_before_receipt_fix": "170 passed, 60 subtests passed",
+  "receipt_fix": "Post-commit legacy task_facts_unchanged removed; uncertain execution is not labelled nonexecution."
+}

@@ -1,0 +1,34 @@
+{
+  "task": "libreoffice_writer/libreoffice_writer_T3",
+  "instruction": "I'm editing a document in LibreOffice Writer and need help with a few formatting changes. Could you please center-align the heading, insert a blank page right after this one, and set Times New Roman as the default font for the document?",
+  "score": null,
+  "setup_seconds": 23.2153,
+  "prediction": "Error: Unable to get response from the server.",
+  "steps": 19,
+  "usage": {
+    "total": {
+      "prompt_tokens": 1026594,
+      "completion_tokens": 24705,
+      "total_tokens": 1051299,
+      "completion_tokens_details": {
+        "reasoning_tokens": 23574
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 887296
+      },
+      "cached_tokens": 887296
+    }
+  },
+  "agent_error": "Task rollout time budget exhausted",
+  "api": {
+    "requests": 26,
+    "attempts": 26,
+    "seconds": 825.5837,
+    "http_seconds": 822.2998,
+    "retry_wait_seconds": 3.2839
+  },
+  "desktop_seconds": 75.9624,
+  "status": "setup_or_evaluation_error",
+  "error": "TypeError: 'NoneType' object is not callable",
+  "seconds": 927.98
+}

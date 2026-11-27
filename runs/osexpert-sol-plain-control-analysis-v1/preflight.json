@@ -1,0 +1,140 @@
+{
+  "state": "passed",
+  "settings": {
+    "model": "gpt-6.1-sol",
+    "max_iterations": 75,
+    "max_output_tokens": 4096,
+    "request_timeout": 180,
+    "additional_retries": 10,
+    "reasoning_effort": "medium",
+    "service_tier": "default",
+    "task_wall_deadline": null,
+    "desktop_step_limit": null,
+    "maximum_parallel_tasks": 1,
+    "experience_library": null
+  },
+  "tasks": [
+    "gimp/gimp_T2",
+    "libreoffice_calc/libreoffice_calc_T8",
+    "libreoffice_impress/libreoffice_impress_T2",
+    "libreoffice_writer/libreoffice_writer_T4",
+    "libreoffice_calc/libreoffice_calc_T4"
+  ],
+  "assets": [
+    {
+      "task": "gimp/gimp_T2",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/gimp_raw_data/dog_with_background.xcf",
+      "cache_name": "2013eda7-cefd-5281-a3ec-0e1a924209e3_dog_with_background.xcf",
+      "role": "input",
+      "sha256": "b90c49fc2e01318c60c529df92fbbf6a79a96e24a9d9f2f3c79a35ef15f13a82"
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T8",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_raw_data/Date_Budget_Variance_HideNA.xlsx",
+      "cache_name": "7a5fa42a-955e-5cf1-b561-0ceb80f3f239_Date_Budget_Variance_HideNA.xlsx",
+      "role": "input",
+      "sha256": "a7620492c4de46012c92a06ea59ac1d6df4a2c49cb474cdb70dbae46f0675866"
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T8",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_gold_gt/libreoffice_calcT8.xlsx",
+      "cache_name": "libreoffice_calcT8.xlsx",
+      "role": "reference",
+      "sha256": "758f53e8e7f78707a064749370ad79f1b80cb5cf4c0b1ff5a790c8a2d96be3b1"
+    },
+    {
+      "task": "libreoffice_impress/libreoffice_impress_T2",
+      "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_impress/0a211154-fda0-48d0-9274-eaac4ce5486d/13_0_.pptx",
+      "cache_name": "49d8a715-ff8f-5945-9d77-9a0129d362d6_13_0.pptx",
+      "role": "input",
+      "sha256": "ee71e0e479db834ca959f260c70e1058f3e47dce28b62a4b2faf8c42715c1958"
+    },
+    {
+      "task": "libreoffice_impress/libreoffice_impress_T2",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_impress_gold_gt/libreoffice_impressT2.pptx",
+      "cache_name": "libreoffice_impressT2.pptx",
+      "role": "reference",
+      "sha256": "420a343ca84fd905a002582effaff6ac343e2fe861c838548c7ce7ad35b9a25c"
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T4",
+      "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/0a0faba3-5580-44df-965d-f562a99b291c/04%20CHIN9505%20EBook%20Purchasing%20info%202021%20Jan.docx",
+      "cache_name": "84737a5f-8863-59df-abd2-29430b657ef2_04 CHIN9505 EBook Purchasing info 2021 Jan.docx",
+      "role": "input",
+      "sha256": "efe354c69b84d33e87696922afb7b397a18167d19dbe8fabc64ff6931693f101"
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T4",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_writer_gold_gt/libreoffice_writerT4.docx",
+      "cache_name": "libreoffice_writerT4.docx",
+      "role": "reference",
+      "sha256": "97627302fc34eb1097e9203078740f2768ab07232880955bf840e2e13f0cd765"
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T4",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_writer_gold_gt/libreoffice_writerT4.docx",
+      "cache_name": "libreoffice_writerT4.docx",
+      "role": "reference",
+      "sha256": "97627302fc34eb1097e9203078740f2768ab07232880955bf840e2e13f0cd765"
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T4",
+      "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_calc/04d9aeaf-7bed-4024-bedb-e10e6f00eb7f/SmallBalanceSheet.xlsx",
+      "cache_name": "feabe989-3486-5876-ac6d-8a933ee71149_SmallBalanceSheet.xlsx",
+      "role": "input",
+      "sha256": "4249084517378a0c24a0ff20b5e7b771942f2bf96dce95fbee22598d337fcc5a"
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T4",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_gold_gt/libreoffice_calcT4.xlsx",
+      "cache_name": "libreoffice_calcT4.xlsx",
+      "role": "reference",
+      "sha256": "39ec6c41b6d5323af2e16d44d043fe720408333df87b5b9d9e661d51ad995b55"
+    }
+  ],
+  "setup_repairs": {
+    "gimp/gimp_T2": [
+      {
+        "field": "config[0].type",
+        "before": "launch",
+        "after": "execute",
+        "reason": "wait for cleanup before uploading task inputs"
+      }
+    ],
+    "libreoffice_calc/libreoffice_calc_T8": [
+      {
+        "field": "config[0].type",
+        "before": "launch",
+        "after": "execute",
+        "reason": "wait for cleanup before uploading task inputs"
+      }
+    ],
+    "libreoffice_impress/libreoffice_impress_T2": [
+      {
+        "field": "config[0].type",
+        "before": "launch",
+        "after": "execute",
+        "reason": "wait for cleanup before uploading task inputs"
+      }
+    ],
+    "libreoffice_writer/libreoffice_writer_T4": [
+      {
+        "field": "config[0].type",
+        "before": "launch",
+        "after": "execute",
+        "reason": "wait for cleanup before uploading task inputs"
+      }
+    ],
+    "libreoffice_calc/libreoffice_calc_T4": [
+      {
+        "field": "config[0].type",
+        "before": "launch",
+        "after": "execute",
+        "reason": "wait for cleanup before uploading task inputs"
+      }
+    ]
+  },
+  "native_graders_unchanged": true,
+  "inference_requests": 0,
+  "runtime_devices_and_network_require_host_approval": true
+}

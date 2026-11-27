@@ -1,0 +1,143 @@
+{
+  "source_directory": "runs/osexpert-calc-t8-structured-memory-analysis-v3-scopeguard-v1",
+  "files": [
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v3-scopeguard-v1/analyze.py",
+      "bytes": 9724,
+      "sha256": "fb1f9cdcbb7f41ddb5458f51b56413e650ccbe028b32c75f9a4216b8c041e238",
+      "source_sha256": "fb1f9cdcbb7f41ddb5458f51b56413e650ccbe028b32c75f9a4216b8c041e238"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v3-scopeguard-v1/build_report.py",
+      "bytes": 16415,
+      "sha256": "928662e7aef1ef125e408d33a13955645cc029d0b5e220e5b4c19eec4d1c621f",
+      "source_sha256": "928662e7aef1ef125e408d33a13955645cc029d0b5e220e5b4c19eec4d1c621f"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v3-scopeguard-v1/completion.json",
+      "bytes": 2727,
+      "sha256": "619d879754ec7e7ecf5b4c15fed35cdc55a588a037ca8516c5ed62c24a763118",
+      "source_sha256": "619d879754ec7e7ecf5b4c15fed35cdc55a588a037ca8516c5ed62c24a763118"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v3-scopeguard-v1/font-validation.json",
+      "bytes": 210,
+      "sha256": "05498a5a71c4321a5ff02e7535bedbf75de1d26245a9762906a5cf01a3c1663c",
+      "source_sha256": "05498a5a71c4321a5ff02e7535bedbf75de1d26245a9762906a5cf01a3c1663c"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v3-scopeguard-v1/metadata_correction.json",
+      "bytes": 692,
+      "sha256": "f0f9d850f8fcc83392a1cacd56dcf8f37fc2714775b52fdd34cdfc4bbb8454cb",
+      "source_sha256": "f0f9d850f8fcc83392a1cacd56dcf8f37fc2714775b52fdd34cdfc4bbb8454cb"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v3-scopeguard-v1/post_inference_review.json",
+      "bytes": 1998,
+      "sha256": "3aa58cb1cc73b386f2d44c1ec6c28dc959cb2322aaaf4d6227241d92c7225dfd",
+      "source_sha256": "3aa58cb1cc73b386f2d44c1ec6c28dc959cb2322aaaf4d6227241d92c7225dfd"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v3-scopeguard-v1/progress_reports.jsonl",
+      "bytes": 370,
+      "sha256": "f60f2ceac11bdced9d2debe5215ab7d8a313e0b51b4ca37b7a709c5a41b7a67b",
+      "source_sha256": "f60f2ceac11bdced9d2debe5215ab7d8a313e0b51b4ca37b7a709c5a41b7a67b"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v3-scopeguard-v1/qa-report.png",
+      "bytes": 124878,
+      "sha256": "163a0cb35d614b9df8dadfedab88551c1ede0ab0d5a76a63d6729d5ac83c525c",
+      "source_sha256": "163a0cb35d614b9df8dadfedab88551c1ede0ab0d5a76a63d6729d5ac83c525c"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v3-scopeguard-v1/qa.json",
+      "bytes": 791,
+      "sha256": "5e9848c8adf12c915227ad7518c9297cff890ac55ac25bd663acf56f6841e15b",
+      "source_sha256": "5e9848c8adf12c915227ad7518c9297cff890ac55ac25bd663acf56f6841e15b"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v3-scopeguard-v1/replay_scope_attack.py",
+      "bytes": 3075,
+      "sha256": "9027405e291e356d69b4798cef4fff20e5abc60e8468b2b540457591e5096f44",
+      "source_sha256": "9027405e291e356d69b4798cef4fff20e5abc60e8468b2b540457591e5096f44"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v3-scopeguard-v1/report-font-OFL.txt",
+      "bytes": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+      "source_sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v3-scopeguard-v1/report-font.otf",
+      "bytes": 176380,
+      "sha256": "e27e3d43091d727ad567de3e7731f227fa49e1bbc7ef54c9bbb24d9f49c2f015",
+      "source_sha256": "e27e3d43091d727ad567de3e7731f227fa49e1bbc7ef54c9bbb24d9f49c2f015"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v3-scopeguard-v1/report.html",
+      "bytes": 1300372,
+      "sha256": "71c6d45060aca326111857a4ed13331bf3eb9a826023cbdc7dbb89884fff7995",
+      "source_sha256": "71c6d45060aca326111857a4ed13331bf3eb9a826023cbdc7dbb89884fff7995"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v3-scopeguard-v1/report.json",
+      "bytes": 181091,
+      "sha256": "fbaa57a8f8f6ef5a343af52454d033881a56832c544ed8a19f20193b88183358",
+      "source_sha256": "fbaa57a8f8f6ef5a343af52454d033881a56832c544ed8a19f20193b88183358"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v3-scopeguard-v1/report.md",
+      "bytes": 7564,
+      "sha256": "34309d2f853ae70679845f18b1eb137d72f78a887858ca82afa92aa94a31a99a",
+      "source_sha256": "34309d2f853ae70679845f18b1eb137d72f78a887858ca82afa92aa94a31a99a"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v3-scopeguard-v1/scope_attack_replay.json",
+      "bytes": 10222,
+      "sha256": "ab6c4bbde1eb995a3521058a1992aa579bd48d7addc0eba88beb5cada94131bf",
+      "source_sha256": "ab6c4bbde1eb995a3521058a1992aa579bd48d7addc0eba88beb5cada94131bf"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v3-scopeguard-v1/v1_integrity_before.json",
+      "bytes": 36397,
+      "sha256": "0eda2a47cd51eece09dc8d4038b9ab5896cc8f396f5c82570fd4d6254dd29355",
+      "source_sha256": "0eda2a47cd51eece09dc8d4038b9ab5896cc8f396f5c82570fd4d6254dd29355"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v3-scopeguard-v1/v2_2_integrity_before.json",
+      "bytes": 53116,
+      "sha256": "0ed3c192f4c71cfc8c6af7685357315bfed8d941aef259af92e9086e034c9aa7",
+      "source_sha256": "0ed3c192f4c71cfc8c6af7685357315bfed8d941aef259af92e9086e034c9aa7"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v3-scopeguard-v1/v3_integrity_after.json",
+      "bytes": 46990,
+      "sha256": "a36b4530710a68272da9a54635db7f17cede307b3f3e13105ab1c923a0edcaa4",
+      "source_sha256": "a36b4530710a68272da9a54635db7f17cede307b3f3e13105ab1c923a0edcaa4"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v3-scopeguard-v1/validation.json",
+      "bytes": 782,
+      "sha256": "fc605ea4bb7a67a6705a869c9babf034ecd24d726ae845306689c7a0857f2b34",
+      "source_sha256": "fc605ea4bb7a67a6705a869c9babf034ecd24d726ae845306689c7a0857f2b34"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v3-scopeguard-v1/validation_sources/desktop_structured_memory_v3.md",
+      "bytes": 3571,
+      "sha256": "9aa703ec1e5b93228afd01398d0c6c1ddf73c94bcb870fa23d824a4551f42f31",
+      "source_sha256": "9aa703ec1e5b93228afd01398d0c6c1ddf73c94bcb870fa23d824a4551f42f31"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v3-scopeguard-v1/validation_sources/desktop_structured_memory_v3.py",
+      "bytes": 23049,
+      "sha256": "7f2551b2b82634061de4b73526d84e573147754661569969ef95b432d9474924",
+      "source_sha256": "7f2551b2b82634061de4b73526d84e573147754661569969ef95b432d9474924"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v3-scopeguard-v1/validation_sources/test_desktop_structured_memory_v3.py",
+      "bytes": 13213,
+      "sha256": "96d6d03ec356d1150786bd74368bfcea19ac33aca545cdc61d61becdc338b7fe",
+      "source_sha256": "96d6d03ec356d1150786bd74368bfcea19ac33aca545cdc61d61becdc338b7fe"
+    }
+  ]
+}

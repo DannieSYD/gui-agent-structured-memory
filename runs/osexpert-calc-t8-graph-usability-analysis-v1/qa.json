@@ -1,0 +1,19 @@
+{
+  "checks": [
+    "Report initialized offline",
+    "Old and new B selectors available",
+    "Three actual-payload charts render",
+    "Both outcomes remain visible",
+    "New B curves have valid coordinates",
+    "Every actual model request view is available",
+    "Initial original goal state is inspectable",
+    "Final actual-input graph renders",
+    "Unknown API usage is disclosed",
+    "Embedded Chinese font loads offline",
+    "Mobile layout without horizontal overflow",
+    "No browser execution errors"
+  ],
+  "errors": [],
+  "passed": true,
+  "local_GPU": false
+}

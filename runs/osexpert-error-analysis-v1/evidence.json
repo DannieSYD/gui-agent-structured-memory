@@ -1,0 +1,1316 @@
+{
+  "source_run": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-long-horizon-kimi-baseline-v1",
+  "source_summary_sha256": "8419d603205556e8c71f7353927246e9ed3f38deaade56fc81aa4f5f4fa67659",
+  "tasks": [
+    {
+      "task": "gimp/gimp_T1",
+      "status": "inference_error",
+      "score": 0.0,
+      "category": "api_unavailable",
+      "seconds": 221.72,
+      "steps": 1,
+      "turns": 1,
+      "empty_turns": [],
+      "no_action_turns": [],
+      "tool_errors": [],
+      "api": {
+        "requests": 2,
+        "attempts": 8,
+        "seconds": 182.6204,
+        "http_seconds": 91.2021,
+        "retry_wait_seconds": 91.4183
+      },
+      "http_status_counts": {
+        "503": 7,
+        "200": 1
+      },
+      "prompt_tokens": 3479,
+      "cached_prompt_tokens": 0,
+      "completion_tokens": 1633,
+      "reasoning_tokens": 1570,
+      "error": "Model request failed: 503 deployment unreachable",
+      "final_screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-long-horizon-kimi-baseline-v1/gimp/gimp_T1/0001.png",
+      "trajectory_sha256": "877c138255a71de6f455d2e9865dc88c49b1e343e059163362dc1b7f6a2ef133"
+    },
+    {
+      "task": "gimp/gimp_T2",
+      "status": "completed",
+      "score": 1.0,
+      "category": "success",
+      "seconds": 409.35,
+      "steps": 11,
+      "turns": 14,
+      "empty_turns": [],
+      "no_action_turns": [],
+      "tool_errors": [
+        {
+          "turn": 4,
+          "tool": "Desktop_Action",
+          "error": {
+            "code": "invalid_tool_arguments",
+            "message": "Use only pyautogui calls with literal arguments and time.sleep"
+          }
+        },
+        {
+          "turn": 5,
+          "tool": "Desktop_Action",
+          "error": {
+            "code": "invalid_tool_arguments",
+            "message": "Use only pyautogui calls with literal arguments and time.sleep"
+          }
+        }
+      ],
+      "api": {
+        "requests": 14,
+        "attempts": 23,
+        "seconds": 328.4144,
+        "http_seconds": 250.7593,
+        "retry_wait_seconds": 77.6551
+      },
+      "http_status_counts": {
+        "200": 14,
+        "503": 9
+      },
+      "prompt_tokens": 281697,
+      "cached_prompt_tokens": 229888,
+      "completion_tokens": 3030,
+      "reasoning_tokens": 2113,
+      "error": null,
+      "final_screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-long-horizon-kimi-baseline-v1/gimp/gimp_T2/0011.png",
+      "trajectory_sha256": "3d830671c47eb3d14bc1be9551410f11002bb024be9a0da5adfa7851ed2be865"
+    },
+    {
+      "task": "gimp/gimp_T3",
+      "status": "inference_error",
+      "score": 0.0,
+      "category": "api_unavailable",
+      "seconds": 544.38,
+      "steps": 5,
+      "turns": 5,
+      "empty_turns": [],
+      "no_action_turns": [],
+      "tool_errors": [],
+      "api": {
+        "requests": 6,
+        "attempts": 17,
+        "seconds": 490.896,
+        "http_seconds": 279.3743,
+        "retry_wait_seconds": 211.5216
+      },
+      "http_status_counts": {
+        "200": 5,
+        "503": 12
+      },
+      "prompt_tokens": 54336,
+      "cached_prompt_tokens": 26112,
+      "completion_tokens": 3814,
+      "reasoning_tokens": 3602,
+      "error": "Model request failed: 503 all serving engines are over capacity this heartbeat generation",
+      "final_screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-long-horizon-kimi-baseline-v1/gimp/gimp_T3/0005.png",
+      "trajectory_sha256": "92739df7ceb290cd1446440a0aee29ec098256f24e5fc3148f4d0f0d001c33e3"
+    },
+    {
+      "task": "gimp/gimp_T4",
+      "status": "inference_error",
+      "score": 0.0,
+      "category": "api_unavailable",
+      "seconds": 379.1,
+      "steps": 7,
+      "turns": 7,
+      "empty_turns": [],
+      "no_action_turns": [],
+      "tool_errors": [],
+      "api": {
+        "requests": 8,
+        "attempts": 22,
+        "seconds": 335.0373,
+        "http_seconds": 178.5953,
+        "retry_wait_seconds": 156.442
+      },
+      "http_status_counts": {
+        "503": 15,
+        "200": 7
+      },
+      "prompt_tokens": 88669,
+      "cached_prompt_tokens": 59904,
+      "completion_tokens": 1162,
+      "reasoning_tokens": 642,
+      "error": "Model request failed: 503 all serving engines are over capacity this heartbeat generation",
+      "final_screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-long-horizon-kimi-baseline-v1/gimp/gimp_T4/0007.png",
+      "trajectory_sha256": "0463ac956bf500111c011ab78c67747843f164fdf984d810c416ed3cf1fbcae5"
+    },
+    {
+      "task": "gimp/gimp_T5",
+      "status": "blocked_preflight",
+      "score": null,
+      "category": "missing_grader",
+      "seconds": 0,
+      "steps": 0,
+      "turns": 0,
+      "empty_turns": [],
+      "no_action_turns": [],
+      "tool_errors": [],
+      "api": {},
+      "http_status_counts": {},
+      "prompt_tokens": 0,
+      "cached_prompt_tokens": 0,
+      "completion_tokens": 0,
+      "reasoning_tokens": 0,
+      "error": null,
+      "final_screenshot": "runs/osexpert-long-horizon-kimi-baseline-v1/gimp/gimp_T5/0000.png",
+      "trajectory_sha256": null
+    },
+    {
+      "task": "gimp/gimp_T6",
+      "status": "blocked_preflight",
+      "score": null,
+      "category": "missing_grader",
+      "seconds": 0,
+      "steps": 0,
+      "turns": 0,
+      "empty_turns": [],
+      "no_action_turns": [],
+      "tool_errors": [],
+      "api": {},
+      "http_status_counts": {},
+      "prompt_tokens": 0,
+      "cached_prompt_tokens": 0,
+      "completion_tokens": 0,
+      "reasoning_tokens": 0,
+      "error": null,
+      "final_screenshot": "runs/osexpert-long-horizon-kimi-baseline-v1/gimp/gimp_T6/0000.png",
+      "trajectory_sha256": null
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T1",
+      "status": "inference_error",
+      "score": 0.0,
+      "category": "api_unavailable",
+      "seconds": 428.13,
+      "steps": 5,
+      "turns": 5,
+      "empty_turns": [],
+      "no_action_turns": [],
+      "tool_errors": [],
+      "api": {
+        "requests": 6,
+        "attempts": 12,
+        "seconds": 378.427,
+        "http_seconds": 292.8202,
+        "retry_wait_seconds": 85.6068
+      },
+      "http_status_counts": {
+        "503": 7,
+        "200": 5
+      },
+      "prompt_tokens": 52822,
+      "cached_prompt_tokens": 23040,
+      "completion_tokens": 4002,
+      "reasoning_tokens": 3685,
+      "error": "Model request failed: 503 all serving engines are over capacity this heartbeat generation",
+      "final_screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-long-horizon-kimi-baseline-v1/libreoffice_calc/libreoffice_calc_T1/0005.png",
+      "trajectory_sha256": "97d733104a9a42e4cb1cdea43bd4fc54dea02ea38e318c1d2f30f0d47632b41d"
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T2",
+      "status": "budget_exhausted",
+      "score": 0.0,
+      "category": "deadline_failure",
+      "seconds": 953.6,
+      "steps": 17,
+      "turns": 21,
+      "empty_turns": [],
+      "no_action_turns": [],
+      "tool_errors": [
+        {
+          "turn": 1,
+          "tool": "Desktop_Action",
+          "error": {
+            "code": "invalid_tool_arguments",
+            "message": "Use only pyautogui calls with literal arguments and time.sleep"
+          }
+        },
+        {
+          "turn": 8,
+          "tool": "Desktop_Action",
+          "error": {
+            "code": "invalid_tool_arguments",
+            "message": "Use only pyautogui calls with literal arguments and time.sleep"
+          }
+        },
+        {
+          "turn": 20,
+          "tool": "Zoom_In_Tool",
+          "error": {
+            "code": "multiple_tool_calls_not_allowed",
+            "message": "Multiple tool calls in one assistant message are not allowed. Call at most one tool per turn.",
+            "details": {
+              "phase": "main",
+              "turn": 20,
+              "tool_call_count": 2,
+              "tool_call_index": 1,
+              "tool_names": [
+                "Zoom_In_Tool",
+                "Zoom_In_Tool"
+              ]
+            }
+          }
+        },
+        {
+          "turn": 20,
+          "tool": "Zoom_In_Tool",
+          "error": {
+            "code": "multiple_tool_calls_not_allowed",
+            "message": "Multiple tool calls in one assistant message are not allowed. Call at most one tool per turn.",
+            "details": {
+              "phase": "main",
+              "turn": 20,
+              "tool_call_count": 2,
+              "tool_call_index": 2,
+              "tool_names": [
+                "Zoom_In_Tool",
+                "Zoom_In_Tool"
+              ]
+            }
+          }
+        }
+      ],
+      "api": {
+        "requests": 22,
+        "attempts": 47,
+        "seconds": 860.8904,
+        "http_seconds": 599.5894,
+        "retry_wait_seconds": 261.301
+      },
+      "http_status_counts": {
+        "503": 25,
+        "200": 21,
+        "transport_error": 1
+      },
+      "prompt_tokens": 661790,
+      "cached_prompt_tokens": 597504,
+      "completion_tokens": 5758,
+      "reasoning_tokens": 4281,
+      "error": "Task rollout time budget exhausted",
+      "final_screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-long-horizon-kimi-baseline-v1/libreoffice_calc/libreoffice_calc_T2/0017.png",
+      "trajectory_sha256": "e33952867a625e0fd73f5257d62053c1f18c660e12a0a43675a37bfbeca05768"
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T3",
+      "status": "budget_exhausted",
+      "score": 1.0,
+      "category": "success_at_deadline",
+      "seconds": 931.14,
+      "steps": 19,
+      "turns": 20,
+      "empty_turns": [],
+      "no_action_turns": [],
+      "tool_errors": [
+        {
+          "turn": 6,
+          "tool": "Desktop_Action",
+          "error": {
+            "code": "invalid_tool_arguments",
+            "message": "Use only pyautogui calls with literal arguments and time.sleep"
+          }
+        }
+      ],
+      "api": {
+        "requests": 21,
+        "attempts": 39,
+        "seconds": 817.9176,
+        "http_seconds": 612.9805,
+        "retry_wait_seconds": 204.937
+      },
+      "http_status_counts": {
+        "200": 20,
+        "503": 18,
+        "transport_error": 1
+      },
+      "prompt_tokens": 666491,
+      "cached_prompt_tokens": 591360,
+      "completion_tokens": 7322,
+      "reasoning_tokens": 5726,
+      "error": "Task rollout time budget exhausted",
+      "final_screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-long-horizon-kimi-baseline-v1/libreoffice_calc/libreoffice_calc_T3/0019.png",
+      "trajectory_sha256": "702c2cbd7dffd2b2b68a43ce223b71e8a7011e7502fdfdbca554a01f8d3248a7"
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T4",
+      "status": "budget_exhausted",
+      "score": 0.0,
+      "category": "deadline_failure",
+      "seconds": 927.78,
+      "steps": 0,
+      "turns": 6,
+      "empty_turns": [
+        1,
+        2,
+        6
+      ],
+      "no_action_turns": [
+        1,
+        2,
+        3,
+        6
+      ],
+      "tool_errors": [
+        {
+          "turn": 4,
+          "tool": "Zoom_In_Tool",
+          "error": {
+            "code": "tool_execution_error",
+            "message": "padding must be at least 50"
+          }
+        }
+      ],
+      "api": {
+        "requests": 7,
+        "attempts": 10,
+        "seconds": 903.1032,
+        "http_seconds": 890.7007,
+        "retry_wait_seconds": 12.4025
+      },
+      "http_status_counts": {
+        "503": 3,
+        "200": 6,
+        "transport_error": 1
+      },
+      "prompt_tokens": 23022,
+      "cached_prompt_tokens": 6656,
+      "completion_tokens": 16464,
+      "reasoning_tokens": 16396,
+      "error": "Task rollout time budget exhausted",
+      "final_screenshot": "runs/osexpert-long-horizon-kimi-baseline-v1/libreoffice_calc/libreoffice_calc_T4/0000.png",
+      "trajectory_sha256": "d06f3ba060d36bc42cf7f9d5476f1311d02b49c4f441dab8a3c5ca0cc2297f78"
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T5",
+      "status": "budget_exhausted",
+      "score": 1.0,
+      "category": "success_at_deadline",
+      "seconds": 938.06,
+      "steps": 16,
+      "turns": 23,
+      "empty_turns": [],
+      "no_action_turns": [],
+      "tool_errors": [
+        {
+          "turn": 1,
+          "tool": "Desktop_Action",
+          "error": {
+            "code": "invalid_tool_arguments",
+            "message": "unterminated string literal (detected at line 1) (<unknown>, line 1)"
+          }
+        },
+        {
+          "turn": 2,
+          "tool": "Desktop_Action",
+          "error": {
+            "code": "invalid_tool_arguments",
+            "message": "invalid syntax (<unknown>, line 1)"
+          }
+        },
+        {
+          "turn": 3,
+          "tool": "Desktop_Action",
+          "error": {
+            "code": "invalid_tool_arguments",
+            "message": "Use only pyautogui calls with literal arguments and time.sleep"
+          }
+        },
+        {
+          "turn": 4,
+          "tool": "Desktop_Action",
+          "error": {
+            "code": "invalid_tool_arguments",
+            "message": "invalid syntax (<unknown>, line 1)"
+          }
+        },
+        {
+          "turn": 20,
+          "tool": "Zoom_In_Tool",
+          "error": {
+            "code": "tool_execution_error",
+            "message": "padding must be at least 50"
+          }
+        }
+      ],
+      "api": {
+        "requests": 24,
+        "attempts": 26,
+        "seconds": 826.0173,
+        "http_seconds": 809.6561,
+        "retry_wait_seconds": 16.3612
+      },
+      "http_status_counts": {
+        "200": 23,
+        "503": 2,
+        "transport_error": 1
+      },
+      "prompt_tokens": 736495,
+      "cached_prompt_tokens": 673280,
+      "completion_tokens": 11113,
+      "reasoning_tokens": 9617,
+      "error": "Task rollout time budget exhausted",
+      "final_screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-long-horizon-kimi-baseline-v1/libreoffice_calc/libreoffice_calc_T5/0016.png",
+      "trajectory_sha256": "793ba078486c81e72644f1e74c728d7015e2f1d7fa6059bc38968c45b971c13e"
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T6",
+      "status": "completed",
+      "score": 0.0,
+      "category": "completed_native_zero",
+      "seconds": 879.53,
+      "steps": 30,
+      "turns": 32,
+      "empty_turns": [],
+      "no_action_turns": [],
+      "tool_errors": [],
+      "api": {
+        "requests": 32,
+        "attempts": 37,
+        "seconds": 734.3327,
+        "http_seconds": 714.4002,
+        "retry_wait_seconds": 19.9325
+      },
+      "http_status_counts": {
+        "200": 32,
+        "503": 5
+      },
+      "prompt_tokens": 1720418,
+      "cached_prompt_tokens": 1610752,
+      "completion_tokens": 7672,
+      "reasoning_tokens": 5650,
+      "error": null,
+      "final_screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-long-horizon-kimi-baseline-v1/libreoffice_calc/libreoffice_calc_T6/0030.png",
+      "trajectory_sha256": "2fb222380b335d8998e3bcc4c8c7c46a909e5686f987cd0968411d11bf39d757"
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T7",
+      "status": "completed",
+      "score": 1.0,
+      "category": "success",
+      "seconds": 606.88,
+      "steps": 13,
+      "turns": 14,
+      "empty_turns": [],
+      "no_action_turns": [],
+      "tool_errors": [],
+      "api": {
+        "requests": 14,
+        "attempts": 15,
+        "seconds": 522.872,
+        "http_seconds": 519.6833,
+        "retry_wait_seconds": 3.1887
+      },
+      "http_status_counts": {
+        "200": 14,
+        "503": 1
+      },
+      "prompt_tokens": 404236,
+      "cached_prompt_tokens": 353280,
+      "completion_tokens": 12314,
+      "reasoning_tokens": 10027,
+      "error": null,
+      "final_screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-long-horizon-kimi-baseline-v1/libreoffice_calc/libreoffice_calc_T7/0013.png",
+      "trajectory_sha256": "ba3357d6d061a891537ba36e9a2513a281db01727b0dd828048a8cb404076f99"
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T8",
+      "status": "budget_exhausted",
+      "score": 0.0,
+      "category": "deadline_failure",
+      "seconds": 936.71,
+      "steps": 11,
+      "turns": 15,
+      "empty_turns": [
+        7
+      ],
+      "no_action_turns": [
+        7
+      ],
+      "tool_errors": [
+        {
+          "turn": 15,
+          "tool": "Zoom_In_Tool",
+          "error": {
+            "code": "tool_execution_error",
+            "message": "padding must be at least 50"
+          }
+        }
+      ],
+      "api": {
+        "requests": 16,
+        "attempts": 17,
+        "seconds": 847.6027,
+        "http_seconds": 838.4065,
+        "retry_wait_seconds": 9.1962
+      },
+      "http_status_counts": {
+        "200": 15,
+        "503": 1,
+        "transport_error": 1
+      },
+      "prompt_tokens": 423383,
+      "cached_prompt_tokens": 381952,
+      "completion_tokens": 22089,
+      "reasoning_tokens": 20035,
+      "error": "Task rollout time budget exhausted",
+      "final_screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-long-horizon-kimi-baseline-v1/libreoffice_calc/libreoffice_calc_T8/0011.png",
+      "trajectory_sha256": "3d8ef514d42ec72f519c31b7577ad17e9921b8b667b883e9d3a3c70161804c31"
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T9",
+      "status": "completed",
+      "score": 0.0,
+      "category": "completed_native_zero",
+      "seconds": 354.22,
+      "steps": 9,
+      "turns": 10,
+      "empty_turns": [],
+      "no_action_turns": [],
+      "tool_errors": [],
+      "api": {
+        "requests": 10,
+        "attempts": 10,
+        "seconds": 292.8003,
+        "http_seconds": 292.7555,
+        "retry_wait_seconds": 0.0449
+      },
+      "http_status_counts": {
+        "200": 10
+      },
+      "prompt_tokens": 210230,
+      "cached_prompt_tokens": 177664,
+      "completion_tokens": 6252,
+      "reasoning_tokens": 5735,
+      "error": null,
+      "final_screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-long-horizon-kimi-baseline-v1/libreoffice_calc/libreoffice_calc_T9/0009.png",
+      "trajectory_sha256": "8bc6ccd734f35ba9e3b51a38bb83fceb0df2fb66bf0fdfde4ee799223f74da15"
+    },
+    {
+      "task": "libreoffice_impress/libreoffice_impress_T1",
+      "status": "budget_exhausted",
+      "score": 1.0,
+      "category": "success_at_deadline",
+      "seconds": 934.04,
+      "steps": 26,
+      "turns": 27,
+      "empty_turns": [
+        7
+      ],
+      "no_action_turns": [
+        7
+      ],
+      "tool_errors": [],
+      "api": {
+        "requests": 28,
+        "attempts": 28,
+        "seconds": 778.1157,
+        "http_seconds": 774.3653,
+        "retry_wait_seconds": 3.7504
+      },
+      "http_status_counts": {
+        "200": 27,
+        "transport_error": 1
+      },
+      "prompt_tokens": 1248403,
+      "cached_prompt_tokens": 1162752,
+      "completion_tokens": 14150,
+      "reasoning_tokens": 12319,
+      "error": "Task rollout time budget exhausted",
+      "final_screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-long-horizon-kimi-baseline-v1/libreoffice_impress/libreoffice_impress_T1/0026.png",
+      "trajectory_sha256": "34fc8f8d30c9f0a384c848c4ef6d3df23966e83fa1a11b7096e10e3e7c5e54ea"
+    },
+    {
+      "task": "libreoffice_impress/libreoffice_impress_T2",
+      "status": "budget_exhausted",
+      "score": 0.0,
+      "category": "deadline_failure",
+      "seconds": 932.49,
+      "steps": 26,
+      "turns": 35,
+      "empty_turns": [],
+      "no_action_turns": [],
+      "tool_errors": [
+        {
+          "turn": 2,
+          "tool": "Zoom_In_Tool",
+          "error": {
+            "code": "tool_execution_error",
+            "message": "padding must be at least 50"
+          }
+        },
+        {
+          "turn": 13,
+          "tool": "Desktop_Action",
+          "error": {
+            "code": "invalid_tool_arguments",
+            "message": "Use only pyautogui calls with literal arguments and time.sleep"
+          }
+        },
+        {
+          "turn": 14,
+          "tool": "Desktop_Action",
+          "error": {
+            "code": "invalid_tool_arguments",
+            "message": "Use only pyautogui calls with literal arguments and time.sleep"
+          }
+        },
+        {
+          "turn": 15,
+          "tool": "Desktop_Action",
+          "error": {
+            "code": "invalid_tool_arguments",
+            "message": "Use only pyautogui calls with literal arguments and time.sleep"
+          }
+        }
+      ],
+      "api": {
+        "requests": 36,
+        "attempts": 36,
+        "seconds": 825.8398,
+        "http_seconds": 819.4756,
+        "retry_wait_seconds": 6.3642
+      },
+      "http_status_counts": {
+        "200": 35,
+        "transport_error": 1
+      },
+      "prompt_tokens": 1668196,
+      "cached_prompt_tokens": 1567744,
+      "completion_tokens": 13111,
+      "reasoning_tokens": 10941,
+      "error": "Task rollout time budget exhausted",
+      "final_screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-long-horizon-kimi-baseline-v1/libreoffice_impress/libreoffice_impress_T2/0026.png",
+      "trajectory_sha256": "c808a7ca540603c9ab18f7a8327687ad051f8db30833dc3dcda4a63627a8999d"
+    },
+    {
+      "task": "libreoffice_impress/libreoffice_impress_T3",
+      "status": "completed",
+      "score": 1.0,
+      "category": "success",
+      "seconds": 799.66,
+      "steps": 22,
+      "turns": 32,
+      "empty_turns": [],
+      "no_action_turns": [],
+      "tool_errors": [
+        {
+          "turn": 1,
+          "tool": "Desktop_Action",
+          "error": {
+            "code": "invalid_tool_arguments",
+            "message": "Use only pyautogui calls with literal arguments and time.sleep"
+          }
+        },
+        {
+          "turn": 14,
+          "tool": "Desktop_Action",
+          "error": {
+            "code": "invalid_tool_arguments",
+            "message": "Use only pyautogui calls with literal arguments and time.sleep"
+          }
+        }
+      ],
+      "api": {
+        "requests": 32,
+        "attempts": 32,
+        "seconds": 686.2326,
+        "http_seconds": 686.0903,
+        "retry_wait_seconds": 0.1423
+      },
+      "http_status_counts": {
+        "200": 32
+      },
+      "prompt_tokens": 1465302,
+      "cached_prompt_tokens": 1379328,
+      "completion_tokens": 11659,
+      "reasoning_tokens": 9714,
+      "error": null,
+      "final_screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-long-horizon-kimi-baseline-v1/libreoffice_impress/libreoffice_impress_T3/0022.png",
+      "trajectory_sha256": "abd3fefb3d70e4201e5b7234f70a883c1f8443bec7c7295c8c37d38e6b37a707"
+    },
+    {
+      "task": "libreoffice_impress/libreoffice_impress_T4",
+      "status": "budget_exhausted",
+      "score": 1.0,
+      "category": "success_at_deadline",
+      "seconds": 930.91,
+      "steps": 34,
+      "turns": 39,
+      "empty_turns": [],
+      "no_action_turns": [],
+      "tool_errors": [
+        {
+          "turn": 1,
+          "tool": "Desktop_Action",
+          "error": {
+            "code": "invalid_tool_arguments",
+            "message": "Use only pyautogui calls with literal arguments and time.sleep"
+          }
+        },
+        {
+          "turn": 13,
+          "tool": "Desktop_Action",
+          "error": {
+            "code": "invalid_tool_arguments",
+            "message": "Use only pyautogui calls with literal arguments and time.sleep"
+          }
+        },
+        {
+          "turn": 14,
+          "tool": "Desktop_Action",
+          "error": {
+            "code": "invalid_tool_arguments",
+            "message": "Use only pyautogui calls with literal arguments and time.sleep"
+          }
+        },
+        {
+          "turn": 15,
+          "tool": "Desktop_Action",
+          "error": {
+            "code": "invalid_tool_arguments",
+            "message": "Use only pyautogui calls with literal arguments and time.sleep"
+          }
+        },
+        {
+          "turn": 16,
+          "tool": "Desktop_Action",
+          "error": {
+            "code": "invalid_tool_arguments",
+            "message": "Use only pyautogui calls with literal arguments and time.sleep"
+          }
+        }
+      ],
+      "api": {
+        "requests": 40,
+        "attempts": 43,
+        "seconds": 787.1071,
+        "http_seconds": 737.4342,
+        "retry_wait_seconds": 49.6728
+      },
+      "http_status_counts": {
+        "200": 39,
+        "503": 3,
+        "transport_error": 1
+      },
+      "prompt_tokens": 2201005,
+      "cached_prompt_tokens": 2064384,
+      "completion_tokens": 11210,
+      "reasoning_tokens": 8667,
+      "error": "Task rollout time budget exhausted",
+      "final_screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-long-horizon-kimi-baseline-v1/libreoffice_impress/libreoffice_impress_T4/0034.png",
+      "trajectory_sha256": "19c658283abc976ccf040b3eeb34673cb106f04ee207f4502d80dec9c0742a04"
+    },
+    {
+      "task": "libreoffice_impress/libreoffice_impress_T5",
+      "status": "inference_error",
+      "score": 0.0,
+      "category": "malformed_response",
+      "seconds": 486.95,
+      "steps": 11,
+      "turns": 13,
+      "empty_turns": [],
+      "no_action_turns": [],
+      "tool_errors": [
+        {
+          "turn": 5,
+          "tool": "Desktop_Action",
+          "error": {
+            "code": "invalid_tool_arguments",
+            "message": "Use only pyautogui calls with literal arguments and time.sleep"
+          }
+        },
+        {
+          "turn": 6,
+          "tool": "Desktop_Action",
+          "error": {
+            "code": "invalid_tool_arguments",
+            "message": "Use only pyautogui calls with literal arguments and time.sleep"
+          }
+        }
+      ],
+      "api": {
+        "requests": 14,
+        "attempts": 14,
+        "seconds": 414.7748,
+        "http_seconds": 413.5818,
+        "retry_wait_seconds": 1.193
+      },
+      "http_status_counts": {
+        "200": 14
+      },
+      "prompt_tokens": 255090,
+      "cached_prompt_tokens": 219648,
+      "completion_tokens": 4001,
+      "reasoning_tokens": 2756,
+      "error": "Invalid chat response payload: missing choices",
+      "final_screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-long-horizon-kimi-baseline-v1/libreoffice_impress/libreoffice_impress_T5/0011.png",
+      "trajectory_sha256": "4b828d4614284bf3f340263e88d70273db18ca73de7aee41a4635f1f5553a9df"
+    },
+    {
+      "task": "libreoffice_impress/libreoffice_impress_T6",
+      "status": "inference_error",
+      "score": 0.0,
+      "category": "api_unavailable",
+      "seconds": 117.24,
+      "steps": 0,
+      "turns": 0,
+      "empty_turns": [],
+      "no_action_turns": [],
+      "tool_errors": [],
+      "api": {
+        "requests": 1,
+        "attempts": 6,
+        "seconds": 81.858,
+        "http_seconds": 1.9614,
+        "retry_wait_seconds": 79.8966
+      },
+      "http_status_counts": {
+        "503": 6
+      },
+      "prompt_tokens": 0,
+      "cached_prompt_tokens": 0,
+      "completion_tokens": 0,
+      "reasoning_tokens": 0,
+      "error": "Model request failed: 503 all serving engines are over capacity this heartbeat generation",
+      "final_screenshot": "runs/osexpert-long-horizon-kimi-baseline-v1/libreoffice_impress/libreoffice_impress_T6/0000.png",
+      "trajectory_sha256": "d2bf898aa05d932a8eaa7ba5841ad2a3ab81d48bbf42bf16190fb5c78618cf6d"
+    },
+    {
+      "task": "libreoffice_impress/libreoffice_impress_T7",
+      "status": "budget_exhausted",
+      "score": 0.0,
+      "category": "deadline_failure",
+      "seconds": 943.13,
+      "steps": 14,
+      "turns": 19,
+      "empty_turns": [],
+      "no_action_turns": [],
+      "tool_errors": [
+        {
+          "turn": 14,
+          "tool": "Desktop_Action",
+          "error": {
+            "code": "invalid_tool_arguments",
+            "message": "Use only pyautogui calls with literal arguments and time.sleep"
+          }
+        },
+        {
+          "turn": 15,
+          "tool": "Desktop_Action",
+          "error": {
+            "code": "invalid_tool_arguments",
+            "message": "Use only pyautogui calls with literal arguments and time.sleep"
+          }
+        },
+        {
+          "turn": 16,
+          "tool": "Desktop_Action",
+          "error": {
+            "code": "invalid_tool_arguments",
+            "message": "Use only pyautogui calls with literal arguments and time.sleep"
+          }
+        },
+        {
+          "turn": 17,
+          "tool": "Desktop_Action",
+          "error": {
+            "code": "invalid_tool_arguments",
+            "message": "Use only pyautogui calls with literal arguments and time.sleep"
+          }
+        },
+        {
+          "turn": 18,
+          "tool": "Desktop_Action",
+          "error": {
+            "code": "invalid_tool_arguments",
+            "message": "Use only pyautogui calls with literal arguments and time.sleep"
+          }
+        }
+      ],
+      "api": {
+        "requests": 20,
+        "attempts": 40,
+        "seconds": 881.7258,
+        "http_seconds": 629.4228,
+        "retry_wait_seconds": 252.303
+      },
+      "http_status_counts": {
+        "200": 19,
+        "503": 20,
+        "transport_error": 1
+      },
+      "prompt_tokens": 646407,
+      "cached_prompt_tokens": 600576,
+      "completion_tokens": 8843,
+      "reasoning_tokens": 7613,
+      "error": "Task rollout time budget exhausted",
+      "final_screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-long-horizon-kimi-baseline-v1/libreoffice_impress/libreoffice_impress_T7/0014.png",
+      "trajectory_sha256": "4ffeb90439611990fc8680ac659d8f0f10f5b34bfc0e977fdccbdf25f93ce91a"
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T1",
+      "status": "completed",
+      "score": 1.0,
+      "category": "success",
+      "seconds": 530.41,
+      "steps": 17,
+      "turns": 23,
+      "empty_turns": [],
+      "no_action_turns": [],
+      "tool_errors": [],
+      "api": {
+        "requests": 23,
+        "attempts": 26,
+        "seconds": 426.0835,
+        "http_seconds": 405.4808,
+        "retry_wait_seconds": 20.6027
+      },
+      "http_status_counts": {
+        "503": 3,
+        "200": 23
+      },
+      "prompt_tokens": 834134,
+      "cached_prompt_tokens": 727552,
+      "completion_tokens": 7646,
+      "reasoning_tokens": 6227,
+      "error": null,
+      "final_screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-long-horizon-kimi-baseline-v1/libreoffice_writer/libreoffice_writer_T1/0017.png",
+      "trajectory_sha256": "21d8b253f69270a16da216edbe896389c8196d7cb41141580c56c1f87ba72fcf"
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T2",
+      "status": "setup_or_evaluation_error",
+      "score": null,
+      "category": "grading_compatibility",
+      "seconds": 929.31,
+      "steps": 22,
+      "turns": 30,
+      "empty_turns": [],
+      "no_action_turns": [],
+      "tool_errors": [],
+      "api": {
+        "requests": 31,
+        "attempts": 31,
+        "seconds": 809.9299,
+        "http_seconds": 806.7734,
+        "retry_wait_seconds": 3.1565
+      },
+      "http_status_counts": {
+        "200": 30,
+        "transport_error": 1
+      },
+      "prompt_tokens": 1452633,
+      "cached_prompt_tokens": 1374208,
+      "completion_tokens": 17245,
+      "reasoning_tokens": 15291,
+      "error": "TypeError: 'NoneType' object is not callable",
+      "final_screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-long-horizon-kimi-baseline-v1/libreoffice_writer/libreoffice_writer_T2/0022.png",
+      "trajectory_sha256": "af747b21d983efc4143af0d1fcb72af4488d53e4eec269556f1d9d5109df2e3b"
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T3",
+      "status": "setup_or_evaluation_error",
+      "score": null,
+      "category": "grading_compatibility",
+      "seconds": 927.98,
+      "steps": 19,
+      "turns": 25,
+      "empty_turns": [
+        23
+      ],
+      "no_action_turns": [
+        23
+      ],
+      "tool_errors": [
+        {
+          "turn": 1,
+          "tool": "Desktop_Action",
+          "error": {
+            "code": "invalid_tool_arguments",
+            "message": "Use only pyautogui calls with literal arguments and time.sleep"
+          }
+        },
+        {
+          "turn": 9,
+          "tool": "Zoom_In_Tool",
+          "error": {
+            "code": "tool_execution_error",
+            "message": "padding must be at least 50"
+          }
+        }
+      ],
+      "api": {
+        "requests": 26,
+        "attempts": 26,
+        "seconds": 825.5837,
+        "http_seconds": 822.2998,
+        "retry_wait_seconds": 3.2839
+      },
+      "http_status_counts": {
+        "200": 25,
+        "transport_error": 1
+      },
+      "prompt_tokens": 1026594,
+      "cached_prompt_tokens": 887296,
+      "completion_tokens": 24705,
+      "reasoning_tokens": 23574,
+      "error": "TypeError: 'NoneType' object is not callable",
+      "final_screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-long-horizon-kimi-baseline-v1/libreoffice_writer/libreoffice_writer_T3/0019.png",
+      "trajectory_sha256": "a72bde77a2beafeccf2562806b2aae5aa237dee3650a6c9f9660da97a373ff75"
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T4",
+      "status": "completed",
+      "score": 1.0,
+      "category": "success",
+      "seconds": 677.01,
+      "steps": 24,
+      "turns": 29,
+      "empty_turns": [],
+      "no_action_turns": [],
+      "tool_errors": [
+        {
+          "turn": 1,
+          "tool": "Desktop_Action",
+          "error": {
+            "code": "invalid_tool_arguments",
+            "message": "Use only pyautogui calls with literal arguments and time.sleep"
+          }
+        },
+        {
+          "turn": 12,
+          "tool": "Desktop_Action",
+          "error": {
+            "code": "invalid_tool_arguments",
+            "message": "Use only pyautogui calls with literal arguments and time.sleep"
+          }
+        }
+      ],
+      "api": {
+        "requests": 29,
+        "attempts": 29,
+        "seconds": 520.6235,
+        "http_seconds": 520.4878,
+        "retry_wait_seconds": 0.1357
+      },
+      "http_status_counts": {
+        "200": 29
+      },
+      "prompt_tokens": 1345165,
+      "cached_prompt_tokens": 1261056,
+      "completion_tokens": 12957,
+      "reasoning_tokens": 10842,
+      "error": null,
+      "final_screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-long-horizon-kimi-baseline-v1/libreoffice_writer/libreoffice_writer_T4/0024.png",
+      "trajectory_sha256": "90b2e285d749645043efd39de19f64f2e22ae70bcd79c5f43070332f94f90eb2"
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T5",
+      "status": "budget_exhausted",
+      "score": 0.0,
+      "category": "deadline_failure",
+      "seconds": 939.24,
+      "steps": 31,
+      "turns": 32,
+      "empty_turns": [],
+      "no_action_turns": [],
+      "tool_errors": [
+        {
+          "turn": 1,
+          "tool": "Desktop_Action",
+          "error": {
+            "code": "invalid_tool_arguments",
+            "message": "Use only pyautogui calls with literal arguments and time.sleep"
+          }
+        }
+      ],
+      "api": {
+        "requests": 33,
+        "attempts": 33,
+        "seconds": 801.2474,
+        "http_seconds": 798.767,
+        "retry_wait_seconds": 2.4804
+      },
+      "http_status_counts": {
+        "200": 32,
+        "transport_error": 1
+      },
+      "prompt_tokens": 1894295,
+      "cached_prompt_tokens": 1790464,
+      "completion_tokens": 21586,
+      "reasoning_tokens": 19712,
+      "error": "Task rollout time budget exhausted",
+      "final_screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-long-horizon-kimi-baseline-v1/libreoffice_writer/libreoffice_writer_T5/0031.png",
+      "trajectory_sha256": "cd1e40f4abdb2ff880ff6e1e86f91087fb9a35bcd6ae9a349cbaf6456e3ef2ab"
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T6",
+      "status": "budget_exhausted",
+      "score": 1.0,
+      "category": "success_at_deadline",
+      "seconds": 929.8,
+      "steps": 28,
+      "turns": 34,
+      "empty_turns": [
+        1
+      ],
+      "no_action_turns": [
+        1
+      ],
+      "tool_errors": [
+        {
+          "turn": 2,
+          "tool": "Desktop_Action",
+          "error": {
+            "code": "invalid_tool_arguments",
+            "message": "Use only pyautogui calls with literal arguments and time.sleep"
+          }
+        },
+        {
+          "turn": 25,
+          "tool": "Desktop_Action",
+          "error": {
+            "code": "invalid_tool_arguments",
+            "message": "Use only pyautogui calls with literal arguments and time.sleep"
+          }
+        }
+      ],
+      "api": {
+        "requests": 35,
+        "attempts": 35,
+        "seconds": 789.9395,
+        "http_seconds": 786.608,
+        "retry_wait_seconds": 3.3314
+      },
+      "http_status_counts": {
+        "200": 34,
+        "transport_error": 1
+      },
+      "prompt_tokens": 1809079,
+      "cached_prompt_tokens": 1684480,
+      "completion_tokens": 19240,
+      "reasoning_tokens": 17165,
+      "error": "Task rollout time budget exhausted",
+      "final_screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-long-horizon-kimi-baseline-v1/libreoffice_writer/libreoffice_writer_T6/0028.png",
+      "trajectory_sha256": "641166fdfc6d73e59145c3ab4051993c1499cb195b018a44a55e4e3f0d384e9d"
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T7",
+      "status": "setup_or_evaluation_error",
+      "score": null,
+      "category": "setup_path",
+      "seconds": 21.6,
+      "steps": 0,
+      "turns": 0,
+      "empty_turns": [],
+      "no_action_turns": [],
+      "tool_errors": [],
+      "api": {},
+      "http_status_counts": {},
+      "prompt_tokens": 0,
+      "cached_prompt_tokens": 0,
+      "completion_tokens": 0,
+      "reasoning_tokens": 0,
+      "error": "Exception: Setup step 3 failed: _open_setup - Failed to open file '/home/user/Desktop/presentation_instruction_2023_Feb.docx'. An error occurred while trying to send the request or the server responded with an error: 404 Client Error: NOT FOUND for url: http://localhost:5000/setup/open_file",
+      "final_screenshot": "runs/osexpert-long-horizon-kimi-baseline-v1/libreoffice_writer/libreoffice_writer_T7/0000.png",
+      "trajectory_sha256": null
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T8",
+      "status": "budget_exhausted",
+      "score": 1.0,
+      "category": "success_at_deadline",
+      "seconds": 910.86,
+      "steps": 28,
+      "turns": 32,
+      "empty_turns": [],
+      "no_action_turns": [],
+      "tool_errors": [],
+      "api": {
+        "requests": 33,
+        "attempts": 33,
+        "seconds": 792.4659,
+        "http_seconds": 788.7757,
+        "retry_wait_seconds": 3.6902
+      },
+      "http_status_counts": {
+        "200": 32,
+        "transport_error": 1
+      },
+      "prompt_tokens": 1865478,
+      "cached_prompt_tokens": 1761792,
+      "completion_tokens": 18946,
+      "reasoning_tokens": 17138,
+      "error": "Task rollout time budget exhausted",
+      "final_screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-long-horizon-kimi-baseline-v1/libreoffice_writer/libreoffice_writer_T8/0028.png",
+      "trajectory_sha256": "98c74dac8be26492e0be58cb3849622728b2dee9df9a0bea60b29b2ab628ebd4"
+    }
+  ],
+  "categories": {
+    "api_unavailable": 5,
+    "success": 5,
+    "missing_grader": 2,
+    "deadline_failure": 6,
+    "success_at_deadline": 6,
+    "completed_native_zero": 2,
+    "malformed_response": 1,
+    "grading_compatibility": 2,
+    "setup_path": 1
+  },
+  "tool_error_counts": {
+    "Use only pyautogui calls with literal arguments and time.sleep": 29,
+    "Multiple tool calls in one assistant message are not allowed. Call at most one tool per turn.": 2,
+    "padding must be at least 50": 5,
+    "unterminated string literal (detected at line 1) (<unknown>, line 1)": 1,
+    "invalid syntax (<unknown>, line 1)": 2
+  },
+  "http_status_counts": {
+    "503": 137,
+    "200": 544,
+    "transport_error": 14
+  },
+  "valid_evaluations": 19,
+  "successes": 11,
+  "tokens": {
+    "prompt_tokens": 23038849,
+    "cached_prompt_tokens": 21212672,
+    "completion_tokens": 287924,
+    "reasoning_tokens": 251038
+  },
+  "empty_turn_count": 7,
+  "no_action_turn_count": 8,
+  "app_summary": {
+    "gimp": {
+      "defined": 6,
+      "valid": 1,
+      "passed": 1,
+      "wall_minutes": 25.91,
+      "median_steps": 3.0
+    },
+    "libreoffice_calc": {
+      "defined": 9,
+      "valid": 8,
+      "passed": 3,
+      "wall_minutes": 115.93,
+      "median_steps": 13
+    },
+    "libreoffice_impress": {
+      "defined": 7,
+      "valid": 5,
+      "passed": 3,
+      "wall_minutes": 85.74,
+      "median_steps": 22
+    },
+    "libreoffice_writer": {
+      "defined": 8,
+      "valid": 5,
+      "passed": 4,
+      "wall_minutes": 97.77,
+      "median_steps": 23.0
+    }
+  }
+}

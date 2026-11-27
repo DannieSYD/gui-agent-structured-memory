@@ -1,0 +1,1170 @@
+{
+  "task": "libreoffice_writer/libreoffice_writer_T2",
+  "model_turn_cap": 75,
+  "source_title": "Guidelines on drawing up a Constitution",
+  "comparison": [
+    {
+      "arm": "bare-sol",
+      "score": 1.0,
+      "status": "completed",
+      "turns": 15,
+      "task_memory_turns": 0,
+      "task_memory_ops": {},
+      "input_tokens": 315895,
+      "output_tokens": 784,
+      "cost_usd": 0.1326062,
+      "unknown_usage_attempts": 0,
+      "wall_seconds": 108.896,
+      "model_stop_reason": "no_computer_call",
+      "http_statuses": {
+        "200": 15
+      },
+      "tool_preflight_rejections": 0,
+      "ready_goal_rejections": 0,
+      "writer_navigation_checks": {},
+      "inline_binding_requests": [],
+      "direct_capture_verification_requests": [],
+      "direct_capture_verification_results": {},
+      "components": [
+        {
+          "function": "has_page_numbers_in_footers",
+          "score": 1.0
+        },
+        {
+          "function": "compare_font_names",
+          "score": 1.0
+        },
+        {
+          "function": "is_first_line_centered",
+          "score": 1.0
+        }
+      ],
+      "docx": {
+        "artifact": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-full-v1/bare-sol/cache/osexpert_libreoffice_writer_libreoffice_writer_T2/Constitution_Template_With_Guidelines.docx",
+        "present": true,
+        "title": "Guidelines on drawing up a Constitution",
+        "title_fields": [],
+        "title_page_fields": 0,
+        "body_page_fields": 0,
+        "sections": [
+          {
+            "title_page": true,
+            "footers": {
+              "even": {
+                "file": "word/footer1.xml",
+                "text": "",
+                "page_fields": 0,
+                "alignment": [
+                  "left"
+                ]
+              },
+              "default": {
+                "file": "word/footer2.xml",
+                "text": "2",
+                "page_fields": 1,
+                "alignment": [
+                  "left"
+                ]
+              },
+              "first": {
+                "file": "word/footer3.xml",
+                "text": "1",
+                "page_fields": 1,
+                "alignment": [
+                  "left"
+                ]
+              }
+            }
+          }
+        ],
+        "title_matches_input": true,
+        "first_and_default_footers_numbered_left": true
+      }
+    },
+    {
+      "arm": "v7.2-nav",
+      "score": 1.0,
+      "status": "completed",
+      "turns": 71,
+      "task_memory_turns": 32,
+      "task_memory_ops": {
+        "decompose": 1,
+        "bind_target": 11,
+        "verify": 10,
+        "recall": 6,
+        "inspect": 2,
+        "recover": 2
+      },
+      "input_tokens": 785713,
+      "output_tokens": 9459,
+      "cost_usd": 1.369462,
+      "unknown_usage_attempts": 0,
+      "wall_seconds": 439.034,
+      "model_stop_reason": "budget_limit",
+      "http_statuses": {
+        "200": 71
+      },
+      "tool_preflight_rejections": 10,
+      "ready_goal_rejections": 0,
+      "writer_navigation_checks": {},
+      "inline_binding_requests": [],
+      "direct_capture_verification_requests": [
+        12,
+        42,
+        44
+      ],
+      "direct_capture_verification_results": {
+        "12": [
+          {
+            "ok": false,
+            "assessment": null,
+            "error": {
+              "code": "evidence_setup_rejected",
+              "message": "Unknown exact reference or missing prerequisite: 'tool_generated_image_4'",
+              "details": {
+                "evidence_recovery": [
+                  {
+                    "requirement_id": "goal",
+                    "reason_code": "semantic_assessment",
+                    "original_reason": "Unknown exact reference or missing prerequisite: 'tool_generated_image_4'",
+                    "need": "The model has not supplied a full supported visual assessment. Inspect the actual original-scope evidence; keep only these specific unsupported requirements unverified.",
+                    "next_operations": [
+                      {
+                        "tool": "Task_Memory",
+                        "arguments": {
+                          "op": "recall",
+                          "refs": [
+                            {
+                              "kind": "image",
+                              "source_image_id": "tool_generated_image_4",
+                              "coords": [
+                                680,
+                                373,
+                                1280,
+                                417
+                              ],
+                              "padding": 0
+                            }
+                          ]
+                        },
+                        "missing_information": [
+                          "Current complete fixed view heading/goal/main"
+                        ]
+                      }
+                    ],
+                    "status": "needs_new_evidence_or_method",
+                    "same_material_retry_allowed": false
+                  }
+                ],
+                "valid_boundary_guard": true,
+                "graph_committed": true,
+                "operation_applied": false,
+                "environment_action_executed": false,
+                "claim_verified": false,
+                "task_facts_unchanged": false
+              }
+            }
+          }
+        ],
+        "42": [
+          {
+            "ok": false,
+            "assessment": null,
+            "error": {
+              "code": "evidence_setup_rejected",
+              "message": "Unknown exact reference or missing prerequisite: 'tool_generated_image_31'",
+              "details": {
+                "evidence_recovery": [
+                  {
+                    "requirement_id": "goal",
+                    "reason_code": "semantic_assessment",
+                    "original_reason": "Unknown exact reference or missing prerequisite: 'tool_generated_image_31'",
+                    "need": "The model has not supplied a full supported visual assessment. Inspect the actual original-scope evidence; keep only these specific unsupported requirements unverified.",
+                    "next_operations": [
+                      {
+                        "tool": "Desktop_Action",
+                        "arguments": {
+                          "steps": [
+                            {
+                              "op": "wait",
+                              "seconds": 0.2
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "status": "needs_new_evidence_or_method",
+                    "same_material_retry_allowed": false
+                  }
+                ],
+                "valid_boundary_guard": true,
+                "graph_committed": true,
+                "operation_applied": false,
+                "environment_action_executed": false,
+                "claim_verified": false,
+                "task_facts_unchanged": false
+              }
+            }
+          }
+        ],
+        "44": [
+          {
+            "ok": false,
+            "assessment": null,
+            "error": {
+              "code": "evidence_setup_rejected",
+              "message": "Unknown exact reference or missing prerequisite: 'tool_generated_image_32'",
+              "details": {
+                "evidence_recovery": [
+                  {
+                    "requirement_id": "goal",
+                    "reason_code": "semantic_assessment",
+                    "original_reason": "Unknown exact reference or missing prerequisite: 'tool_generated_image_32'",
+                    "need": "The model has not supplied a full supported visual assessment. Inspect the actual original-scope evidence; keep only these specific unsupported requirements unverified.",
+                    "next_operations": [
+                      {
+                        "tool": "Desktop_Action",
+                        "arguments": {
+                          "steps": [
+                            {
+                              "op": "wait",
+                              "seconds": 0.2
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "status": "needs_new_evidence_or_method",
+                    "same_material_retry_allowed": false
+                  }
+                ],
+                "valid_boundary_guard": true,
+                "graph_committed": true,
+                "operation_applied": false,
+                "environment_action_executed": false,
+                "claim_verified": false,
+                "task_facts_unchanged": false
+              }
+            }
+          }
+        ]
+      },
+      "components": [
+        {
+          "function": "has_page_numbers_in_footers",
+          "score": 1.0
+        },
+        {
+          "function": "compare_font_names",
+          "score": 1.0
+        },
+        {
+          "function": "is_first_line_centered",
+          "score": 1.0
+        }
+      ],
+      "docx": {
+        "artifact": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-nav-writer-t2-v1/cache/osexpert_libreoffice_writer_libreoffice_writer_T2/Constitution_Template_With_Guidelines.docx",
+        "present": true,
+        "title": "Guidelines on drawing1 up a Constitution",
+        "title_fields": [
+          "PAGE"
+        ],
+        "title_page_fields": 1,
+        "body_page_fields": 1,
+        "sections": [
+          {
+            "title_page": true,
+            "footers": {
+              "even": {
+                "file": "word/footer1.xml",
+                "text": "",
+                "page_fields": 0,
+                "alignment": [
+                  "left"
+                ]
+              },
+              "default": {
+                "file": "word/footer2.xml",
+                "text": "2",
+                "page_fields": 1,
+                "alignment": [
+                  "left"
+                ]
+              },
+              "first": {
+                "file": "word/footer3.xml",
+                "text": "1",
+                "page_fields": 1,
+                "alignment": [
+                  "left"
+                ]
+              }
+            }
+          }
+        ],
+        "title_matches_input": false,
+        "first_and_default_footers_numbered_left": true
+      }
+    },
+    {
+      "arm": "v7.2-evidence",
+      "score": 0.0,
+      "status": "completed",
+      "turns": 72,
+      "task_memory_turns": 13,
+      "task_memory_ops": {
+        "decompose": 1,
+        "verify": 8,
+        "inspect": 1,
+        "recall": 1,
+        "recover": 2
+      },
+      "input_tokens": 882663,
+      "output_tokens": 8444,
+      "cost_usd": 1.5323687,
+      "unknown_usage_attempts": 0,
+      "wall_seconds": 489.373,
+      "model_stop_reason": "budget_limit",
+      "http_statuses": {
+        "200": 72
+      },
+      "tool_preflight_rejections": 13,
+      "ready_goal_rejections": 7,
+      "writer_navigation_checks": {},
+      "inline_binding_requests": [
+        4,
+        7,
+        8,
+        13,
+        15
+      ],
+      "direct_capture_verification_requests": [
+        4,
+        7,
+        8,
+        13,
+        15,
+        34,
+        42,
+        50,
+        70
+      ],
+      "direct_capture_verification_results": {
+        "4": [
+          {
+            "ok": true,
+            "assessment": {
+              "operation_ok": true,
+              "assessed_requirements": {
+                "goal": true
+              },
+              "node_complete": true,
+              "remaining": {
+                "own_requirements": [],
+                "unconfirmed_children": [],
+                "unconfirmed_dependencies": [],
+                "root_coverage_review_needed": false,
+                "execution_uncertainty": false,
+                "already_supported_requirements": [
+                  "goal"
+                ]
+              }
+            },
+            "error": null
+          }
+        ],
+        "7": [
+          {
+            "ok": false,
+            "assessment": null,
+            "error": {
+              "code": "graph_consistency_rejected",
+              "message": "binding.requirement_id: binding.requirement_id: inline binding requires an existing visual requirement; NOT EXECUTED. Environment and goal/claim facts unchanged.",
+              "details": {
+                "field": "binding.requirement_id",
+                "environment_action_executed": false,
+                "environment_unchanged": true,
+                "task_facts_unchanged": true,
+                "graph_committed": false,
+                "audit_observations_retained": true
+              }
+            }
+          }
+        ],
+        "8": [
+          {
+            "ok": true,
+            "assessment": {
+              "operation_ok": true,
+              "assessed_requirements": {
+                "goal": true
+              },
+              "node_complete": true,
+              "remaining": {
+                "own_requirements": [],
+                "unconfirmed_children": [],
+                "unconfirmed_dependencies": [],
+                "root_coverage_review_needed": false,
+                "execution_uncertainty": false,
+                "already_supported_requirements": [
+                  "goal"
+                ]
+              }
+            },
+            "error": null
+          }
+        ],
+        "13": [
+          {
+            "ok": false,
+            "assessment": null,
+            "error": {
+              "code": "graph_consistency_rejected",
+              "message": "binding.requirement_id: binding.requirement_id: inline binding requires an existing visual requirement; NOT EXECUTED. Environment and goal/claim facts unchanged.",
+              "details": {
+                "field": "binding.requirement_id",
+                "environment_action_executed": false,
+                "environment_unchanged": true,
+                "task_facts_unchanged": true,
+                "graph_committed": false,
+                "audit_observations_retained": true
+              }
+            }
+          }
+        ],
+        "15": [
+          {
+            "ok": true,
+            "assessment": {
+              "operation_ok": true,
+              "assessed_requirements": {
+                "goal": true
+              },
+              "node_complete": true,
+              "remaining": {
+                "own_requirements": [],
+                "unconfirmed_children": [],
+                "unconfirmed_dependencies": [],
+                "root_coverage_review_needed": false,
+                "execution_uncertainty": false,
+                "already_supported_requirements": [
+                  "goal"
+                ]
+              }
+            },
+            "error": null
+          }
+        ],
+        "34": [
+          {
+            "ok": true,
+            "assessment": {
+              "operation_ok": true,
+              "assessed_requirements": {
+                "goal": false
+              },
+              "node_complete": false,
+              "remaining": {
+                "own_requirements": [
+                  {
+                    "requirement_id": "goal",
+                    "expectation": "Remove page field accidentally inserted at heading",
+                    "scope": [
+                      "doc.footers",
+                      "doc.heading"
+                    ],
+                    "reason": [
+                      "fixed target has unobserved area; broader labels/repeated crops cannot cover it",
+                      "not every original required view has sufficient evidence"
+                    ]
+                  }
+                ],
+                "unconfirmed_children": [],
+                "unconfirmed_dependencies": [],
+                "root_coverage_review_needed": false,
+                "execution_uncertainty": false,
+                "already_supported_requirements": []
+              }
+            },
+            "error": null
+          }
+        ],
+        "42": [
+          {
+            "ok": true,
+            "assessment": {
+              "operation_ok": true,
+              "assessed_requirements": {
+                "goal": true
+              },
+              "node_complete": true,
+              "remaining": {
+                "own_requirements": [],
+                "unconfirmed_children": [],
+                "unconfirmed_dependencies": [],
+                "root_coverage_review_needed": false,
+                "execution_uncertainty": false,
+                "already_supported_requirements": [
+                  "goal"
+                ]
+              }
+            },
+            "error": null
+          }
+        ],
+        "50": [
+          {
+            "ok": true,
+            "assessment": {
+              "operation_ok": true,
+              "assessed_requirements": {
+                "goal": false
+              },
+              "node_complete": false,
+              "remaining": {
+                "own_requirements": [
+                  {
+                    "requirement_id": "goal",
+                    "expectation": "Remove page field accidentally inserted at heading",
+                    "scope": [
+                      "doc.footers",
+                      "doc.heading"
+                    ],
+                    "reason": [
+                      "Context anchor is absent in this captured view; observe the intended view again",
+                      "not every original required view has sufficient evidence"
+                    ]
+                  }
+                ],
+                "unconfirmed_children": [],
+                "unconfirmed_dependencies": [],
+                "root_coverage_review_needed": false,
+                "execution_uncertainty": false,
+                "already_supported_requirements": []
+              }
+            },
+            "error": null
+          }
+        ],
+        "70": [
+          {
+            "ok": true,
+            "assessment": {
+              "operation_ok": true,
+              "assessed_requirements": {
+                "goal": false
+              },
+              "node_complete": false,
+              "remaining": {
+                "own_requirements": [
+                  {
+                    "requirement_id": "goal",
+                    "expectation": "Remove page field accidentally inserted at heading",
+                    "scope": [
+                      "doc.footers",
+                      "doc.heading"
+                    ],
+                    "reason": [
+                      "Context anchor is absent in this captured view; observe the intended view again",
+                      "not every original required view has sufficient evidence"
+                    ]
+                  }
+                ],
+                "unconfirmed_children": [],
+                "unconfirmed_dependencies": [],
+                "root_coverage_review_needed": false,
+                "execution_uncertainty": false,
+                "already_supported_requirements": []
+              }
+            },
+            "error": null
+          }
+        ]
+      },
+      "components": [
+        {
+          "function": "has_page_numbers_in_footers",
+          "score": 0.0
+        },
+        {
+          "function": "compare_font_names",
+          "score": 1.0
+        },
+        {
+          "function": "is_first_line_centered",
+          "score": 1.0
+        }
+      ],
+      "docx": {
+        "artifact": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-writer-t2-v1/cache/osexpert_libreoffice_writer_libreoffice_writer_T2/Constitution_Template_With_Guidelines.docx",
+        "present": true,
+        "title": "Guidelines on drawing up a Constitution",
+        "title_fields": [],
+        "title_page_fields": 0,
+        "body_page_fields": 0,
+        "sections": [
+          {
+            "title_page": true,
+            "footers": {
+              "even": {
+                "file": "word/footer1.xml",
+                "text": "",
+                "page_fields": 0,
+                "alignment": [
+                  "left"
+                ]
+              },
+              "default": {
+                "file": "word/footer2.xml",
+                "text": "",
+                "page_fields": 0,
+                "alignment": [
+                  "left"
+                ]
+              },
+              "first": {
+                "file": "word/footer3.xml",
+                "text": "",
+                "page_fields": 0,
+                "alignment": [
+                  "left"
+                ]
+              }
+            }
+          }
+        ],
+        "title_matches_input": true,
+        "first_and_default_footers_numbered_left": false
+      }
+    },
+    {
+      "arm": "v7.2-evidence-views",
+      "score": 1.0,
+      "status": "completed",
+      "turns": 69,
+      "task_memory_turns": 26,
+      "task_memory_ops": {
+        "decompose": 1,
+        "verify": 16,
+        "inspect": 3,
+        "recall": 3,
+        "add_tracking_anchors": 1,
+        "recover": 1,
+        "finish_review": 1
+      },
+      "input_tokens": 804874,
+      "output_tokens": 8665,
+      "cost_usd": 1.3702067,
+      "unknown_usage_attempts": 0,
+      "wall_seconds": 442.543,
+      "model_stop_reason": "evidence_limit",
+      "http_statuses": {
+        "200": 69
+      },
+      "tool_preflight_rejections": 9,
+      "ready_goal_rejections": 1,
+      "writer_navigation_checks": {
+        "unchanged": 18,
+        "changed": 1
+      },
+      "inline_binding_requests": [
+        3,
+        4,
+        5,
+        8,
+        9,
+        14,
+        41,
+        53,
+        61,
+        62,
+        66
+      ],
+      "direct_capture_verification_requests": [
+        3,
+        4,
+        5,
+        8,
+        9,
+        14,
+        32,
+        41,
+        48,
+        52,
+        53,
+        55,
+        60,
+        61,
+        62,
+        66
+      ],
+      "direct_capture_verification_results": {
+        "3": [
+          {
+            "ok": false,
+            "assessment": null,
+            "error": {
+              "code": "graph_consistency_rejected",
+              "message": "binding.requirement_id: binding.requirement_id: inline binding requires an existing visual requirement; NOT EXECUTED. Environment and goal/claim facts unchanged.",
+              "details": {
+                "field": "binding.requirement_id",
+                "environment_action_executed": false,
+                "environment_unchanged": true,
+                "task_facts_unchanged": true,
+                "graph_committed": false,
+                "audit_observations_retained": true
+              }
+            }
+          }
+        ],
+        "4": [
+          {
+            "ok": false,
+            "assessment": null,
+            "error": {
+              "code": "graph_consistency_rejected",
+              "message": "arguments: Context anchors must lie outside the target region; NOT EXECUTED. Environment and goal/claim facts unchanged.",
+              "details": {
+                "field": "arguments",
+                "environment_action_executed": false,
+                "environment_unchanged": true,
+                "task_facts_unchanged": true,
+                "graph_committed": false,
+                "audit_observations_retained": true
+              }
+            }
+          }
+        ],
+        "5": [
+          {
+            "ok": true,
+            "assessment": {
+              "operation_ok": true,
+              "assessed_requirements": {
+                "goal": true
+              },
+              "node_complete": true,
+              "remaining": {
+                "own_requirements": [],
+                "unconfirmed_children": [],
+                "unconfirmed_dependencies": [],
+                "root_coverage_review_needed": false,
+                "execution_uncertainty": false,
+                "already_supported_requirements": [
+                  "goal"
+                ]
+              }
+            },
+            "error": null
+          }
+        ],
+        "8": [
+          {
+            "ok": false,
+            "assessment": null,
+            "error": {
+              "code": "graph_consistency_rejected",
+              "message": "binding.requirement_id: binding.requirement_id: inline binding requires an existing visual requirement; NOT EXECUTED. Environment and goal/claim facts unchanged.",
+              "details": {
+                "field": "binding.requirement_id",
+                "environment_action_executed": false,
+                "environment_unchanged": true,
+                "task_facts_unchanged": true,
+                "graph_committed": false,
+                "audit_observations_retained": true
+              }
+            }
+          }
+        ],
+        "9": [
+          {
+            "ok": true,
+            "assessment": {
+              "operation_ok": true,
+              "assessed_requirements": {
+                "goal": true
+              },
+              "node_complete": true,
+              "remaining": {
+                "own_requirements": [],
+                "unconfirmed_children": [],
+                "unconfirmed_dependencies": [],
+                "root_coverage_review_needed": false,
+                "execution_uncertainty": false,
+                "already_supported_requirements": [
+                  "goal"
+                ]
+              }
+            },
+            "error": null
+          }
+        ],
+        "14": [
+          {
+            "ok": true,
+            "assessment": {
+              "operation_ok": true,
+              "assessed_requirements": {
+                "goal": true
+              },
+              "node_complete": true,
+              "remaining": {
+                "own_requirements": [],
+                "unconfirmed_children": [],
+                "unconfirmed_dependencies": [],
+                "root_coverage_review_needed": false,
+                "execution_uncertainty": false,
+                "already_supported_requirements": [
+                  "goal"
+                ]
+              }
+            },
+            "error": null
+          }
+        ],
+        "32": [
+          {
+            "ok": true,
+            "assessment": {
+              "operation_ok": true,
+              "assessed_requirements": {
+                "goal": true
+              },
+              "node_complete": true,
+              "remaining": {
+                "own_requirements": [],
+                "unconfirmed_children": [],
+                "unconfirmed_dependencies": [],
+                "root_coverage_review_needed": false,
+                "execution_uncertainty": false,
+                "already_supported_requirements": [
+                  "goal"
+                ]
+              }
+            },
+            "error": null
+          }
+        ],
+        "41": [
+          {
+            "ok": true,
+            "assessment": {
+              "operation_ok": true,
+              "assessed_requirements": {
+                "goal": true
+              },
+              "node_complete": false,
+              "remaining": {
+                "own_requirements": [],
+                "unconfirmed_children": [
+                  "repair_number"
+                ],
+                "unconfirmed_dependencies": [],
+                "root_coverage_review_needed": false,
+                "execution_uncertainty": false,
+                "already_supported_requirements": [
+                  "goal"
+                ]
+              }
+            },
+            "error": null
+          }
+        ],
+        "48": [
+          {
+            "ok": true,
+            "assessment": {
+              "operation_ok": true,
+              "assessed_requirements": {
+                "goal": false
+              },
+              "node_complete": false,
+              "remaining": {
+                "own_requirements": [
+                  {
+                    "requirement_id": "goal",
+                    "expectation": "Remove the misplaced page-number field from the heading",
+                    "scope": [
+                      "document.numbering"
+                    ],
+                    "reason": [
+                      "Context anchor is absent in this captured view; observe the intended view again",
+                      "not every original required view has sufficient evidence"
+                    ]
+                  }
+                ],
+                "unconfirmed_children": [],
+                "unconfirmed_dependencies": [],
+                "root_coverage_review_needed": false,
+                "execution_uncertainty": false,
+                "already_supported_requirements": []
+              }
+            },
+            "error": null
+          }
+        ],
+        "52": [
+          {
+            "ok": true,
+            "assessment": {
+              "operation_ok": true,
+              "assessed_requirements": {
+                "goal": true
+              },
+              "node_complete": true,
+              "remaining": {
+                "own_requirements": [],
+                "unconfirmed_children": [],
+                "unconfirmed_dependencies": [],
+                "root_coverage_review_needed": false,
+                "execution_uncertainty": false,
+                "already_supported_requirements": [
+                  "goal"
+                ]
+              }
+            },
+            "error": null
+          }
+        ],
+        "53": [
+          {
+            "ok": false,
+            "assessment": null,
+            "error": {
+              "code": "graph_consistency_rejected",
+              "message": "arguments: Target already bound and cannot be shrunk/relabelled; inspect it and collect evidence for the same target; NOT EXECUTED. Environment and goal/claim facts unchanged.",
+              "details": {
+                "field": "arguments",
+                "environment_action_executed": false,
+                "environment_unchanged": true,
+                "task_facts_unchanged": true,
+                "graph_committed": false,
+                "audit_observations_retained": true
+              }
+            }
+          }
+        ],
+        "55": [
+          {
+            "ok": true,
+            "assessment": {
+              "operation_ok": true,
+              "assessed_requirements": {
+                "goal": false
+              },
+              "node_complete": false,
+              "remaining": {
+                "own_requirements": [
+                  {
+                    "requirement_id": "goal",
+                    "expectation": "Center the main document heading",
+                    "scope": [
+                      "document.heading"
+                    ],
+                    "reason": [
+                      "fixed target has unobserved area; broader labels/repeated crops cannot cover it",
+                      "not every original required view has sufficient evidence"
+                    ]
+                  }
+                ],
+                "unconfirmed_children": [],
+                "unconfirmed_dependencies": [],
+                "root_coverage_review_needed": false,
+                "execution_uncertainty": false,
+                "already_supported_requirements": []
+              }
+            },
+            "error": null
+          }
+        ],
+        "60": [
+          {
+            "ok": true,
+            "assessment": {
+              "operation_ok": true,
+              "assessed_requirements": {
+                "goal": true
+              },
+              "node_complete": true,
+              "remaining": {
+                "own_requirements": [],
+                "unconfirmed_children": [],
+                "unconfirmed_dependencies": [],
+                "root_coverage_review_needed": false,
+                "execution_uncertainty": false,
+                "already_supported_requirements": [
+                  "goal"
+                ]
+              }
+            },
+            "error": null
+          }
+        ],
+        "61": [
+          {
+            "ok": true,
+            "assessment": {
+              "operation_ok": true,
+              "assessed_requirements": {
+                "font": true
+              },
+              "node_complete": false,
+              "remaining": {
+                "own_requirements": [
+                  {
+                    "requirement_id": "numbering",
+                    "expectation": "Every page has a left-aligned page-number field in its footer.",
+                    "scope": [
+                      "document.numbering"
+                    ],
+                    "reason": [
+                      "unassessed requirement"
+                    ]
+                  },
+                  {
+                    "requirement_id": "heading",
+                    "expectation": "The main heading Guidelines on drawing up a Constitution is centered.",
+                    "scope": [
+                      "document.heading"
+                    ],
+                    "reason": [
+                      "unassessed requirement"
+                    ]
+                  }
+                ],
+                "unconfirmed_children": [],
+                "unconfirmed_dependencies": [],
+                "root_coverage_review_needed": true,
+                "execution_uncertainty": false,
+                "already_supported_requirements": [
+                  "font"
+                ]
+              }
+            },
+            "error": null
+          }
+        ],
+        "62": [
+          {
+            "ok": true,
+            "assessment": {
+              "operation_ok": true,
+              "assessed_requirements": {
+                "heading": true,
+                "font": true
+              },
+              "node_complete": false,
+              "remaining": {
+                "own_requirements": [
+                  {
+                    "requirement_id": "numbering",
+                    "expectation": "Every page has a left-aligned page-number field in its footer.",
+                    "scope": [
+                      "document.numbering"
+                    ],
+                    "reason": [
+                      "unassessed requirement"
+                    ]
+                  }
+                ],
+                "unconfirmed_children": [],
+                "unconfirmed_dependencies": [],
+                "root_coverage_review_needed": true,
+                "execution_uncertainty": false,
+                "already_supported_requirements": [
+                  "font",
+                  "heading"
+                ]
+              }
+            },
+            "error": null
+          }
+        ],
+        "66": [
+          {
+            "ok": true,
+            "assessment": {
+              "operation_ok": true,
+              "assessed_requirements": {
+                "numbering": true,
+                "heading": true,
+                "font": true
+              },
+              "node_complete": false,
+              "remaining": {
+                "own_requirements": [],
+                "unconfirmed_children": [],
+                "unconfirmed_dependencies": [],
+                "root_coverage_review_needed": true,
+                "execution_uncertainty": false,
+                "already_supported_requirements": [
+                  "numbering",
+                  "font",
+                  "heading"
+                ]
+              }
+            },
+            "error": null
+          }
+        ]
+      },
+      "components": [
+        {
+          "function": "has_page_numbers_in_footers",
+          "score": 1.0
+        },
+        {
+          "function": "compare_font_names",
+          "score": 1.0
+        },
+        {
+          "function": "is_first_line_centered",
+          "score": 1.0
+        }
+      ],
+      "docx": {
+        "artifact": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-views-writer-t2-v1/cache/osexpert_libreoffice_writer_libreoffice_writer_T2/Constitution_Template_With_Guidelines.docx",
+        "present": true,
+        "title": "Guidelines on drawing up a Constitution",
+        "title_fields": [],
+        "title_page_fields": 0,
+        "body_page_fields": 0,
+        "sections": [
+          {
+            "title_page": true,
+            "footers": {
+              "even": {
+                "file": "word/footer1.xml",
+                "text": "",
+                "page_fields": 0,
+                "alignment": [
+                  "left"
+                ]
+              },
+              "default": {
+                "file": "word/footer2.xml",
+                "text": "2",
+                "page_fields": 1,
+                "alignment": [
+                  "left"
+                ]
+              },
+              "first": {
+                "file": "word/footer3.xml",
+                "text": "1",
+                "page_fields": 1,
+                "alignment": [
+                  "left"
+                ]
+              }
+            }
+          }
+        ],
+        "title_matches_input": true,
+        "first_and_default_footers_numbered_left": true
+      }
+    }
+  ],
+  "cumulative_known_exposure_usd": 52.6142791
+}

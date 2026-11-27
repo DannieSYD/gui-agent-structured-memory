@@ -1,0 +1,43 @@
+{
+  "task": "gimp/gimp_T4",
+  "original_task": "gimp/gimp_T4",
+  "variant": "baseline_recovery",
+  "fold": "transfer",
+  "audit_exclusion": null,
+  "instruction": "Please rotate my figure to mirror this image horizontally, and could you then save the photo to my Desktop and rename the exported file to export.jpg?",
+  "score": 0.0,
+  "setup_seconds": 22.9306,
+  "lesson_ids": [],
+  "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+  "prediction": "Done",
+  "steps": 14,
+  "usage": {
+    "total": {
+      "prompt_tokens": 484735,
+      "completion_tokens": 3283,
+      "total_tokens": 488018,
+      "prompt_tokens_details": {
+        "cached_tokens": 436736
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2368
+      },
+      "cached_tokens": 436736
+    }
+  },
+  "agent_error": null,
+  "api": {
+    "requests": 18,
+    "attempts": 18,
+    "seconds": 282.9078,
+    "http_seconds": 136.4237,
+    "retry_wait_seconds": 146.484,
+    "client_wait_seconds": 146.3503,
+    "http429": 0,
+    "non_http_time_includes": "project pacing, retry backoff and minor client overhead"
+  },
+  "desktop_seconds": 63.6256,
+  "status": "completed",
+  "grading_seconds": 0.563,
+  "seconds": 370.45
+}

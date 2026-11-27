@@ -1,0 +1,7 @@
+{
+  "state": "interrupted_harness_readiness_guard",
+  "finished": 0,
+  "total": 1,
+  "no_model_score": true,
+  "next_action": "Independent generic readiness/schema repair and fresh evaluation"
+}

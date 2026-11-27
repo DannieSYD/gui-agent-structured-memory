@@ -1,0 +1,589 @@
+{
+  "task": "libreoffice_writer/libreoffice_writer_T2",
+  "maximum_model_requests": 75,
+  "variants": {
+    "bare-sol": {
+      "status": "completed",
+      "score": 1.0,
+      "model_requests": 15,
+      "wall_seconds": 108.896,
+      "model_stop_reason": "no_computer_call",
+      "budget_delta": {
+        "physical_attempts": 15,
+        "known_usage_cost_upper_usd": 0.1326062,
+        "unknown_usage_attempts": 0,
+        "inflight_reservations": 0,
+        "cost_exposure_upper_usd": 0.1326062,
+        "input_tokens_known": 315895,
+        "output_tokens_known": 784
+      },
+      "preflight_rejections": 0,
+      "rejection_fields": {},
+      "grading": [
+        {
+          "function": "has_page_numbers_in_footers",
+          "score": 1.0
+        },
+        {
+          "function": "compare_font_names",
+          "score": 1.0
+        },
+        {
+          "function": "is_first_line_centered",
+          "score": 1.0
+        }
+      ],
+      "saved_docx_fields": {
+        "word/footer2.xml": [
+          {
+            "instructions": [
+              "PAGE"
+            ],
+            "text": "2",
+            "alignment": [
+              "left"
+            ]
+          }
+        ],
+        "word/footer3.xml": [
+          {
+            "instructions": [
+              "PAGE"
+            ],
+            "text": "1",
+            "alignment": [
+              "left"
+            ]
+          }
+        ]
+      },
+      "tool_refusals": []
+    },
+    "v7.2": {
+      "status": "completed",
+      "score": 0.0,
+      "model_requests": 72,
+      "wall_seconds": 370.683,
+      "model_stop_reason": "budget_limit",
+      "budget_delta": {
+        "physical_attempts": 72,
+        "known_usage_cost_upper_usd": 1.3497913,
+        "unknown_usage_attempts": 0,
+        "inflight_reservations": 0,
+        "cost_exposure_upper_usd": 1.3497913,
+        "input_tokens_known": 778077,
+        "output_tokens_known": 7327
+      },
+      "preflight_rejections": 24,
+      "rejection_fields": {
+        "arguments": 1,
+        "write_scope": 12,
+        "graph.focus": 10,
+        "steps[1].key(s)": 1
+      },
+      "grading": [
+        {
+          "function": "has_page_numbers_in_footers",
+          "score": 0.0
+        },
+        {
+          "function": "compare_font_names",
+          "score": 1.0
+        },
+        {
+          "function": "is_first_line_centered",
+          "score": 1.0
+        }
+      ],
+      "saved_docx_fields": {},
+      "tool_refusals": [
+        {
+          "request": 1,
+          "tool": "Task_Memory",
+          "code": "graph_consistency_rejected",
+          "message": "Unknown requirement ref: font",
+          "field": "arguments",
+          "environment_action_executed": false,
+          "environment_unchanged": true,
+          "task_facts_unchanged": true,
+          "graph_committed": false,
+          "audit_observations_retained": true
+        },
+        {
+          "request": 3,
+          "tool": "Desktop_Action",
+          "code": "invalid_tool_arguments",
+          "message": "write_scope: a potentially mutating gesture requires declared scopes or ['*']",
+          "field": "write_scope",
+          "environment_action_executed": false,
+          "environment_unchanged": true,
+          "task_facts_unchanged": true,
+          "graph_committed": false,
+          "audit_observations_retained": true
+        },
+        {
+          "request": 4,
+          "tool": "Desktop_Action",
+          "code": "graph_consistency_rejected",
+          "message": "graph.focus: choose a ready leaf; blocked by {'own_requirements': [{'requirement_id': 'numbers', 'expectation': 'Every document page has a left-aligned page-number field in its footer.', 'scope': ['document.footers'], 'reason': ['unassessed requirement']}, {'requirement_id': 'font', 'expectation': 'All document text uses Times New Roman.', 'scope': ['document.font'], 'reason': ['unassessed requirement']}, {'requirement_id': 'heading', 'expectation': 'The main heading paragraph is centered.', 'scope': ['document.heading'], 'reason': ['unassessed requirement']}], 'unconfirmed_children': ['typography', 'pagination'], 'unconfirmed_dependencies': [], 'root_coverage_review_needed': True, 'execution_uncertainty': False, 'already_supported_requirements': []}",
+          "field": "graph.focus",
+          "environment_action_executed": false,
+          "environment_unchanged": true,
+          "task_facts_unchanged": true,
+          "graph_committed": false,
+          "audit_observations_retained": true
+        },
+        {
+          "request": 7,
+          "tool": "Desktop_Action",
+          "code": "invalid_tool_arguments",
+          "message": "write_scope: a potentially mutating gesture requires declared scopes or ['*']",
+          "field": "write_scope",
+          "environment_action_executed": false,
+          "environment_unchanged": true,
+          "task_facts_unchanged": true,
+          "graph_committed": false,
+          "audit_observations_retained": true
+        },
+        {
+          "request": 10,
+          "tool": "Desktop_Action",
+          "code": "invalid_tool_arguments",
+          "message": "write_scope: a potentially mutating gesture requires declared scopes or ['*']",
+          "field": "write_scope",
+          "environment_action_executed": false,
+          "environment_unchanged": true,
+          "task_facts_unchanged": true,
+          "graph_committed": false,
+          "audit_observations_retained": true
+        },
+        {
+          "request": 26,
+          "tool": "Desktop_Action",
+          "code": "graph_consistency_rejected",
+          "message": "graph.focus: choose a ready leaf; blocked by {'own_requirements': [{'requirement_id': 'goal', 'expectation': 'Add bottom-left page numbering throughout', 'scope': ['document.footers'], 'reason': ['unassessed requirement']}], 'unconfirmed_children': ['repair-number'], 'unconfirmed_dependencies': [], 'root_coverage_review_needed': False, 'execution_uncertainty': False, 'already_supported_requirements': []}",
+          "field": "graph.focus",
+          "environment_action_executed": false,
+          "environment_unchanged": true,
+          "task_facts_unchanged": true,
+          "graph_committed": false,
+          "audit_observations_retained": true
+        },
+        {
+          "request": 32,
+          "tool": "Desktop_Action",
+          "code": "invalid_tool_arguments",
+          "message": "steps[1].key(s): unsupported key 'mousewheel'; use exact key names",
+          "field": "steps[1].key(s)",
+          "environment_action_executed": false,
+          "environment_unchanged": true,
+          "task_facts_unchanged": true,
+          "graph_committed": false,
+          "audit_observations_retained": true
+        },
+        {
+          "request": 33,
+          "tool": "Desktop_Action",
+          "code": "invalid_tool_arguments",
+          "message": "write_scope: a potentially mutating gesture requires declared scopes or ['*']",
+          "field": "write_scope",
+          "environment_action_executed": false,
+          "environment_unchanged": true,
+          "task_facts_unchanged": true,
+          "graph_committed": false,
+          "audit_observations_retained": true
+        },
+        {
+          "request": 35,
+          "tool": "Desktop_Action",
+          "code": "graph_consistency_rejected",
+          "message": "graph.focus: choose a ready leaf; blocked by {'own_requirements': [{'requirement_id': 'goal', 'expectation': 'Add bottom-left page numbering throughout', 'scope': ['document.footers'], 'reason': ['unassessed requirement']}], 'unconfirmed_children': ['repair-number'], 'unconfirmed_dependencies': [], 'root_coverage_review_needed': False, 'execution_uncertainty': False, 'already_supported_requirements': []}",
+          "field": "graph.focus",
+          "environment_action_executed": false,
+          "environment_unchanged": true,
+          "task_facts_unchanged": true,
+          "graph_committed": false,
+          "audit_observations_retained": true
+        },
+        {
+          "request": 36,
+          "tool": "Desktop_Action",
+          "code": "invalid_tool_arguments",
+          "message": "write_scope: a potentially mutating gesture requires declared scopes or ['*']",
+          "field": "write_scope",
+          "environment_action_executed": false,
+          "environment_unchanged": true,
+          "task_facts_unchanged": true,
+          "graph_committed": false,
+          "audit_observations_retained": true
+        },
+        {
+          "request": 39,
+          "tool": "Desktop_Action",
+          "code": "invalid_tool_arguments",
+          "message": "write_scope: a potentially mutating gesture requires declared scopes or ['*']",
+          "field": "write_scope",
+          "environment_action_executed": false,
+          "environment_unchanged": true,
+          "task_facts_unchanged": true,
+          "graph_committed": false,
+          "audit_observations_retained": true
+        },
+        {
+          "request": 40,
+          "tool": "Desktop_Action",
+          "code": "graph_consistency_rejected",
+          "message": "graph.focus: choose a ready leaf; blocked by {'own_requirements': [{'requirement_id': 'goal', 'expectation': 'Add bottom-left page numbering throughout', 'scope': ['document.footers'], 'reason': ['unassessed requirement']}], 'unconfirmed_children': ['repair-number'], 'unconfirmed_dependencies': [], 'root_coverage_review_needed': False, 'execution_uncertainty': False, 'already_supported_requirements': []}",
+          "field": "graph.focus",
+          "environment_action_executed": false,
+          "environment_unchanged": true,
+          "task_facts_unchanged": true,
+          "graph_committed": false,
+          "audit_observations_retained": true
+        },
+        {
+          "request": 43,
+          "tool": "Desktop_Action",
+          "code": "invalid_tool_arguments",
+          "message": "write_scope: a potentially mutating gesture requires declared scopes or ['*']",
+          "field": "write_scope",
+          "environment_action_executed": false,
+          "environment_unchanged": true,
+          "task_facts_unchanged": true,
+          "graph_committed": false,
+          "audit_observations_retained": true
+        },
+        {
+          "request": 45,
+          "tool": "Desktop_Action",
+          "code": "graph_consistency_rejected",
+          "message": "graph.focus: choose a ready leaf; blocked by {'own_requirements': [{'requirement_id': 'goal', 'expectation': 'Add bottom-left page numbering throughout', 'scope': ['document.footers'], 'reason': ['unassessed requirement']}], 'unconfirmed_children': ['repair-number'], 'unconfirmed_dependencies': [], 'root_coverage_review_needed': False, 'execution_uncertainty': False, 'already_supported_requirements': []}",
+          "field": "graph.focus",
+          "environment_action_executed": false,
+          "environment_unchanged": true,
+          "task_facts_unchanged": true,
+          "graph_committed": false,
+          "audit_observations_retained": true
+        },
+        {
+          "request": 49,
+          "tool": "Desktop_Action",
+          "code": "graph_consistency_rejected",
+          "message": "graph.focus: choose a ready leaf; blocked by {'own_requirements': [{'requirement_id': 'goal', 'expectation': 'Add bottom-left page numbering throughout', 'scope': ['document.footers'], 'reason': ['unassessed requirement']}], 'unconfirmed_children': ['repair-number'], 'unconfirmed_dependencies': [], 'root_coverage_review_needed': False, 'execution_uncertainty': False, 'already_supported_requirements': []}",
+          "field": "graph.focus",
+          "environment_action_executed": false,
+          "environment_unchanged": true,
+          "task_facts_unchanged": true,
+          "graph_committed": false,
+          "audit_observations_retained": true
+        },
+        {
+          "request": 50,
+          "tool": "Desktop_Action",
+          "code": "invalid_tool_arguments",
+          "message": "write_scope: a potentially mutating gesture requires declared scopes or ['*']",
+          "field": "write_scope",
+          "environment_action_executed": false,
+          "environment_unchanged": true,
+          "task_facts_unchanged": true,
+          "graph_committed": false,
+          "audit_observations_retained": true
+        },
+        {
+          "request": 53,
+          "tool": "Desktop_Action",
+          "code": "invalid_tool_arguments",
+          "message": "write_scope: a potentially mutating gesture requires declared scopes or ['*']",
+          "field": "write_scope",
+          "environment_action_executed": false,
+          "environment_unchanged": true,
+          "task_facts_unchanged": true,
+          "graph_committed": false,
+          "audit_observations_retained": true
+        },
+        {
+          "request": 54,
+          "tool": "Desktop_Action",
+          "code": "graph_consistency_rejected",
+          "message": "graph.focus: choose a ready leaf; blocked by {'own_requirements': [{'requirement_id': 'goal', 'expectation': 'Add bottom-left page numbering throughout', 'scope': ['document.footers'], 'reason': ['unassessed requirement']}], 'unconfirmed_children': ['repair-number'], 'unconfirmed_dependencies': [], 'root_coverage_review_needed': False, 'execution_uncertainty': False, 'already_supported_requirements': []}",
+          "field": "graph.focus",
+          "environment_action_executed": false,
+          "environment_unchanged": true,
+          "task_facts_unchanged": true,
+          "graph_committed": false,
+          "audit_observations_retained": true
+        },
+        {
+          "request": 57,
+          "tool": "Desktop_Action",
+          "code": "invalid_tool_arguments",
+          "message": "write_scope: a potentially mutating gesture requires declared scopes or ['*']",
+          "field": "write_scope",
+          "environment_action_executed": false,
+          "environment_unchanged": true,
+          "task_facts_unchanged": true,
+          "graph_committed": false,
+          "audit_observations_retained": true
+        },
+        {
+          "request": 59,
+          "tool": "Desktop_Action",
+          "code": "graph_consistency_rejected",
+          "message": "graph.focus: choose a ready leaf; blocked by {'own_requirements': [{'requirement_id': 'goal', 'expectation': 'Add bottom-left page numbering throughout', 'scope': ['document.footers'], 'reason': ['unassessed requirement']}], 'unconfirmed_children': ['repair-number'], 'unconfirmed_dependencies': [], 'root_coverage_review_needed': False, 'execution_uncertainty': False, 'already_supported_requirements': []}",
+          "field": "graph.focus",
+          "environment_action_executed": false,
+          "environment_unchanged": true,
+          "task_facts_unchanged": true,
+          "graph_committed": false,
+          "audit_observations_retained": true
+        },
+        {
+          "request": 63,
+          "tool": "Desktop_Action",
+          "code": "invalid_tool_arguments",
+          "message": "write_scope: a potentially mutating gesture requires declared scopes or ['*']",
+          "field": "write_scope",
+          "environment_action_executed": false,
+          "environment_unchanged": true,
+          "task_facts_unchanged": true,
+          "graph_committed": false,
+          "audit_observations_retained": true
+        },
+        {
+          "request": 64,
+          "tool": "Desktop_Action",
+          "code": "graph_consistency_rejected",
+          "message": "graph.focus: choose a ready leaf; blocked by {'own_requirements': [{'requirement_id': 'goal', 'expectation': 'Add bottom-left page numbering throughout', 'scope': ['document.footers'], 'reason': ['unassessed requirement']}], 'unconfirmed_children': ['repair-number'], 'unconfirmed_dependencies': [], 'root_coverage_review_needed': False, 'execution_uncertainty': False, 'already_supported_requirements': []}",
+          "field": "graph.focus",
+          "environment_action_executed": false,
+          "environment_unchanged": true,
+          "task_facts_unchanged": true,
+          "graph_committed": false,
+          "audit_observations_retained": true
+        },
+        {
+          "request": 67,
+          "tool": "Desktop_Action",
+          "code": "invalid_tool_arguments",
+          "message": "write_scope: a potentially mutating gesture requires declared scopes or ['*']",
+          "field": "write_scope",
+          "environment_action_executed": false,
+          "environment_unchanged": true,
+          "task_facts_unchanged": true,
+          "graph_committed": false,
+          "audit_observations_retained": true
+        },
+        {
+          "request": 68,
+          "tool": "Desktop_Action",
+          "code": "graph_consistency_rejected",
+          "message": "graph.focus: choose a ready leaf; blocked by {'own_requirements': [{'requirement_id': 'goal', 'expectation': 'Add bottom-left page numbering throughout', 'scope': ['document.footers'], 'reason': ['unassessed requirement']}], 'unconfirmed_children': ['repair-number'], 'unconfirmed_dependencies': [], 'root_coverage_review_needed': False, 'execution_uncertainty': False, 'already_supported_requirements': []}",
+          "field": "graph.focus",
+          "environment_action_executed": false,
+          "environment_unchanged": true,
+          "task_facts_unchanged": true,
+          "graph_committed": false,
+          "audit_observations_retained": true
+        }
+      ]
+    },
+    "v7.2-nav": {
+      "status": "completed",
+      "score": 1.0,
+      "model_requests": 71,
+      "wall_seconds": 439.034,
+      "model_stop_reason": "budget_limit",
+      "budget_delta": {
+        "physical_attempts": 71,
+        "known_usage_cost_upper_usd": 1.369462,
+        "unknown_usage_attempts": 0,
+        "inflight_reservations": 0,
+        "cost_exposure_upper_usd": 1.369462,
+        "input_tokens_known": 785713,
+        "output_tokens_known": 9459
+      },
+      "preflight_rejections": 10,
+      "rejection_fields": {
+        "write_scope": 3,
+        "steps[0].key(s)": 1,
+        "arguments": 6
+      },
+      "grading": [
+        {
+          "function": "has_page_numbers_in_footers",
+          "score": 1.0
+        },
+        {
+          "function": "compare_font_names",
+          "score": 1.0
+        },
+        {
+          "function": "is_first_line_centered",
+          "score": 1.0
+        }
+      ],
+      "saved_docx_fields": {
+        "word/document.xml": [
+          {
+            "instructions": [
+              "PAGE"
+            ],
+            "text": "Guidelines on drawing1 up a Constitution",
+            "alignment": [
+              "center"
+            ]
+          }
+        ],
+        "word/footer2.xml": [
+          {
+            "instructions": [
+              "PAGE"
+            ],
+            "text": "2",
+            "alignment": [
+              "left"
+            ]
+          }
+        ],
+        "word/footer3.xml": [
+          {
+            "instructions": [
+              "PAGE"
+            ],
+            "text": "1",
+            "alignment": [
+              "left"
+            ]
+          }
+        ]
+      },
+      "tool_refusals": [
+        {
+          "request": 2,
+          "tool": "Desktop_Action",
+          "code": "invalid_tool_arguments",
+          "message": "write_scope: a potentially mutating gesture requires declared scopes or ['*']",
+          "field": "write_scope",
+          "environment_action_executed": false,
+          "environment_unchanged": true,
+          "task_facts_unchanged": true,
+          "graph_committed": false,
+          "audit_observations_retained": true
+        },
+        {
+          "request": 4,
+          "tool": "Desktop_Action",
+          "code": "invalid_tool_arguments",
+          "message": "steps[0].key(s): unsupported key 'Home'; use exact key names",
+          "field": "steps[0].key(s)",
+          "environment_action_executed": false,
+          "environment_unchanged": true,
+          "task_facts_unchanged": true,
+          "graph_committed": false,
+          "audit_observations_retained": true
+        },
+        {
+          "request": 6,
+          "tool": "Desktop_Action",
+          "code": "invalid_tool_arguments",
+          "message": "write_scope: a potentially mutating gesture requires declared scopes or ['*']",
+          "field": "write_scope",
+          "environment_action_executed": false,
+          "environment_unchanged": true,
+          "task_facts_unchanged": true,
+          "graph_committed": false,
+          "audit_observations_retained": true
+        },
+        {
+          "request": 9,
+          "tool": "Task_Memory",
+          "code": "invalid_tool_arguments",
+          "message": "'anchors' is a required property",
+          "field": "arguments",
+          "environment_action_executed": false,
+          "environment_unchanged": true,
+          "task_facts_unchanged": true,
+          "graph_committed": false,
+          "audit_observations_retained": true
+        },
+        {
+          "request": 10,
+          "tool": "Task_Memory",
+          "code": "invalid_tool_arguments",
+          "message": "'coverage_rationale' is a required property",
+          "field": "arguments",
+          "environment_action_executed": false,
+          "environment_unchanged": true,
+          "task_facts_unchanged": true,
+          "graph_committed": false,
+          "audit_observations_retained": true
+        },
+        {
+          "request": 33,
+          "tool": "Desktop_Action",
+          "code": "invalid_tool_arguments",
+          "message": "write_scope: a potentially mutating gesture requires declared scopes or ['*']",
+          "field": "write_scope",
+          "environment_action_executed": false,
+          "environment_unchanged": true,
+          "task_facts_unchanged": true,
+          "graph_committed": false,
+          "audit_observations_retained": true
+        },
+        {
+          "request": 47,
+          "tool": "Task_Memory",
+          "code": "invalid_tool_arguments",
+          "message": "'coverage_rationale' is a required property",
+          "field": "arguments",
+          "environment_action_executed": false,
+          "environment_unchanged": true,
+          "task_facts_unchanged": true,
+          "graph_committed": false,
+          "audit_observations_retained": true
+        },
+        {
+          "request": 52,
+          "tool": "Task_Memory",
+          "code": "invalid_tool_arguments",
+          "message": "'coverage_rationale' is a required property",
+          "field": "arguments",
+          "environment_action_executed": false,
+          "environment_unchanged": true,
+          "task_facts_unchanged": true,
+          "graph_committed": false,
+          "audit_observations_retained": true
+        },
+        {
+          "request": 56,
+          "tool": "Task_Memory",
+          "code": "invalid_tool_arguments",
+          "message": "'resolution' is a required property",
+          "field": "arguments",
+          "environment_action_executed": false,
+          "environment_unchanged": true,
+          "task_facts_unchanged": true,
+          "graph_committed": false,
+          "audit_observations_retained": true
+        },
+        {
+          "request": 61,
+          "tool": "Task_Memory",
+          "code": "invalid_tool_arguments",
+          "message": "'coverage_rationale' is a required property",
+          "field": "arguments",
+          "environment_action_executed": false,
+          "environment_unchanged": true,
+          "task_facts_unchanged": true,
+          "graph_committed": false,
+          "audit_observations_retained": true
+        }
+      ]
+    }
+  },
+  "original_docx_fields": {},
+  "verification_note": "Native grading awarded all three components after the retest. An extra PAGE field in the main heading survived, outside the checks for footer numbers, font and alignment.",
+  "initialization_failure_billed_usd": 0.0,
+  "prior_exposure_usd": 48.3422417,
+  "combined_exposure_usd": 49.7117037
+}

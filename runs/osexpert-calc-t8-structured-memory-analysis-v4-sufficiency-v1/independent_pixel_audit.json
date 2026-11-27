@@ -1,0 +1,48 @@
+{
+  "crop_checks": [
+    {
+      "evidence_id": "evidence_c96e954dd868ce7f",
+      "exact_root_pixels_match": true
+    },
+    {
+      "evidence_id": "evidence_7e4d432b5d9b5cb9",
+      "exact_root_pixels_match": true
+    },
+    {
+      "evidence_id": "evidence_5098f2e78948a60e",
+      "exact_root_pixels_match": true
+    },
+    {
+      "evidence_id": "evidence_ab5407677bf1845b",
+      "exact_root_pixels_match": true
+    },
+    {
+      "evidence_id": "evidence_2f665770e15bbdcf",
+      "exact_root_pixels_match": true
+    },
+    {
+      "evidence_id": "evidence_034851a70d2a3269",
+      "exact_root_pixels_match": true
+    },
+    {
+      "evidence_id": "evidence_93297fb3641f4480",
+      "exact_root_pixels_match": true
+    }
+  ],
+  "checked_views": [
+    {
+      "binding_id": "task/req_sheet2_weekends/sheet2_after",
+      "root_image_id": "tool_generated_image_29",
+      "actual_context_pixels_match": true,
+      "independent_pixel_coverage": true,
+      "bounded_P_equality_checked": false
+    }
+  ],
+  "pixel_rechecks_checked": 0,
+  "positive_claim_events": {
+    "M": 0,
+    "P": 0
+  },
+  "semantic_mapping_remains_model_judged": true,
+  "native_grade_is_separate": true
+}

@@ -1,0 +1,30 @@
+{
+  "task": "evolved/libreoffice_impress/libreoffice_impress_T2",
+  "fold": "development",
+  "score": 1.0,
+  "status": "completed",
+  "steps": 31,
+  "seconds": 893.83,
+  "lesson_ids": [
+    "pyautogui_method_limits",
+    "impress_tab_select_objects",
+    "save_finish_zoom_once"
+  ],
+  "api": {
+    "requests": 36,
+    "attempts": 36,
+    "seconds": 712.6025,
+    "http_seconds": 712.3685,
+    "retry_wait_seconds": 0.234
+  },
+  "trajectory_sha256": "b97facf26288dde11f9a0e054cbc1ccf66af1886370d82f335671b9ec8508cbc",
+  "native_components": [
+    {
+      "function": "compare_pptx_files",
+      "score": 1.0
+    }
+  ],
+  "done_called": true,
+  "tool_error_diagnosis": "First turn attempted unsupported pyautogui.screenshot; next turn removed it and resumed. One tool error total; no repeated screenshot rejection.",
+  "interpretation": "Native pass on a development task. Control is pending, so this is not yet a paired gain; historical baseline zero is not a causal control."
+}

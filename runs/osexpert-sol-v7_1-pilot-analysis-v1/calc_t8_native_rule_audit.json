@@ -1,0 +1,11 @@
+{
+  "after_inference_only": true,
+  "task": "libreoffice_calc/libreoffice_calc_T8",
+  "official_rollout_score": 0,
+  "terminal_control": "FAIL",
+  "stop_reason": "budget_limit",
+  "status": "artifact_metrics_not_evaluated",
+  "reason": "Native DesktopEnv.evaluate returns zero for explicit FAIL before calling result getters or artifact metrics. The output workbook was not fetched before VM cleanup.",
+  "per_rule_scores": null,
+  "invalid_probe_discarded": "An initial posthoc probe lacked the output file; its zero return values do not establish rule-level failures."
+}

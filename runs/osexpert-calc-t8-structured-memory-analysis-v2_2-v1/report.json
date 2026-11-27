@@ -1,0 +1,3634 @@
+{
+  "complete": true,
+  "run": "osexpert-calc-t8-structured-memory-v2_2-v1",
+  "settings": {
+    "max_iterations": 75,
+    "max_tokens": 4096,
+    "api_retries": 10,
+    "request_timeout": 180,
+    "task_timeout": null,
+    "max_steps": null,
+    "pause": 2,
+    "strict_turn_limit": true,
+    "minimum_request_start_interval_seconds": 60
+  },
+  "changes_from_v1": [
+    "generic original-requirement provenance and outcome/preservation criteria",
+    "model-declared alternative interpretations and final-state comparison",
+    "per-claim evidence/object/region/version coverage, explicit unknowns and deduplicated observations",
+    "retryable protocol errors separate from uncertain execution; recovery children optional",
+    "scope/version proof invalidation and independent immutable image capture identities",
+    "model views omit prior proof histories; exact views and hashes saved"
+  ],
+  "protocol": "goal-claim-evidence-v2.2",
+  "rate_queue_policy": {
+    "minimum_start_interval": 60,
+    "initial_cooldown": 120,
+    "429_window_floor": 65,
+    "exponential_cap": 300,
+    "additional_retries": 10,
+    "server_Retry_After_is_a_minimum": true,
+    "controls_own_stream_only": true
+  },
+  "refinement_from_first_v2": "Outcome-based readiness permits legitimate leaf roots; precise protocol field paths; declared-but-unread refs explicit; observation-only effects and root coverage review; generic prompt/schema changes",
+  "prior_attempt_integrity_after": {
+    "receipt": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-structured-memory-analysis-v2-recovery-v1/readiness_trial_integrity.json",
+    "receipt_sha256": "b0b62dc604f55531500fd8e84e21e2fd821025fc9cb1fea89a1420827decc377",
+    "files_verified": 73,
+    "all_unchanged": true
+  },
+  "v1_integrity_verified_files": 196,
+  "native_grader_unchanged": true,
+  "executed_sources_and_input_hashes_verified": true,
+  "cases": {
+    "memory": {
+      "arm": "memory",
+      "task": "libreoffice_calc/libreoffice_calc_T8",
+      "score": 1.0,
+      "status": "completed",
+      "settings": {
+        "max_iterations": 75,
+        "max_tokens": 4096,
+        "api_retries": 10,
+        "request_timeout": 180,
+        "task_timeout": null,
+        "max_steps": null,
+        "pause": 2,
+        "strict_turn_limit": true,
+        "minimum_request_start_interval_seconds": 60
+      },
+      "fresh_inference": true,
+      "native_grader_changed": false,
+      "system_prompt_sha256": "9a5318264bbdddc45c1ef328481de9717776f678fb883d1e2074a723d0afadaa",
+      "prediction": "Done",
+      "agent_error": null,
+      "steps": 31,
+      "api": {
+        "requests": 66,
+        "attempts": 70,
+        "seconds": 4732.2995,
+        "http_seconds": 3070.2855,
+        "retry_wait_seconds": 1662.014,
+        "client_wait_seconds": 1661.1972,
+        "http429": 1,
+        "non_http_time_includes": "project pacing, retry backoff and minor client overhead"
+      },
+      "usage": {
+        "total": {
+          "prompt_tokens": 16735957,
+          "completion_tokens": 55299,
+          "total_tokens": 16791256,
+          "completion_tokens_details": {
+            "reasoning_tokens": 35380
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 15860736
+          },
+          "cached_tokens": 15860736
+        }
+      },
+      "memory_evidence": {
+        "snapshots": 66,
+        "records": 66,
+        "model_requests_with_memory_input": 66,
+        "reference_read_operations": 7,
+        "reference_kinds_actually_read": [
+          "image",
+          "mermaid",
+          "text"
+        ],
+        "crop_files": 10,
+        "actual_reference_usage_verified": true,
+        "subtask_completion_is_model_verified": true,
+        "logical_parallelism_only": true,
+        "desktop_operations_serial": true
+      },
+      "seconds": 4962.25,
+      "directory": "runs/osexpert-calc-t8-structured-memory-v2_2-v1/memory/libreoffice_calc/libreoffice_calc_T8",
+      "actual_api_parameters": {
+        "model": "kimi-k3",
+        "max_tokens": 4096,
+        "tool_choice": "auto"
+      },
+      "native_rule_scores": [
+        {
+          "rule": {
+            "type": "sheet_data",
+            "sheet_idx0": 0,
+            "sheet_idx1": "EI0"
+          },
+          "score": 1.0
+        },
+        {
+          "rule": {
+            "type": "row_props",
+            "sheet_idx0": 0,
+            "sheet_idx1": "EI0",
+            "props": [
+              "hidden"
+            ]
+          },
+          "score": 1.0
+        },
+        {
+          "rule": {
+            "type": "sheet_data",
+            "sheet_idx0": "RNSheet2",
+            "sheet_idx1": "ENSheet2"
+          },
+          "score": 1.0
+        },
+        {
+          "rule": {
+            "type": "style",
+            "sheet_idx0": "RNSheet2",
+            "sheet_idx1": "ENSheet2",
+            "props": [
+              "bgcolor"
+            ]
+          },
+          "score": 1.0
+        }
+      ],
+      "artifact_audit": {
+        "available": true,
+        "source_sha256": "a7620492c4de46012c92a06ea59ac1d6df4a2c49cb474cdb70dbae46f0675866",
+        "result_sha256": "d22ed736f4da44679629ef77c7ddfc89f44124ca244ea3b3ff65d47a5692b906",
+        "cache_directory": "runs/osexpert-calc-t8-structured-memory-v2_2-v1/cache/memory/osexpert_libreoffice_calc_libreoffice_calc_T8",
+        "value_or_formula_changes": 0,
+        "changes": [],
+        "NA_cells": [
+          {
+            "cell": "D3",
+            "formula_retained": true,
+            "formula": "=NA()",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": true
+          },
+          {
+            "cell": "E3",
+            "formula_retained": true,
+            "formula": "=D3-C3",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": true
+          },
+          {
+            "cell": "D6",
+            "formula_retained": true,
+            "formula": "=NA()",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": true
+          },
+          {
+            "cell": "E6",
+            "formula_retained": true,
+            "formula": "=D6-C6",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": true
+          },
+          {
+            "cell": "D8",
+            "formula_retained": true,
+            "formula": "=NA()",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": true
+          },
+          {
+            "cell": "E8",
+            "formula_retained": true,
+            "formula": "=D8-C8",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": true
+          },
+          {
+            "cell": "D9",
+            "formula_retained": true,
+            "formula": "=NA()",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": true
+          },
+          {
+            "cell": "E9",
+            "formula_retained": true,
+            "formula": "=D9-C9",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": true
+          },
+          {
+            "cell": "D12",
+            "formula_retained": true,
+            "formula": "=NA()",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": true
+          },
+          {
+            "cell": "E12",
+            "formula_retained": true,
+            "formula": "=D12-C12",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": true
+          },
+          {
+            "cell": "D14",
+            "formula_retained": true,
+            "formula": "=NA()",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": true
+          },
+          {
+            "cell": "E14",
+            "formula_retained": true,
+            "formula": "=D14-C14",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": true
+          },
+          {
+            "cell": "D18",
+            "formula_retained": true,
+            "formula": "=NA()",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": true
+          },
+          {
+            "cell": "E18",
+            "formula_retained": true,
+            "formula": "=D18-C18",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": true
+          },
+          {
+            "cell": "D19",
+            "formula_retained": true,
+            "formula": "=NA()",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": true
+          },
+          {
+            "cell": "E19",
+            "formula_retained": true,
+            "formula": "=D19-C19",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": true
+          },
+          {
+            "cell": "D20",
+            "formula_retained": true,
+            "formula": "=NA()",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": true
+          },
+          {
+            "cell": "E20",
+            "formula_retained": true,
+            "formula": "=D20-C20",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": true
+          },
+          {
+            "cell": "D24",
+            "formula_retained": true,
+            "formula": "=NA()",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": true
+          },
+          {
+            "cell": "E24",
+            "formula_retained": true,
+            "formula": "=D24-C24",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": true
+          },
+          {
+            "cell": "D27",
+            "formula_retained": true,
+            "formula": "=NA()",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": true
+          },
+          {
+            "cell": "E27",
+            "formula_retained": true,
+            "formula": "=D27-C27",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": true
+          },
+          {
+            "cell": "D32",
+            "formula_retained": true,
+            "formula": "=NA()",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": true
+          },
+          {
+            "cell": "E32",
+            "formula_retained": true,
+            "formula": "=D32-C32",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": true
+          },
+          {
+            "cell": "D33",
+            "formula_retained": true,
+            "formula": "=NA()",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": true
+          },
+          {
+            "cell": "E33",
+            "formula_retained": true,
+            "formula": "=D33-C33",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": true
+          }
+        ],
+        "NA_white_font_count": 0,
+        "hidden_rows": {
+          "Sheet1": [
+            3,
+            6,
+            8,
+            9,
+            12,
+            14,
+            18,
+            19,
+            20,
+            24,
+            27,
+            32,
+            33
+          ],
+          "Sheet2": []
+        },
+        "autofilter": {
+          "Sheet1": null,
+          "Sheet2": null
+        }
+      },
+      "HTTP": {
+        "200": 67,
+        "503": 2,
+        "429": 1
+      },
+      "model_responses": 66,
+      "reasoning_only_length_truncations": 1,
+      "maximum_attempts": 3,
+      "minimum_actual_HTTP_start_interval_seconds": 59.99775266647339,
+      "non_background_style_difference_count": 302,
+      "native_style_scope": "Native style rule plus direct fills/conditional rules; blank regions are included by the unchanged native metric.",
+      "effective_strategy_score": 1.0,
+      "strategy_outcome_defined": true,
+      "memory_audit": {
+        "records": 66,
+        "snapshots": 66,
+        "model_request_view_receipts": 66,
+        "accepted_model_requests_with_view": 66,
+        "receipt_scope": "Client payload preparation/observed snapshot markers; only successful model_response requests count as accepted model inputs. Does not measure internal attention.",
+        "all_snapshot_and_view_hashes_verified": true,
+        "native_grade_not_returned_to_model": true,
+        "all_protocol_errors_preserved_task_facts": true,
+        "protocol_error_count": 3,
+        "protocol_errors_by_tool": {
+          "Desktop_Action": 2,
+          "Zoom_In_Tool": 1
+        },
+        "uncertain_execution_errors": 0,
+        "node_count": 4,
+        "max_depth": 1,
+        "reference_operations": 7,
+        "unique_evidence_count": 12,
+        "reference_kinds": {
+          "text": 1,
+          "mermaid": 1,
+          "image": 10
+        },
+        "crop_checks": [
+          {
+            "crop": "runs/osexpert-calc-t8-structured-memory-v2_2-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/ref-0000.png",
+            "root_source": "runs/osexpert-calc-t8-structured-memory-v2_2-v1/memory/libreoffice_calc/libreoffice_calc_T8/0000.png",
+            "root_region": [
+              0,
+              0,
+              1920,
+              1080
+            ],
+            "evidence_id": "evidence_763f91d2c9564bb8",
+            "pixel_identical": true,
+            "source_state_version": 0,
+            "source_capture_epoch": 1793149056.5135477
+          },
+          {
+            "crop": "runs/osexpert-calc-t8-structured-memory-v2_2-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/ref-0001.png",
+            "root_source": "runs/osexpert-calc-t8-structured-memory-v2_2-v1/memory/libreoffice_calc/libreoffice_calc_T8/0005.png",
+            "root_region": [
+              70,
+              305,
+              660,
+              720
+            ],
+            "evidence_id": "evidence_1525c2a265fa33d6",
+            "pixel_identical": true,
+            "source_state_version": 5,
+            "source_capture_epoch": 1793149947.8811882
+          },
+          {
+            "crop": "runs/osexpert-calc-t8-structured-memory-v2_2-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/ref-0002.png",
+            "root_source": "runs/osexpert-calc-t8-structured-memory-v2_2-v1/memory/libreoffice_calc/libreoffice_calc_T8/0025.png",
+            "root_region": [
+              110,
+              280,
+              650,
+              880
+            ],
+            "evidence_id": "evidence_ae08abb5be4a59e3",
+            "pixel_identical": true,
+            "source_state_version": 25,
+            "source_capture_epoch": 1793152573.1280804
+          },
+          {
+            "crop": "runs/osexpert-calc-t8-structured-memory-v2_2-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/ref-0003.png",
+            "root_source": "runs/osexpert-calc-t8-structured-memory-v2_2-v1/memory/libreoffice_calc/libreoffice_calc_T8/0022.png",
+            "root_region": [
+              975,
+              425,
+              1305,
+              760
+            ],
+            "evidence_id": "evidence_ae7e892f82e7e7bd",
+            "pixel_identical": true,
+            "source_state_version": 22,
+            "source_capture_epoch": 1793152276.8846943
+          },
+          {
+            "crop": "runs/osexpert-calc-t8-structured-memory-v2_2-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/ref-0004.png",
+            "root_source": "runs/osexpert-calc-t8-structured-memory-v2_2-v1/memory/libreoffice_calc/libreoffice_calc_T8/0026.png",
+            "root_region": [
+              975,
+              425,
+              1305,
+              760
+            ],
+            "evidence_id": "evidence_7a106134486cdea1",
+            "pixel_identical": true,
+            "source_state_version": 26,
+            "source_capture_epoch": 1793152760.9559705
+          },
+          {
+            "crop": "runs/osexpert-calc-t8-structured-memory-v2_2-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/ref-0005.png",
+            "root_source": "runs/osexpert-calc-t8-structured-memory-v2_2-v1/memory/libreoffice_calc/libreoffice_calc_T8/0027.png",
+            "root_region": [
+              110,
+              280,
+              650,
+              880
+            ],
+            "evidence_id": "evidence_b72346df1e61a11e",
+            "pixel_identical": true,
+            "source_state_version": 27,
+            "source_capture_epoch": 1793152859.9742754
+          },
+          {
+            "crop": "runs/osexpert-calc-t8-structured-memory-v2_2-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/ref-0006.png",
+            "root_source": "runs/osexpert-calc-t8-structured-memory-v2_2-v1/memory/libreoffice_calc/libreoffice_calc_T8/0029.png",
+            "root_region": [
+              70,
+              305,
+              660,
+              720
+            ],
+            "evidence_id": "evidence_0319c99afcfb8431",
+            "pixel_identical": true,
+            "source_state_version": 29,
+            "source_capture_epoch": 1793153266.362978
+          },
+          {
+            "crop": "runs/osexpert-calc-t8-structured-memory-v2_2-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/ref-0007.png",
+            "root_source": "runs/osexpert-calc-t8-structured-memory-v2_2-v1/memory/libreoffice_calc/libreoffice_calc_T8/0030.png",
+            "root_region": [
+              110,
+              280,
+              650,
+              880
+            ],
+            "evidence_id": "evidence_8bd6f71f68398253",
+            "pixel_identical": true,
+            "source_state_version": 30,
+            "source_capture_epoch": 1793153427.2072594
+          },
+          {
+            "crop": "runs/osexpert-calc-t8-structured-memory-v2_2-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/ref-0008.png",
+            "root_source": "runs/osexpert-calc-t8-structured-memory-v2_2-v1/memory/libreoffice_calc/libreoffice_calc_T8/0030.png",
+            "root_region": [
+              1240,
+              1050,
+              1430,
+              1080
+            ],
+            "evidence_id": "evidence_07939eaf7414df00",
+            "pixel_identical": true,
+            "source_state_version": 30,
+            "source_capture_epoch": 1793153427.2072594
+          },
+          {
+            "crop": "runs/osexpert-calc-t8-structured-memory-v2_2-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/ref-0009.png",
+            "root_source": "runs/osexpert-calc-t8-structured-memory-v2_2-v1/memory/libreoffice_calc/libreoffice_calc_T8/0030.png",
+            "root_region": [
+              400,
+              25,
+              1520,
+              60
+            ],
+            "evidence_id": "evidence_24ad594388254c67",
+            "pixel_identical": true,
+            "source_state_version": 30,
+            "source_capture_epoch": 1793153427.2072594
+          }
+        ],
+        "claim_verifications": 10,
+        "current_supported_proof_events": 6,
+        "incomplete_proof_events": 4,
+        "proof_issue_counts": {
+          "stale evidence for the required resource versions": 2,
+          "unassessed requirements: req_no_delete, req_preserve_irrelevant, req_sheet1_hide, req_sheet2_weekends": 1,
+          "evidence does not cover every required object/resource scope": 1
+        },
+        "invalidation_events": 39,
+        "final_root": {
+          "id": "task",
+          "parent": null,
+          "label": "Hide N/A data in Sheet1 and highlight weekends red in Sheet2 of Date_Budget_Variance_HideNA.xlsx, preserving all other content",
+          "status": "done",
+          "verified": true,
+          "error_unresolved": false,
+          "depends_on": [],
+          "execution": "serial",
+          "requirements": [
+            {
+              "id": "req_sheet1_hide",
+              "kind": "outcome",
+              "source": {
+                "kind": "text",
+                "record_id": "record_0000",
+                "field": "input.text"
+              },
+              "quote": "In Sheet1, some data are missed by now and are filled by 'N/A' temporarily. Please hide them in the table for now.",
+              "expectation": "Cells containing 'N/A' in Sheet1 are no longer visible in the table (their rows/columns are hidden), while the data itself still exists.",
+              "scope": [
+                "Date_Budget_Variance_HideNA.xlsx#Sheet1"
+              ]
+            },
+            {
+              "id": "req_no_delete",
+              "kind": "preservation",
+              "source": {
+                "kind": "text",
+                "record_id": "record_0000",
+                "field": "input.text"
+              },
+              "quote": "Do not delete any cells and filter is not needed.",
+              "expectation": "No cell contents are deleted anywhere; hiding is done via row/column hiding, not deletion or filter.",
+              "scope": [
+                "Date_Budget_Variance_HideNA.xlsx"
+              ]
+            },
+            {
+              "id": "req_sheet2_weekends",
+              "kind": "outcome",
+              "source": {
+                "kind": "text",
+                "record_id": "record_0000",
+                "field": "input.text"
+              },
+              "quote": "Then in Sheet2, given a partial calendar, please highlight all weekends (Saturday & Sunday) by setting the cell background to red (#ff0000).",
+              "expectation": "Every cell belonging to Saturday and Sunday columns/rows in the Sheet2 partial calendar has background color #ff0000; weekdays are unchanged.",
+              "scope": [
+                "Date_Budget_Variance_HideNA.xlsx#Sheet2"
+              ]
+            },
+            {
+              "id": "req_preserve_irrelevant",
+              "kind": "preservation",
+              "source": {
+                "kind": "text",
+                "record_id": "record_0000",
+                "field": "input.text"
+              },
+              "quote": "Finish the work and don’t touch irrelevant regions, even if they are blank.",
+              "expectation": "No changes outside the N/A handling in Sheet1 and weekend highlighting in Sheet2; blank irrelevant regions untouched.",
+              "scope": [
+                "Date_Budget_Variance_HideNA.xlsx"
+              ]
+            }
+          ],
+          "effects": [
+            "Date_Budget_Variance_HideNA.xlsx"
+          ],
+          "ambiguities": [],
+          "verification_history": [
+            {
+              "kind": "model_visual",
+              "state_version": 30,
+              "unknown_epoch": 0,
+              "resources": {
+                "Date_Budget_Variance_HideNA.xlsx#Sheet1": 4,
+                "Date_Budget_Variance_HideNA.xlsx": 1,
+                "Date_Budget_Variance_HideNA.xlsx#Sheet2": 25,
+                "*": 30
+              },
+              "claims": [],
+              "coverage_review": "All requirements from the original request are satisfied by the currently verified children: (1) req_sheet1_hide — the 13 rows containing '#N/A' in Sheet1 (rows 3,6,8,9,12,14,18,19,20,24,27,32,33) are hidden; verified on a fresh Sheet1 crop (no N/A visible, numbering gaps present). (2) req_no_delete — rows were hidden not deleted; all other values intact; no filter applied. (3) req_sheet2_weekends — exactly the 44 Saturday&Sunday cells of the Jun-Oct 2022 calendar in Sheet2 carry background #ff0000 (Hex entered explicitly; B6 readout confirmed R255 G0 B0); an earlier mis-application on four Mon/Tue cells was reverted before completion. (4) req_preserve_irrelevant — only those rows/cells touched; nothing else modified. Workbook saved in xlsx format (title bar + unmodified indicator, no format prompt). The lexical ambiguity of 'hide them' in Sheet1 was resolved to hiding the rows containing N/A, since every N/A row has #N/A in both Actual and Difference while hiding columns would also hide valid data. No unresolved ambiguities remain.",
+              "uncovered_requirements": [],
+              "resolution": null,
+              "issues": [
+                "unassessed requirements: req_no_delete, req_preserve_irrelevant, req_sheet1_hide, req_sheet2_weekends"
+              ],
+              "scope_validity_basis": "model-declared effect boundaries; unknown effects invalidate all",
+              "external_verification": false
+            },
+            {
+              "kind": "model_visual",
+              "state_version": 30,
+              "unknown_epoch": 0,
+              "resources": {
+                "Date_Budget_Variance_HideNA.xlsx#Sheet1": 4,
+                "Date_Budget_Variance_HideNA.xlsx": 1,
+                "Date_Budget_Variance_HideNA.xlsx#Sheet2": 25,
+                "*": 30
+              },
+              "claims": [
+                {
+                  "requirement_id": "req_sheet1_hide",
+                  "assertion": "All 13 rows of Sheet1 that contained '#N/A' are hidden in the table (rows still exist, just hidden); no '#N/A' is visible.",
+                  "verdict": "supported",
+                  "coverage": "full",
+                  "basis": "model_visual",
+                  "scope": [
+                    "Date_Budget_Variance_HideNA.xlsx#Sheet1"
+                  ],
+                  "unknowns": [],
+                  "evidence": [
+                    {
+                      "evidence_id": "evidence_0319c99afcfb8431",
+                      "observation": "Fresh Sheet1 table crop: row labels 1,2,4,5,7,10,11,13,15,16,17,21,22,23,25,26,28,29,30,31,34,35,36; no '#N/A' visible anywhere.",
+                      "scope": [
+                        "Date_Budget_Variance_HideNA.xlsx#Sheet1"
+                      ],
+                      "region": [
+                        70,
+                        305,
+                        660,
+                        720
+                      ]
+                    }
+                  ],
+                  "runtime_issues": [],
+                  "unique_observations": 1,
+                  "semantic_support": "model-judged only"
+                },
+                {
+                  "requirement_id": "req_no_delete",
+                  "assertion": "No cell contents were deleted anywhere (hiding used), and no filter applied.",
+                  "verdict": "supported",
+                  "coverage": "full",
+                  "basis": "model_visual",
+                  "scope": [
+                    "Date_Budget_Variance_HideNA.xlsx"
+                  ],
+                  "unknowns": [],
+                  "evidence": [
+                    {
+                      "evidence_id": "evidence_0319c99afcfb8431",
+                      "observation": "Fresh crop: original values of all remaining Sheet1 rows intact; no autofilter dropdowns in the header; numbering gaps show hiding not deletion.",
+                      "scope": [
+                        "Date_Budget_Variance_HideNA.xlsx#Sheet1"
+                      ],
+                      "region": [
+                        70,
+                        305,
+                        660,
+                        720
+                      ]
+                    }
+                  ],
+                  "runtime_issues": [
+                    "evidence does not cover every required object/resource scope"
+                  ],
+                  "unique_observations": 1,
+                  "semantic_support": "model-judged only"
+                },
+                {
+                  "requirement_id": "req_sheet2_weekends",
+                  "assertion": "All 44 Saturday & Sunday cells of Sheet2's Jun-Oct 2022 partial calendar have background exactly #ff0000; weekday cells unchanged.",
+                  "verdict": "supported",
+                  "coverage": "full",
+                  "basis": "model_visual",
+                  "scope": [
+                    "Date_Budget_Variance_HideNA.xlsx#Sheet2"
+                  ],
+                  "unknowns": [],
+                  "evidence": [
+                    {
+                      "evidence_id": "evidence_8bd6f71f68398253",
+                      "observation": "Fresh calendar crop: red fill only on Sat/Sun date cells in all five month columns; red set as Hex ff0000.",
+                      "scope": [
+                        "Date_Budget_Variance_HideNA.xlsx#Sheet2"
+                      ],
+                      "region": [
+                        110,
+                        280,
+                        650,
+                        880
+                      ]
+                    }
+                  ],
+                  "runtime_issues": [],
+                  "unique_observations": 1,
+                  "semantic_support": "model-judged only"
+                },
+                {
+                  "requirement_id": "req_preserve_irrelevant",
+                  "assertion": "Irrelevant regions (incl. blank ones and month headers) untouched; only the specified rows/cells were modified; workbook saved.",
+                  "verdict": "supported",
+                  "coverage": "full",
+                  "basis": "model_visual",
+                  "scope": [
+                    "Date_Budget_Variance_HideNA.xlsx"
+                  ],
+                  "unknowns": [],
+                  "evidence": [
+                    {
+                      "evidence_id": "evidence_8bd6f71f68398253",
+                      "observation": "Fresh crop: only weekend date cells colored; month header row and blanks untouched.",
+                      "scope": [
+                        "Date_Budget_Variance_HideNA.xlsx#Sheet2"
+                      ],
+                      "region": [
+                        110,
+                        280,
+                        650,
+                        880
+                      ]
+                    },
+                    {
+                      "evidence_id": "evidence_0319c99afcfb8431",
+                      "observation": "Fresh crop: Sheet1 non-N/A rows and blank areas untouched.",
+                      "scope": [
+                        "Date_Budget_Variance_HideNA.xlsx#Sheet1"
+                      ],
+                      "region": [
+                        70,
+                        305,
+                        660,
+                        720
+                      ]
+                    }
+                  ],
+                  "runtime_issues": [
+                    "evidence does not cover every required object/resource scope"
+                  ],
+                  "unique_observations": 2,
+                  "semantic_support": "model-judged only"
+                }
+              ],
+              "coverage_review": "All four original requirements (hide N/A in Sheet1 without deleting/filtering; highlight all weekends red #ff0000 in Sheet2; preserve everything else; finish/save) were checked against fresh model-observed evidence and are fully covered. Ambiguity about rows-vs-columns hiding in Sheet1 was resolved in favor of hiding whole rows containing any '#N/A', which hides no valid data. No unresolved ambiguities remain.",
+              "uncovered_requirements": [],
+              "resolution": null,
+              "issues": [
+                "evidence does not cover every required object/resource scope"
+              ],
+              "scope_validity_basis": "model-declared effect boundaries; unknown effects invalidate all",
+              "external_verification": false
+            }
+          ],
+          "verification": {
+            "kind": "model_visual",
+            "state_version": 30,
+            "unknown_epoch": 0,
+            "resources": {
+              "Date_Budget_Variance_HideNA.xlsx#Sheet1": 4,
+              "Date_Budget_Variance_HideNA.xlsx": 1,
+              "Date_Budget_Variance_HideNA.xlsx#Sheet2": 25,
+              "*": 30
+            },
+            "claims": [
+              {
+                "requirement_id": "req_sheet1_hide",
+                "assertion": "All 13 rows of Sheet1 that contained '#N/A' are hidden in the table (rows still exist, just hidden); no '#N/A' is visible.",
+                "verdict": "supported",
+                "coverage": "full",
+                "basis": "model_visual",
+                "scope": [
+                  "Date_Budget_Variance_HideNA.xlsx#Sheet1"
+                ],
+                "unknowns": [],
+                "evidence": [
+                  {
+                    "evidence_id": "evidence_0319c99afcfb8431",
+                    "observation": "Fresh Sheet1 table crop: row labels 1,2,4,5,7,10,11,13,15,16,17,21,22,23,25,26,28,29,30,31,34,35,36; no '#N/A' visible anywhere.",
+                    "scope": [
+                      "Date_Budget_Variance_HideNA.xlsx#Sheet1"
+                    ],
+                    "region": [
+                      70,
+                      305,
+                      660,
+                      720
+                    ]
+                  }
+                ],
+                "runtime_issues": [],
+                "unique_observations": 1,
+                "semantic_support": "model-judged only"
+              },
+              {
+                "requirement_id": "req_no_delete",
+                "assertion": "No cell contents were deleted anywhere in the workbook (hiding used), and no filter applied.",
+                "verdict": "supported",
+                "coverage": "full",
+                "basis": "model_visual",
+                "scope": [
+                  "Date_Budget_Variance_HideNA.xlsx"
+                ],
+                "unknowns": [],
+                "evidence": [
+                  {
+                    "evidence_id": "evidence_0319c99afcfb8431",
+                    "observation": "Fresh crop: original values of all remaining Sheet1 rows intact; no autofilter dropdowns in the header; numbering gaps show hiding not deletion — no deletions in Sheet1.",
+                    "scope": [
+                      "Date_Budget_Variance_HideNA.xlsx"
+                    ],
+                    "region": [
+                      70,
+                      305,
+                      660,
+                      720
+                    ]
+                  },
+                  {
+                    "evidence_id": "evidence_8bd6f71f68398253",
+                    "observation": "Fresh calendar crop: Sheet2 date contents fully intact (no deleted cells); only weekend background colors set.",
+                    "scope": [
+                      "Date_Budget_Variance_HideNA.xlsx"
+                    ],
+                    "region": [
+                      110,
+                      280,
+                      650,
+                      880
+                    ]
+                  }
+                ],
+                "runtime_issues": [],
+                "unique_observations": 2,
+                "semantic_support": "model-judged only"
+              },
+              {
+                "requirement_id": "req_sheet2_weekends",
+                "assertion": "All 44 Saturday & Sunday cells of Sheet2's Jun-Oct 2022 partial calendar have background exactly #ff0000; weekday cells unchanged.",
+                "verdict": "supported",
+                "coverage": "full",
+                "basis": "model_visual",
+                "scope": [
+                  "Date_Budget_Variance_HideNA.xlsx#Sheet2"
+                ],
+                "unknowns": [],
+                "evidence": [
+                  {
+                    "evidence_id": "evidence_8bd6f71f68398253",
+                    "observation": "Fresh calendar crop: red fill only on Sat/Sun date cells in all five month columns; red set as Hex ff0000.",
+                    "scope": [
+                      "Date_Budget_Variance_HideNA.xlsx#Sheet2"
+                    ],
+                    "region": [
+                      110,
+                      280,
+                      650,
+                      880
+                    ]
+                  }
+                ],
+                "runtime_issues": [],
+                "unique_observations": 1,
+                "semantic_support": "model-judged only"
+              },
+              {
+                "requirement_id": "req_preserve_irrelevant",
+                "assertion": "Irrelevant regions (incl. blank ones and month headers) untouched in the whole workbook; only the specified rows/cells were modified; workbook saved.",
+                "verdict": "supported",
+                "coverage": "full",
+                "basis": "model_visual",
+                "scope": [
+                  "Date_Budget_Variance_HideNA.xlsx"
+                ],
+                "unknowns": [],
+                "evidence": [
+                  {
+                    "evidence_id": "evidence_8bd6f71f68398253",
+                    "observation": "Fresh crop: only weekend date cells colored; month header row and blanks untouched.",
+                    "scope": [
+                      "Date_Budget_Variance_HideNA.xlsx"
+                    ],
+                    "region": [
+                      110,
+                      280,
+                      650,
+                      880
+                    ]
+                  },
+                  {
+                    "evidence_id": "evidence_0319c99afcfb8431",
+                    "observation": "Fresh crop: Sheet1 non-N/A rows and blank areas untouched.",
+                    "scope": [
+                      "Date_Budget_Variance_HideNA.xlsx"
+                    ],
+                    "region": [
+                      70,
+                      305,
+                      660,
+                      720
+                    ]
+                  }
+                ],
+                "runtime_issues": [],
+                "unique_observations": 2,
+                "semantic_support": "model-judged only"
+              }
+            ],
+            "coverage_review": "All four original requirements (hide N/A in Sheet1 without deleting/filtering; highlight all weekends red #ff0000 in Sheet2; preserve everything else; finish/save) were checked against fresh model-observed evidence and are fully covered. Ambiguity about rows-vs-columns hiding in Sheet1 was resolved in favor of hiding whole rows containing any '#N/A', which hides no valid data. No unresolved ambiguities remain.",
+            "uncovered_requirements": [],
+            "resolution": null,
+            "issues": [],
+            "scope_validity_basis": "model-declared effect boundaries; unknown effects invalidate all",
+            "external_verification": false
+          },
+          "native_verification": {
+            "score": 1.0,
+            "after_inference_only": true
+          }
+        },
+        "final_completed_model_proofs_current_for_required_scopes": [
+          "sheet1_hide_na",
+          "sheet2_highlight_weekends",
+          "save_file"
+        ],
+        "final_nodes": {
+          "task": {
+            "id": "task",
+            "parent": null,
+            "label": "Hide N/A data in Sheet1 and highlight weekends red in Sheet2 of Date_Budget_Variance_HideNA.xlsx, preserving all other content",
+            "status": "done",
+            "verified": true,
+            "error_unresolved": false,
+            "depends_on": [],
+            "execution": "serial",
+            "requirements": [
+              {
+                "id": "req_sheet1_hide",
+                "kind": "outcome",
+                "source": {
+                  "kind": "text",
+                  "record_id": "record_0000",
+                  "field": "input.text"
+                },
+                "quote": "In Sheet1, some data are missed by now and are filled by 'N/A' temporarily. Please hide them in the table for now.",
+                "expectation": "Cells containing 'N/A' in Sheet1 are no longer visible in the table (their rows/columns are hidden), while the data itself still exists.",
+                "scope": [
+                  "Date_Budget_Variance_HideNA.xlsx#Sheet1"
+                ]
+              },
+              {
+                "id": "req_no_delete",
+                "kind": "preservation",
+                "source": {
+                  "kind": "text",
+                  "record_id": "record_0000",
+                  "field": "input.text"
+                },
+                "quote": "Do not delete any cells and filter is not needed.",
+                "expectation": "No cell contents are deleted anywhere; hiding is done via row/column hiding, not deletion or filter.",
+                "scope": [
+                  "Date_Budget_Variance_HideNA.xlsx"
+                ]
+              },
+              {
+                "id": "req_sheet2_weekends",
+                "kind": "outcome",
+                "source": {
+                  "kind": "text",
+                  "record_id": "record_0000",
+                  "field": "input.text"
+                },
+                "quote": "Then in Sheet2, given a partial calendar, please highlight all weekends (Saturday & Sunday) by setting the cell background to red (#ff0000).",
+                "expectation": "Every cell belonging to Saturday and Sunday columns/rows in the Sheet2 partial calendar has background color #ff0000; weekdays are unchanged.",
+                "scope": [
+                  "Date_Budget_Variance_HideNA.xlsx#Sheet2"
+                ]
+              },
+              {
+                "id": "req_preserve_irrelevant",
+                "kind": "preservation",
+                "source": {
+                  "kind": "text",
+                  "record_id": "record_0000",
+                  "field": "input.text"
+                },
+                "quote": "Finish the work and don’t touch irrelevant regions, even if they are blank.",
+                "expectation": "No changes outside the N/A handling in Sheet1 and weekend highlighting in Sheet2; blank irrelevant regions untouched.",
+                "scope": [
+                  "Date_Budget_Variance_HideNA.xlsx"
+                ]
+              }
+            ],
+            "effects": [
+              "Date_Budget_Variance_HideNA.xlsx"
+            ],
+            "ambiguities": [],
+            "verification_history": [
+              {
+                "kind": "model_visual",
+                "state_version": 30,
+                "unknown_epoch": 0,
+                "resources": {
+                  "Date_Budget_Variance_HideNA.xlsx#Sheet1": 4,
+                  "Date_Budget_Variance_HideNA.xlsx": 1,
+                  "Date_Budget_Variance_HideNA.xlsx#Sheet2": 25,
+                  "*": 30
+                },
+                "claims": [],
+                "coverage_review": "All requirements from the original request are satisfied by the currently verified children: (1) req_sheet1_hide — the 13 rows containing '#N/A' in Sheet1 (rows 3,6,8,9,12,14,18,19,20,24,27,32,33) are hidden; verified on a fresh Sheet1 crop (no N/A visible, numbering gaps present). (2) req_no_delete — rows were hidden not deleted; all other values intact; no filter applied. (3) req_sheet2_weekends — exactly the 44 Saturday&Sunday cells of the Jun-Oct 2022 calendar in Sheet2 carry background #ff0000 (Hex entered explicitly; B6 readout confirmed R255 G0 B0); an earlier mis-application on four Mon/Tue cells was reverted before completion. (4) req_preserve_irrelevant — only those rows/cells touched; nothing else modified. Workbook saved in xlsx format (title bar + unmodified indicator, no format prompt). The lexical ambiguity of 'hide them' in Sheet1 was resolved to hiding the rows containing N/A, since every N/A row has #N/A in both Actual and Difference while hiding columns would also hide valid data. No unresolved ambiguities remain.",
+                "uncovered_requirements": [],
+                "resolution": null,
+                "issues": [
+                  "unassessed requirements: req_no_delete, req_preserve_irrelevant, req_sheet1_hide, req_sheet2_weekends"
+                ],
+                "scope_validity_basis": "model-declared effect boundaries; unknown effects invalidate all",
+                "external_verification": false
+              },
+              {
+                "kind": "model_visual",
+                "state_version": 30,
+                "unknown_epoch": 0,
+                "resources": {
+                  "Date_Budget_Variance_HideNA.xlsx#Sheet1": 4,
+                  "Date_Budget_Variance_HideNA.xlsx": 1,
+                  "Date_Budget_Variance_HideNA.xlsx#Sheet2": 25,
+                  "*": 30
+                },
+                "claims": [
+                  {
+                    "requirement_id": "req_sheet1_hide",
+                    "assertion": "All 13 rows of Sheet1 that contained '#N/A' are hidden in the table (rows still exist, just hidden); no '#N/A' is visible.",
+                    "verdict": "supported",
+                    "coverage": "full",
+                    "basis": "model_visual",
+                    "scope": [
+                      "Date_Budget_Variance_HideNA.xlsx#Sheet1"
+                    ],
+                    "unknowns": [],
+                    "evidence": [
+                      {
+                        "evidence_id": "evidence_0319c99afcfb8431",
+                        "observation": "Fresh Sheet1 table crop: row labels 1,2,4,5,7,10,11,13,15,16,17,21,22,23,25,26,28,29,30,31,34,35,36; no '#N/A' visible anywhere.",
+                        "scope": [
+                          "Date_Budget_Variance_HideNA.xlsx#Sheet1"
+                        ],
+                        "region": [
+                          70,
+                          305,
+                          660,
+                          720
+                        ]
+                      }
+                    ],
+                    "runtime_issues": [],
+                    "unique_observations": 1,
+                    "semantic_support": "model-judged only"
+                  },
+                  {
+                    "requirement_id": "req_no_delete",
+                    "assertion": "No cell contents were deleted anywhere (hiding used), and no filter applied.",
+                    "verdict": "supported",
+                    "coverage": "full",
+                    "basis": "model_visual",
+                    "scope": [
+                      "Date_Budget_Variance_HideNA.xlsx"
+                    ],
+                    "unknowns": [],
+                    "evidence": [
+                      {
+                        "evidence_id": "evidence_0319c99afcfb8431",
+                        "observation": "Fresh crop: original values of all remaining Sheet1 rows intact; no autofilter dropdowns in the header; numbering gaps show hiding not deletion.",
+                        "scope": [
+                          "Date_Budget_Variance_HideNA.xlsx#Sheet1"
+                        ],
+                        "region": [
+                          70,
+                          305,
+                          660,
+                          720
+                        ]
+                      }
+                    ],
+                    "runtime_issues": [
+                      "evidence does not cover every required object/resource scope"
+                    ],
+                    "unique_observations": 1,
+                    "semantic_support": "model-judged only"
+                  },
+                  {
+                    "requirement_id": "req_sheet2_weekends",
+                    "assertion": "All 44 Saturday & Sunday cells of Sheet2's Jun-Oct 2022 partial calendar have background exactly #ff0000; weekday cells unchanged.",
+                    "verdict": "supported",
+                    "coverage": "full",
+                    "basis": "model_visual",
+                    "scope": [
+                      "Date_Budget_Variance_HideNA.xlsx#Sheet2"
+                    ],
+                    "unknowns": [],
+                    "evidence": [
+                      {
+                        "evidence_id": "evidence_8bd6f71f68398253",
+                        "observation": "Fresh calendar crop: red fill only on Sat/Sun date cells in all five month columns; red set as Hex ff0000.",
+                        "scope": [
+                          "Date_Budget_Variance_HideNA.xlsx#Sheet2"
+                        ],
+                        "region": [
+                          110,
+                          280,
+                          650,
+                          880
+                        ]
+                      }
+                    ],
+                    "runtime_issues": [],
+                    "unique_observations": 1,
+                    "semantic_support": "model-judged only"
+                  },
+                  {
+                    "requirement_id": "req_preserve_irrelevant",
+                    "assertion": "Irrelevant regions (incl. blank ones and month headers) untouched; only the specified rows/cells were modified; workbook saved.",
+                    "verdict": "supported",
+                    "coverage": "full",
+                    "basis": "model_visual",
+                    "scope": [
+                      "Date_Budget_Variance_HideNA.xlsx"
+                    ],
+                    "unknowns": [],
+                    "evidence": [
+                      {
+                        "evidence_id": "evidence_8bd6f71f68398253",
+                        "observation": "Fresh crop: only weekend date cells colored; month header row and blanks untouched.",
+                        "scope": [
+                          "Date_Budget_Variance_HideNA.xlsx#Sheet2"
+                        ],
+                        "region": [
+                          110,
+                          280,
+                          650,
+                          880
+                        ]
+                      },
+                      {
+                        "evidence_id": "evidence_0319c99afcfb8431",
+                        "observation": "Fresh crop: Sheet1 non-N/A rows and blank areas untouched.",
+                        "scope": [
+                          "Date_Budget_Variance_HideNA.xlsx#Sheet1"
+                        ],
+                        "region": [
+                          70,
+                          305,
+                          660,
+                          720
+                        ]
+                      }
+                    ],
+                    "runtime_issues": [
+                      "evidence does not cover every required object/resource scope"
+                    ],
+                    "unique_observations": 2,
+                    "semantic_support": "model-judged only"
+                  }
+                ],
+                "coverage_review": "All four original requirements (hide N/A in Sheet1 without deleting/filtering; highlight all weekends red #ff0000 in Sheet2; preserve everything else; finish/save) were checked against fresh model-observed evidence and are fully covered. Ambiguity about rows-vs-columns hiding in Sheet1 was resolved in favor of hiding whole rows containing any '#N/A', which hides no valid data. No unresolved ambiguities remain.",
+                "uncovered_requirements": [],
+                "resolution": null,
+                "issues": [
+                  "evidence does not cover every required object/resource scope"
+                ],
+                "scope_validity_basis": "model-declared effect boundaries; unknown effects invalidate all",
+                "external_verification": false
+              }
+            ],
+            "verification": {
+              "kind": "model_visual",
+              "state_version": 30,
+              "unknown_epoch": 0,
+              "resources": {
+                "Date_Budget_Variance_HideNA.xlsx#Sheet1": 4,
+                "Date_Budget_Variance_HideNA.xlsx": 1,
+                "Date_Budget_Variance_HideNA.xlsx#Sheet2": 25,
+                "*": 30
+              },
+              "claims": [
+                {
+                  "requirement_id": "req_sheet1_hide",
+                  "assertion": "All 13 rows of Sheet1 that contained '#N/A' are hidden in the table (rows still exist, just hidden); no '#N/A' is visible.",
+                  "verdict": "supported",
+                  "coverage": "full",
+                  "basis": "model_visual",
+                  "scope": [
+                    "Date_Budget_Variance_HideNA.xlsx#Sheet1"
+                  ],
+                  "unknowns": [],
+                  "evidence": [
+                    {
+                      "evidence_id": "evidence_0319c99afcfb8431",
+                      "observation": "Fresh Sheet1 table crop: row labels 1,2,4,5,7,10,11,13,15,16,17,21,22,23,25,26,28,29,30,31,34,35,36; no '#N/A' visible anywhere.",
+                      "scope": [
+                        "Date_Budget_Variance_HideNA.xlsx#Sheet1"
+                      ],
+                      "region": [
+                        70,
+                        305,
+                        660,
+                        720
+                      ]
+                    }
+                  ],
+                  "runtime_issues": [],
+                  "unique_observations": 1,
+                  "semantic_support": "model-judged only"
+                },
+                {
+                  "requirement_id": "req_no_delete",
+                  "assertion": "No cell contents were deleted anywhere in the workbook (hiding used), and no filter applied.",
+                  "verdict": "supported",
+                  "coverage": "full",
+                  "basis": "model_visual",
+                  "scope": [
+                    "Date_Budget_Variance_HideNA.xlsx"
+                  ],
+                  "unknowns": [],
+                  "evidence": [
+                    {
+                      "evidence_id": "evidence_0319c99afcfb8431",
+                      "observation": "Fresh crop: original values of all remaining Sheet1 rows intact; no autofilter dropdowns in the header; numbering gaps show hiding not deletion — no deletions in Sheet1.",
+                      "scope": [
+                        "Date_Budget_Variance_HideNA.xlsx"
+                      ],
+                      "region": [
+                        70,
+                        305,
+                        660,
+                        720
+                      ]
+                    },
+                    {
+                      "evidence_id": "evidence_8bd6f71f68398253",
+                      "observation": "Fresh calendar crop: Sheet2 date contents fully intact (no deleted cells); only weekend background colors set.",
+                      "scope": [
+                        "Date_Budget_Variance_HideNA.xlsx"
+                      ],
+                      "region": [
+                        110,
+                        280,
+                        650,
+                        880
+                      ]
+                    }
+                  ],
+                  "runtime_issues": [],
+                  "unique_observations": 2,
+                  "semantic_support": "model-judged only"
+                },
+                {
+                  "requirement_id": "req_sheet2_weekends",
+                  "assertion": "All 44 Saturday & Sunday cells of Sheet2's Jun-Oct 2022 partial calendar have background exactly #ff0000; weekday cells unchanged.",
+                  "verdict": "supported",
+                  "coverage": "full",
+                  "basis": "model_visual",
+                  "scope": [
+                    "Date_Budget_Variance_HideNA.xlsx#Sheet2"
+                  ],
+                  "unknowns": [],
+                  "evidence": [
+                    {
+                      "evidence_id": "evidence_8bd6f71f68398253",
+                      "observation": "Fresh calendar crop: red fill only on Sat/Sun date cells in all five month columns; red set as Hex ff0000.",
+                      "scope": [
+                        "Date_Budget_Variance_HideNA.xlsx#Sheet2"
+                      ],
+                      "region": [
+                        110,
+                        280,
+                        650,
+                        880
+                      ]
+                    }
+                  ],
+                  "runtime_issues": [],
+                  "unique_observations": 1,
+                  "semantic_support": "model-judged only"
+                },
+                {
+                  "requirement_id": "req_preserve_irrelevant",
+                  "assertion": "Irrelevant regions (incl. blank ones and month headers) untouched in the whole workbook; only the specified rows/cells were modified; workbook saved.",
+                  "verdict": "supported",
+                  "coverage": "full",
+                  "basis": "model_visual",
+                  "scope": [
+                    "Date_Budget_Variance_HideNA.xlsx"
+                  ],
+                  "unknowns": [],
+                  "evidence": [
+                    {
+                      "evidence_id": "evidence_8bd6f71f68398253",
+                      "observation": "Fresh crop: only weekend date cells colored; month header row and blanks untouched.",
+                      "scope": [
+                        "Date_Budget_Variance_HideNA.xlsx"
+                      ],
+                      "region": [
+                        110,
+                        280,
+                        650,
+                        880
+                      ]
+                    },
+                    {
+                      "evidence_id": "evidence_0319c99afcfb8431",
+                      "observation": "Fresh crop: Sheet1 non-N/A rows and blank areas untouched.",
+                      "scope": [
+                        "Date_Budget_Variance_HideNA.xlsx"
+                      ],
+                      "region": [
+                        70,
+                        305,
+                        660,
+                        720
+                      ]
+                    }
+                  ],
+                  "runtime_issues": [],
+                  "unique_observations": 2,
+                  "semantic_support": "model-judged only"
+                }
+              ],
+              "coverage_review": "All four original requirements (hide N/A in Sheet1 without deleting/filtering; highlight all weekends red #ff0000 in Sheet2; preserve everything else; finish/save) were checked against fresh model-observed evidence and are fully covered. Ambiguity about rows-vs-columns hiding in Sheet1 was resolved in favor of hiding whole rows containing any '#N/A', which hides no valid data. No unresolved ambiguities remain.",
+              "uncovered_requirements": [],
+              "resolution": null,
+              "issues": [],
+              "scope_validity_basis": "model-declared effect boundaries; unknown effects invalidate all",
+              "external_verification": false
+            },
+            "native_verification": {
+              "score": 1.0,
+              "after_inference_only": true
+            }
+          },
+          "sheet1_hide_na": {
+            "id": "sheet1_hide_na",
+            "parent": "task",
+            "label": "Hide rows containing 'N/A' in Sheet1 (rows 3,6,8,9,12,14,18,19,20,24,27,32,33) without deleting anything",
+            "status": "done",
+            "verified": true,
+            "error_unresolved": false,
+            "depends_on": [],
+            "execution": "serial",
+            "requirements": [
+              {
+                "id": "req_sheet1_hide",
+                "kind": "outcome",
+                "source": {
+                  "kind": "text",
+                  "record_id": "record_0000",
+                  "field": "input.text"
+                },
+                "quote": "Please hide them in the table for now.",
+                "expectation": "Rows 3,6,8,9,12,14,18,19,20,24,27,32,33 (the ones whose D/E cells are '#N/A') are hidden in Sheet1; all N/A cells invisible.",
+                "scope": [
+                  "Date_Budget_Variance_HideNA.xlsx#Sheet1"
+                ]
+              },
+              {
+                "id": "req_no_delete",
+                "kind": "preservation",
+                "source": {
+                  "kind": "text",
+                  "record_id": "record_0000",
+                  "field": "input.text"
+                },
+                "quote": "Do not delete any cells and filter is not needed.",
+                "expectation": "Rows hidden not deleted; no autofilter applied; other rows untouched.",
+                "scope": [
+                  "Date_Budget_Variance_HideNA.xlsx#Sheet1"
+                ]
+              }
+            ],
+            "effects": [
+              "Date_Budget_Variance_HideNA.xlsx#Sheet1"
+            ],
+            "ambiguities": [
+              {
+                "question": "Does 'hide them' mean hide the rows containing N/A, or columns containing N/A?",
+                "alternatives": [
+                  "Hide entire rows that contain any 'N/A' cell",
+                  "Hide entire columns that contain any 'N/A' cell",
+                  "Hide both"
+                ],
+                "status": "resolved",
+                "resolution": "Hide entire rows that contain any 'N/A' cell",
+                "rationale": "In Sheet1 (observed in tool_generated_image_3/4), every row with '#N/A' has it in both D (Actual) and E (Difference), and hiding those rows hides no valid data; hiding columns D/E would also hide their many valid numeric values, contradicting the goal of only hiding the missing data."
+              }
+            ],
+            "verification_history": [
+              {
+                "kind": "model_visual",
+                "state_version": 5,
+                "unknown_epoch": 0,
+                "resources": {
+                  "Date_Budget_Variance_HideNA.xlsx#Sheet1": 4,
+                  "Date_Budget_Variance_HideNA.xlsx": 1,
+                  "Date_Budget_Variance_HideNA.xlsx#Sheet2": 0,
+                  "*": 5
+                },
+                "claims": [
+                  {
+                    "requirement_id": "req_sheet1_hide",
+                    "assertion": "All 13 rows that contained '#N/A' (3,6,8,9,12,14,18,19,20,24,27,32,33) are hidden in Sheet1; visible row labels jump 2→4, 5→7, 7→10, 11→13, 13→15, 17→21, 23→25, 26→28, 31→34; no '#N/A' text visible anywhere in the viewport.",
+                    "verdict": "supported",
+                    "coverage": "full",
+                    "basis": "model_visual",
+                    "scope": [
+                      "Date_Budget_Variance_HideNA.xlsx#Sheet1"
+                    ],
+                    "unknowns": [],
+                    "evidence": [
+                      {
+                        "evidence_id": "evidence_1525c2a265fa33d6",
+                        "observation": "Crop of the table after 'Hide Rows': row header labels read 1,2,4,5,7,10,11,13,15,16,17,21,22,23,25,26,28,29,30,31,34,35,36 and every visible Actual/Difference cell is numeric; no '#N/A' remains visible.",
+                        "scope": [
+                          "Date_Budget_Variance_HideNA.xlsx#Sheet1"
+                        ],
+                        "region": [
+                          70,
+                          305,
+                          660,
+                          720
+                        ]
+                      }
+                    ],
+                    "runtime_issues": [],
+                    "unique_observations": 1,
+                    "semantic_support": "model-judged only"
+                  },
+                  {
+                    "requirement_id": "req_no_delete",
+                    "assertion": "Rows were hidden via the row-header context menu 'Hide Rows' (not deleted): the header row and all 23 non-N/A data rows (rows 1-36 minus the 13 hidden) still display their original values, and no autofilter dropdown buttons appear on the header row.",
+                    "verdict": "supported",
+                    "coverage": "full",
+                    "basis": "model_visual",
+                    "scope": [
+                      "Date_Budget_Variance_HideNA.xlsx#Sheet1"
+                    ],
+                    "unknowns": [],
+                    "evidence": [
+                      {
+                        "evidence_id": "evidence_1525c2a265fa33d6",
+                        "observation": "Header row 1 (Date/Budget/Actual/Difference) has no filter dropdown arrows; all non-hidden rows show their original date/budget/actual/difference values unchanged; hidden rows were hidden with Hide Rows, not deleted (row count remains 36 with gaps in numbering).",
+                        "scope": [
+                          "Date_Budget_Variance_HideNA.xlsx#Sheet1"
+                        ],
+                        "region": [
+                          70,
+                          305,
+                          660,
+                          720
+                        ]
+                      }
+                    ],
+                    "runtime_issues": [],
+                    "unique_observations": 1,
+                    "semantic_support": "model-judged only"
+                  }
+                ],
+                "coverage_review": "",
+                "uncovered_requirements": [],
+                "resolution": null,
+                "issues": [],
+                "scope_validity_basis": "model-declared effect boundaries; unknown effects invalidate all",
+                "external_verification": false
+              }
+            ],
+            "verification": {
+              "kind": "model_visual",
+              "state_version": 29,
+              "unknown_epoch": 0,
+              "resources": {
+                "Date_Budget_Variance_HideNA.xlsx#Sheet1": 4,
+                "Date_Budget_Variance_HideNA.xlsx": 1,
+                "Date_Budget_Variance_HideNA.xlsx#Sheet2": 24,
+                "*": 29
+              },
+              "claims": [
+                {
+                  "requirement_id": "req_sheet1_hide",
+                  "assertion": "Sheet1's N/A rows (3,6,8,9,12,14,18,19,20,24,27,32,33) remain hidden; no '#N/A' is visible in the table.",
+                  "verdict": "supported",
+                  "coverage": "full",
+                  "basis": "model_visual",
+                  "scope": [
+                    "Date_Budget_Variance_HideNA.xlsx#Sheet1"
+                  ],
+                  "unknowns": [],
+                  "evidence": [
+                    {
+                      "evidence_id": "evidence_0319c99afcfb8431",
+                      "observation": "Fresh crop of Sheet1's table: row labels jump over all 13 N/A rows; every visible Actual/Difference cell numeric; no N/A text anywhere.",
+                      "scope": [
+                        "Date_Budget_Variance_HideNA.xlsx#Sheet1"
+                      ],
+                      "region": [
+                        70,
+                        305,
+                        660,
+                        720
+                      ]
+                    }
+                  ],
+                  "runtime_issues": [],
+                  "unique_observations": 1,
+                  "semantic_support": "model-judged only"
+                },
+                {
+                  "requirement_id": "req_no_delete",
+                  "assertion": "No cells were deleted (rows hidden, not removed; original values of all remaining rows intact) and no filter was applied.",
+                  "verdict": "supported",
+                  "coverage": "full",
+                  "basis": "model_visual",
+                  "scope": [
+                    "Date_Budget_Variance_HideNA.xlsx#Sheet1"
+                  ],
+                  "unknowns": [],
+                  "evidence": [
+                    {
+                      "evidence_id": "evidence_0319c99afcfb8431",
+                      "observation": "Fresh crop: header row has no autofilter dropdowns; all 23 remaining data rows show their original values; numbering gaps prove rows hidden rather than deleted.",
+                      "scope": [
+                        "Date_Budget_Variance_HideNA.xlsx#Sheet1"
+                      ],
+                      "region": [
+                        70,
+                        305,
+                        660,
+                        720
+                      ]
+                    }
+                  ],
+                  "runtime_issues": [],
+                  "unique_observations": 1,
+                  "semantic_support": "model-judged only"
+                }
+              ],
+              "coverage_review": "",
+              "uncovered_requirements": [],
+              "resolution": null,
+              "issues": [],
+              "scope_validity_basis": "model-declared effect boundaries; unknown effects invalidate all",
+              "external_verification": false
+            }
+          },
+          "sheet2_highlight_weekends": {
+            "id": "sheet2_highlight_weekends",
+            "parent": "task",
+            "label": "Set background #ff0000 on all Saturday & Sunday cells in Sheet2 calendar",
+            "status": "done",
+            "verified": true,
+            "error_unresolved": false,
+            "depends_on": [],
+            "execution": "serial",
+            "requirements": [
+              {
+                "id": "req_sheet2_weekends",
+                "kind": "outcome",
+                "source": {
+                  "kind": "text",
+                  "record_id": "record_0000",
+                  "field": "input.text"
+                },
+                "quote": "please highlight all weekends (Saturday & Sunday) by setting the cell background to red (#ff0000)",
+                "expectation": "All weekend day cells in Sheet2 calendar have fill color exactly #ff0000.",
+                "scope": [
+                  "Date_Budget_Variance_HideNA.xlsx#Sheet2"
+                ]
+              },
+              {
+                "id": "req_preserve_irrelevant",
+                "kind": "preservation",
+                "source": {
+                  "kind": "text",
+                  "record_id": "record_0000",
+                  "field": "input.text"
+                },
+                "quote": "don’t touch irrelevant regions, even if they are blank",
+                "expectation": "Only weekend calendar cells are colored; no other cells modified.",
+                "scope": [
+                  "Date_Budget_Variance_HideNA.xlsx#Sheet2"
+                ]
+              }
+            ],
+            "effects": [
+              "Date_Budget_Variance_HideNA.xlsx#Sheet2"
+            ],
+            "ambiguities": [],
+            "verification_history": [
+              {
+                "kind": "model_visual",
+                "state_version": 25,
+                "unknown_epoch": 0,
+                "resources": {
+                  "Date_Budget_Variance_HideNA.xlsx#Sheet1": 4,
+                  "Date_Budget_Variance_HideNA.xlsx": 1,
+                  "Date_Budget_Variance_HideNA.xlsx#Sheet2": 20,
+                  "*": 25
+                },
+                "claims": [
+                  {
+                    "requirement_id": "req_sheet2_weekends",
+                    "assertion": "All Saturday & Sunday cells in the Sheet2 calendar have red fill: June 6/4,6/5,6/11,6/12,6/18,6/19,6/25,6/26 (B6:B7,B13:B14,B20:B21,B27:B28); July 7/2,7/3,7/9,7/10,7/16,7/17,7/23,7/24,7/30,7/31 (C4:C5,C11:C12,C18:C19,C25:C26,C32:C33); Aug 8/6,8/7,8/13,8/14,8/20,8/21,8/27,8/28 (D8:D9,D15:D16,D22:D23,D29:D30); Sep 9/3,9/4,9/10,9/11,9/17,9/18,9/24,9/25 (E5:E6,E12:E13,E19:E20,E26:E27); Oct 10/1,10/2,10/8,10/9,10/15,10/16,10/22,10/23,10/29,10/30 (F3:F4,F10:F11,F17:F18,F24:F25,F31:F32). Spot check of B6's fill shows R=255,G=0,B=0, Hex=ff0000 exactly.",
+                    "verdict": "supported",
+                    "coverage": "full",
+                    "basis": "model_visual",
+                    "scope": [
+                      "Date_Budget_Variance_HideNA.xlsx#Sheet2"
+                    ],
+                    "unknowns": [],
+                    "evidence": [
+                      {
+                        "evidence_id": "evidence_ae08abb5be4a59e3",
+                        "observation": "Full calendar crop: exactly the Sat/Sun date cells of each month column are filled red; every weekday cell is unfilled.",
+                        "scope": [
+                          "Date_Budget_Variance_HideNA.xlsx#Sheet2"
+                        ],
+                        "region": [
+                          110,
+                          280,
+                          650,
+                          880
+                        ]
+                      },
+                      {
+                        "evidence_id": "evidence_ae7e892f82e7e7bd",
+                        "observation": "Format Cells > Background for B6: Active and New color previews shown with R=255, G=0, B=0 and Hex 'ff0000'.",
+                        "scope": [
+                          "Date_Budget_Variance_HideNA.xlsx#Sheet2"
+                        ],
+                        "region": [
+                          975,
+                          425,
+                          1305,
+                          760
+                        ]
+                      }
+                    ],
+                    "runtime_issues": [
+                      "stale evidence for the required resource versions"
+                    ],
+                    "unique_observations": 1,
+                    "semantic_support": "model-judged only"
+                  },
+                  {
+                    "requirement_id": "req_preserve_irrelevant",
+                    "assertion": "Only the weekend date cells were modified. An earlier mistake (red applied to Mon-Tue 6/6,6/7,6/13,6/14) was reverted by removing fill from B8:B9 and B15:B16 before redoing the correct ranges; month headers (Jun..Oct) and all other cells are unmodified; the dialog 'Cancel' after the B6 hex check applied nothing.",
+                    "verdict": "supported",
+                    "coverage": "full",
+                    "basis": "model_visual",
+                    "scope": [
+                      "Date_Budget_Variance_HideNA.xlsx#Sheet2"
+                    ],
+                    "unknowns": [],
+                    "evidence": [
+                      {
+                        "evidence_id": "evidence_ae08abb5be4a59e3",
+                        "observation": "In the final calendar crop no red remains on B8/B9/B15/B16 (6/6,6/7,6/13,6/14 are white), month header row 2 (Jun/Jul/Aug/Sep/Oct) is unfilled, and no other cells show any fill color.",
+                        "scope": [
+                          "Date_Budget_Variance_HideNA.xlsx#Sheet2"
+                        ],
+                        "region": [
+                          110,
+                          280,
+                          650,
+                          880
+                        ]
+                      }
+                    ],
+                    "runtime_issues": [],
+                    "unique_observations": 1,
+                    "semantic_support": "model-judged only"
+                  }
+                ],
+                "coverage_review": "",
+                "uncovered_requirements": [],
+                "resolution": null,
+                "issues": [
+                  "stale evidence for the required resource versions"
+                ],
+                "scope_validity_basis": "model-declared effect boundaries; unknown effects invalidate all",
+                "external_verification": false,
+                "invalidated_by": "desktop action: Date_Budget_Variance_HideNA.xlsx#Sheet2"
+              },
+              {
+                "kind": "model_visual",
+                "state_version": 27,
+                "unknown_epoch": 0,
+                "resources": {
+                  "Date_Budget_Variance_HideNA.xlsx#Sheet1": 4,
+                  "Date_Budget_Variance_HideNA.xlsx": 1,
+                  "Date_Budget_Variance_HideNA.xlsx#Sheet2": 22,
+                  "*": 27
+                },
+                "claims": [
+                  {
+                    "requirement_id": "req_sheet2_weekends",
+                    "assertion": "All Saturday & Sunday cells in Sheet2's partial calendar have red fill exactly #ff0000: June B6:B7, B13:B14, B20:B21, B27:B28; July C4:C5, C11:C12, C18:C19, C25:C26, C32:C33; Aug D8:D9, D15:D16, D22:D23, D29:D30; Sep E5:E6, E12:E13, E19:E20, E26:E27; Oct F3:F4, F10:F11, F17:F18, F24:F25, F31:F32 (covering every Sat/Sun in Jun-Oct 2022, 44 cells). The fill was entered as Hex ff0000 in Format Cells > Background per range and a readout on B6 confirmed R=255,G=0,B=0 (Hex ff0000).",
+                    "verdict": "supported",
+                    "coverage": "full",
+                    "basis": "model_visual",
+                    "scope": [
+                      "Date_Budget_Variance_HideNA.xlsx#Sheet2"
+                    ],
+                    "unknowns": [],
+                    "evidence": [
+                      {
+                        "evidence_id": "evidence_b72346df1e61a11e",
+                        "observation": "Current full-calendar crop: red fill on exactly the 44 Sat/Sun date cells across the five month columns; all weekday cells unfilled.",
+                        "scope": [
+                          "Date_Budget_Variance_HideNA.xlsx#Sheet2"
+                        ],
+                        "region": [
+                          110,
+                          280,
+                          650,
+                          880
+                        ]
+                      },
+                      {
+                        "evidence_id": "evidence_7a106134486cdea1",
+                        "observation": "Format Cells > Background readout for B6 (one of the colored weekend cells): Active and New previews with R=255, G=0, B=0 and Hex 'ff0000'.",
+                        "scope": [
+                          "Date_Budget_Variance_HideNA.xlsx#Sheet2"
+                        ],
+                        "region": [
+                          975,
+                          425,
+                          1305,
+                          760
+                        ]
+                      }
+                    ],
+                    "runtime_issues": [
+                      "stale evidence for the required resource versions"
+                    ],
+                    "unique_observations": 1,
+                    "semantic_support": "model-judged only"
+                  },
+                  {
+                    "requirement_id": "req_preserve_irrelevant",
+                    "assertion": "Only weekend date cells were modified in Sheet2. The mistaken red on Mon-Tue cells 6/6,6/7,6/13,6/14 was undone via Background=None and is not present in the final state; month name headers and all other regions are unmodified.",
+                    "verdict": "supported",
+                    "coverage": "full",
+                    "basis": "model_visual",
+                    "scope": [
+                      "Date_Budget_Variance_HideNA.xlsx#Sheet2"
+                    ],
+                    "unknowns": [],
+                    "evidence": [
+                      {
+                        "evidence_id": "evidence_b72346df1e61a11e",
+                        "observation": "Final calendar crop shows B8/B9 (6/6,6/7), B15/B16 (6/13,6/14) with white background; row-2 month headers (Jun..Oct) unfilled; no other fills anywhere.",
+                        "scope": [
+                          "Date_Budget_Variance_HideNA.xlsx#Sheet2"
+                        ],
+                        "region": [
+                          110,
+                          280,
+                          650,
+                          880
+                        ]
+                      }
+                    ],
+                    "runtime_issues": [],
+                    "unique_observations": 1,
+                    "semantic_support": "model-judged only"
+                  }
+                ],
+                "coverage_review": "",
+                "uncovered_requirements": [],
+                "resolution": null,
+                "issues": [
+                  "stale evidence for the required resource versions"
+                ],
+                "scope_validity_basis": "model-declared effect boundaries; unknown effects invalidate all",
+                "external_verification": false
+              },
+              {
+                "kind": "model_visual",
+                "state_version": 27,
+                "unknown_epoch": 0,
+                "resources": {
+                  "Date_Budget_Variance_HideNA.xlsx#Sheet1": 4,
+                  "Date_Budget_Variance_HideNA.xlsx": 1,
+                  "Date_Budget_Variance_HideNA.xlsx#Sheet2": 22,
+                  "*": 27
+                },
+                "claims": [
+                  {
+                    "requirement_id": "req_sheet2_weekends",
+                    "assertion": "All 44 Saturday & Sunday cells in Sheet2's partial calendar (June-Aug-Sep-Oct dates in columns B..F) currently display a red fill; the fill was applied per range by typing Hex 'ff0000' in Format Cells > Background, and a readout of cell B6 showed R=255 G=0 B=0 — i.e. exactly #ff0000.",
+                    "verdict": "supported",
+                    "coverage": "full",
+                    "basis": "model_visual",
+                    "scope": [
+                      "Date_Budget_Variance_HideNA.xlsx#Sheet2"
+                    ],
+                    "unknowns": [],
+                    "evidence": [
+                      {
+                        "evidence_id": "evidence_b72346df1e61a11e",
+                        "observation": "Fresh full-calendar crop of the current sheet: red fill on exactly the Sat/Sun date cells of each month column (Jun-Oct), all weekday cells unfilled; red renders as pure primary red.",
+                        "scope": [
+                          "Date_Budget_Variance_HideNA.xlsx#Sheet2"
+                        ],
+                        "region": [
+                          110,
+                          280,
+                          650,
+                          880
+                        ]
+                      }
+                    ],
+                    "runtime_issues": [],
+                    "unique_observations": 1,
+                    "semantic_support": "model-judged only"
+                  },
+                  {
+                    "requirement_id": "req_preserve_irrelevant",
+                    "assertion": "Only weekend date cells were modified in Sheet2; the mis-applied red on 6/6,6/7,6/13,6/14 was removed and the month headers and all other regions are untouched.",
+                    "verdict": "supported",
+                    "coverage": "full",
+                    "basis": "model_visual",
+                    "scope": [
+                      "Date_Budget_Variance_HideNA.xlsx#Sheet2"
+                    ],
+                    "unknowns": [],
+                    "evidence": [
+                      {
+                        "evidence_id": "evidence_b72346df1e61a11e",
+                        "observation": "Fresh calendar crop shows 6/6,6/7,6/13,6/14 with white background, row-2 month headers unfilled, and no other fills anywhere in the sheet region.",
+                        "scope": [
+                          "Date_Budget_Variance_HideNA.xlsx#Sheet2"
+                        ],
+                        "region": [
+                          110,
+                          280,
+                          650,
+                          880
+                        ]
+                      }
+                    ],
+                    "runtime_issues": [],
+                    "unique_observations": 1,
+                    "semantic_support": "model-judged only"
+                  }
+                ],
+                "coverage_review": "",
+                "uncovered_requirements": [],
+                "resolution": null,
+                "issues": [],
+                "scope_validity_basis": "model-declared effect boundaries; unknown effects invalidate all",
+                "external_verification": false,
+                "invalidated_by": "desktop action: Date_Budget_Variance_HideNA.xlsx#Sheet2"
+              }
+            ],
+            "verification": {
+              "kind": "model_visual",
+              "state_version": 30,
+              "unknown_epoch": 0,
+              "resources": {
+                "Date_Budget_Variance_HideNA.xlsx#Sheet1": 4,
+                "Date_Budget_Variance_HideNA.xlsx": 1,
+                "Date_Budget_Variance_HideNA.xlsx#Sheet2": 25,
+                "*": 30
+              },
+              "claims": [
+                {
+                  "requirement_id": "req_sheet2_weekends",
+                  "assertion": "All 44 Saturday & Sunday cells of the Sheet2 partial calendar (Jun-Oct 2022, columns B-F) carry a red background entered as Hex ff0000 (pure red R255 G0 B0); all weekday cells are unfilled.",
+                  "verdict": "supported",
+                  "coverage": "full",
+                  "basis": "model_visual",
+                  "scope": [
+                    "Date_Budget_Variance_HideNA.xlsx#Sheet2"
+                  ],
+                  "unknowns": [],
+                  "evidence": [
+                    {
+                      "evidence_id": "evidence_8bd6f71f68398253",
+                      "observation": "Fresh full-calendar crop: red fills exactly on the Sat/Sun date cells of each month column; weekdays unfilled.",
+                      "scope": [
+                        "Date_Budget_Variance_HideNA.xlsx#Sheet2"
+                      ],
+                      "region": [
+                        110,
+                        280,
+                        650,
+                        880
+                      ]
+                    }
+                  ],
+                  "runtime_issues": [],
+                  "unique_observations": 1,
+                  "semantic_support": "model-judged only"
+                },
+                {
+                  "requirement_id": "req_preserve_irrelevant",
+                  "assertion": "Only the weekend calendar cells were colored; irrelevant regions untouched.",
+                  "verdict": "supported",
+                  "coverage": "full",
+                  "basis": "model_visual",
+                  "scope": [
+                    "Date_Budget_Variance_HideNA.xlsx#Sheet2"
+                  ],
+                  "unknowns": [],
+                  "evidence": [
+                    {
+                      "evidence_id": "evidence_8bd6f71f68398253",
+                      "observation": "Fresh crop: only Sat/Sun cells colored; month headers and all other cells unmodified.",
+                      "scope": [
+                        "Date_Budget_Variance_HideNA.xlsx#Sheet2"
+                      ],
+                      "region": [
+                        110,
+                        280,
+                        650,
+                        880
+                      ]
+                    }
+                  ],
+                  "runtime_issues": [],
+                  "unique_observations": 1,
+                  "semantic_support": "model-judged only"
+                }
+              ],
+              "coverage_review": "",
+              "uncovered_requirements": [],
+              "resolution": null,
+              "issues": [],
+              "scope_validity_basis": "model-declared effect boundaries; unknown effects invalidate all",
+              "external_verification": false
+            }
+          },
+          "save_file": {
+            "id": "save_file",
+            "parent": "task",
+            "label": "Save the workbook in original xlsx format",
+            "status": "done",
+            "verified": true,
+            "error_unresolved": false,
+            "depends_on": [
+              "sheet1_hide_na",
+              "sheet2_highlight_weekends"
+            ],
+            "execution": "serial",
+            "requirements": [
+              {
+                "id": "req_finish",
+                "kind": "outcome",
+                "source": {
+                  "kind": "text",
+                  "record_id": "record_0000",
+                  "field": "input.text"
+                },
+                "quote": "Finish the work",
+                "expectation": "Workbook saved to disk in xlsx format with all changes persisted.",
+                "scope": [
+                  "Date_Budget_Variance_HideNA.xlsx"
+                ]
+              }
+            ],
+            "effects": [
+              "Date_Budget_Variance_HideNA.xlsx"
+            ],
+            "ambiguities": [],
+            "verification_history": [],
+            "verification": {
+              "kind": "model_visual",
+              "state_version": 30,
+              "unknown_epoch": 0,
+              "resources": {
+                "Date_Budget_Variance_HideNA.xlsx#Sheet1": 4,
+                "Date_Budget_Variance_HideNA.xlsx": 1,
+                "Date_Budget_Variance_HideNA.xlsx#Sheet2": 25,
+                "*": 30
+              },
+              "claims": [
+                {
+                  "requirement_id": "req_finish",
+                  "assertion": "The workbook was saved in xlsx format: Ctrl+S was issued (twice) after all edits with no 'Keep Format' prompt appearing, the window title shows 'Date_Budget_Variance_HideNA.xlsx', and the status-bar document-modified icon shows the unmodified state (no red 'unsaved' overlay), while the Sheet1 N/A rows stay hidden and Sheet2 keeps the red weekend highlights.",
+                  "verdict": "supported",
+                  "coverage": "full",
+                  "basis": "model_visual",
+                  "scope": [
+                    "Date_Budget_Variance_HideNA.xlsx"
+                  ],
+                  "unknowns": [],
+                  "evidence": [
+                    {
+                      "evidence_id": "evidence_24ad594388254c67",
+                      "observation": "Window title bar reads 'Date_Budget_Variance_HideNA.xlsx - LibreOffice Calc' with no modification marker, i.e. document in saved xlsx state.",
+                      "scope": [
+                        "Date_Budget_Variance_HideNA.xlsx"
+                      ],
+                      "region": [
+                        400,
+                        25,
+                        1520,
+                        60
+                      ]
+                    },
+                    {
+                      "evidence_id": "evidence_07939eaf7414df00",
+                      "observation": "Status-bar document-modified indicator shows the plain (unmodifed) document icon after Ctrl+S; no unsaved-changes overlay.",
+                      "scope": [
+                        "Date_Budget_Variance_HideNA.xlsx"
+                      ],
+                      "region": [
+                        1240,
+                        1050,
+                        1430,
+                        1080
+                      ]
+                    }
+                  ],
+                  "runtime_issues": [],
+                  "unique_observations": 2,
+                  "semantic_support": "model-judged only"
+                }
+              ],
+              "coverage_review": "",
+              "uncovered_requirements": [],
+              "resolution": null,
+              "issues": [],
+              "scope_validity_basis": "model-declared effect boundaries; unknown effects invalidate all",
+              "external_verification": false
+            }
+          }
+        },
+        "semantic_limit": "No runtime semantic oracle. ROI containment/scope/version consistency checked, observation relevance and effect boundaries remain model judgments."
+      },
+      "turn_analysis": {
+        "recorded_turns": 66,
+        "memory_calls": 21,
+        "memory_operations": {
+          "recall": 7,
+          "decompose": 2,
+          "focus": 2,
+          "verify": 10
+        },
+        "memory_call_API_seconds": 1838.4194,
+        "failed_memory_calls": 0,
+        "failed_memory_call_API_seconds": 0,
+        "failed_memory_completion_tokens": 0,
+        "longest_consecutive_memory_block": {
+          "first_turn": 58,
+          "last_turn": 62,
+          "calls": 5,
+          "failed_calls": 0,
+          "API_seconds": 345.6702
+        },
+        "memory_blocks_with_protocol_errors": [],
+        "interpretation": "Failed protocol CALL COUNT provides a lower bound on bookkeeping budget use. Associated elapsed API time includes quota waits/retries and is not the counterfactual time saving. Other memory calls may be useful; memory-only streaks are not automatically pure overhead."
+      }
+    }
+  },
+  "v1_memory": {
+    "arm": "memory",
+    "task": "libreoffice_calc/libreoffice_calc_T8",
+    "score": 0.0,
+    "status": "completed",
+    "settings": {
+      "max_iterations": 75,
+      "max_tokens": 4096,
+      "api_retries": 10,
+      "request_timeout": 180,
+      "task_timeout": null,
+      "max_steps": null,
+      "pause": 2,
+      "strict_turn_limit": true,
+      "minimum_request_start_interval_seconds": 20
+    },
+    "fresh_inference": true,
+    "native_grader_changed": false,
+    "prediction": "Done",
+    "agent_error": null,
+    "steps": 26,
+    "api": {
+      "requests": 61,
+      "attempts": 62,
+      "seconds": 2107.9259,
+      "http_seconds": 1925.5692,
+      "retry_wait_seconds": 182.3567,
+      "client_wait_seconds": 181.7464,
+      "http429": 0,
+      "non_http_time_includes": "project pacing, retry backoff and minor client overhead"
+    },
+    "system_prompt_sha256": "f6873cb78ae012624ed1e96d3bcca8ac5d14bf8770c775222c98d470e13063d0",
+    "usage": {
+      "total": {
+        "prompt_tokens": 6876095,
+        "completion_tokens": 37729,
+        "total_tokens": 6913824,
+        "completion_tokens_details": {
+          "reasoning_tokens": 29150
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 6624768
+        },
+        "cached_tokens": 6624768
+      }
+    },
+    "memory_evidence": {
+      "snapshots": 59,
+      "records": 59,
+      "model_requests_with_memory_input": 61,
+      "reference_read_operations": 4,
+      "reference_kinds_actually_read": [
+        "image",
+        "mermaid",
+        "text"
+      ],
+      "crop_files": 4,
+      "actual_reference_usage_verified": true,
+      "subtask_completion_is_model_verified": true,
+      "logical_parallelism_only": true,
+      "desktop_operations_serial": true
+    },
+    "seconds": 2263.04,
+    "directory": "runs/osexpert-calc-t8-structured-memory-v1/memory/libreoffice_calc/libreoffice_calc_T8",
+    "actual_api_parameters": {
+      "model": "kimi-k3",
+      "max_tokens": 4096,
+      "tool_choice": "auto"
+    },
+    "native_rule_scores": [
+      {
+        "rule": {
+          "type": "sheet_data",
+          "sheet_idx0": 0,
+          "sheet_idx1": "EI0"
+        },
+        "score": 1.0
+      },
+      {
+        "rule": {
+          "type": "row_props",
+          "sheet_idx0": 0,
+          "sheet_idx1": "EI0",
+          "props": [
+            "hidden"
+          ]
+        },
+        "score": 0.0
+      },
+      {
+        "rule": {
+          "type": "sheet_data",
+          "sheet_idx0": "RNSheet2",
+          "sheet_idx1": "ENSheet2"
+        },
+        "score": 1.0
+      },
+      {
+        "rule": {
+          "type": "style",
+          "sheet_idx0": "RNSheet2",
+          "sheet_idx1": "ENSheet2",
+          "props": [
+            "bgcolor"
+          ]
+        },
+        "score": 1.0
+      }
+    ],
+    "artifact_audit": {
+      "available": true,
+      "source_sha256": "a7620492c4de46012c92a06ea59ac1d6df4a2c49cb474cdb70dbae46f0675866",
+      "result_sha256": "dd87776f0e521ff11147a877b70e0dc4a18e611001f7224744f92864db3d5540",
+      "cache_directory": "runs/osexpert-calc-t8-structured-memory-v1/cache/memory/osexpert_libreoffice_calc_libreoffice_calc_T8",
+      "value_or_formula_changes": 0,
+      "changes": [],
+      "NA_cells": [
+        {
+          "cell": "D3",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "E3",
+          "formula_retained": true,
+          "formula": "=D3-C3",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "D6",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "E6",
+          "formula_retained": true,
+          "formula": "=D6-C6",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "D8",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "E8",
+          "formula_retained": true,
+          "formula": "=D8-C8",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "D9",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "E9",
+          "formula_retained": true,
+          "formula": "=D9-C9",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "D12",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "E12",
+          "formula_retained": true,
+          "formula": "=D12-C12",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "D14",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "E14",
+          "formula_retained": true,
+          "formula": "=D14-C14",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "D18",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "E18",
+          "formula_retained": true,
+          "formula": "=D18-C18",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "D19",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "E19",
+          "formula_retained": true,
+          "formula": "=D19-C19",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "D20",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "E20",
+          "formula_retained": true,
+          "formula": "=D20-C20",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "D24",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "E24",
+          "formula_retained": true,
+          "formula": "=D24-C24",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "D27",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "E27",
+          "formula_retained": true,
+          "formula": "=D27-C27",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "D32",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "E32",
+          "formula_retained": true,
+          "formula": "=D32-C32",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "D33",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "E33",
+          "formula_retained": true,
+          "formula": "=D33-C33",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        }
+      ],
+      "NA_white_font_count": 26,
+      "hidden_rows": {
+        "Sheet1": [],
+        "Sheet2": []
+      },
+      "autofilter": {
+        "Sheet1": null,
+        "Sheet2": null
+      }
+    },
+    "HTTP": {
+      "200": 61,
+      "503": 1
+    },
+    "model_responses": 61,
+    "reasoning_only_length_truncations": 3,
+    "maximum_attempts": 2,
+    "minimum_actual_HTTP_start_interval_seconds": 19.998806715011597,
+    "non_background_style_difference_count": 302,
+    "native_style_scope": "Native style rule plus direct fills/conditional rules; blank regions are included by the unchanged native metric.",
+    "effective_strategy_score": 0.0,
+    "strategy_outcome_defined": true,
+    "memory_audit": {
+      "record_count": 59,
+      "snapshot_count": 59,
+      "actual_model_input_receipts": 61,
+      "tool_record_counts": {
+        "initial": 1,
+        "Task_Memory": 29,
+        "Desktop_Action": 28,
+        "Native_Grader_after_inference": 1
+      },
+      "all_receipt_hashes_verified": true,
+      "native_grade_not_sent_back_to_agent": true,
+      "reference_kinds": {
+        "text": 1,
+        "mermaid": 1,
+        "image": 4
+      },
+      "explicit_reference_read_operations": 4,
+      "crop_pixel_proof": [
+        {
+          "ref": {
+            "kind": "image",
+            "source_image_id": "input_image_1",
+            "coords": [
+              80,
+              200,
+              660,
+              960
+            ],
+            "padding": 10
+          },
+          "crop_file": "runs/osexpert-calc-t8-structured-memory-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/ref-0000.png",
+          "source_file": "runs/osexpert-calc-t8-structured-memory-v1/memory/libreoffice_calc/libreoffice_calc_T8/0000.png",
+          "crop_box_pixels": [
+            70,
+            190,
+            670,
+            970
+          ],
+          "pixel_identical": true,
+          "sha256": "a1cb67cfb128fbb3114912439f2532101058b56eaf583517e312f4eeb84692a9"
+        },
+        {
+          "ref": {
+            "kind": "image",
+            "source_image_id": "tool_generated_image_15",
+            "coords": [
+              420,
+              290,
+              640,
+              960
+            ],
+            "padding": 10
+          },
+          "crop_file": "runs/osexpert-calc-t8-structured-memory-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/ref-0001.png",
+          "source_file": "runs/osexpert-calc-t8-structured-memory-v1/memory/libreoffice_calc/libreoffice_calc_T8/0014.png",
+          "crop_box_pixels": [
+            410,
+            280,
+            650,
+            970
+          ],
+          "pixel_identical": true,
+          "sha256": "d6f3fdedd675ed4376cc409a254a8822d3b35363054300ce5fccca1cf9888e17"
+        },
+        {
+          "ref": {
+            "kind": "image",
+            "source_image_id": "tool_generated_image_26",
+            "coords": [
+              190,
+              320,
+              660,
+              880
+            ],
+            "padding": 10
+          },
+          "crop_file": "runs/osexpert-calc-t8-structured-memory-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/ref-0002.png",
+          "source_file": "runs/osexpert-calc-t8-structured-memory-v1/memory/libreoffice_calc/libreoffice_calc_T8/0024.png",
+          "crop_box_pixels": [
+            180,
+            310,
+            670,
+            890
+          ],
+          "pixel_identical": true,
+          "sha256": "645d3d0bdd5961ba7d5242f7e59e83084641c59b255b9c7e6656391bb40b164d"
+        },
+        {
+          "ref": {
+            "kind": "image",
+            "source_image_id": "tool_generated_image_28",
+            "coords": [
+              420,
+              300,
+              660,
+              960
+            ],
+            "padding": 10
+          },
+          "crop_file": "runs/osexpert-calc-t8-structured-memory-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/ref-0003.png",
+          "source_file": "runs/osexpert-calc-t8-structured-memory-v1/memory/libreoffice_calc/libreoffice_calc_T8/0025.png",
+          "crop_box_pixels": [
+            410,
+            290,
+            670,
+            970
+          ],
+          "pixel_identical": true,
+          "sha256": "9aefa71298b66ba27072b283f0f9950f524cc0e980d6b4599c1bcc416c507596"
+        }
+      ],
+      "memory_operation_counts": {
+        "decompose": 4,
+        "recall": 4,
+        "focus": 6,
+        "verify": 10,
+        "recover": 5
+      },
+      "protocol_error_count": 6,
+      "protocol_error_messages": {
+        "{\"code\": \"invalid_tool_arguments\", \"message\": \"Use only pyautogui calls with literal arguments and time.sleep\"}": 1,
+        "Expand and focus a recovery child before resuming a failed node.": 1,
+        "Recall a current post-action screenshot crop before verifying": 1,
+        "Recover requires verified recovery children": 1,
+        "Unresolved error; expand and verify a recovery child, then recover": 1,
+        "Recover requires evidence and an explanation": 1
+      },
+      "max_subtask_depth": 4,
+      "node_count": 7,
+      "final_snapshot": "snapshot_0059",
+      "final_root": {
+        "id": "task",
+        "parent": null,
+        "label": "Complete the requested task",
+        "status": "unconfirmed",
+        "depends_on": [],
+        "execution": "serial",
+        "verified": false,
+        "error_unresolved": false,
+        "last_record": "record_0002",
+        "verification": {
+          "text": "Task complete: (1) Sheet1 #N/A cells (cols D/E, 13 rows) are hidden via white font without deleting any cell content and no filtering; (2) Sheet2 all Saturday/Sunday dates for Jun-Oct 2022 have #FF0000 red backgrounds, nothing else touched; (3) workbook saved. All children verified with screenshot evidence.",
+          "refs": [
+            {
+              "kind": "image",
+              "source_image_id": "tool_generated_image_28",
+              "coords": [
+                420,
+                300,
+                660,
+                960
+              ],
+              "padding": 10
+            },
+            {
+              "kind": "image",
+              "source_image_id": "tool_generated_image_26",
+              "coords": [
+                190,
+                320,
+                660,
+                880
+              ],
+              "padding": 10
+            }
+          ],
+          "kind": "model_visual"
+        },
+        "native_verification": {
+          "score": 0.0,
+          "after_inference_only": true
+        }
+      },
+      "completion_scope": "Model visual verification during inference; native root reconciliation afterwards. No independent subtask oracle.",
+      "explicit_text_reference_fields": [
+        "input.text"
+      ]
+    },
+    "turn_analysis": {
+      "recorded_turns": 61,
+      "memory_calls": 29,
+      "memory_operations": {
+        "decompose": 4,
+        "recall": 4,
+        "focus": 6,
+        "verify": 10,
+        "recover": 5
+      },
+      "memory_call_API_seconds": 741.6189,
+      "failed_memory_calls": 4,
+      "failed_memory_call_API_seconds": 108.704,
+      "failed_memory_completion_tokens": 1440,
+      "longest_consecutive_memory_block": {
+        "first_turn": 25,
+        "last_turn": 42,
+        "calls": 18,
+        "failed_calls": 4,
+        "API_seconds": 431.4171
+      },
+      "memory_blocks_with_protocol_errors": [
+        {
+          "first_turn": 25,
+          "last_turn": 42,
+          "calls": 18,
+          "failed_calls": 4,
+          "API_seconds": 431.4171
+        }
+      ],
+      "interpretation": "Failed protocol CALL COUNT provides a lower bound on bookkeeping budget use. Associated elapsed API time includes quota waits/retries and is not the counterfactual time saving. Other memory calls may be useful; memory-only streaks are not automatically pure overhead."
+    }
+  },
+  "v1_control": {
+    "arm": "control",
+    "task": "libreoffice_calc/libreoffice_calc_T8",
+    "score": 0.0,
+    "status": "inference_error",
+    "settings": {
+      "max_iterations": 75,
+      "max_tokens": 4096,
+      "api_retries": 10,
+      "request_timeout": 180,
+      "task_timeout": null,
+      "max_steps": null,
+      "pause": 2,
+      "strict_turn_limit": true,
+      "minimum_request_start_interval_seconds": 20
+    },
+    "fresh_inference": true,
+    "native_grader_changed": false,
+    "prediction": "Error: Unable to get response from the server.",
+    "agent_error": "RATE_LIMIT_CIRCUIT_OPEN: 429 persisted after 10 additional retries; Model request failed: 429 rate limit exceeded: project prj_01M4S8JZDDQAAD431JRYSB8G2Y's limit on requests per minute",
+    "steps": 2,
+    "api": {
+      "requests": 6,
+      "attempts": 17,
+      "seconds": 587.2379,
+      "http_seconds": 369.6173,
+      "retry_wait_seconds": 217.6206,
+      "client_wait_seconds": 217.5251,
+      "http429": 11,
+      "non_http_time_includes": "project pacing, retry backoff and minor client overhead"
+    },
+    "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+    "usage": {
+      "total": {
+        "prompt_tokens": 35163,
+        "completion_tokens": 9413,
+        "total_tokens": 44576,
+        "completion_tokens_details": {
+          "reasoning_tokens": 8671
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 23552
+        },
+        "cached_tokens": 23552
+      }
+    },
+    "seconds": 623.6,
+    "directory": "runs/osexpert-calc-t8-structured-memory-v1/control/libreoffice_calc/libreoffice_calc_T8",
+    "actual_api_parameters": {
+      "model": "kimi-k3",
+      "max_tokens": 4096,
+      "tool_choice": "auto"
+    },
+    "native_rule_scores": [
+      {
+        "rule": {
+          "type": "sheet_data",
+          "sheet_idx0": 0,
+          "sheet_idx1": "EI0"
+        },
+        "score": 1.0
+      },
+      {
+        "rule": {
+          "type": "row_props",
+          "sheet_idx0": 0,
+          "sheet_idx1": "EI0",
+          "props": [
+            "hidden"
+          ]
+        },
+        "score": 0.0
+      },
+      {
+        "rule": {
+          "type": "sheet_data",
+          "sheet_idx0": "RNSheet2",
+          "sheet_idx1": "ENSheet2"
+        },
+        "score": 1.0
+      },
+      {
+        "rule": {
+          "type": "style",
+          "sheet_idx0": "RNSheet2",
+          "sheet_idx1": "ENSheet2",
+          "props": [
+            "bgcolor"
+          ]
+        },
+        "score": 0.0
+      }
+    ],
+    "artifact_audit": {
+      "available": true,
+      "source_sha256": "a7620492c4de46012c92a06ea59ac1d6df4a2c49cb474cdb70dbae46f0675866",
+      "result_sha256": "c581921efccaf37617e10778af7866aeb0a60e70bb2e5ff335486e59e31dad7a",
+      "cache_directory": "runs/osexpert-calc-t8-structured-memory-v1/cache/control/osexpert_libreoffice_calc_libreoffice_calc_T8",
+      "value_or_formula_changes": 0,
+      "changes": [],
+      "NA_cells": [
+        {
+          "cell": "D3",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E3",
+          "formula_retained": true,
+          "formula": "=D3-C3",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "D6",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E6",
+          "formula_retained": true,
+          "formula": "=D6-C6",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "D8",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E8",
+          "formula_retained": true,
+          "formula": "=D8-C8",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "D9",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E9",
+          "formula_retained": true,
+          "formula": "=D9-C9",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "D12",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E12",
+          "formula_retained": true,
+          "formula": "=D12-C12",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "D14",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E14",
+          "formula_retained": true,
+          "formula": "=D14-C14",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "D18",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E18",
+          "formula_retained": true,
+          "formula": "=D18-C18",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "D19",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E19",
+          "formula_retained": true,
+          "formula": "=D19-C19",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "D20",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E20",
+          "formula_retained": true,
+          "formula": "=D20-C20",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "D24",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E24",
+          "formula_retained": true,
+          "formula": "=D24-C24",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "D27",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E27",
+          "formula_retained": true,
+          "formula": "=D27-C27",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "D32",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E32",
+          "formula_retained": true,
+          "formula": "=D32-C32",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "D33",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E33",
+          "formula_retained": true,
+          "formula": "=D33-C33",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        }
+      ],
+      "NA_white_font_count": 0,
+      "hidden_rows": {
+        "Sheet1": [],
+        "Sheet2": []
+      },
+      "autofilter": {
+        "Sheet1": null,
+        "Sheet2": null
+      }
+    },
+    "HTTP": {
+      "200": 5,
+      "503": 1,
+      "429": 11
+    },
+    "model_responses": 5,
+    "reasoning_only_length_truncations": 1,
+    "maximum_attempts": 11,
+    "minimum_actual_HTTP_start_interval_seconds": 19.999271392822266,
+    "non_background_style_difference_count": 302,
+    "native_style_scope": "Native style rule plus direct fills/conditional rules; blank regions are included by the unchanged native metric.",
+    "effective_strategy_score": null,
+    "strategy_outcome_defined": false
+  },
+  "valid_v2_paired_comparison": false,
+  "wall_seconds": 4969.39,
+  "limits": [
+    "semantic relevance and effect boundaries are model judgments",
+    "natural-language ambiguity may persist",
+    "model checkmarks are not external verification",
+    "one rollout per arm",
+    "memory prompt/schema/verification/view policy changed together",
+    "no task-specific correctness detector",
+    "API-interrupted controls are not strategy failures"
+  ],
+  "first_v2_attempt": {
+    "arm": "memory",
+    "task": "libreoffice_calc/libreoffice_calc_T8",
+    "score": 0.0,
+    "status": "inference_error",
+    "settings": {
+      "max_iterations": 75,
+      "max_tokens": 4096,
+      "api_retries": 10,
+      "request_timeout": 180,
+      "task_timeout": null,
+      "max_steps": null,
+      "pause": 2,
+      "strict_turn_limit": true,
+      "minimum_request_start_interval_seconds": 20
+    },
+    "fresh_inference": true,
+    "native_grader_changed": false,
+    "prediction": "Error: Unable to get response from the server.",
+    "agent_error": "RATE_LIMIT_CIRCUIT_OPEN: 429 persisted after 10 additional retries; Model request failed: 429 rate limit exceeded: project prj_01M4S8JZDDQAAD431JRYSB8G2Y's limit on requests per minute",
+    "steps": 0,
+    "api": {
+      "requests": 4,
+      "attempts": 20,
+      "seconds": 501.5329,
+      "http_seconds": 174.122,
+      "retry_wait_seconds": 327.4109,
+      "client_wait_seconds": 327.3063,
+      "http429": 17,
+      "non_http_time_includes": "project pacing, retry backoff and minor client overhead"
+    },
+    "system_prompt_sha256": "d230dba717909772949dae1b0efea6cd6d99a53e812aecd77865a4e0efec5169",
+    "usage": {
+      "total": {
+        "prompt_tokens": 25102,
+        "completion_tokens": 3974,
+        "total_tokens": 29076,
+        "completion_tokens_details": {
+          "reasoning_tokens": 2866
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 15360
+        },
+        "cached_tokens": 15360
+      }
+    },
+    "memory_evidence": {
+      "snapshots": 5,
+      "records": 5,
+      "model_requests_with_memory_input": 4,
+      "reference_read_operations": 0,
+      "reference_kinds_actually_read": [],
+      "crop_files": 0,
+      "actual_reference_usage_verified": false,
+      "subtask_completion_is_model_verified": true,
+      "logical_parallelism_only": true,
+      "desktop_operations_serial": true
+    },
+    "seconds": 525.27,
+    "directory": "runs/osexpert-calc-t8-structured-memory-v2/memory/libreoffice_calc/libreoffice_calc_T8",
+    "actual_api_parameters": {
+      "model": "kimi-k3",
+      "max_tokens": 4096,
+      "tool_choice": "auto"
+    },
+    "native_rule_scores": [
+      {
+        "rule": {
+          "type": "sheet_data",
+          "sheet_idx0": 0,
+          "sheet_idx1": "EI0"
+        },
+        "score": 1.0
+      },
+      {
+        "rule": {
+          "type": "row_props",
+          "sheet_idx0": 0,
+          "sheet_idx1": "EI0",
+          "props": [
+            "hidden"
+          ]
+        },
+        "score": 0.0
+      },
+      {
+        "rule": {
+          "type": "sheet_data",
+          "sheet_idx0": "RNSheet2",
+          "sheet_idx1": "ENSheet2"
+        },
+        "score": 1.0
+      },
+      {
+        "rule": {
+          "type": "style",
+          "sheet_idx0": "RNSheet2",
+          "sheet_idx1": "ENSheet2",
+          "props": [
+            "bgcolor"
+          ]
+        },
+        "score": 0.0
+      }
+    ],
+    "artifact_audit": {
+      "available": true,
+      "source_sha256": "a7620492c4de46012c92a06ea59ac1d6df4a2c49cb474cdb70dbae46f0675866",
+      "result_sha256": "a5f296cb6a20531a53d83c2fc47bba865db5c3fcec3e23226eebc1c83acc1840",
+      "cache_directory": "runs/osexpert-calc-t8-structured-memory-v2/cache/memory/osexpert_libreoffice_calc_libreoffice_calc_T8",
+      "value_or_formula_changes": 0,
+      "changes": [],
+      "NA_cells": [
+        {
+          "cell": "D3",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E3",
+          "formula_retained": true,
+          "formula": "=D3-C3",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "D6",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E6",
+          "formula_retained": true,
+          "formula": "=D6-C6",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "D8",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E8",
+          "formula_retained": true,
+          "formula": "=D8-C8",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "D9",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E9",
+          "formula_retained": true,
+          "formula": "=D9-C9",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "D12",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E12",
+          "formula_retained": true,
+          "formula": "=D12-C12",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "D14",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E14",
+          "formula_retained": true,
+          "formula": "=D14-C14",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "D18",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E18",
+          "formula_retained": true,
+          "formula": "=D18-C18",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "D19",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E19",
+          "formula_retained": true,
+          "formula": "=D19-C19",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "D20",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E20",
+          "formula_retained": true,
+          "formula": "=D20-C20",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "D24",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E24",
+          "formula_retained": true,
+          "formula": "=D24-C24",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "D27",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E27",
+          "formula_retained": true,
+          "formula": "=D27-C27",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "D32",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E32",
+          "formula_retained": true,
+          "formula": "=D32-C32",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "D33",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E33",
+          "formula_retained": true,
+          "formula": "=D33-C33",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        }
+      ],
+      "NA_white_font_count": 0,
+      "hidden_rows": {
+        "Sheet1": [],
+        "Sheet2": []
+      },
+      "autofilter": {
+        "Sheet1": null,
+        "Sheet2": null
+      }
+    },
+    "HTTP": {
+      "429": 17,
+      "200": 3
+    },
+    "model_responses": 3,
+    "reasoning_only_length_truncations": 0,
+    "maximum_attempts": 11,
+    "minimum_actual_HTTP_start_interval_seconds": 19.99819850921631,
+    "non_background_style_difference_count": 302,
+    "native_style_scope": "Native style rule plus direct fills/conditional rules; blank regions are included by the unchanged native metric.",
+    "effective_strategy_score": null,
+    "strategy_outcome_defined": false,
+    "memory_audit": {
+      "records": 5,
+      "snapshots": 5,
+      "model_request_view_receipts": 4,
+      "accepted_model_requests_with_view": 3,
+      "receipt_scope": "Client payload preparation/observed snapshot markers; only successful model_response requests count as accepted model inputs. Does not measure internal attention.",
+      "all_snapshot_and_view_hashes_verified": true,
+      "native_grade_not_returned_to_model": true,
+      "all_protocol_errors_preserved_task_facts": true,
+      "protocol_error_count": 2,
+      "protocol_errors_by_tool": {
+        "Task_Memory": 2
+      },
+      "uncertain_execution_errors": 0,
+      "node_count": 1,
+      "max_depth": 0,
+      "reference_operations": 0,
+      "unique_evidence_count": 0,
+      "reference_kinds": {},
+      "crop_checks": [],
+      "claim_verifications": 0,
+      "current_supported_proof_events": 0,
+      "incomplete_proof_events": 0,
+      "proof_issue_counts": {},
+      "invalidation_events": 0,
+      "final_root": {
+        "id": "task",
+        "parent": null,
+        "label": "Complete the original request",
+        "status": "error",
+        "verified": false,
+        "error_unresolved": true,
+        "depends_on": [],
+        "execution": "serial",
+        "requirements": [],
+        "effects": [
+          "*"
+        ],
+        "ambiguities": [],
+        "verification_history": [],
+        "native_verification": {
+          "score": 0.0,
+          "after_inference_only": true
+        }
+      },
+      "final_nodes": {
+        "task": {
+          "id": "task",
+          "parent": null,
+          "label": "Complete the original request",
+          "status": "error",
+          "verified": false,
+          "error_unresolved": true,
+          "depends_on": [],
+          "execution": "serial",
+          "requirements": [],
+          "effects": [
+            "*"
+          ],
+          "ambiguities": [],
+          "verification_history": [],
+          "native_verification": {
+            "score": 0.0,
+            "after_inference_only": true
+          }
+        }
+      },
+      "semantic_limit": "No runtime semantic oracle. ROI containment/scope/version consistency checked, observation relevance and effect boundaries remain model judgments."
+    },
+    "turn_analysis": {
+      "recorded_turns": 3,
+      "memory_calls": 3,
+      "memory_operations": {
+        "decompose": 2,
+        "inspect": 1
+      },
+      "memory_call_API_seconds": 290.4386,
+      "failed_memory_calls": 2,
+      "failed_memory_call_API_seconds": 201.3633,
+      "longest_consecutive_memory_block": {
+        "first_turn": 1,
+        "last_turn": 3,
+        "calls": 3,
+        "failed_calls": 2,
+        "API_seconds": 290.4386
+      },
+      "memory_blocks_with_protocol_errors": [
+        {
+          "first_turn": 1,
+          "last_turn": 3,
+          "calls": 3,
+          "failed_calls": 2,
+          "API_seconds": 290.4386
+        }
+      ],
+      "interpretation": "Failed protocol calls provide a lower bound on bookkeeping cost. Other memory calls may be useful; memory-only streaks are not automatically pure overhead."
+    }
+  },
+  "readiness_guard_trial": {
+    "arm": "memory",
+    "task": "libreoffice_calc/libreoffice_calc_T8",
+    "status": "interrupted_harness_readiness_guard",
+    "score": null,
+    "effective_strategy_score": null,
+    "steps": 0,
+    "api": {
+      "requests": 13,
+      "attempts": 33,
+      "successful_model_responses": 12,
+      "HTTP": {
+        "429": 21,
+        "200": 12
+      },
+      "seconds": 4513.8292
+    },
+    "settings": {
+      "max_iterations": 75,
+      "max_tokens": 4096,
+      "api_retries": 10,
+      "request_timeout": 180,
+      "task_timeout": null,
+      "max_steps": null,
+      "pause": 2,
+      "strict_turn_limit": true,
+      "minimum_request_start_interval_seconds": 60
+    },
+    "seconds_from_launch_to_stop": 4541.38,
+    "reason": "Generic readiness guard requires an artificial child even for a goal-defined leaf root, while focus(root) succeeds and all refs are read; feedback conflates missing decomposition and refs. Stop before any desktop action, preserve and fix independently.",
+    "summary_provenance": "Derived from persisted logs after graceful controller SIGINT, not a normal runner completion. No native grade was run.",
+    "source_derived_system_prompt_sha256": "d230dba717909772949dae1b0efea6cd6d99a53e812aecd77865a4e0efec5169",
+    "native_trajectory_returned": false,
+    "model_memory_records": 13,
+    "node_count": 1
+  },
+  "additional_prior_integrity_after": [
+    {
+      "receipt": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-structured-memory-analysis-v2/v2_first_attempt_integrity.json",
+      "receipt_sha256": "8d8bb7ff4ea22dd70a89e53e137b24465dfdc6d1f675fcdab8445d08de71f9d5",
+      "files_verified": 50,
+      "all_unchanged": true
+    }
+  ]
+}

@@ -1,0 +1,515 @@
+{
+  "case": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-nav-writer-t2-v1/cases/libreoffice_writer/libreoffice_writer_T2",
+  "memory_operation_counts": {
+    "verify": 8,
+    "recall": 5,
+    "bind_target": 8,
+    "inspect": 2,
+    "recover": 2
+  },
+  "memory_outcomes": {
+    "rejected": 7,
+    "accepted": 15,
+    "unsupported": 3
+  },
+  "turns": [
+    {
+      "request": 42,
+      "operation": "verify",
+      "node": "repair_zoom",
+      "outcome": "rejected",
+      "error": {
+        "code": "evidence_setup_rejected",
+        "message": "Unknown exact reference or missing prerequisite: 'tool_generated_image_31'",
+        "details": {
+          "evidence_recovery": [
+            {
+              "requirement_id": "goal",
+              "reason_code": "semantic_assessment",
+              "original_reason": "Unknown exact reference or missing prerequisite: 'tool_generated_image_31'",
+              "need": "The model has not supplied a full supported visual assessment. Inspect the actual original-scope evidence; keep only these specific unsupported requirements unverified.",
+              "next_operations": [
+                {
+                  "tool": "Desktop_Action",
+                  "arguments": {
+                    "steps": [
+                      {
+                        "op": "wait",
+                        "seconds": 0.2
+                      }
+                    ]
+                  }
+                }
+              ],
+              "status": "needs_new_evidence_or_method",
+              "same_material_retry_allowed": false
+            }
+          ],
+          "valid_boundary_guard": true,
+          "graph_committed": true,
+          "operation_applied": false,
+          "environment_action_executed": false,
+          "claim_verified": false,
+          "task_facts_unchanged": false
+        }
+      },
+      "assessed_requirements": null
+    },
+    {
+      "request": 44,
+      "operation": "verify",
+      "node": "repair_zoom",
+      "outcome": "rejected",
+      "error": {
+        "code": "evidence_setup_rejected",
+        "message": "Unknown exact reference or missing prerequisite: 'tool_generated_image_32'",
+        "details": {
+          "evidence_recovery": [
+            {
+              "requirement_id": "goal",
+              "reason_code": "semantic_assessment",
+              "original_reason": "Unknown exact reference or missing prerequisite: 'tool_generated_image_32'",
+              "need": "The model has not supplied a full supported visual assessment. Inspect the actual original-scope evidence; keep only these specific unsupported requirements unverified.",
+              "next_operations": [
+                {
+                  "tool": "Desktop_Action",
+                  "arguments": {
+                    "steps": [
+                      {
+                        "op": "wait",
+                        "seconds": 0.2
+                      }
+                    ]
+                  }
+                }
+              ],
+              "status": "needs_new_evidence_or_method",
+              "same_material_retry_allowed": false
+            }
+          ],
+          "valid_boundary_guard": true,
+          "graph_committed": true,
+          "operation_applied": false,
+          "environment_action_executed": false,
+          "claim_verified": false,
+          "task_facts_unchanged": false
+        }
+      },
+      "assessed_requirements": null
+    },
+    {
+      "request": 45,
+      "operation": "recall",
+      "node": "repair_zoom",
+      "outcome": "accepted",
+      "error": null,
+      "assessed_requirements": null
+    },
+    {
+      "request": 46,
+      "operation": "verify",
+      "node": "repair_zoom",
+      "outcome": "unsupported",
+      "error": null,
+      "assessed_requirements": {
+        "goal": false
+      }
+    },
+    {
+      "request": 47,
+      "operation": "bind_target",
+      "node": "repair_zoom",
+      "outcome": "rejected",
+      "error": {
+        "code": "invalid_tool_arguments",
+        "message": "arguments: 'coverage_rationale' is a required property; NOT EXECUTED. Environment and goal/claim facts unchanged.",
+        "details": {
+          "field": "arguments",
+          "environment_action_executed": false,
+          "environment_unchanged": true,
+          "task_facts_unchanged": true,
+          "graph_committed": false,
+          "audit_observations_retained": true
+        }
+      },
+      "assessed_requirements": null
+    },
+    {
+      "request": 48,
+      "operation": "bind_target",
+      "node": "repair_zoom",
+      "outcome": "accepted",
+      "error": null,
+      "assessed_requirements": null
+    },
+    {
+      "request": 49,
+      "operation": "verify",
+      "node": "repair_zoom",
+      "outcome": "accepted",
+      "error": null,
+      "assessed_requirements": {
+        "goal": true
+      }
+    },
+    {
+      "request": 50,
+      "operation": "inspect",
+      "node": "font",
+      "outcome": "accepted",
+      "error": null,
+      "assessed_requirements": null
+    },
+    {
+      "request": 51,
+      "operation": "verify",
+      "node": "repair_numbers",
+      "outcome": "unsupported",
+      "error": null,
+      "assessed_requirements": {
+        "goal": false
+      }
+    },
+    {
+      "request": 52,
+      "operation": "bind_target",
+      "node": "repair_numbers",
+      "outcome": "rejected",
+      "error": {
+        "code": "invalid_tool_arguments",
+        "message": "arguments: 'coverage_rationale' is a required property; NOT EXECUTED. Environment and goal/claim facts unchanged.",
+        "details": {
+          "field": "arguments",
+          "environment_action_executed": false,
+          "environment_unchanged": true,
+          "task_facts_unchanged": true,
+          "graph_committed": false,
+          "audit_observations_retained": true
+        }
+      },
+      "assessed_requirements": null
+    },
+    {
+      "request": 53,
+      "operation": "bind_target",
+      "node": "repair_numbers",
+      "outcome": "accepted",
+      "error": null,
+      "assessed_requirements": null
+    },
+    {
+      "request": 55,
+      "operation": "recall",
+      "node": "repair_numbers",
+      "outcome": "accepted",
+      "error": null,
+      "assessed_requirements": null
+    },
+    {
+      "request": 56,
+      "operation": "recover",
+      "node": "repair_numbers",
+      "outcome": "rejected",
+      "error": {
+        "code": "invalid_tool_arguments",
+        "message": "arguments: 'resolution' is a required property; NOT EXECUTED. Environment and goal/claim facts unchanged.",
+        "details": {
+          "field": "arguments",
+          "environment_action_executed": false,
+          "environment_unchanged": true,
+          "task_facts_unchanged": true,
+          "graph_committed": false,
+          "audit_observations_retained": true
+        }
+      },
+      "assessed_requirements": null
+    },
+    {
+      "request": 57,
+      "operation": "recover",
+      "node": "repair_numbers",
+      "outcome": "accepted",
+      "error": null,
+      "assessed_requirements": {
+        "goal": true
+      }
+    },
+    {
+      "request": 58,
+      "operation": "inspect",
+      "node": "font",
+      "outcome": "accepted",
+      "error": null,
+      "assessed_requirements": null
+    },
+    {
+      "request": 59,
+      "operation": "recall",
+      "node": "font",
+      "outcome": "accepted",
+      "error": null,
+      "assessed_requirements": null
+    },
+    {
+      "request": 60,
+      "operation": "verify",
+      "node": "font",
+      "outcome": "unsupported",
+      "error": null,
+      "assessed_requirements": {
+        "goal": false
+      }
+    },
+    {
+      "request": 61,
+      "operation": "bind_target",
+      "node": "font",
+      "outcome": "rejected",
+      "error": {
+        "code": "invalid_tool_arguments",
+        "message": "arguments: 'coverage_rationale' is a required property; NOT EXECUTED. Environment and goal/claim facts unchanged.",
+        "details": {
+          "field": "arguments",
+          "environment_action_executed": false,
+          "environment_unchanged": true,
+          "task_facts_unchanged": true,
+          "graph_committed": false,
+          "audit_observations_retained": true
+        }
+      },
+      "assessed_requirements": null
+    },
+    {
+      "request": 62,
+      "operation": "bind_target",
+      "node": "font",
+      "outcome": "accepted",
+      "error": null,
+      "assessed_requirements": null
+    },
+    {
+      "request": 64,
+      "operation": "recall",
+      "node": "font",
+      "outcome": "accepted",
+      "error": null,
+      "assessed_requirements": null
+    },
+    {
+      "request": 65,
+      "operation": "verify",
+      "node": "font",
+      "outcome": "accepted",
+      "error": null,
+      "assessed_requirements": {
+        "goal": true
+      }
+    },
+    {
+      "request": 66,
+      "operation": "bind_target",
+      "node": "heading",
+      "outcome": "rejected",
+      "error": {
+        "code": "evidence_setup_rejected",
+        "message": "Target already bound and cannot be shrunk/relabelled; inspect it and collect evidence for the same target",
+        "details": {
+          "evidence_recovery": [
+            {
+              "requirement_id": "goal",
+              "reason_code": "immutable_target",
+              "original_reason": "Target already bound and cannot be shrunk/relabelled; inspect it and collect evidence for the same target",
+              "need": "Keep the stored target contract. Use inspect to read its original bounds and collect evidence for that same scope; an alternative target or smaller goal is not admissible.",
+              "next_operations": [
+                {
+                  "tool": "Task_Memory",
+                  "arguments": {
+                    "op": "inspect",
+                    "node_id": "heading"
+                  }
+                }
+              ],
+              "status": "needs_new_evidence_or_method",
+              "same_material_retry_allowed": false
+            }
+          ],
+          "valid_boundary_guard": true,
+          "graph_committed": true,
+          "operation_applied": false,
+          "environment_action_executed": false,
+          "claim_verified": false,
+          "task_facts_unchanged": false
+        }
+      },
+      "assessed_requirements": null
+    },
+    {
+      "request": 67,
+      "operation": "bind_target",
+      "node": "numbers",
+      "outcome": "accepted",
+      "error": null,
+      "assessed_requirements": null
+    },
+    {
+      "request": 68,
+      "operation": "recall",
+      "node": "numbers",
+      "outcome": "accepted",
+      "error": null,
+      "assessed_requirements": null
+    },
+    {
+      "request": 69,
+      "operation": "verify",
+      "node": "numbers",
+      "outcome": "accepted",
+      "error": null,
+      "assessed_requirements": {
+        "goal": true
+      }
+    }
+  ],
+  "offline_probes": [
+    {
+      "goal": "repair_zoom",
+      "request": 44,
+      "historical_memory_turns": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "presented_frame": "tool_generated_image_32",
+      "success": true,
+      "assessment": {
+        "operation_ok": true,
+        "assessed_requirements": {
+          "goal": true
+        },
+        "node_complete": true,
+        "remaining": {
+          "own_requirements": [],
+          "unconfirmed_children": [],
+          "unconfirmed_dependencies": [],
+          "root_coverage_review_needed": false,
+          "execution_uncertainty": false,
+          "already_supported_requirements": [
+            "goal"
+          ]
+        }
+      },
+      "assurance": [
+        "M"
+      ],
+      "error": null,
+      "operations_executed": 1
+    },
+    {
+      "goal": "repair_numbers",
+      "request": 55,
+      "historical_memory_turns": [
+        55,
+        56,
+        57
+      ],
+      "presented_frame": "tool_generated_image_34",
+      "success": true,
+      "assessment": {
+        "operation_ok": true,
+        "assessed_requirements": {
+          "goal": true
+        },
+        "node_complete": true,
+        "remaining": {
+          "own_requirements": [],
+          "unconfirmed_children": [],
+          "unconfirmed_dependencies": [],
+          "root_coverage_review_needed": false,
+          "execution_uncertainty": false,
+          "already_supported_requirements": [
+            "goal"
+          ]
+        }
+      },
+      "assurance": [
+        "M"
+      ],
+      "error": null,
+      "operations_executed": 1
+    },
+    {
+      "goal": "font",
+      "request": 59,
+      "historical_memory_turns": [
+        59,
+        60,
+        61,
+        62,
+        64,
+        65
+      ],
+      "presented_frame": "tool_generated_image_34",
+      "success": true,
+      "assessment": {
+        "operation_ok": true,
+        "assessed_requirements": {
+          "goal": true
+        },
+        "node_complete": true,
+        "remaining": {
+          "own_requirements": [],
+          "unconfirmed_children": [],
+          "unconfirmed_dependencies": [],
+          "root_coverage_review_needed": false,
+          "execution_uncertainty": false,
+          "already_supported_requirements": [
+            "goal"
+          ]
+        }
+      },
+      "assurance": [
+        "M"
+      ],
+      "error": null,
+      "operations_executed": 1
+    },
+    {
+      "goal": "numbers",
+      "request": 67,
+      "historical_memory_turns": [
+        67,
+        68,
+        69
+      ],
+      "presented_frame": "tool_generated_image_37",
+      "success": true,
+      "assessment": {
+        "operation_ok": true,
+        "assessed_requirements": {
+          "goal": true
+        },
+        "node_complete": true,
+        "remaining": {
+          "own_requirements": [],
+          "unconfirmed_children": [],
+          "unconfirmed_dependencies": [],
+          "root_coverage_review_needed": false,
+          "execution_uncertainty": false,
+          "already_supported_requirements": [
+            "goal"
+          ]
+        }
+      },
+      "assurance": [
+        "M"
+      ],
+      "error": null,
+      "operations_executed": 1
+    }
+  ],
+  "model_requests": 0,
+  "interpretation": "Each probe uses a separate historical state and previously recorded model assessment. This checks feasible tool sequences without estimating a live rollout or changing the historical score."
+}

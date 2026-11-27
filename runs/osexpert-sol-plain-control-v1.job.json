@@ -1,0 +1,28 @@
+{
+  "pid": 3463468,
+  "launched_at": 1794184685.705718,
+  "command": [
+    "/xuanwu-tank/center/dannie/projects/26summer/projects/self-evolving-agents/harness-repro/benchmarks/OSWorld/.venv/bin/python",
+    "-u",
+    "-m",
+    "examples.desktop_sol_pilot",
+    "--prepared",
+    "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon",
+    "--osworld-repo",
+    "/xuanwu-tank/center/dannie/projects/26summer/projects/self-evolving-agents/harness-repro/benchmarks/OSWorld",
+    "--vm",
+    "/xuanwu-tank/center/dannie/projects/26summer/projects/self-evolving-agents/harness-repro/benchmarks/OSWorld/docker_vm_data/Ubuntu.qcow2",
+    "--output-dir",
+    "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-plain-control-v1",
+    "--analysis-dir",
+    "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-plain-control-analysis-v1",
+    "--control-reference",
+    "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_1-pilot-v1",
+    "--max-cost-usd",
+    "100"
+  ],
+  "uses_local_gpu": false,
+  "model": "gpt-6.1-sol",
+  "combined_budget_limit_usd": 100,
+  "max_primary_requests_per_task": 75
+}

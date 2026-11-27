@@ -1,0 +1,12 @@
+{
+  "focused_tests_passed": 37,
+  "ruff_rules": "E9,F63,F7,F82",
+  "ruff_passed": true,
+  "frozen_cache_checksum_mismatches": [],
+  "baseline_summary_sha256": "8419d603205556e8c71f7353927246e9ed3f38deaade56fc81aa4f5f4fa67659",
+  "test_python": "3.10.20",
+  "test_environment": "Existing deepplanning environment, PYTHONPATH=. (no cp312 temporary dependency overlay)",
+  "validation_scope": "Six focused offline test modules, including a regression for paired numerators in the report lead; isolated CI Ruff rules across checkout.",
+  "native_benchmark_python": "3.12.3",
+  "validated_at": "2026-10-23T20:29:21.757247+00:00"
+}

@@ -1,0 +1,23 @@
+{
+  "checks": [
+    "Report initialized",
+    "All immutable snapshots available",
+    "All actual I/O records available",
+    "Actual bounded assessments available",
+    "Native failure remains explicit",
+    "Native grade and memory unknowns are separate",
+    "Real provenance-labelled crops available",
+    "All embedded images decoded offline",
+    "Snapshot selector shows genuine pre-grade state",
+    "Protocol errors remain visible",
+    "No resource scope falsely marked verified",
+    "Failure and raw-metadata correction disclosed",
+    "All four protocol failures retained",
+    "Native grade follows inference",
+    "Embedded Chinese font loaded offline",
+    "Mobile layout has no horizontal overflow",
+    "No browser execution errors"
+  ],
+  "errors": [],
+  "passed": true
+}

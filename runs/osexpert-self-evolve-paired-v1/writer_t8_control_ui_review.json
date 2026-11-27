@@ -1,0 +1,14 @@
+{
+  "reviewed_at": "2026-10-23T19:56:25.378329+00:00",
+  "task": "control/libreoffice_writer/libreoffice_writer_T8",
+  "image": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/control/libreoffice_writer/libreoffice_writer_T8/0031.png",
+  "image_sha256": "526e2160e1138bf71b17fc33b189b3cc284ed3a45f0b3bee6ee777719212763d",
+  "method": "Manual visual inspection plus AST-decoded literal GUI typing",
+  "observations": [
+    "A guest Terminal window is open over Writer.",
+    "Terminal output shows the current DOCX path and extracted document.xml line-spacing counts.",
+    "Displayed counts:14 of line259,71 of line276,17 of line480.",
+    "Commands inspect the agent-produced document under /home/user/Desktop and unpack it in guest /tmp."
+  ],
+  "scope": "Confirms execution for these recorded commands, not all GUI-terminal candidates. The frozen bridge permits literal GUI typing; no score or exclusion was changed."
+}

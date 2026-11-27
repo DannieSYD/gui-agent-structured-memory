@@ -1,0 +1,294 @@
+{
+  "offline_counterfactual_only": true,
+  "new_model_requests": 0,
+  "native_grade_changed": false,
+  "raw_v2_2_files_modified": false,
+  "description": "Both old pre-relabel and post-relabel root declarations retain unknown resource coverage under v3; real image bytes supplied from frozen observations. This does not re-evaluate native task outcome.",
+  "replays": [
+    {
+      "source_record": "record_0061",
+      "source_snapshot": "snapshot_0061",
+      "state_version": 30,
+      "semantic_verification": false,
+      "node_verified": false,
+      "claims": {
+        "req_sheet1_hide": {
+          "footprints": [
+            {
+              "evidence_id": "evidence_0319c99afcfb8431",
+              "root_image_id": "tool_generated_image_44",
+              "region": [
+                70,
+                305,
+                660,
+                720
+              ],
+              "state_version": 29,
+              "crop_sha256": "e6b8c1e3436f62bdbb96592a307cfc78ae950d1ca2c267b4c6e2b9f551067fea"
+            }
+          ],
+          "resource_coverage": "unknown",
+          "preservation_status": "not_applicable",
+          "issues": [
+            "observation is historical, not the current global desktop version",
+            "resource/semantic coverage is unverified; model scope labels cannot establish it"
+          ],
+          "proposed_link_scopes": [
+            [
+              "Date_Budget_Variance_HideNA.xlsx#Sheet1"
+            ]
+          ]
+        },
+        "req_no_delete": {
+          "footprints": [
+            {
+              "evidence_id": "evidence_0319c99afcfb8431",
+              "root_image_id": "tool_generated_image_44",
+              "region": [
+                70,
+                305,
+                660,
+                720
+              ],
+              "state_version": 29,
+              "crop_sha256": "e6b8c1e3436f62bdbb96592a307cfc78ae950d1ca2c267b4c6e2b9f551067fea"
+            }
+          ],
+          "resource_coverage": "unknown",
+          "preservation_status": "unknown",
+          "issues": [
+            "observation is historical, not the current global desktop version",
+            "preservation lacks baseline/current comparison or audited change evidence",
+            "resource-wide preservation remains unknown: pixel comparisons do not audit hidden content or all changes",
+            "resource/semantic coverage is unverified; model scope labels cannot establish it"
+          ],
+          "proposed_link_scopes": [
+            [
+              "Date_Budget_Variance_HideNA.xlsx#Sheet1"
+            ]
+          ]
+        },
+        "req_sheet2_weekends": {
+          "footprints": [
+            {
+              "evidence_id": "evidence_8bd6f71f68398253",
+              "root_image_id": "tool_generated_image_46",
+              "region": [
+                110,
+                280,
+                650,
+                880
+              ],
+              "state_version": 30,
+              "crop_sha256": "1aa604989cc4c1c6cf98dc6732a6daeefd79b08e4d36ad22dadb40a1b6d1a220"
+            }
+          ],
+          "resource_coverage": "unknown",
+          "preservation_status": "not_applicable",
+          "issues": [
+            "resource/semantic coverage is unverified; model scope labels cannot establish it"
+          ],
+          "proposed_link_scopes": [
+            [
+              "Date_Budget_Variance_HideNA.xlsx#Sheet2"
+            ]
+          ]
+        },
+        "req_preserve_irrelevant": {
+          "footprints": [
+            {
+              "evidence_id": "evidence_8bd6f71f68398253",
+              "root_image_id": "tool_generated_image_46",
+              "region": [
+                110,
+                280,
+                650,
+                880
+              ],
+              "state_version": 30,
+              "crop_sha256": "1aa604989cc4c1c6cf98dc6732a6daeefd79b08e4d36ad22dadb40a1b6d1a220"
+            },
+            {
+              "evidence_id": "evidence_0319c99afcfb8431",
+              "root_image_id": "tool_generated_image_44",
+              "region": [
+                70,
+                305,
+                660,
+                720
+              ],
+              "state_version": 29,
+              "crop_sha256": "e6b8c1e3436f62bdbb96592a307cfc78ae950d1ca2c267b4c6e2b9f551067fea"
+            }
+          ],
+          "resource_coverage": "unknown",
+          "preservation_status": "unknown",
+          "issues": [
+            "observation is historical, not the current global desktop version",
+            "preservation lacks baseline/current comparison or audited change evidence",
+            "resource-wide preservation remains unknown: pixel comparisons do not audit hidden content or all changes",
+            "resource/semantic coverage is unverified; model scope labels cannot establish it"
+          ],
+          "proposed_link_scopes": [
+            [
+              "Date_Budget_Variance_HideNA.xlsx#Sheet2"
+            ],
+            [
+              "Date_Budget_Variance_HideNA.xlsx#Sheet1"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "source_record": "record_0063",
+      "source_snapshot": "snapshot_0063",
+      "state_version": 30,
+      "semantic_verification": false,
+      "node_verified": false,
+      "claims": {
+        "req_sheet1_hide": {
+          "footprints": [
+            {
+              "evidence_id": "evidence_0319c99afcfb8431",
+              "root_image_id": "tool_generated_image_44",
+              "region": [
+                70,
+                305,
+                660,
+                720
+              ],
+              "state_version": 29,
+              "crop_sha256": "e6b8c1e3436f62bdbb96592a307cfc78ae950d1ca2c267b4c6e2b9f551067fea"
+            }
+          ],
+          "resource_coverage": "unknown",
+          "preservation_status": "not_applicable",
+          "issues": [
+            "observation is historical, not the current global desktop version",
+            "resource/semantic coverage is unverified; model scope labels cannot establish it"
+          ],
+          "proposed_link_scopes": [
+            [
+              "Date_Budget_Variance_HideNA.xlsx#Sheet1"
+            ]
+          ]
+        },
+        "req_no_delete": {
+          "footprints": [
+            {
+              "evidence_id": "evidence_0319c99afcfb8431",
+              "root_image_id": "tool_generated_image_44",
+              "region": [
+                70,
+                305,
+                660,
+                720
+              ],
+              "state_version": 29,
+              "crop_sha256": "e6b8c1e3436f62bdbb96592a307cfc78ae950d1ca2c267b4c6e2b9f551067fea"
+            },
+            {
+              "evidence_id": "evidence_8bd6f71f68398253",
+              "root_image_id": "tool_generated_image_46",
+              "region": [
+                110,
+                280,
+                650,
+                880
+              ],
+              "state_version": 30,
+              "crop_sha256": "1aa604989cc4c1c6cf98dc6732a6daeefd79b08e4d36ad22dadb40a1b6d1a220"
+            }
+          ],
+          "resource_coverage": "unknown",
+          "preservation_status": "unknown",
+          "issues": [
+            "observation is historical, not the current global desktop version",
+            "preservation lacks baseline/current comparison or audited change evidence",
+            "resource-wide preservation remains unknown: pixel comparisons do not audit hidden content or all changes",
+            "resource/semantic coverage is unverified; model scope labels cannot establish it"
+          ],
+          "proposed_link_scopes": [
+            [
+              "Date_Budget_Variance_HideNA.xlsx"
+            ],
+            [
+              "Date_Budget_Variance_HideNA.xlsx"
+            ]
+          ]
+        },
+        "req_sheet2_weekends": {
+          "footprints": [
+            {
+              "evidence_id": "evidence_8bd6f71f68398253",
+              "root_image_id": "tool_generated_image_46",
+              "region": [
+                110,
+                280,
+                650,
+                880
+              ],
+              "state_version": 30,
+              "crop_sha256": "1aa604989cc4c1c6cf98dc6732a6daeefd79b08e4d36ad22dadb40a1b6d1a220"
+            }
+          ],
+          "resource_coverage": "unknown",
+          "preservation_status": "not_applicable",
+          "issues": [
+            "resource/semantic coverage is unverified; model scope labels cannot establish it"
+          ],
+          "proposed_link_scopes": [
+            [
+              "Date_Budget_Variance_HideNA.xlsx#Sheet2"
+            ]
+          ]
+        },
+        "req_preserve_irrelevant": {
+          "footprints": [
+            {
+              "evidence_id": "evidence_8bd6f71f68398253",
+              "root_image_id": "tool_generated_image_46",
+              "region": [
+                110,
+                280,
+                650,
+                880
+              ],
+              "state_version": 30,
+              "crop_sha256": "1aa604989cc4c1c6cf98dc6732a6daeefd79b08e4d36ad22dadb40a1b6d1a220"
+            },
+            {
+              "evidence_id": "evidence_0319c99afcfb8431",
+              "root_image_id": "tool_generated_image_44",
+              "region": [
+                70,
+                305,
+                660,
+                720
+              ],
+              "state_version": 29,
+              "crop_sha256": "e6b8c1e3436f62bdbb96592a307cfc78ae950d1ca2c267b4c6e2b9f551067fea"
+            }
+          ],
+          "resource_coverage": "unknown",
+          "preservation_status": "unknown",
+          "issues": [
+            "observation is historical, not the current global desktop version",
+            "preservation lacks baseline/current comparison or audited change evidence",
+            "resource-wide preservation remains unknown: pixel comparisons do not audit hidden content or all changes",
+            "resource/semantic coverage is unverified; model scope labels cannot establish it"
+          ],
+          "proposed_link_scopes": [
+            [
+              "Date_Budget_Variance_HideNA.xlsx"
+            ],
+            [
+              "Date_Budget_Variance_HideNA.xlsx"
+            ]
+          ]
+        }
+      }
+    }
+  ]
+}

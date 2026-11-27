@@ -1,0 +1,21 @@
+{
+  "checks": [
+    "Report initialized",
+    "66 immutable snapshots",
+    "66 real tool I/O records",
+    "Final recursive graph contains four nodes",
+    "Native pass is displayed separately from model self-check",
+    "Ten real provenance-labelled crops",
+    "All embedded images decoded offline",
+    "Snapshot selector changes real graph",
+    "Protocol failures remain visible",
+    "Concrete semantic limitations remain visible",
+    "All three protocol errors retained",
+    "Native grading clearly follows inference",
+    "Embedded Chinese font loaded offline",
+    "Mobile layout has no horizontal overflow",
+    "No browser execution errors"
+  ],
+  "errors": [],
+  "passed": true
+}

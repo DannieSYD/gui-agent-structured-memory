@@ -1,0 +1,27 @@
+{
+  "task": "gimp/gimp_T3",
+  "original_task": "gimp/gimp_T3",
+  "variant": "baseline_recovery",
+  "fold": "transfer",
+  "audit_exclusion": null,
+  "instruction": "Could you help me edit this photo by making the background transparent, reducing the brightness to -40, and increasing the contrast from 0 to 15 so the main subject stands out more?",
+  "score": 0.0,
+  "setup_seconds": 32.9842,
+  "lesson_ids": [],
+  "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+  "prediction": "Error: Unable to get response from the server.",
+  "steps": 0,
+  "usage": {},
+  "agent_error": "Model request failed: 429 rate limit exceeded: project prj_01M4S8JZDDQAAD431JRYSB8G2Y's limit on input tokens per minute",
+  "api": {
+    "requests": 1,
+    "attempts": 6,
+    "seconds": 90.526,
+    "http_seconds": 3.6699,
+    "retry_wait_seconds": 86.8561
+  },
+  "desktop_seconds": 0,
+  "status": "inference_error",
+  "grading_seconds": 57.8451,
+  "seconds": 181.47
+}

@@ -1,0 +1,27 @@
+{
+  "task": "libreoffice_impress/libreoffice_impress_T6",
+  "original_task": "libreoffice_impress/libreoffice_impress_T6",
+  "variant": "baseline_recovery",
+  "fold": "transfer",
+  "audit_exclusion": null,
+  "instruction": "Then, add a new blank slide at the end, delete any text boxes, and type “Additional Page” in the title textbox using the same formatting and Position as the previous slide’s title—no other changes on this new slide. I also want to change the color of the first slide’s title by adjusting its current color Hue from 45 to 20, without making any other edits.",
+  "score": 0.0,
+  "setup_seconds": 48.6902,
+  "lesson_ids": [],
+  "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+  "prediction": "Error: Unable to get response from the server.",
+  "steps": 0,
+  "usage": {},
+  "agent_error": "Model request failed: 429 rate limit exceeded: project prj_01M4S8JZDDQAAD431JRYSB8G2Y's limit on input tokens per minute",
+  "api": {
+    "requests": 1,
+    "attempts": 6,
+    "seconds": 104.2584,
+    "http_seconds": 4.0047,
+    "retry_wait_seconds": 100.2538
+  },
+  "desktop_seconds": 0,
+  "status": "inference_error",
+  "grading_seconds": 2.1521,
+  "seconds": 155.17
+}

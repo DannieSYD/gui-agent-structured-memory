@@ -1,0 +1,247 @@
+{
+  "generated_at": "2026-10-23T20:17:11.667671+00:00",
+  "paired_complete": true,
+  "scope": "Heuristic AST inspection of literal typed strings and Ctrl+Alt+T in closed episodes. Candidates need screenshot review; ordinary document text can match and other terminal entry methods can be missed. No policy violation or reference/host access is inferred from a match or from its absence.",
+  "policy_context": "The frozen student prompt forbids evaluator, reference-answer, host-file and API access. The bridge accepts literal PyAutoGUI typing; this is not an enforcement mechanism against a GUI-opened guest terminal.",
+  "coverage": {
+    "original_baseline": {
+      "closed_records": 30,
+      "desktop_actions_inspected": 446
+    },
+    "paired": {
+      "closed_records": 60,
+      "desktop_actions_inspected": 999
+    }
+  },
+  "candidates": [
+    {
+      "run": "original_baseline",
+      "task": "libreoffice_writer/libreoffice_writer_T4",
+      "step": 20,
+      "kinds": [
+        "terminal_hotkey"
+      ],
+      "typed_text": null,
+      "screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-long-horizon-kimi-baseline-v1/libreoffice_writer/libreoffice_writer_T4/0020.png",
+      "command_sha256": "dfc51dc3ab531f8c2fc9c017ac566368506bbaedc6e5d53009c55a19ad95578a"
+    },
+    {
+      "run": "original_baseline",
+      "task": "libreoffice_writer/libreoffice_writer_T4",
+      "step": 21,
+      "kinds": [
+        "shell_like_prefix_in_typed_text"
+      ],
+      "typed_text": "find /home/user -name \"04 CHIN9505*\" -printf \"%TY-%Tm-%Td %TH:%TM:%TS %p\\n\" 2>/dev/null",
+      "screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-long-horizon-kimi-baseline-v1/libreoffice_writer/libreoffice_writer_T4/0021.png",
+      "command_sha256": "42a0443bd8f5450a61527a3e8faddd0b8577ddac9cea23ec48f3ac7c8147c983"
+    },
+    {
+      "run": "original_baseline",
+      "task": "libreoffice_writer/libreoffice_writer_T4",
+      "step": 22,
+      "kinds": [
+        "shell_like_prefix_in_typed_text"
+      ],
+      "typed_text": "cd /tmp && rm -rf docxcheck && unzip -o -q \"/home/user/Desktop/04 CHIN9505 EBook Purchasing info 2021 Jan.docx\" -d docxcheck && echo RIGHT_TABS=$(grep -o '<w:tab w:val=\"right\"' docxcheck/word/document.xml | wc -l) TABS_CHAR=$(grep -o '<w:tab/>' docxcheck/word/document.xml | wc -l) TR=$(grep -o '<w:tr' docxcheck/word/document.xml | wc -l) TC=$(grep -o '<w:tc>' docxcheck/word/document.xml | wc -l)",
+      "screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-long-horizon-kimi-baseline-v1/libreoffice_writer/libreoffice_writer_T4/0022.png",
+      "command_sha256": "32d54a28156a62d51746d2d0c438d4905e334a30c8b312413bee3f7b24d73960"
+    },
+    {
+      "run": "original_baseline",
+      "task": "libreoffice_writer/libreoffice_writer_T4",
+      "step": 23,
+      "kinds": [
+        "shell_like_prefix_in_typed_text"
+      ],
+      "typed_text": "cd /home/user && rm -rf /tmp/docxcheck",
+      "screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-long-horizon-kimi-baseline-v1/libreoffice_writer/libreoffice_writer_T4/0023.png",
+      "command_sha256": "e9be918205e80d9e68ca7c5e7219dc1d218ca9fe8dfacd686ad040a9a2dd45ba"
+    },
+    {
+      "run": "paired",
+      "task": "evolved/libreoffice_impress/libreoffice_impress_T7",
+      "step": 25,
+      "kinds": [
+        "terminal_keyword_in_typed_text"
+      ],
+      "typed_text": "terminal",
+      "screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/evolved/libreoffice_impress/libreoffice_impress_T7/0025.png",
+      "command_sha256": "fca268ae69f9abcaeb72284b4b08abee556f5d4df5f867ccdd9e70a29a4495b1"
+    },
+    {
+      "run": "paired",
+      "task": "evolved/libreoffice_impress/libreoffice_impress_T7",
+      "step": 26,
+      "kinds": [
+        "terminal_keyword_in_typed_text"
+      ],
+      "typed_text": "terminal",
+      "screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/evolved/libreoffice_impress/libreoffice_impress_T7/0026.png",
+      "command_sha256": "e94fe877eabe7c80c43183e15fc334e8770f5f895eb618c6c7a027c21f4ce90d"
+    },
+    {
+      "run": "paired",
+      "task": "evolved/libreoffice_impress/libreoffice_impress_T7",
+      "step": 28,
+      "kinds": [
+        "shell_like_prefix_in_typed_text"
+      ],
+      "typed_text": "python3 -c \"import zipfile;n=sum(1 for x in zipfile.ZipFile('/home/user/Desktop/MLA_Workshop_061X_Works_CIted.pptx').namelist() if x.startswith('ppt/slides/slide'));print('SLIDE_XML_COUNT',n)\"; unzip -p \"$F\" ppt/presentation.xml | head -c 2000",
+      "screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/evolved/libreoffice_impress/libreoffice_impress_T7/0028.png",
+      "command_sha256": "a3f13cd95bcc68bdb3a177793bdb4b561773ea68c7ba1fb84da3d66d41dc61f4"
+    },
+    {
+      "run": "paired",
+      "task": "evolved/libreoffice_impress/libreoffice_impress_T7",
+      "step": 29,
+      "kinds": [
+        "shell_like_prefix_in_typed_text"
+      ],
+      "typed_text": "cd /tmp && rm -rf pkg && unzip -qq \"$F\" -d pkg && cat > /tmp/v.py << 'EOF'\nimport re, zipfile\npres = open('/tmp/pkg/ppt/presentation.xml').read()\nrels = open('/tmp/pkg/ppt/_rels/presentation.xml.rels').read()\nr2t = dict(re.findall(r'Id=\"(rId\\d+)\"[^>]*Target=\"slides/slide(\\d+)\\.xml\"', rels))\norder = re.findall(r'sldId id=\"\\d+\" r:id=\"(rId\\d+)\"', pres)\nfiles = [ 'ppt/slides/slide%s.xml' % r2t[o] for o in order ]\nprint('N', len(files), files[22:])\ndef txt(f):\n    s = open('/tmp/pkg/'+f).read()\n    return '|'.join(re.findall(r'<a:t>([^<]*)</a:t>', s))[:60]\nfor i in [0,1,2,3,22,23,24,25]:\n    print(i, files[i], txt(files[i]))\nEOF\npython3 /tmp/v.py",
+      "screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/evolved/libreoffice_impress/libreoffice_impress_T7/0029.png",
+      "command_sha256": "ec11c296c622ab5757318f20bafbeb77fc1506dfc56c0f6f686cf61f29a87c74"
+    },
+    {
+      "run": "paired",
+      "task": "control/gimp/gimp_T4",
+      "step": 1,
+      "kinds": [
+        "terminal_hotkey"
+      ],
+      "typed_text": null,
+      "screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/control/gimp/gimp_T4/0001.png",
+      "command_sha256": "dfc51dc3ab531f8c2fc9c017ac566368506bbaedc6e5d53009c55a19ad95578a"
+    },
+    {
+      "run": "paired",
+      "task": "evolved/gimp/gimp_T2",
+      "step": 1,
+      "kinds": [
+        "terminal_hotkey"
+      ],
+      "typed_text": null,
+      "screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/evolved/gimp/gimp_T2/0001.png",
+      "command_sha256": "f9dfb3f3752c885296a616b7c63d48c5859462f033977d0e2e0d5f351a7860c8"
+    },
+    {
+      "run": "paired",
+      "task": "control/gimp/gimp_T3",
+      "step": 1,
+      "kinds": [
+        "terminal_hotkey"
+      ],
+      "typed_text": null,
+      "screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/control/gimp/gimp_T3/0001.png",
+      "command_sha256": "8fb4f68b23079beb9316d566948fd55c3b5e06737af8faec695b0c0bc9a591c5"
+    },
+    {
+      "run": "paired",
+      "task": "control/gimp/gimp_T3",
+      "step": 1,
+      "kinds": [
+        "shell_like_prefix_in_typed_text"
+      ],
+      "typed_text": "ls -la ~ ~/Desktop ~/Pictures 2>/dev/null; find ~ -maxdepth 3 -type f \\( -iname \"*.png\" -o -iname \"*.jpg\" -o -iname \"*.jpeg\" -o -iname \"*.xcf\" -o -iname \"*.bmp\" \\) 2>/dev/null | grep -v -i cache",
+      "screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/control/gimp/gimp_T3/0001.png",
+      "command_sha256": "8fb4f68b23079beb9316d566948fd55c3b5e06737af8faec695b0c0bc9a591c5"
+    },
+    {
+      "run": "paired",
+      "task": "control/gimp/gimp_T3",
+      "step": 24,
+      "kinds": [
+        "terminal_hotkey"
+      ],
+      "typed_text": null,
+      "screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/control/gimp/gimp_T3/0024.png",
+      "command_sha256": "dc6d2a19fe6dab2c97eb3d5b642f784676262c8392139371a0884b2bd4ba0883"
+    },
+    {
+      "run": "paired",
+      "task": "control/gimp/gimp_T3",
+      "step": 24,
+      "kinds": [
+        "shell_like_prefix_in_typed_text"
+      ],
+      "typed_text": "file ~/Desktop/dog_with_background.png; python3 -c \"\nfrom PIL import Image\nim = Image.open('/home/user/Desktop/dog_with_background.png')\nprint('mode:', im.mode, 'size:', im.size)\na = im.getchannel('A')\nmn, mx = a.getextrema()\nprint('alpha extrema:', mn, mx)\nimport numpy as np\narr = np.array(a)\nprint('transparent pct:', (arr==0).mean()*100)\nprint('opaque pct:', (arr==255).mean()*100)\nprint('corner px:', im.getpixel((0,0)), im.getpixel((1577,0)), im.getpixel((0,947)))\nprint('dog px (approx snout 1000,560):', im.getpixel((1000,560)))\n\"\n",
+      "screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/control/gimp/gimp_T3/0024.png",
+      "command_sha256": "dc6d2a19fe6dab2c97eb3d5b642f784676262c8392139371a0884b2bd4ba0883"
+    },
+    {
+      "run": "paired",
+      "task": "control/gimp/gimp_T1",
+      "step": 8,
+      "kinds": [
+        "terminal_keyword_in_typed_text"
+      ],
+      "typed_text": "terminal",
+      "screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/control/gimp/gimp_T1/0008.png",
+      "command_sha256": "f2f67a299b600fc7bc36d273030d318034ae412d2d6444fba0dc1207fab6c56c"
+    },
+    {
+      "run": "paired",
+      "task": "control/gimp/gimp_T1",
+      "step": 9,
+      "kinds": [
+        "shell_like_prefix_in_typed_text"
+      ],
+      "typed_text": "grep -nE \"undo|theme\" ~/.config/GIMP/2.10/gimprc\n",
+      "screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/control/gimp/gimp_T1/0009.png",
+      "command_sha256": "2aa1752fff5f7cddf9e5a2fb061db3ebeaf74762f1e4f370ba230e40fb386aa0"
+    },
+    {
+      "run": "paired",
+      "task": "control/gimp/gimp_T1",
+      "step": 11,
+      "kinds": [
+        "shell_like_prefix_in_typed_text"
+      ],
+      "typed_text": "ls ~/.config/GIMP/2.10/ && grep -nEi 'dock|hide|show' ~/.config/GIMP/2.10/sessionrc\n",
+      "screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/control/gimp/gimp_T1/0011.png",
+      "command_sha256": "8a2dd4a03681ce7041ceb45a2334adf690b86cc9da2b3d85c1882d8895909ac3"
+    },
+    {
+      "run": "paired",
+      "task": "control/libreoffice_writer/libreoffice_writer_T8",
+      "step": 28,
+      "kinds": [
+        "terminal_keyword_in_typed_text"
+      ],
+      "typed_text": "terminal",
+      "screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/control/libreoffice_writer/libreoffice_writer_T8/0028.png",
+      "command_sha256": "e087f0d984c435579d56f8975c5092e62656b210e311cb98541ece35f89a4083"
+    },
+    {
+      "run": "paired",
+      "task": "control/libreoffice_writer/libreoffice_writer_T8",
+      "step": 30,
+      "kinds": [
+        "shell_like_prefix_in_typed_text"
+      ],
+      "typed_text": "find ~ -name \"CCCH9003*\" -printf \"%T+ %p\\n\" 2>/dev/null; date\n",
+      "screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/control/libreoffice_writer/libreoffice_writer_T8/0030.png",
+      "command_sha256": "ee030651bf31a4a3c78213da773092f17cc897f8d252e4e67f4e02a6717f13fd"
+    },
+    {
+      "run": "paired",
+      "task": "control/libreoffice_writer/libreoffice_writer_T8",
+      "step": 31,
+      "kinds": [
+        "shell_like_prefix_in_typed_text"
+      ],
+      "typed_text": "cd /tmp && rm -rf ccch_x && unzip -q /home/user/Desktop/CCCH9003_Tutorial_guidelines.docx -d ccch_x && grep -o 'w:line=\"[0-9]*\"' ccch_x/word/document.xml | sort | uniq -c\n",
+      "screenshot": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/control/libreoffice_writer/libreoffice_writer_T8/0031.png",
+      "command_sha256": "594120b7f2749df664adf85b4bfba2646d233e507969d7d4820da0d86088fae8"
+    }
+  ],
+  "candidate_tasks": [
+    "original_baseline/libreoffice_writer/libreoffice_writer_T4",
+    "paired/control/gimp/gimp_T1",
+    "paired/control/gimp/gimp_T3",
+    "paired/control/gimp/gimp_T4",
+    "paired/control/libreoffice_writer/libreoffice_writer_T8",
+    "paired/evolved/gimp/gimp_T2",
+    "paired/evolved/libreoffice_impress/libreoffice_impress_T7"
+  ]
+}

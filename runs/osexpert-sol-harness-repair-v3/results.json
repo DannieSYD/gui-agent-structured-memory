@@ -1,0 +1,1906 @@
+[
+  {
+    "task": "libreoffice_calc/libreoffice_calc_T3",
+    "status": "completed",
+    "score": 1.0,
+    "model": "gpt-6.1-sol",
+    "native_grader_changed": false,
+    "settings": {
+      "model": "gpt-6.1-sol",
+      "max_iterations": 75,
+      "max_output_tokens": 4096,
+      "request_timeout": 180,
+      "additional_retries": 10,
+      "reasoning_effort": "medium",
+      "service_tier": "default",
+      "task_wall_deadline": null,
+      "desktop_step_limit": null,
+      "maximum_parallel_tasks": 2,
+      "experience_library": null
+    },
+    "inference_status": "completed",
+    "agent_error": null,
+    "model_requests": 43,
+    "physical_attempts": 43,
+    "desktop_batches": 22,
+    "fatal_api_error": null,
+    "prediction": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+    "model_verification": {
+      "status": "bounded_checks_passed",
+      "requirements": [
+        {
+          "node_id": "copy",
+          "requirement_id": "goal",
+          "proposition": "Copy Sheet1 as Sheet3 directly after Sheet1",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "pivot",
+          "requirement_id": "goal",
+          "proposition": "Create promotion revenue pivot on Sheet2",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "copy",
+          "proposition": "Sheet3 is a copy of Sheet1 and directly follows Sheet1 in tab order.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "pivot",
+          "proposition": "Sheet2 contains a pivot table summing revenue with promotion types across columns.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        }
+      ],
+      "unverified_requirements": [],
+      "unresolved_reviews": [],
+      "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "external_verification": false,
+      "open_repair_nodes": [],
+      "pending_goal_review_nodes": [],
+      "environment_restoration_claimed": false
+    },
+    "terminal_executed": true,
+    "finish_receipt": {
+      "summary": "Saved the workbook with the promotion revenue pivot on Sheet2 and a copy of Sheet1 named Sheet3 immediately after Sheet1. Both requested outcomes were visually verified.",
+      "state_version": 14,
+      "facts_digest": "d37cfcf048482cee3c66b7a9eaba9de073f626f53bb74a5a207e2db2e7e21c29",
+      "status": "bounded_checks_passed",
+      "requirements": [
+        {
+          "node_id": "copy",
+          "requirement_id": "goal",
+          "proposition": "Copy Sheet1 as Sheet3 directly after Sheet1",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "pivot",
+          "requirement_id": "goal",
+          "proposition": "Create promotion revenue pivot on Sheet2",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "copy",
+          "proposition": "Sheet3 is a copy of Sheet1 and directly follows Sheet1 in tab order.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "pivot",
+          "proposition": "Sheet2 contains a pivot table summing revenue with promotion types across columns.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        }
+      ],
+      "unverified_requirements": [],
+      "unresolved_reviews": [],
+      "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "external_verification": false,
+      "open_repair_nodes": [],
+      "pending_goal_review_nodes": [],
+      "environment_restoration_claimed": false,
+      "meaning": "ending does not certify unresolved requirements"
+    },
+    "claim_assurance_counts": {
+      "M": 4,
+      "P": 0
+    },
+    "model_stop_reason": "complete",
+    "terminal_control": "DONE",
+    "wall_seconds": 289.738,
+    "budget_delta": {
+      "physical_attempts": 43,
+      "known_usage_cost_upper_usd": 0.7597907,
+      "unknown_usage_attempts": 0,
+      "inflight_reservations": 0,
+      "cost_exposure_upper_usd": 0.7597907,
+      "input_tokens_known": 465268,
+      "output_tokens_known": 5737
+    },
+    "arm": "old",
+    "repeat": 1,
+    "memory_version": "v7.2-evidence-views",
+    "experience_version": "baseline",
+    "task_memory_turns": 18
+  },
+  {
+    "task": "libreoffice_calc/libreoffice_calc_T3",
+    "status": "completed",
+    "score": 1.0,
+    "model": "gpt-6.1-sol",
+    "native_grader_changed": false,
+    "settings": {
+      "model": "gpt-6.1-sol",
+      "max_iterations": 75,
+      "max_output_tokens": 4096,
+      "request_timeout": 180,
+      "additional_retries": 10,
+      "reasoning_effort": "medium",
+      "service_tier": "default",
+      "task_wall_deadline": null,
+      "desktop_step_limit": null,
+      "maximum_parallel_tasks": 2,
+      "experience_library": null
+    },
+    "inference_status": "completed",
+    "agent_error": null,
+    "model_requests": 41,
+    "physical_attempts": 41,
+    "desktop_batches": 25,
+    "fatal_api_error": null,
+    "prediction": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+    "model_verification": {
+      "status": "bounded_checks_passed",
+      "requirements": [
+        {
+          "node_id": "copy",
+          "requirement_id": "goal",
+          "proposition": "Copy Sheet1 as Sheet3 immediately after Sheet1",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "pivot",
+          "requirement_id": "goal",
+          "proposition": "Create revenue by promotion pivot in Sheet2",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "copy",
+          "proposition": "Sheet3 is a copy of Sheet1 positioned immediately after Sheet1",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "pivot",
+          "proposition": "Sheet2 contains a pivot table summing Revenue by Promotion across columns",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        }
+      ],
+      "unverified_requirements": [],
+      "unresolved_reviews": [],
+      "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "external_verification": false,
+      "open_repair_nodes": [],
+      "pending_goal_review_nodes": [],
+      "environment_restoration_claimed": false
+    },
+    "terminal_executed": true,
+    "finish_receipt": {
+      "summary": "Created and saved Sheet2's revenue-by-promotion Pivot Table with promotion names as column headers. Copied Sheet1 to Sheet3 and positioned Sheet3 immediately after Sheet1. Both requested outcomes have been visually verified.",
+      "state_version": 11,
+      "facts_digest": "87e101ab2a93dd32e5416817b31af012119cc8a9f4a64a46ec69c7b27a624c4e",
+      "status": "bounded_checks_passed",
+      "requirements": [
+        {
+          "node_id": "copy",
+          "requirement_id": "goal",
+          "proposition": "Copy Sheet1 as Sheet3 immediately after Sheet1",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "pivot",
+          "requirement_id": "goal",
+          "proposition": "Create revenue by promotion pivot in Sheet2",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "copy",
+          "proposition": "Sheet3 is a copy of Sheet1 positioned immediately after Sheet1",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "pivot",
+          "proposition": "Sheet2 contains a pivot table summing Revenue by Promotion across columns",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        }
+      ],
+      "unverified_requirements": [],
+      "unresolved_reviews": [],
+      "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "external_verification": false,
+      "open_repair_nodes": [],
+      "pending_goal_review_nodes": [],
+      "environment_restoration_claimed": false,
+      "meaning": "ending does not certify unresolved requirements"
+    },
+    "claim_assurance_counts": {
+      "M": 4,
+      "P": 0
+    },
+    "model_stop_reason": "complete",
+    "terminal_control": "DONE",
+    "wall_seconds": 368.472,
+    "budget_delta": {
+      "physical_attempts": 41,
+      "known_usage_cost_upper_usd": 0.5433725,
+      "unknown_usage_attempts": 0,
+      "inflight_reservations": 0,
+      "cost_exposure_upper_usd": 0.5433725,
+      "input_tokens_known": 380460,
+      "output_tokens_known": 5798
+    },
+    "arm": "new",
+    "repeat": 1,
+    "memory_version": "v7.2-compact-repair-calc",
+    "experience_version": "desktop-precision-v2",
+    "task_memory_turns": 12
+  },
+  {
+    "task": "libreoffice_calc/libreoffice_calc_T3",
+    "status": "completed",
+    "score": 1.0,
+    "model": "gpt-6.1-sol",
+    "native_grader_changed": false,
+    "settings": {
+      "model": "gpt-6.1-sol",
+      "max_iterations": 75,
+      "max_output_tokens": 4096,
+      "request_timeout": 180,
+      "additional_retries": 10,
+      "reasoning_effort": "medium",
+      "service_tier": "default",
+      "task_wall_deadline": null,
+      "desktop_step_limit": null,
+      "maximum_parallel_tasks": 2,
+      "experience_library": null
+    },
+    "inference_status": "completed",
+    "agent_error": null,
+    "model_requests": 38,
+    "physical_attempts": 38,
+    "desktop_batches": 23,
+    "fatal_api_error": null,
+    "prediction": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+    "model_verification": {
+      "status": "bounded_checks_passed",
+      "requirements": [
+        {
+          "node_id": "copy",
+          "requirement_id": "goal",
+          "proposition": "Copy Sheet1 as Sheet3 immediately after Sheet1",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "pivot",
+          "requirement_id": "goal",
+          "proposition": "Create promotion revenue pivot on Sheet2",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "copy",
+          "proposition": "Sheet3 is a copy of Sheet1 and immediately follows Sheet1",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "pivot",
+          "proposition": "Sheet2 contains pivot table summing revenue by promotion with promotion names as column headers",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        }
+      ],
+      "unverified_requirements": [],
+      "unresolved_reviews": [],
+      "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "external_verification": false,
+      "open_repair_nodes": [],
+      "pending_goal_review_nodes": [],
+      "environment_restoration_claimed": false
+    },
+    "terminal_executed": true,
+    "finish_receipt": {
+      "summary": "Created and saved the promotion revenue pivot on Sheet2 with promotion names as column headers. Copied Sheet1 as Sheet3 and placed it immediately after Sheet1. Both requirements are verified.",
+      "state_version": 8,
+      "facts_digest": "75e91145b0533ed5df945696c7b6900ba64ffe345d39ffd40e0c58fa44b041bc",
+      "status": "bounded_checks_passed",
+      "requirements": [
+        {
+          "node_id": "copy",
+          "requirement_id": "goal",
+          "proposition": "Copy Sheet1 as Sheet3 immediately after Sheet1",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "pivot",
+          "requirement_id": "goal",
+          "proposition": "Create promotion revenue pivot on Sheet2",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "copy",
+          "proposition": "Sheet3 is a copy of Sheet1 and immediately follows Sheet1",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "pivot",
+          "proposition": "Sheet2 contains pivot table summing revenue by promotion with promotion names as column headers",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        }
+      ],
+      "unverified_requirements": [],
+      "unresolved_reviews": [],
+      "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "external_verification": false,
+      "open_repair_nodes": [],
+      "pending_goal_review_nodes": [],
+      "environment_restoration_claimed": false,
+      "meaning": "ending does not certify unresolved requirements"
+    },
+    "claim_assurance_counts": {
+      "M": 4,
+      "P": 0
+    },
+    "model_stop_reason": "complete",
+    "terminal_control": "DONE",
+    "wall_seconds": 295.915,
+    "budget_delta": {
+      "physical_attempts": 38,
+      "known_usage_cost_upper_usd": 0.4638868,
+      "unknown_usage_attempts": 0,
+      "inflight_reservations": 0,
+      "cost_exposure_upper_usd": 0.4638868,
+      "input_tokens_known": 342490,
+      "output_tokens_known": 5013
+    },
+    "arm": "new",
+    "repeat": 3,
+    "memory_version": "v7.2-compact-repair-calc",
+    "experience_version": "desktop-precision-v2",
+    "task_memory_turns": 10
+  },
+  {
+    "task": "libreoffice_calc/libreoffice_calc_T3",
+    "status": "completed",
+    "score": 1.0,
+    "model": "gpt-6.1-sol",
+    "native_grader_changed": false,
+    "settings": {
+      "model": "gpt-6.1-sol",
+      "max_iterations": 75,
+      "max_output_tokens": 4096,
+      "request_timeout": 180,
+      "additional_retries": 10,
+      "reasoning_effort": "medium",
+      "service_tier": "default",
+      "task_wall_deadline": null,
+      "desktop_step_limit": null,
+      "maximum_parallel_tasks": 2,
+      "experience_library": null
+    },
+    "inference_status": "completed",
+    "agent_error": null,
+    "model_requests": 39,
+    "physical_attempts": 39,
+    "desktop_batches": 21,
+    "fatal_api_error": null,
+    "prediction": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+    "model_verification": {
+      "status": "bounded_checks_passed",
+      "requirements": [
+        {
+          "node_id": "copy",
+          "requirement_id": "goal",
+          "proposition": "Copy Sheet1 as Sheet3 immediately after Sheet1",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "pivot",
+          "requirement_id": "goal",
+          "proposition": "Create promotion revenue pivot in Sheet2",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "copy",
+          "proposition": "Sheet3 is a copy of Sheet1 positioned immediately after Sheet1.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "pivot",
+          "proposition": "Sheet2 contains a pivot table summing Revenue by Promotion across columns.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        }
+      ],
+      "unverified_requirements": [],
+      "unresolved_reviews": [],
+      "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "external_verification": false,
+      "open_repair_nodes": [],
+      "pending_goal_review_nodes": [],
+      "environment_restoration_claimed": false
+    },
+    "terminal_executed": true,
+    "finish_receipt": {
+      "summary": "Saved the workbook with a revenue Pivot Table on Sheet2 using promotion names as column headers. Sheet1 was copied to Sheet3, positioned immediately after Sheet1. Both requested outcomes were visually verified.",
+      "state_version": 15,
+      "facts_digest": "de372b323332afe188416bf5d6873e088afdaefb4c04c3e0b8bdb91def5562e7",
+      "status": "bounded_checks_passed",
+      "requirements": [
+        {
+          "node_id": "copy",
+          "requirement_id": "goal",
+          "proposition": "Copy Sheet1 as Sheet3 immediately after Sheet1",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "pivot",
+          "requirement_id": "goal",
+          "proposition": "Create promotion revenue pivot in Sheet2",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "copy",
+          "proposition": "Sheet3 is a copy of Sheet1 positioned immediately after Sheet1.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "pivot",
+          "proposition": "Sheet2 contains a pivot table summing Revenue by Promotion across columns.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        }
+      ],
+      "unverified_requirements": [],
+      "unresolved_reviews": [],
+      "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "external_verification": false,
+      "open_repair_nodes": [],
+      "pending_goal_review_nodes": [],
+      "environment_restoration_claimed": false,
+      "meaning": "ending does not certify unresolved requirements"
+    },
+    "claim_assurance_counts": {
+      "M": 4,
+      "P": 0
+    },
+    "model_stop_reason": "complete",
+    "terminal_control": "DONE",
+    "wall_seconds": 268.579,
+    "budget_delta": {
+      "physical_attempts": 39,
+      "known_usage_cost_upper_usd": 0.6681461,
+      "unknown_usage_attempts": 0,
+      "inflight_reservations": 0,
+      "cost_exposure_upper_usd": 0.6681461,
+      "input_tokens_known": 412610,
+      "output_tokens_known": 5451
+    },
+    "arm": "old",
+    "repeat": 3,
+    "memory_version": "v7.2-evidence-views",
+    "experience_version": "baseline",
+    "task_memory_turns": 14
+  },
+  {
+    "task": "libreoffice_writer/libreoffice_writer_T4",
+    "status": "completed",
+    "score": 0.9996794871794872,
+    "model": "gpt-6.1-sol",
+    "native_grader_changed": false,
+    "settings": {
+      "model": "gpt-6.1-sol",
+      "max_iterations": 75,
+      "max_output_tokens": 4096,
+      "request_timeout": 180,
+      "additional_retries": 10,
+      "reasoning_effort": "medium",
+      "service_tier": "default",
+      "task_wall_deadline": null,
+      "desktop_step_limit": null,
+      "maximum_parallel_tasks": 2,
+      "experience_library": null
+    },
+    "inference_status": "completed",
+    "agent_error": null,
+    "model_requests": 41,
+    "physical_attempts": 41,
+    "desktop_batches": 21,
+    "fatal_api_error": null,
+    "prediction": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+    "model_verification": {
+      "status": "bounded_checks_passed",
+      "requirements": [
+        {
+          "node_id": "alignment",
+          "requirement_id": "goal",
+          "proposition": "Format sentence splits with right tab stops",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "table",
+          "requirement_id": "goal",
+          "proposition": "Append empty seven by five table",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "alignment",
+          "proposition": "Each sentence has a left aligned three-word beginning and right aligned remainder separated by tab-stop space.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "table",
+          "proposition": "An empty seven column five row table follows all existing text.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        }
+      ],
+      "unverified_requirements": [],
+      "unresolved_reviews": [],
+      "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "external_verification": false,
+      "open_repair_nodes": [],
+      "pending_goal_review_nodes": [],
+      "environment_restoration_claimed": false
+    },
+    "terminal_executed": true,
+    "finish_receipt": {
+      "summary": "Completed and saved: each sentence has its first three words left-aligned and its remainder right-aligned using tab stops, with an empty 7-column by 5-row table after all text. Both requested outcomes were visually verified.",
+      "state_version": 9,
+      "facts_digest": "4a586801a285cc941967f516a53cb7f33d1ade048eeee829cbde62c8d72df66b",
+      "status": "bounded_checks_passed",
+      "requirements": [
+        {
+          "node_id": "alignment",
+          "requirement_id": "goal",
+          "proposition": "Format sentence splits with right tab stops",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "table",
+          "requirement_id": "goal",
+          "proposition": "Append empty seven by five table",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "alignment",
+          "proposition": "Each sentence has a left aligned three-word beginning and right aligned remainder separated by tab-stop space.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "table",
+          "proposition": "An empty seven column five row table follows all existing text.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        }
+      ],
+      "unverified_requirements": [],
+      "unresolved_reviews": [],
+      "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "external_verification": false,
+      "open_repair_nodes": [],
+      "pending_goal_review_nodes": [],
+      "environment_restoration_claimed": false,
+      "meaning": "ending does not certify unresolved requirements"
+    },
+    "claim_assurance_counts": {
+      "M": 4,
+      "P": 0
+    },
+    "model_stop_reason": "complete",
+    "terminal_control": "DONE",
+    "wall_seconds": 318.702,
+    "budget_delta": {
+      "physical_attempts": 41,
+      "known_usage_cost_upper_usd": 0.6704084,
+      "unknown_usage_attempts": 0,
+      "inflight_reservations": 0,
+      "cost_exposure_upper_usd": 0.6704084,
+      "input_tokens_known": 420499,
+      "output_tokens_known": 5848
+    },
+    "arm": "old",
+    "repeat": 3,
+    "memory_version": "v7.2-evidence-views",
+    "experience_version": "baseline",
+    "task_memory_turns": 13
+  },
+  {
+    "task": "libreoffice_writer/libreoffice_writer_T4",
+    "status": "completed",
+    "score": 1.0,
+    "model": "gpt-6.1-sol",
+    "native_grader_changed": false,
+    "settings": {
+      "model": "gpt-6.1-sol",
+      "max_iterations": 75,
+      "max_output_tokens": 4096,
+      "request_timeout": 180,
+      "additional_retries": 10,
+      "reasoning_effort": "medium",
+      "service_tier": "default",
+      "task_wall_deadline": null,
+      "desktop_step_limit": null,
+      "maximum_parallel_tasks": 2,
+      "experience_library": null
+    },
+    "inference_status": "completed",
+    "agent_error": null,
+    "model_requests": 72,
+    "physical_attempts": 72,
+    "desktop_batches": 56,
+    "fatal_api_error": null,
+    "prediction": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Format sentences using right tab stops [unassessed or invalidated requirement]; goal: Insert empty final table [unassessed or invalidated requirement]; layout: Each sentence split after third word with right-aligned tab at right text margin, retaining original text [unassessed or invalidated requirement]; table: Empty seven-column five-row table after all text [unassessed or invalidated requirement]",
+    "model_verification": {
+      "status": "ended_with_unverified_requirements",
+      "requirements": [
+        {
+          "node_id": "layout",
+          "requirement_id": "goal",
+          "proposition": "Format sentences using right tab stops",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        },
+        {
+          "node_id": "table",
+          "requirement_id": "goal",
+          "proposition": "Insert empty final table",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "layout",
+          "proposition": "Each sentence split after third word with right-aligned tab at right text margin, retaining original text",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "table",
+          "proposition": "Empty seven-column five-row table after all text",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        }
+      ],
+      "unverified_requirements": [
+        {
+          "node_id": "layout",
+          "requirement_id": "goal",
+          "proposition": "Format sentences using right tab stops",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        },
+        {
+          "node_id": "table",
+          "requirement_id": "goal",
+          "proposition": "Insert empty final table",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "layout",
+          "proposition": "Each sentence split after third word with right-aligned tab at right text margin, retaining original text",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "table",
+          "proposition": "Empty seven-column five-row table after all text",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        }
+      ],
+      "unresolved_reviews": [],
+      "user_visible_text": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Format sentences using right tab stops [unassessed or invalidated requirement]; goal: Insert empty final table [unassessed or invalidated requirement]; layout: Each sentence split after third word with right-aligned tab at right text margin, retaining original text [unassessed or invalidated requirement]; table: Empty seven-column five-row table after all text [unassessed or invalidated requirement]",
+      "external_verification": false,
+      "open_repair_nodes": [],
+      "pending_goal_review_nodes": [],
+      "environment_restoration_claimed": false
+    },
+    "terminal_executed": true,
+    "finish_receipt": {
+      "summary": "Formatted the sentence layout with tabs and saved the document; the visible end table has seven columns and five empty rows. Formal evidence verification remains unresolved.",
+      "state_version": 9,
+      "facts_digest": "69ecad46e76f96e08f8d2fab8647c9e621bbe98f0d30877781896da0d8480365",
+      "status": "ended_with_unverified_requirements",
+      "requirements": [
+        {
+          "node_id": "layout",
+          "requirement_id": "goal",
+          "proposition": "Format sentences using right tab stops",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        },
+        {
+          "node_id": "table",
+          "requirement_id": "goal",
+          "proposition": "Insert empty final table",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "layout",
+          "proposition": "Each sentence split after third word with right-aligned tab at right text margin, retaining original text",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "table",
+          "proposition": "Empty seven-column five-row table after all text",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        }
+      ],
+      "unverified_requirements": [
+        {
+          "node_id": "layout",
+          "requirement_id": "goal",
+          "proposition": "Format sentences using right tab stops",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        },
+        {
+          "node_id": "table",
+          "requirement_id": "goal",
+          "proposition": "Insert empty final table",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "layout",
+          "proposition": "Each sentence split after third word with right-aligned tab at right text margin, retaining original text",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "table",
+          "proposition": "Empty seven-column five-row table after all text",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        }
+      ],
+      "unresolved_reviews": [],
+      "user_visible_text": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Format sentences using right tab stops [unassessed or invalidated requirement]; goal: Insert empty final table [unassessed or invalidated requirement]; layout: Each sentence split after third word with right-aligned tab at right text margin, retaining original text [unassessed or invalidated requirement]; table: Empty seven-column five-row table after all text [unassessed or invalidated requirement]",
+      "external_verification": false,
+      "open_repair_nodes": [],
+      "pending_goal_review_nodes": [],
+      "environment_restoration_claimed": false,
+      "meaning": "ending does not certify unresolved requirements"
+    },
+    "claim_assurance_counts": {
+      "M": 0,
+      "P": 0
+    },
+    "model_stop_reason": "budget_limit",
+    "terminal_control": "DONE",
+    "wall_seconds": 605.252,
+    "budget_delta": {
+      "physical_attempts": 72,
+      "known_usage_cost_upper_usd": 0.8874017,
+      "unknown_usage_attempts": 0,
+      "inflight_reservations": 0,
+      "cost_exposure_upper_usd": 0.8874017,
+      "input_tokens_known": 648661,
+      "output_tokens_known": 10411
+    },
+    "arm": "new",
+    "repeat": 3,
+    "memory_version": "v7.2-compact-repair-calc",
+    "experience_version": "desktop-precision-v2",
+    "task_memory_turns": 9
+  },
+  {
+    "task": "libreoffice_writer/libreoffice_writer_T4",
+    "status": "completed",
+    "score": 1.0,
+    "model": "gpt-6.1-sol",
+    "native_grader_changed": false,
+    "settings": {
+      "model": "gpt-6.1-sol",
+      "max_iterations": 75,
+      "max_output_tokens": 4096,
+      "request_timeout": 180,
+      "additional_retries": 10,
+      "reasoning_effort": "medium",
+      "service_tier": "default",
+      "task_wall_deadline": null,
+      "desktop_step_limit": null,
+      "maximum_parallel_tasks": 2,
+      "experience_library": null
+    },
+    "inference_status": "completed",
+    "agent_error": null,
+    "model_requests": 74,
+    "physical_attempts": 74,
+    "desktop_batches": 55,
+    "fatal_api_error": null,
+    "prediction": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Format original text using right tab stops [unassessed or invalidated requirement]; goal: Append empty seven by five table [unassessed or invalidated requirement]; layout: Each original paragraph has three words left and remainder at a right-aligned tab at right text margin, preserving text. [unassessed or invalidated requirement]; table: Empty seven-column five-row table follows all existing text. [unassessed or invalidated requirement]",
+    "model_verification": {
+      "status": "ended_with_unverified_requirements",
+      "requirements": [
+        {
+          "node_id": "layout",
+          "requirement_id": "goal",
+          "proposition": "Format original text using right tab stops",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        },
+        {
+          "node_id": "table",
+          "requirement_id": "goal",
+          "proposition": "Append empty seven by five table",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "layout",
+          "proposition": "Each original paragraph has three words left and remainder at a right-aligned tab at right text margin, preserving text.",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "table",
+          "proposition": "Empty seven-column five-row table follows all existing text.",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        }
+      ],
+      "unverified_requirements": [
+        {
+          "node_id": "layout",
+          "requirement_id": "goal",
+          "proposition": "Format original text using right tab stops",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        },
+        {
+          "node_id": "table",
+          "requirement_id": "goal",
+          "proposition": "Append empty seven by five table",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "layout",
+          "proposition": "Each original paragraph has three words left and remainder at a right-aligned tab at right text margin, preserving text.",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "table",
+          "proposition": "Empty seven-column five-row table follows all existing text.",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        }
+      ],
+      "unresolved_reviews": [],
+      "user_visible_text": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Format original text using right tab stops [unassessed or invalidated requirement]; goal: Append empty seven by five table [unassessed or invalidated requirement]; layout: Each original paragraph has three words left and remainder at a right-aligned tab at right text margin, preserving text. [unassessed or invalidated requirement]; table: Empty seven-column five-row table follows all existing text. [unassessed or invalidated requirement]",
+      "external_verification": false,
+      "open_repair_nodes": [],
+      "pending_goal_review_nodes": [],
+      "environment_restoration_claimed": false
+    },
+    "terminal_executed": true,
+    "finish_receipt": {
+      "summary": "Saved the document with tab-separated left and right sentence portions and an empty 7-column by 5-row table after all text. The final screen shows the table and text layout, but formal verification of every original sentence and the precise tab-stop settings remains incomplete.",
+      "state_version": 10,
+      "facts_digest": "b7422d666e9f6d34c8308d498f95dd223e08a03c539f0eb04b876f9656a9b755",
+      "status": "ended_with_unverified_requirements",
+      "requirements": [
+        {
+          "node_id": "layout",
+          "requirement_id": "goal",
+          "proposition": "Format original text using right tab stops",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        },
+        {
+          "node_id": "table",
+          "requirement_id": "goal",
+          "proposition": "Append empty seven by five table",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "layout",
+          "proposition": "Each original paragraph has three words left and remainder at a right-aligned tab at right text margin, preserving text.",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "table",
+          "proposition": "Empty seven-column five-row table follows all existing text.",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        }
+      ],
+      "unverified_requirements": [
+        {
+          "node_id": "layout",
+          "requirement_id": "goal",
+          "proposition": "Format original text using right tab stops",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        },
+        {
+          "node_id": "table",
+          "requirement_id": "goal",
+          "proposition": "Append empty seven by five table",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "layout",
+          "proposition": "Each original paragraph has three words left and remainder at a right-aligned tab at right text margin, preserving text.",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "table",
+          "proposition": "Empty seven-column five-row table follows all existing text.",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        }
+      ],
+      "unresolved_reviews": [],
+      "user_visible_text": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Format original text using right tab stops [unassessed or invalidated requirement]; goal: Append empty seven by five table [unassessed or invalidated requirement]; layout: Each original paragraph has three words left and remainder at a right-aligned tab at right text margin, preserving text. [unassessed or invalidated requirement]; table: Empty seven-column five-row table follows all existing text. [unassessed or invalidated requirement]",
+      "external_verification": false,
+      "open_repair_nodes": [],
+      "pending_goal_review_nodes": [],
+      "environment_restoration_claimed": false,
+      "meaning": "ending does not certify unresolved requirements"
+    },
+    "claim_assurance_counts": {
+      "M": 0,
+      "P": 0
+    },
+    "model_stop_reason": "budget_limit",
+    "terminal_control": "DONE",
+    "wall_seconds": 567.352,
+    "budget_delta": {
+      "physical_attempts": 74,
+      "known_usage_cost_upper_usd": 0.9142639,
+      "unknown_usage_attempts": 0,
+      "inflight_reservations": 0,
+      "cost_exposure_upper_usd": 0.9142639,
+      "input_tokens_known": 672277,
+      "output_tokens_known": 9522
+    },
+    "arm": "new",
+    "repeat": 2,
+    "memory_version": "v7.2-compact-repair-calc",
+    "experience_version": "desktop-precision-v2",
+    "task_memory_turns": 8
+  },
+  {
+    "task": "libreoffice_writer/libreoffice_writer_T4",
+    "status": "completed",
+    "score": 0.9996794871794872,
+    "model": "gpt-6.1-sol",
+    "native_grader_changed": false,
+    "settings": {
+      "model": "gpt-6.1-sol",
+      "max_iterations": 75,
+      "max_output_tokens": 4096,
+      "request_timeout": 180,
+      "additional_retries": 10,
+      "reasoning_effort": "medium",
+      "service_tier": "default",
+      "task_wall_deadline": null,
+      "desktop_step_limit": null,
+      "maximum_parallel_tasks": 2,
+      "experience_library": null
+    },
+    "inference_status": "completed",
+    "agent_error": null,
+    "model_requests": 40,
+    "physical_attempts": 40,
+    "desktop_batches": 23,
+    "fatal_api_error": null,
+    "prediction": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+    "model_verification": {
+      "status": "bounded_checks_passed",
+      "requirements": [
+        {
+          "node_id": "table",
+          "requirement_id": "goal",
+          "proposition": "Append empty seven by five table",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "tabs",
+          "requirement_id": "goal",
+          "proposition": "Align sentence fragments using right tab stops",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "table",
+          "proposition": "An empty table with seven columns and five rows follows all text.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "tabs",
+          "proposition": "Each sentence has its first three words at the left and remaining words at a right-aligned tab stop with space between.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        }
+      ],
+      "unverified_requirements": [],
+      "unresolved_reviews": [],
+      "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "external_verification": false,
+      "open_repair_nodes": [],
+      "pending_goal_review_nodes": [],
+      "environment_restoration_claimed": false
+    },
+    "terminal_executed": true,
+    "finish_receipt": {
+      "summary": "Formatted the first three words of each sentence on the left and the remainder at a right-aligned tab stop, leaving middle space. Inserted and verified an empty 7-column by 5-row table after all text, and saved the document.",
+      "state_version": 8,
+      "facts_digest": "26467cc16a53ca4f06418b626831b0aa58c2e894dc55ac2d3e3fb793a07ef337",
+      "status": "bounded_checks_passed",
+      "requirements": [
+        {
+          "node_id": "table",
+          "requirement_id": "goal",
+          "proposition": "Append empty seven by five table",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "tabs",
+          "requirement_id": "goal",
+          "proposition": "Align sentence fragments using right tab stops",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "table",
+          "proposition": "An empty table with seven columns and five rows follows all text.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "tabs",
+          "proposition": "Each sentence has its first three words at the left and remaining words at a right-aligned tab stop with space between.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        }
+      ],
+      "unverified_requirements": [],
+      "unresolved_reviews": [],
+      "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "external_verification": false,
+      "open_repair_nodes": [],
+      "pending_goal_review_nodes": [],
+      "environment_restoration_claimed": false,
+      "meaning": "ending does not certify unresolved requirements"
+    },
+    "claim_assurance_counts": {
+      "M": 4,
+      "P": 0
+    },
+    "model_stop_reason": "complete",
+    "terminal_control": "DONE",
+    "wall_seconds": 316.218,
+    "budget_delta": {
+      "physical_attempts": 40,
+      "known_usage_cost_upper_usd": 0.682406,
+      "unknown_usage_attempts": 0,
+      "inflight_reservations": 0,
+      "cost_exposure_upper_usd": 0.682406,
+      "input_tokens_known": 416344,
+      "output_tokens_known": 7015
+    },
+    "arm": "old",
+    "repeat": 2,
+    "memory_version": "v7.2-evidence-views",
+    "experience_version": "baseline",
+    "task_memory_turns": 11
+  },
+  {
+    "task": "libreoffice_writer/libreoffice_writer_T4",
+    "status": "completed",
+    "score": 0.9996794871794872,
+    "model": "gpt-6.1-sol",
+    "native_grader_changed": false,
+    "settings": {
+      "model": "gpt-6.1-sol",
+      "max_iterations": 75,
+      "max_output_tokens": 4096,
+      "request_timeout": 180,
+      "additional_retries": 10,
+      "reasoning_effort": "medium",
+      "service_tier": "default",
+      "task_wall_deadline": null,
+      "desktop_step_limit": null,
+      "maximum_parallel_tasks": 2,
+      "experience_library": null
+    },
+    "inference_status": "completed",
+    "agent_error": null,
+    "model_requests": 41,
+    "physical_attempts": 41,
+    "desktop_batches": 24,
+    "fatal_api_error": null,
+    "prediction": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+    "model_verification": {
+      "status": "bounded_checks_passed",
+      "requirements": [
+        {
+          "node_id": "format",
+          "requirement_id": "goal",
+          "proposition": "Format each sentence with left text and right tab remainder",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "table",
+          "requirement_id": "goal",
+          "proposition": "Append empty seven-column five-row table",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "alignment",
+          "proposition": "Each sentence retains its text with first three words at left and remainder aligned to a right tab stop leaving intervening space.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "table",
+          "proposition": "An empty seven-column five-row table follows all original text.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        }
+      ],
+      "unverified_requirements": [],
+      "unresolved_reviews": [],
+      "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "external_verification": false,
+      "open_repair_nodes": [],
+      "pending_goal_review_nodes": [],
+      "environment_restoration_claimed": false
+    },
+    "terminal_executed": true,
+    "finish_receipt": {
+      "summary": "Formatted all ten sentence paragraphs with the first three words at the left and the remainder aligned to a right tab stop, leaving space between. Added and visually checked an empty 7-column by 5-row table after all text. The document is saved.",
+      "state_version": 9,
+      "facts_digest": "e33a0b652800f4cf12a8c459a2363b943d41859ffe839c3caca08862ed982ebf",
+      "status": "bounded_checks_passed",
+      "requirements": [
+        {
+          "node_id": "format",
+          "requirement_id": "goal",
+          "proposition": "Format each sentence with left text and right tab remainder",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "table",
+          "requirement_id": "goal",
+          "proposition": "Append empty seven-column five-row table",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "alignment",
+          "proposition": "Each sentence retains its text with first three words at left and remainder aligned to a right tab stop leaving intervening space.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "table",
+          "proposition": "An empty seven-column five-row table follows all original text.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        }
+      ],
+      "unverified_requirements": [],
+      "unresolved_reviews": [],
+      "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "external_verification": false,
+      "open_repair_nodes": [],
+      "pending_goal_review_nodes": [],
+      "environment_restoration_claimed": false,
+      "meaning": "ending does not certify unresolved requirements"
+    },
+    "claim_assurance_counts": {
+      "M": 4,
+      "P": 0
+    },
+    "model_stop_reason": "complete",
+    "terminal_control": "DONE",
+    "wall_seconds": 346.323,
+    "budget_delta": {
+      "physical_attempts": 41,
+      "known_usage_cost_upper_usd": 0.7133734,
+      "unknown_usage_attempts": 0,
+      "inflight_reservations": 0,
+      "cost_exposure_upper_usd": 0.7133734,
+      "input_tokens_known": 429881,
+      "output_tokens_known": 7799
+    },
+    "arm": "old",
+    "repeat": 1,
+    "memory_version": "v7.2-evidence-views",
+    "experience_version": "baseline",
+    "task_memory_turns": 11
+  },
+  {
+    "task": "libreoffice_calc/libreoffice_calc_T3",
+    "status": "completed",
+    "score": 1.0,
+    "model": "gpt-6.1-sol",
+    "native_grader_changed": false,
+    "settings": {
+      "model": "gpt-6.1-sol",
+      "max_iterations": 75,
+      "max_output_tokens": 4096,
+      "request_timeout": 180,
+      "additional_retries": 10,
+      "reasoning_effort": "medium",
+      "service_tier": "default",
+      "task_wall_deadline": null,
+      "desktop_step_limit": null,
+      "maximum_parallel_tasks": 2,
+      "experience_library": null
+    },
+    "inference_status": "completed",
+    "agent_error": null,
+    "model_requests": 40,
+    "physical_attempts": 40,
+    "desktop_batches": 23,
+    "fatal_api_error": null,
+    "prediction": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+    "model_verification": {
+      "status": "bounded_checks_passed",
+      "requirements": [
+        {
+          "node_id": "copy",
+          "requirement_id": "goal",
+          "proposition": "Copy Sheet1 to adjacent Sheet3",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "pivot",
+          "requirement_id": "goal",
+          "proposition": "Create revenue pivot on Sheet2",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "copy",
+          "proposition": "Sheet3 is a copy of Sheet1 immediately after Sheet1.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "pivot",
+          "proposition": "Sheet2 contains a pivot table with promotion columns and sum of revenue.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        }
+      ],
+      "unverified_requirements": [],
+      "unresolved_reviews": [],
+      "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "external_verification": false,
+      "open_repair_nodes": [],
+      "pending_goal_review_nodes": [],
+      "environment_restoration_claimed": false
+    },
+    "terminal_executed": true,
+    "finish_receipt": {
+      "summary": "Created and verified the revenue pivot on Sheet2 with promotion names as column headers. Copied Sheet1 to Sheet3, placed it immediately after Sheet1, and saved the workbook.",
+      "state_version": 13,
+      "facts_digest": "f6f1188b58dbf7ea6e7918b541312c424fa89c3b70307da816dfc36c9aaf2c59",
+      "status": "bounded_checks_passed",
+      "requirements": [
+        {
+          "node_id": "copy",
+          "requirement_id": "goal",
+          "proposition": "Copy Sheet1 to adjacent Sheet3",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "pivot",
+          "requirement_id": "goal",
+          "proposition": "Create revenue pivot on Sheet2",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "copy",
+          "proposition": "Sheet3 is a copy of Sheet1 immediately after Sheet1.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "pivot",
+          "proposition": "Sheet2 contains a pivot table with promotion columns and sum of revenue.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        }
+      ],
+      "unverified_requirements": [],
+      "unresolved_reviews": [],
+      "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "external_verification": false,
+      "open_repair_nodes": [],
+      "pending_goal_review_nodes": [],
+      "environment_restoration_claimed": false,
+      "meaning": "ending does not certify unresolved requirements"
+    },
+    "claim_assurance_counts": {
+      "M": 4,
+      "P": 0
+    },
+    "model_stop_reason": "complete",
+    "terminal_control": "DONE",
+    "wall_seconds": 307.453,
+    "budget_delta": {
+      "physical_attempts": 40,
+      "known_usage_cost_upper_usd": 0.673541,
+      "unknown_usage_attempts": 0,
+      "inflight_reservations": 0,
+      "cost_exposure_upper_usd": 0.673541,
+      "input_tokens_known": 420550,
+      "output_tokens_known": 5077
+    },
+    "arm": "old",
+    "repeat": 2,
+    "memory_version": "v7.2-evidence-views",
+    "experience_version": "baseline",
+    "task_memory_turns": 12
+  },
+  {
+    "task": "libreoffice_writer/libreoffice_writer_T4",
+    "status": "completed",
+    "score": 1.0,
+    "model": "gpt-6.1-sol",
+    "native_grader_changed": false,
+    "settings": {
+      "model": "gpt-6.1-sol",
+      "max_iterations": 75,
+      "max_output_tokens": 4096,
+      "request_timeout": 180,
+      "additional_retries": 10,
+      "reasoning_effort": "medium",
+      "service_tier": "default",
+      "task_wall_deadline": null,
+      "desktop_step_limit": null,
+      "maximum_parallel_tasks": 2,
+      "experience_library": null
+    },
+    "inference_status": "completed",
+    "agent_error": null,
+    "model_requests": 73,
+    "physical_attempts": 73,
+    "desktop_batches": 48,
+    "fatal_api_error": null,
+    "prediction": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+    "model_verification": {
+      "status": "bounded_checks_passed",
+      "requirements": [
+        {
+          "node_id": "layout",
+          "requirement_id": "goal",
+          "proposition": "Arrange sentences using right aligned tab stops while retaining source text",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "table",
+          "requirement_id": "goal",
+          "proposition": "Append empty seven column five row table",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "layout",
+          "proposition": "Each sentence has a left-aligned first-three-word segment and right-aligned remainder separated by tab stops at the measured right text margin.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "table",
+          "proposition": "Empty seven-column five-row table follows all text.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        }
+      ],
+      "unverified_requirements": [],
+      "unresolved_reviews": [],
+      "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "external_verification": false,
+      "open_repair_nodes": [],
+      "pending_goal_review_nodes": [],
+      "environment_restoration_claimed": false
+    },
+    "terminal_executed": true,
+    "finish_receipt": {
+      "summary": "Formatted all ten sentences with first three words left aligned and remaining text right aligned using tab stops, leaving middle gaps. Added and verified the empty 7-column by 5-row table after all text. Saved the document.",
+      "state_version": 10,
+      "facts_digest": "af859ddcf01e223c87f86056097a30d2a3bfd943e419d20705aea393fdba0661",
+      "status": "bounded_checks_passed",
+      "requirements": [
+        {
+          "node_id": "layout",
+          "requirement_id": "goal",
+          "proposition": "Arrange sentences using right aligned tab stops while retaining source text",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "table",
+          "requirement_id": "goal",
+          "proposition": "Append empty seven column five row table",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "layout",
+          "proposition": "Each sentence has a left-aligned first-three-word segment and right-aligned remainder separated by tab stops at the measured right text margin.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "table",
+          "proposition": "Empty seven-column five-row table follows all text.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        }
+      ],
+      "unverified_requirements": [],
+      "unresolved_reviews": [],
+      "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "external_verification": false,
+      "open_repair_nodes": [],
+      "pending_goal_review_nodes": [],
+      "environment_restoration_claimed": false,
+      "meaning": "ending does not certify unresolved requirements"
+    },
+    "claim_assurance_counts": {
+      "M": 4,
+      "P": 0
+    },
+    "model_stop_reason": "complete",
+    "terminal_control": "DONE",
+    "wall_seconds": 587.229,
+    "budget_delta": {
+      "physical_attempts": 73,
+      "known_usage_cost_upper_usd": 0.9474703,
+      "unknown_usage_attempts": 0,
+      "inflight_reservations": 0,
+      "cost_exposure_upper_usd": 0.9474703,
+      "input_tokens_known": 676494,
+      "output_tokens_known": 10624
+    },
+    "arm": "new",
+    "repeat": 1,
+    "memory_version": "v7.2-compact-repair-calc",
+    "experience_version": "desktop-precision-v2",
+    "task_memory_turns": 18
+  },
+  {
+    "task": "libreoffice_calc/libreoffice_calc_T3",
+    "status": "completed",
+    "score": 1.0,
+    "model": "gpt-6.1-sol",
+    "native_grader_changed": false,
+    "settings": {
+      "model": "gpt-6.1-sol",
+      "max_iterations": 75,
+      "max_output_tokens": 4096,
+      "request_timeout": 180,
+      "additional_retries": 10,
+      "reasoning_effort": "medium",
+      "service_tier": "default",
+      "task_wall_deadline": null,
+      "desktop_step_limit": null,
+      "maximum_parallel_tasks": 2,
+      "experience_library": null
+    },
+    "inference_status": "completed",
+    "agent_error": null,
+    "model_requests": 71,
+    "physical_attempts": 71,
+    "desktop_batches": 32,
+    "fatal_api_error": null,
+    "prediction": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+    "model_verification": {
+      "status": "bounded_checks_passed",
+      "requirements": [
+        {
+          "node_id": "copy",
+          "requirement_id": "goal",
+          "proposition": "Copy Sheet1 as Sheet3 immediately after Sheet1",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "pivot",
+          "requirement_id": "goal",
+          "proposition": "Create revenue by promotion pivot in Sheet2",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "copy",
+          "proposition": "Sheet3 is a copy of Sheet1 positioned directly after Sheet1",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "pivot",
+          "proposition": "Sheet2 contains a pivot table summing Revenue with Promotion column headers",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "repair_window",
+          "requirement_id": "goal",
+          "proposition": "Restore access to workbook window",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        }
+      ],
+      "unverified_requirements": [],
+      "unresolved_reviews": [],
+      "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "external_verification": false,
+      "open_repair_nodes": [],
+      "pending_goal_review_nodes": [],
+      "environment_restoration_claimed": false
+    },
+    "terminal_executed": true,
+    "finish_receipt": {
+      "summary": "Verified Sheet2 native pivot summarizes revenue with promotion column headers, and Sheet3 is the copy of Sheet1 positioned immediately after it. Saved the workbook.",
+      "state_version": 12,
+      "facts_digest": "4b9d53e87c16ef40e5dee4c326aad22661325fe95c341a9cea33c426d63eca6c",
+      "status": "bounded_checks_passed",
+      "requirements": [
+        {
+          "node_id": "copy",
+          "requirement_id": "goal",
+          "proposition": "Copy Sheet1 as Sheet3 immediately after Sheet1",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "pivot",
+          "requirement_id": "goal",
+          "proposition": "Create revenue by promotion pivot in Sheet2",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "copy",
+          "proposition": "Sheet3 is a copy of Sheet1 positioned directly after Sheet1",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "pivot",
+          "proposition": "Sheet2 contains a pivot table summing Revenue with Promotion column headers",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "repair_window",
+          "requirement_id": "goal",
+          "proposition": "Restore access to workbook window",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        }
+      ],
+      "unverified_requirements": [],
+      "unresolved_reviews": [],
+      "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "external_verification": false,
+      "open_repair_nodes": [],
+      "pending_goal_review_nodes": [],
+      "environment_restoration_claimed": false,
+      "meaning": "ending does not certify unresolved requirements"
+    },
+    "claim_assurance_counts": {
+      "M": 5,
+      "P": 0
+    },
+    "model_stop_reason": "complete",
+    "terminal_control": "DONE",
+    "wall_seconds": 504.842,
+    "budget_delta": {
+      "physical_attempts": 71,
+      "known_usage_cost_upper_usd": 0.9866656,
+      "unknown_usage_attempts": 0,
+      "inflight_reservations": 0,
+      "cost_exposure_upper_usd": 0.9866656,
+      "input_tokens_known": 689641,
+      "output_tokens_known": 8928
+    },
+    "arm": "new",
+    "repeat": 2,
+    "memory_version": "v7.2-compact-repair-calc",
+    "experience_version": "desktop-precision-v2",
+    "task_memory_turns": 24
+  }
+]

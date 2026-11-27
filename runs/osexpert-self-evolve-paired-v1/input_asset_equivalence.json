@@ -1,0 +1,399 @@
+{
+  "all_three_caches_match_download_manifest": true,
+  "task_asset_entries": 56,
+  "distinct_urls": 54,
+  "records": [
+    {
+      "task": "gimp/gimp_T5",
+      "role": "input",
+      "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/gimp/e2dd0213-26db-4349-abe5-d5667bfd725c/orange_background.xcf",
+      "cache_name": "24bc8b7f-2709-5122-a29e-e3e2329ef560_orange_background.xcf",
+      "sha256": "ed1466b3fe6f3f59fd3ff73b284b33775b2411d9a5a69777e4eefa7afebe703b"
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T4",
+      "role": "input",
+      "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_calc/04d9aeaf-7bed-4024-bedb-e10e6f00eb7f/SmallBalanceSheet.xlsx",
+      "cache_name": "feabe989-3486-5876-ac6d-8a933ee71149_SmallBalanceSheet.xlsx",
+      "sha256": "4249084517378a0c24a0ff20b5e7b771942f2bf96dce95fbee22598d337fcc5a"
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T4",
+      "role": "reference",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_gold_gt/libreoffice_calcT4.xlsx",
+      "cache_name": "libreoffice_calcT4.xlsx",
+      "sha256": "39ec6c41b6d5323af2e16d44d043fe720408333df87b5b9d9e661d51ad995b55"
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T6",
+      "role": "input",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_raw_data/BoomerangSales.xlsx",
+      "cache_name": "0eec4c3a-cd5b-526a-b655-b939712908db_BoomerangSales.xlsx",
+      "sha256": "6405a3d9e86590ba5e87c0a2fd13e2f8c1a9f3828369dc8c6a8ebd2aae08260e"
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T6",
+      "role": "reference",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_gold_gt/libreoffice_calcT6.xlsx",
+      "cache_name": "libreoffice_calcT6.xlsx",
+      "sha256": "3cdb09a93b577ad4c175bdea7cf9b71c04e71f977113ecebf0151bdd20e7ddd1"
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T8",
+      "role": "input",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_raw_data/Date_Budget_Variance_HideNA.xlsx",
+      "cache_name": "7a5fa42a-955e-5cf1-b561-0ceb80f3f239_Date_Budget_Variance_HideNA.xlsx",
+      "sha256": "a7620492c4de46012c92a06ea59ac1d6df4a2c49cb474cdb70dbae46f0675866"
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T8",
+      "role": "reference",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_gold_gt/libreoffice_calcT8.xlsx",
+      "cache_name": "libreoffice_calcT8.xlsx",
+      "sha256": "758f53e8e7f78707a064749370ad79f1b80cb5cf4c0b1ff5a790c8a2d96be3b1"
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T5",
+      "role": "input",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_writer_raw_data/Essay_Writing_English_for_uni.docx",
+      "cache_name": "f1c9ee31-bca2-513d-9bc6-9fd9f65a7454_Essay_Writing_English_for_uni.docx",
+      "sha256": "3b481b3fec8a95114b9358d2d39f73a585e1efa81f381e9c6b62aea45b76f473"
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T5",
+      "role": "reference",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_writer_gold_gt/libreoffice_writerT5.docx",
+      "cache_name": "libreoffice_writerT5.docx",
+      "sha256": "2b5fcfd83bf9841a12dcde272be8dfa864b1d77b5bbd11640e9ce88eb31cbaf4"
+    },
+    {
+      "task": "libreoffice_impress/libreoffice_impress_T7",
+      "role": "input",
+      "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_impress/9ec204e4-f0a3-42f8-8458-b772a6797cab/MLA_Workshop_061X_Works_Cited.pptx",
+      "cache_name": "b8271f73-6f6d-51d7-a9cd-49e3d9cea804_MLA_Workshop_061X_Works_Cited.pptx",
+      "sha256": "15c5875d7731c3459a2b54e0934a53770e8c84fd206917ad280001bd821ff008"
+    },
+    {
+      "task": "libreoffice_impress/libreoffice_impress_T7",
+      "role": "reference",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_impress_gold_gt/libreoffice_impressT7.pptx",
+      "cache_name": "libreoffice_impressT7.pptx",
+      "sha256": "9a3470602053517c2a4f9f45e4283c88f03bdbe649d3f7569d25f2e307075b8b"
+    },
+    {
+      "task": "gimp/gimp_T6",
+      "role": "input",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/gimp_raw_data/Triangle_On_The_Side.png",
+      "cache_name": "5e5b2a15-6c41-52f9-8e96-61837a567f13_Triangle_On_The_Side.png",
+      "sha256": "77d0eb7a65794fc72173bd158e14668c01613cae62324464c6dcbe244201d0bf"
+    },
+    {
+      "task": "gimp/gimp_T6",
+      "role": "input",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/gimp_raw_data/dog_with_background.png",
+      "cache_name": "30671792-f3f7-560d-8647-8f36f103e056_dog_with_background.png",
+      "sha256": "e08ef7f647e9394682f3ee4858137c69cc931d2ace8b7bc618e25da83618d581"
+    },
+    {
+      "task": "gimp/gimp_T6",
+      "role": "reference",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/gimp_gold_gt/gimpT6.png",
+      "cache_name": "gimpT6.png",
+      "sha256": "ce1cbaaac6ff86105579beaef4f87c8f09cdb7edf84ec171ef0f5f1b073e0d4c"
+    },
+    {
+      "task": "libreoffice_impress/libreoffice_impress_T2",
+      "role": "input",
+      "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_impress/0a211154-fda0-48d0-9274-eaac4ce5486d/13_0_.pptx",
+      "cache_name": "49d8a715-ff8f-5945-9d77-9a0129d362d6_13_0.pptx",
+      "sha256": "ee71e0e479db834ca959f260c70e1058f3e47dce28b62a4b2faf8c42715c1958"
+    },
+    {
+      "task": "libreoffice_impress/libreoffice_impress_T2",
+      "role": "reference",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_impress_gold_gt/libreoffice_impressT2.pptx",
+      "cache_name": "libreoffice_impressT2.pptx",
+      "sha256": "420a343ca84fd905a002582effaff6ac343e2fe861c838548c7ce7ad35b9a25c"
+    },
+    {
+      "task": "libreoffice_impress/libreoffice_impress_T3",
+      "role": "input",
+      "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_impress/5cfb9197-e72b-454b-900e-c06b0c802b40/33_1.pptx",
+      "cache_name": "31b41f73-e675-5bfd-94b4-6ce90da63f72_33_1.pptx",
+      "sha256": "5c65149ef9a50d76862812b1b445c8923c92122bbf603afc854451ad07cf4c9c"
+    },
+    {
+      "task": "libreoffice_impress/libreoffice_impress_T3",
+      "role": "reference",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_impress_gold_gt/libreoffice_impressT3.pptx",
+      "cache_name": "libreoffice_impressT3.pptx",
+      "sha256": "18aafe624b3ab07614bcb4df1caa3390f026bc34373ba84621c084ee769f098f"
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T7",
+      "role": "input",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_raw_data/VLOOKUP_Fill_the_form.xlsx",
+      "cache_name": "d698a5f9-4691-571f-aa74-5a7cb7b56a8b_VLOOKUP_Fill_the_form.xlsx",
+      "sha256": "4b354caca4eabb4fdfcbd7547301540edae262ff2bccee82dd2da4d21e785926"
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T7",
+      "role": "reference",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_gold_gt/libreoffice_calcT7.xlsx",
+      "cache_name": "libreoffice_calcT7.xlsx",
+      "sha256": "f3500405995e8df05507381512185f3cc7c217ddc4f3e63ab44c1ce64da20496"
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T5",
+      "role": "input",
+      "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_calc/4188d3a4-077d-46b7-9c86-23e1a036f6c1/Freeze_row_column2.xlsx",
+      "cache_name": "751b356d-e80f-5aa5-9a5d-6784353bceea_Freeze_row_column.xlsx",
+      "sha256": "d70cd1383ae8bf74de2903cc7ffd616aca6d29f3c3483d426b28a42ff87ec51b"
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T5",
+      "role": "reference",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_gold_gt/libreoffice_calcT5.xlsx",
+      "cache_name": "libreoffice_calcT5.xlsx",
+      "sha256": "5808dfa94f1eb450861434bd4ce03882877f79c7aa755f07056a7dbb399095a2"
+    },
+    {
+      "task": "libreoffice_impress/libreoffice_impress_T1",
+      "role": "input",
+      "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_impress/3b27600c-3668-4abd-8f84-7bcdebbccbdb/lec17-gui-events.pptx",
+      "cache_name": "02cc5577-2bd6-5785-b75b-abb6c0cc857c_lec17-gui-events.pptx",
+      "sha256": "97439c9e711e67ad20a4223916c7f47e4ff8000b30d442035c9fe0eae4f14f76"
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T7",
+      "role": "input",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_writer_raw_data/presentation_instruction_2023_Feb.docx",
+      "cache_name": "670ed1aa-e9ae-5c01-a2bf-250c5d16d465_presentation_instruction_2023_Feb.docx",
+      "sha256": "b477c8141c54f96035451bdfaac3fa87091d5578128a56e6cb525271cf7e0527"
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T7",
+      "role": "reference",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_writer_gold_gt/libreoffice_writerT7.docx",
+      "cache_name": "libreoffice_writerT7.docx",
+      "sha256": "1487ce2152485baac42da2479ff1d61c0aad4bafccd9034da029bb9f29237507"
+    },
+    {
+      "task": "gimp/gimp_T2",
+      "role": "input",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/gimp_raw_data/dog_with_background.xcf",
+      "cache_name": "2013eda7-cefd-5281-a3ec-0e1a924209e3_dog_with_background.xcf",
+      "sha256": "b90c49fc2e01318c60c529df92fbbf6a79a96e24a9d9f2f3c79a35ef15f13a82"
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T8",
+      "role": "input",
+      "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/88fe4b2d-3040-4c70-9a70-546a47764b48/CCCH9003_Tutorial_guidelines.docx",
+      "cache_name": "668ce453-a3c7-5fd0-b839-ace8435350ad_CCCH9003_Tutorial_guidelines.docx",
+      "sha256": "b0753ca50e8806130c56d3cc3ec607ba58bb9cf2c77d3d384c71afb582a3bfce"
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T8",
+      "role": "reference",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_writer_gold_gt/libreoffice_writerT8.docx",
+      "cache_name": "libreoffice_writerT8.docx",
+      "sha256": "02151a579d24bafa663dd0e37688d78d63efcfa9ce160fd28634d17d39752ca2"
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T6",
+      "role": "input",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_writer_raw_data/Dolch_Sight_Words_Primer.docx",
+      "cache_name": "4c9e9e31-c6e9-5efa-9a3c-7d38cd946f2f_Dolch_Sight_Words_Primer.docx",
+      "sha256": "b55777cdb53d31478dafef559485a07c27c9da9407c77a9bb87ad713be67f066"
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T6",
+      "role": "input",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_writer_raw_data/Kids.png",
+      "cache_name": "2ca1f1ff-e603-5205-b0c6-cfe75813a6b7_Kids.png",
+      "sha256": "197b8818b63e43d12a94f9718e17f832e6249723b51b7f3870761e0fde43fcc4"
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T6",
+      "role": "reference",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_writer_gold_gt/libreoffice_writerT6.docx",
+      "cache_name": "libreoffice_writerT6.docx",
+      "sha256": "456be2a243597c51e7571b643a47d52606d580b7f2e35db4e9cb144bf575573a"
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T9",
+      "role": "input",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_raw_data/WeeklySales.xlsx",
+      "cache_name": "e920c6f7-ea87-5a63-859c-f7386c7519bc_WeeklySales.xlsx",
+      "sha256": "ff77ee73d25bbde88cf0ac656138b28a00167ec65047b44295eb9a48f147dfa3"
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T9",
+      "role": "reference",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_gold_gt/libreoffice_calcT9.xlsx",
+      "cache_name": "libreoffice_calcT9.xlsx",
+      "sha256": "6781f0789aecc1802ba72170c2b0ba1441375286fb58a5ca9a7f75a5a6c77cc4"
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T2",
+      "role": "input",
+      "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/3ef2b351-8a84-4ff2-8724-d86eae9b842e/Constitution_Template_With_Guidelines.docx",
+      "cache_name": "ba728a03-7def-537f-acc1-25b15552a3a0_Constitution_Template_With_Guidelines.docx",
+      "sha256": "29c478b49fbc9f460ad4a9c4d1b23b71513167c118f0ed5fec3de98c28ba5251"
+    },
+    {
+      "task": "libreoffice_impress/libreoffice_impress_T6",
+      "role": "input",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_impress_raw_data/New_Club_Spring_2018_Training.pptx",
+      "cache_name": "a5930dc0-3217-5a8f-910a-6dd99726b460_New_Club_Spring_2018_Training.pptx",
+      "sha256": "88355998b185700438671757b3ad61e4626f65b86b138caf1cb42f449ce68ee2"
+    },
+    {
+      "task": "libreoffice_impress/libreoffice_impress_T6",
+      "role": "reference",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_impress_gold_gt/libreoffice_impressT6.pptx",
+      "cache_name": "libreoffice_impressT6.pptx",
+      "sha256": "c8c30e23a0102a23b423b63141dff3346037356a73bc7628f42853a20f40455d"
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T4",
+      "role": "input",
+      "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/0a0faba3-5580-44df-965d-f562a99b291c/04%20CHIN9505%20EBook%20Purchasing%20info%202021%20Jan.docx",
+      "cache_name": "84737a5f-8863-59df-abd2-29430b657ef2_04 CHIN9505 EBook Purchasing info 2021 Jan.docx",
+      "sha256": "efe354c69b84d33e87696922afb7b397a18167d19dbe8fabc64ff6931693f101"
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T4",
+      "role": "reference",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_writer_gold_gt/libreoffice_writerT4.docx",
+      "cache_name": "libreoffice_writerT4.docx",
+      "sha256": "97627302fc34eb1097e9203078740f2768ab07232880955bf840e2e13f0cd765"
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T2",
+      "role": "input",
+      "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_calc/0326d92d-d218-48a8-9ca1-981cd6d064c7/SalesRep.xlsx",
+      "cache_name": "4df29523-d67b-5ca4-942b-0f1c66536c01_SalesRep.xlsx",
+      "sha256": "f4e54c5b2394e7c7dc5975d1f0bea29f93227aa435827d6649ce86b64734428f"
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T2",
+      "role": "reference",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_gold_gt/libreoffice_calcT2.xlsx",
+      "cache_name": "libreoffice_calcT2.xlsx",
+      "sha256": "cbb8a672f56935abe8450f284ac0950a413782af4544204f391efd66a4bd0655"
+    },
+    {
+      "task": "libreoffice_impress/libreoffice_impress_T4",
+      "role": "input",
+      "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_impress/05dd4c1d-c489-4c85-8389-a7836c4f0567/38_1.pptx",
+      "cache_name": "e940a8f7-7787-58e5-8da2-2e63a8b2f4ed_38_1.pptx",
+      "sha256": "67b6e43fd65bde152c532c5f579cfd04e23855f39bee6c9cb4d0cb6f12e2dd7d"
+    },
+    {
+      "task": "libreoffice_impress/libreoffice_impress_T4",
+      "role": "reference",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_impress_gold_gt/libreoffice_impressT4.pptx",
+      "cache_name": "libreoffice_impressT4.pptx",
+      "sha256": "39bd14e8cb15fdacfbe22678a3cb8c40b0c646fb0414775a767ddbdee737590e"
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T1",
+      "role": "input",
+      "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/0b17a146-2934-46c7-8727-73ff6b6483e8/H2O_Factsheet_WA.docx",
+      "cache_name": "778a2655-11eb-5690-962c-5c1bc4fd460d_H2O_Factsheet_WA.docx",
+      "sha256": "d853fe6eb1d49cfe6c31108c587a23de239314608c7ca036e38291efc9461e11"
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T1",
+      "role": "input",
+      "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/6ada715d-3aae-4a32-a6a7-429b2e43fb93/1.png",
+      "cache_name": "1fd24edd-7330-51f8-833b-56f5a4daa50d_1.png",
+      "sha256": "855529ac2cde75a8ab86c32da7885cd1cc8c9ffdba5917cb2a3885588011beea"
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T1",
+      "role": "reference",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_writer_gold_gt/libreoffice_writerT1.docx",
+      "cache_name": "libreoffice_writerT1.docx",
+      "sha256": "fb8374dea98813f6379cbc5d5e67133779ede0ceddaace7f9d12bcaedb6531e0"
+    },
+    {
+      "task": "gimp/gimp_T4",
+      "role": "input",
+      "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/gimp/77b8ab4d-994f-43ac-8930-8ca087d7c4b4/The_Lost_River_Of_Dreams.jpg",
+      "cache_name": "af3d9c15-90de-5310-9a25-7c326e6395cb_The_Lost_River_Of_Dreams.jpg",
+      "sha256": "884c9747c1e21ccdfc6663121758f1dbe358a1852483868fd76b6401ba349496"
+    },
+    {
+      "task": "gimp/gimp_T4",
+      "role": "reference",
+      "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/gimp/77b8ab4d-994f-43ac-8930-8ca087d7c4b4/The_Lost_River_Of_Dreams.jpg",
+      "cache_name": "The_Lost_River_Of_Dreams.jpg",
+      "sha256": "884c9747c1e21ccdfc6663121758f1dbe358a1852483868fd76b6401ba349496"
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T1",
+      "role": "input",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_raw_data/Quarterly_Product_Sales_by_Zone.xlsx",
+      "cache_name": "a56b8ba4-5f85-50ab-a52e-06504bca08e7_Quarterly_Product_Sales_by_Zone.xlsx",
+      "sha256": "5d9a9c34481ff340a0193311f7c4d0997a7f9cc76e679134086a23e559a376f8"
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T1",
+      "role": "reference",
+      "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_calc/f9584479-3d0d-4c79-affa-9ad7afdd8850/Quarterly_Product_Sales_by_Zone_gold.xlsx",
+      "cache_name": "Quarterly_Product_Sales_by_Zone_gold.xlsx",
+      "sha256": "14bfa146f541d07809894ee19c02d192d4c5c2092a41397e47b580be47091031"
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T3",
+      "role": "input",
+      "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/3ef2b351-8a84-4ff2-8724-d86eae9b842e/Constitution_Template_With_Guidelines.docx",
+      "cache_name": "ba728a03-7def-537f-acc1-25b15552a3a0_Constitution_Template_With_Guidelines.docx",
+      "sha256": "29c478b49fbc9f460ad4a9c4d1b23b71513167c118f0ed5fec3de98c28ba5251"
+    },
+    {
+      "task": "libreoffice_impress/libreoffice_impress_T5",
+      "role": "input",
+      "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_impress/70bca0cc-c117-427e-b0be-4df7299ebeb6/71_6.pptx",
+      "cache_name": "38ac6847-953d-5001-8d3c-0b3b746e0c72_71_6.pptx",
+      "sha256": "9a7345e1fa80d38659414aed0fc3b4d488fdd944d607a66c44a4b78d5bcbd684"
+    },
+    {
+      "task": "libreoffice_impress/libreoffice_impress_T5",
+      "role": "reference",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_impress_gold_gt/libreoffice_impressT5.pptx",
+      "cache_name": "libreoffice_impressT5.pptx",
+      "sha256": "1d5d3e08b108f9d62ebedc28edd6871022d7e8ea4cd3d2eed8a80592a282b664"
+    },
+    {
+      "task": "gimp/gimp_T3",
+      "role": "input",
+      "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/gimp/2a729ded-3296-423d-aec4-7dd55ed5fbb3/dog_with_background.png",
+      "cache_name": "4ea2009a-0b28-56fb-93cd-87e0614158a5_dog_with_background.png",
+      "sha256": "e08ef7f647e9394682f3ee4858137c69cc931d2ace8b7bc618e25da83618d581"
+    },
+    {
+      "task": "gimp/gimp_T3",
+      "role": "reference",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/gimp_gold_gt/gimpT3.png",
+      "cache_name": "gimpT3.png",
+      "sha256": "cea859b261660a01737f9886b9da62627ef9c57cceaac79d54ee0ebf9f635753"
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T3",
+      "role": "input",
+      "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_calc/1de60575-bb6e-4c3d-9e6a-2fa699f9f197/EntireSummerSales.xlsx",
+      "cache_name": "3da395f2-f495-5934-ad4d-ebbb9d960fbd_EntireSummerSales.xlsx",
+      "sha256": "af5da0ac14d0ef8044becabba3392d1a06cb3f64cfba347ed84f862f44d0a93f"
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T3",
+      "role": "reference",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_gold_gt/libreoffice_calcT3.xlsx",
+      "cache_name": "libreoffice_calcT3.xlsx",
+      "sha256": "f44867a919f409b91be6d2996eb8b4df181554767b597f53a120264aef0fc9d7"
+    }
+  ]
+}

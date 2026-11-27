@@ -1,0 +1,366 @@
+{
+  "task": "libreoffice_writer/libreoffice_writer_T2",
+  "status": "completed",
+  "score": 0.0,
+  "model": "gpt-6.1-sol",
+  "native_grader_changed": false,
+  "settings": {
+    "model": "gpt-6.1-sol",
+    "max_iterations": 75,
+    "max_output_tokens": 4096,
+    "request_timeout": 180,
+    "additional_retries": 10,
+    "reasoning_effort": "medium",
+    "service_tier": "default",
+    "task_wall_deadline": null,
+    "desktop_step_limit": null,
+    "maximum_parallel_tasks": 1,
+    "experience_library": null
+  },
+  "inference_status": "completed",
+  "agent_error": null,
+  "model_requests": 72,
+  "physical_attempts": 72,
+  "desktop_batches": 48,
+  "fatal_api_error": null,
+  "prediction": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Apply Times New Roman throughout the document [proof invalidated: desktop action: *, doc.footers]; goal: Center the main document heading [proof invalidated: desktop action: *, doc.footers, proof invalidated: desktop action: doc.footers, doc.heading]; goal: Add left footer page numbering to every page [unassessed or invalidated requirement]; font: All document text uses Times New Roman. [unassessed or invalidated requirement]; heading: The main document heading is center-aligned. [unassessed or invalidated requirement]; numbers: Every page displays a page-number field in a left-aligned footer. [unassessed or invalidated requirement]; goal: Remove page field accidentally inserted at heading [Context anchor is absent in this captured view; observe the intended view again, not every original required view has sufficient evidence]\nOpen graph repair/review nodes: {\"repairs\": [\"repair_number\"], \"reviews\": []}",
+  "model_verification": {
+    "status": "ended_with_unverified_requirements",
+    "requirements": [
+      {
+        "node_id": "font",
+        "requirement_id": "goal",
+        "proposition": "Apply Times New Roman throughout the document",
+        "verified": false,
+        "level": "M",
+        "issues": [
+          "proof invalidated: desktop action: *, doc.footers"
+        ]
+      },
+      {
+        "node_id": "heading",
+        "requirement_id": "goal",
+        "proposition": "Center the main document heading",
+        "verified": false,
+        "level": "M",
+        "issues": [
+          "proof invalidated: desktop action: *, doc.footers",
+          "proof invalidated: desktop action: doc.footers, doc.heading"
+        ]
+      },
+      {
+        "node_id": "numbers",
+        "requirement_id": "goal",
+        "proposition": "Add left footer page numbering to every page",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "font",
+        "proposition": "All document text uses Times New Roman.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "heading",
+        "proposition": "The main document heading is center-aligned.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "numbers",
+        "proposition": "Every page displays a page-number field in a left-aligned footer.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "repair_number",
+        "requirement_id": "goal",
+        "proposition": "Remove page field accidentally inserted at heading",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "Context anchor is absent in this captured view; observe the intended view again",
+          "not every original required view has sufficient evidence"
+        ]
+      }
+    ],
+    "unverified_requirements": [
+      {
+        "node_id": "font",
+        "requirement_id": "goal",
+        "proposition": "Apply Times New Roman throughout the document",
+        "verified": false,
+        "level": "M",
+        "issues": [
+          "proof invalidated: desktop action: *, doc.footers"
+        ]
+      },
+      {
+        "node_id": "heading",
+        "requirement_id": "goal",
+        "proposition": "Center the main document heading",
+        "verified": false,
+        "level": "M",
+        "issues": [
+          "proof invalidated: desktop action: *, doc.footers",
+          "proof invalidated: desktop action: doc.footers, doc.heading"
+        ]
+      },
+      {
+        "node_id": "numbers",
+        "requirement_id": "goal",
+        "proposition": "Add left footer page numbering to every page",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "font",
+        "proposition": "All document text uses Times New Roman.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "heading",
+        "proposition": "The main document heading is center-aligned.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "numbers",
+        "proposition": "Every page displays a page-number field in a left-aligned footer.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "repair_number",
+        "requirement_id": "goal",
+        "proposition": "Remove page field accidentally inserted at heading",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "Context anchor is absent in this captured view; observe the intended view again",
+          "not every original required view has sufficient evidence"
+        ]
+      }
+    ],
+    "unresolved_reviews": [],
+    "user_visible_text": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Apply Times New Roman throughout the document [proof invalidated: desktop action: *, doc.footers]; goal: Center the main document heading [proof invalidated: desktop action: *, doc.footers, proof invalidated: desktop action: doc.footers, doc.heading]; goal: Add left footer page numbering to every page [unassessed or invalidated requirement]; font: All document text uses Times New Roman. [unassessed or invalidated requirement]; heading: The main document heading is center-aligned. [unassessed or invalidated requirement]; numbers: Every page displays a page-number field in a left-aligned footer. [unassessed or invalidated requirement]; goal: Remove page field accidentally inserted at heading [Context anchor is absent in this captured view; observe the intended view again, not every original required view has sufficient evidence]\nOpen graph repair/review nodes: {\"repairs\": [\"repair_number\"], \"reviews\": []}",
+    "external_verification": false,
+    "open_repair_nodes": [
+      "repair_number"
+    ],
+    "pending_goal_review_nodes": [],
+    "environment_restoration_claimed": false
+  },
+  "terminal_executed": true,
+  "finish_receipt": {
+    "summary": "Saved the document after applying Times New Roman and centering the main heading. Footer page numbering was not completed. Final full-scope verification remains unconfirmed, including the repair evidence for the removed stray heading number.",
+    "state_version": 39,
+    "facts_digest": "9375dde678a9503134895d41069b94065e15f7344767a0ebb319e67079b40c56",
+    "status": "ended_with_unverified_requirements",
+    "requirements": [
+      {
+        "node_id": "font",
+        "requirement_id": "goal",
+        "proposition": "Apply Times New Roman throughout the document",
+        "verified": false,
+        "level": "M",
+        "issues": [
+          "proof invalidated: desktop action: *, doc.footers"
+        ]
+      },
+      {
+        "node_id": "heading",
+        "requirement_id": "goal",
+        "proposition": "Center the main document heading",
+        "verified": false,
+        "level": "M",
+        "issues": [
+          "proof invalidated: desktop action: *, doc.footers",
+          "proof invalidated: desktop action: doc.footers, doc.heading"
+        ]
+      },
+      {
+        "node_id": "numbers",
+        "requirement_id": "goal",
+        "proposition": "Add left footer page numbering to every page",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "font",
+        "proposition": "All document text uses Times New Roman.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "heading",
+        "proposition": "The main document heading is center-aligned.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "numbers",
+        "proposition": "Every page displays a page-number field in a left-aligned footer.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "repair_number",
+        "requirement_id": "goal",
+        "proposition": "Remove page field accidentally inserted at heading",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "Context anchor is absent in this captured view; observe the intended view again",
+          "not every original required view has sufficient evidence"
+        ]
+      }
+    ],
+    "unverified_requirements": [
+      {
+        "node_id": "font",
+        "requirement_id": "goal",
+        "proposition": "Apply Times New Roman throughout the document",
+        "verified": false,
+        "level": "M",
+        "issues": [
+          "proof invalidated: desktop action: *, doc.footers"
+        ]
+      },
+      {
+        "node_id": "heading",
+        "requirement_id": "goal",
+        "proposition": "Center the main document heading",
+        "verified": false,
+        "level": "M",
+        "issues": [
+          "proof invalidated: desktop action: *, doc.footers",
+          "proof invalidated: desktop action: doc.footers, doc.heading"
+        ]
+      },
+      {
+        "node_id": "numbers",
+        "requirement_id": "goal",
+        "proposition": "Add left footer page numbering to every page",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "font",
+        "proposition": "All document text uses Times New Roman.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "heading",
+        "proposition": "The main document heading is center-aligned.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "numbers",
+        "proposition": "Every page displays a page-number field in a left-aligned footer.",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "repair_number",
+        "requirement_id": "goal",
+        "proposition": "Remove page field accidentally inserted at heading",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "Context anchor is absent in this captured view; observe the intended view again",
+          "not every original required view has sufficient evidence"
+        ]
+      }
+    ],
+    "unresolved_reviews": [],
+    "user_visible_text": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Apply Times New Roman throughout the document [proof invalidated: desktop action: *, doc.footers]; goal: Center the main document heading [proof invalidated: desktop action: *, doc.footers, proof invalidated: desktop action: doc.footers, doc.heading]; goal: Add left footer page numbering to every page [unassessed or invalidated requirement]; font: All document text uses Times New Roman. [unassessed or invalidated requirement]; heading: The main document heading is center-aligned. [unassessed or invalidated requirement]; numbers: Every page displays a page-number field in a left-aligned footer. [unassessed or invalidated requirement]; goal: Remove page field accidentally inserted at heading [Context anchor is absent in this captured view; observe the intended view again, not every original required view has sufficient evidence]\nOpen graph repair/review nodes: {\"repairs\": [\"repair_number\"], \"reviews\": []}",
+    "external_verification": false,
+    "open_repair_nodes": [
+      "repair_number"
+    ],
+    "pending_goal_review_nodes": [],
+    "environment_restoration_claimed": false,
+    "meaning": "ending does not certify unresolved requirements"
+  },
+  "claim_assurance_counts": {
+    "M": 0,
+    "P": 0
+  },
+  "model_stop_reason": "budget_limit",
+  "terminal_control": "DONE",
+  "wall_seconds": 489.373,
+  "budget_delta": {
+    "physical_attempts": 72,
+    "known_usage_cost_upper_usd": 1.5323687,
+    "unknown_usage_attempts": 0,
+    "inflight_reservations": 0,
+    "cost_exposure_upper_usd": 1.5323687,
+    "input_tokens_known": 882663,
+    "output_tokens_known": 8444
+  }
+}

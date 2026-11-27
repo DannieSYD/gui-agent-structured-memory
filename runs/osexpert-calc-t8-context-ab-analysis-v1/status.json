@@ -1,0 +1,10 @@
+{
+  "state": "finished_and_audited",
+  "monitor_stopped": true,
+  "pid": 299286,
+  "native_scores": [
+    0,
+    0
+  ],
+  "report": "report.html"
+}

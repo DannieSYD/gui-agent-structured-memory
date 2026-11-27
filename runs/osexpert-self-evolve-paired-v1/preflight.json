@@ -1,0 +1,588 @@
+{
+  "benchmark": "OSExpert-Eval/Long-Horizon",
+  "osexpert_commit": "ed8673d900293967388615b95301596eb4a1cc15",
+  "osworld_commit": "b138d348256078fa634fc3b73567a7337c793e6b",
+  "assets": {
+    "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_gold_gt/libreoffice_calcT2.xlsx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/3c8d38d3ef23e2cecb3fc6d3ea8a4a3b46d5e5e84a824dbebe22036f4a5e91a8.xlsx",
+      "bytes": 8818,
+      "sha256": "cbb8a672f56935abe8450f284ac0950a413782af4544204f391efd66a4bd0655"
+    },
+    "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/gimp_raw_data/Triangle_On_The_Side.png": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/40a7a44e19479bd82f77cb75422b4a3137daf9cb17404383e4b92c1dbb0c049f.png",
+      "bytes": 6363,
+      "sha256": "77d0eb7a65794fc72173bd158e14668c01613cae62324464c6dcbe244201d0bf"
+    },
+    "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/gimp_gold_gt/gimpT3.png": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/ac3024178f9372a254962915a7b51ad558035fec2f8f9cd4850867a04be6a654.png",
+      "bytes": 707930,
+      "sha256": "cea859b261660a01737f9886b9da62627ef9c57cceaac79d54ee0ebf9f635753"
+    },
+    "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/gimp_gold_gt/gimpT6.png": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/f1a3ef21e1b0ebda97282a6866807c5a9f58c13a4a79ec0689b01d7d349741c1.png",
+      "bytes": 1021608,
+      "sha256": "ce1cbaaac6ff86105579beaef4f87c8f09cdb7edf84ec171ef0f5f1b073e0d4c"
+    },
+    "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_gold_gt/libreoffice_calcT3.xlsx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/cec93e49552992538e3bbf03cf5ed8095792ee62c46eb61c997ebfb0c47d4503.xlsx",
+      "bytes": 197067,
+      "sha256": "f44867a919f409b91be6d2996eb8b4df181554767b597f53a120264aef0fc9d7"
+    },
+    "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_gold_gt/libreoffice_calcT4.xlsx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/580cd63a824db04798f768cbfccb6044b003f3bd909dbcf8a081b811b37ea4c5.xlsx",
+      "bytes": 8703,
+      "sha256": "39ec6c41b6d5323af2e16d44d043fe720408333df87b5b9d9e661d51ad995b55"
+    },
+    "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/gimp_raw_data/dog_with_background.xcf": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/4f228b5a3d8805e4cc411e73959a5846091414693856874a7a5c4d802f4b9ae1.xcf",
+      "bytes": 1914480,
+      "sha256": "b90c49fc2e01318c60c529df92fbbf6a79a96e24a9d9f2f3c79a35ef15f13a82"
+    },
+    "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/gimp_raw_data/dog_with_background.png": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/0431cc0045242d7de9082202109e9941c992186512364e9be02952fdfb28b34f.png",
+      "bytes": 1139372,
+      "sha256": "e08ef7f647e9394682f3ee4858137c69cc931d2ace8b7bc618e25da83618d581"
+    },
+    "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_gold_gt/libreoffice_calcT5.xlsx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/4b3cbef953f163f1184390f8cca921031cf3a8c454ccab724865028a02d6bc70.xlsx",
+      "bytes": 9263,
+      "sha256": "5808dfa94f1eb450861434bd4ce03882877f79c7aa755f07056a7dbb399095a2"
+    },
+    "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_gold_gt/libreoffice_calcT6.xlsx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/26cc754f96a2be9600afc8453e9e2d3a611c70ed26c4a8ebdac5d0eae70ddc3b.xlsx",
+      "bytes": 11484,
+      "sha256": "3cdb09a93b577ad4c175bdea7cf9b71c04e71f977113ecebf0151bdd20e7ddd1"
+    },
+    "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_gold_gt/libreoffice_calcT7.xlsx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/96e6eaf7cb8a3c657149a2e5204dfb76d8b8c7f2e694987ed466ca22ae2505ab.xlsx",
+      "bytes": 8168,
+      "sha256": "f3500405995e8df05507381512185f3cc7c217ddc4f3e63ab44c1ce64da20496"
+    },
+    "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_raw_data/BoomerangSales.xlsx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/5eeb154184c6232cbb05b6fe93ae0458ae6f5c1e81694da832cd21b984edfb7f.xlsx",
+      "bytes": 11111,
+      "sha256": "6405a3d9e86590ba5e87c0a2fd13e2f8c1a9f3828369dc8c6a8ebd2aae08260e"
+    },
+    "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_gold_gt/libreoffice_calcT8.xlsx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/5203a5fd8bc84257e36c34668ae71c10b963bd2e04ff0c97eacf4a09d8ccc932.xlsx",
+      "bytes": 13246,
+      "sha256": "758f53e8e7f78707a064749370ad79f1b80cb5cf4c0b1ff5a790c8a2d96be3b1"
+    },
+    "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_gold_gt/libreoffice_calcT9.xlsx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/e65e450f02449ca68641a60e1d6ed6a6306ace68c3fc1c4334fd135b9ba838ba.xlsx",
+      "bytes": 7050,
+      "sha256": "6781f0789aecc1802ba72170c2b0ba1441375286fb58a5ca9a7f75a5a6c77cc4"
+    },
+    "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_raw_data/Date_Budget_Variance_HideNA.xlsx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/786c73c7a5bbe0e953921ccbe7d08c69cec6ffe5533846815b023f06baef9a1b.xlsx",
+      "bytes": 12879,
+      "sha256": "a7620492c4de46012c92a06ea59ac1d6df4a2c49cb474cdb70dbae46f0675866"
+    },
+    "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_raw_data/Quarterly_Product_Sales_by_Zone.xlsx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/6e24d020864529ceeb4838c6c9e713fd066f5dd7e3c5467a09fb63a7c8e71bd5.xlsx",
+      "bytes": 8433,
+      "sha256": "5d9a9c34481ff340a0193311f7c4d0997a7f9cc76e679134086a23e559a376f8"
+    },
+    "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_raw_data/VLOOKUP_Fill_the_form.xlsx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/32663f10917782a91b1e2289828cea982f544986d2c84ca69256f940711ea424.xlsx",
+      "bytes": 11639,
+      "sha256": "4b354caca4eabb4fdfcbd7547301540edae262ff2bccee82dd2da4d21e785926"
+    },
+    "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_raw_data/WeeklySales.xlsx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/3d8b012ef5989e437c6c849d4ae91f62c252b7f6179b84469a995e851b2feb93.xlsx",
+      "bytes": 6794,
+      "sha256": "ff77ee73d25bbde88cf0ac656138b28a00167ec65047b44295eb9a48f147dfa3"
+    },
+    "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_impress_gold_gt/libreoffice_impressT3.pptx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/9fcfdf9ce49b78f9c27c5cd11e385afe75c88343eb2f41e003f5a58fb9473625.pptx",
+      "bytes": 925026,
+      "sha256": "18aafe624b3ab07614bcb4df1caa3390f026bc34373ba84621c084ee769f098f"
+    },
+    "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_impress_gold_gt/libreoffice_impressT6.pptx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/3ddc67a399c908b8640efe4c84d2aada97ac6e6e642326696d3b22eb02247ac5.pptx",
+      "bytes": 169750,
+      "sha256": "c8c30e23a0102a23b423b63141dff3346037356a73bc7628f42853a20f40455d"
+    },
+    "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_impress_gold_gt/libreoffice_impressT5.pptx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/2186097f53bef1241ff22a4ec1ab4b4b1e14f51c8630ab3b33983f016532212b.pptx",
+      "bytes": 319027,
+      "sha256": "1d5d3e08b108f9d62ebedc28edd6871022d7e8ea4cd3d2eed8a80592a282b664"
+    },
+    "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_impress_gold_gt/libreoffice_impressT7.pptx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/e6aa73bf9054a64f4512de73508267743556a1b8816559a542a8e4f26fd83ea9.pptx",
+      "bytes": 542223,
+      "sha256": "9a3470602053517c2a4f9f45e4283c88f03bdbe649d3f7569d25f2e307075b8b"
+    },
+    "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_writer_gold_gt/libreoffice_writerT1.docx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/47210c3fcc35ac904bf85c895276268df950a68a997cee777f3c092b04824eec.docx",
+      "bytes": 73695,
+      "sha256": "fb8374dea98813f6379cbc5d5e67133779ede0ceddaace7f9d12bcaedb6531e0"
+    },
+    "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_writer_gold_gt/libreoffice_writerT4.docx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/35806ad86e013165a5eafc3aef1380d5c96222c641c93055337a6018ee841f2d.docx",
+      "bytes": 10214,
+      "sha256": "97627302fc34eb1097e9203078740f2768ab07232880955bf840e2e13f0cd765"
+    },
+    "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_writer_gold_gt/libreoffice_writerT5.docx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/0a9437ce00897b7ce7b764b5e84b49f03c7a9fb48ce5117e08a8f3a2bcec27a2.docx",
+      "bytes": 18165,
+      "sha256": "2b5fcfd83bf9841a12dcde272be8dfa864b1d77b5bbd11640e9ce88eb31cbaf4"
+    },
+    "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_impress_raw_data/New_Club_Spring_2018_Training.pptx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/a75fcc482a12de815421caff3ee685640cddbf8722c87371978f7c3f7d26daca.pptx",
+      "bytes": 168399,
+      "sha256": "88355998b185700438671757b3ad61e4626f65b86b138caf1cb42f449ce68ee2"
+    },
+    "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_writer_gold_gt/libreoffice_writerT7.docx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/0348a8c5e808b16f74c19a41a2e400322ae056dda6872fb103dfd2f11c03e076.docx",
+      "bytes": 11696,
+      "sha256": "1487ce2152485baac42da2479ff1d61c0aad4bafccd9034da029bb9f29237507"
+    },
+    "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_writer_gold_gt/libreoffice_writerT8.docx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/758e8a1d94795662b5602b10f0c68644b041781a32effa809cc32feaca5effc0.docx",
+      "bytes": 12013,
+      "sha256": "02151a579d24bafa663dd0e37688d78d63efcfa9ce160fd28634d17d39752ca2"
+    },
+    "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_impress_gold_gt/libreoffice_impressT2.pptx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/405d0c757d71e5ff3e3807013a9fafa2bffd17115cfc2036aeeedfa43868311c.pptx",
+      "bytes": 20738539,
+      "sha256": "420a343ca84fd905a002582effaff6ac343e2fe861c838548c7ce7ad35b9a25c"
+    },
+    "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_writer_raw_data/Essay_Writing_English_for_uni.docx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/66789664edae7558ca7dd5340f6c312c736df5715c037eb9092b30ce8ca0e95c.docx",
+      "bytes": 15928,
+      "sha256": "3b481b3fec8a95114b9358d2d39f73a585e1efa81f381e9c6b62aea45b76f473"
+    },
+    "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_writer_raw_data/Dolch_Sight_Words_Primer.docx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/50ccef986c2212e8a39b0c0f6e6436dd0fb76aae19acc6a4a6fa323838c19de9.docx",
+      "bytes": 15068,
+      "sha256": "b55777cdb53d31478dafef559485a07c27c9da9407c77a9bb87ad713be67f066"
+    },
+    "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_writer_raw_data/presentation_instruction_2023_Feb.docx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/76a298fb1235b4c8145db43ff0c72ec99489eb765c44e290769ce51b76bd428c.docx",
+      "bytes": 13563,
+      "sha256": "b477c8141c54f96035451bdfaac3fa87091d5578128a56e6cb525271cf7e0527"
+    },
+    "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_writer_gold_gt/libreoffice_writerT6.docx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/4e06a6808b4ca99c57e2b308f5003f38aba54a05e1a4dcb4846a5ebadfec06c1.docx",
+      "bytes": 258594,
+      "sha256": "456be2a243597c51e7571b643a47d52606d580b7f2e35db4e9cb144bf575573a"
+    },
+    "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_calc/0326d92d-d218-48a8-9ca1-981cd6d064c7/SalesRep.xlsx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/6af77b7e926f2576e9943b17eaeeca432490dac0ccf6c21a4c049b712618ba8d.xlsx",
+      "bytes": 9500,
+      "sha256": "f4e54c5b2394e7c7dc5975d1f0bea29f93227aa435827d6649ce86b64734428f"
+    },
+    "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/gimp/e2dd0213-26db-4349-abe5-d5667bfd725c/orange_background.xcf": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/a79ded0dfcd55b7f045426cf47045967be80cfbe69afa6c56003807cd761ef16.xcf",
+      "bytes": 24108,
+      "sha256": "ed1466b3fe6f3f59fd3ff73b284b33775b2411d9a5a69777e4eefa7afebe703b"
+    },
+    "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_calc/04d9aeaf-7bed-4024-bedb-e10e6f00eb7f/SmallBalanceSheet.xlsx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/70cbd8209c919979a0981adbc76d6a790cd22d3b032f2180d26c20b25be89fb2.xlsx",
+      "bytes": 11976,
+      "sha256": "4249084517378a0c24a0ff20b5e7b771942f2bf96dce95fbee22598d337fcc5a"
+    },
+    "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_writer_raw_data/Kids.png": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/92de2c95455f3e72432e25120aeb56fe48a951bbd06fc90eb1cdefebc54e5088.png",
+      "bytes": 247745,
+      "sha256": "197b8818b63e43d12a94f9718e17f832e6249723b51b7f3870761e0fde43fcc4"
+    },
+    "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_calc/4188d3a4-077d-46b7-9c86-23e1a036f6c1/Freeze_row_column2.xlsx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/ed5af13273ce89675bfbd99c86088623eccb40321e87d6d6212fd0826641bd0e.xlsx",
+      "bytes": 6947,
+      "sha256": "d70cd1383ae8bf74de2903cc7ffd616aca6d29f3c3483d426b28a42ff87ec51b"
+    },
+    "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_calc/f9584479-3d0d-4c79-affa-9ad7afdd8850/Quarterly_Product_Sales_by_Zone_gold.xlsx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/7513159a343fe3b3b3876a932ddc5e9cf9cd265702359775d91b24d49de64795.xlsx",
+      "bytes": 9334,
+      "sha256": "14bfa146f541d07809894ee19c02d192d4c5c2092a41397e47b580be47091031"
+    },
+    "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/gimp/77b8ab4d-994f-43ac-8930-8ca087d7c4b4/The_Lost_River_Of_Dreams.jpg": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/ac022325fcefda79af483235b59b67dcebbda47048f33534ce29175abdd6f6c6.jpg",
+      "bytes": 129365,
+      "sha256": "884c9747c1e21ccdfc6663121758f1dbe358a1852483868fd76b6401ba349496"
+    },
+    "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_impress_gold_gt/libreoffice_impressT4.pptx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/a4033383f3592aee30f2556bd4cf4f67f949e00a6007ab4ecbec3c45d960b03e.pptx",
+      "bytes": 6166256,
+      "sha256": "39bd14e8cb15fdacfbe22678a3cb8c40b0c646fb0414775a767ddbdee737590e"
+    },
+    "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/gimp/2a729ded-3296-423d-aec4-7dd55ed5fbb3/dog_with_background.png": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/82c38c87ab5bdff9b01c87dacf38e8dfa7ea163b857dda5c66c409c941ea1cb1.png",
+      "bytes": 1139372,
+      "sha256": "e08ef7f647e9394682f3ee4858137c69cc931d2ace8b7bc618e25da83618d581"
+    },
+    "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_calc/1de60575-bb6e-4c3d-9e6a-2fa699f9f197/EntireSummerSales.xlsx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/5d9ac1b147978038a970bf0700384c8730e5f96e7cd390edb30e825abfa90269.xlsx",
+      "bytes": 104602,
+      "sha256": "af5da0ac14d0ef8044becabba3392d1a06cb3f64cfba347ed84f862f44d0a93f"
+    },
+    "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_impress/3b27600c-3668-4abd-8f84-7bcdebbccbdb/lec17-gui-events.pptx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/64c35c4619c7ef874ff9ca09bfcf293122cb3895a811e4e8515450c43200fd10.pptx",
+      "bytes": 102127,
+      "sha256": "97439c9e711e67ad20a4223916c7f47e4ff8000b30d442035c9fe0eae4f14f76"
+    },
+    "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/0a0faba3-5580-44df-965d-f562a99b291c/04%20CHIN9505%20EBook%20Purchasing%20info%202021%20Jan.docx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/6e55937381b065bae447886ee0f3412b1e7aa452c1afd6b9659562932e7c44cf.docx",
+      "bytes": 13163,
+      "sha256": "efe354c69b84d33e87696922afb7b397a18167d19dbe8fabc64ff6931693f101"
+    },
+    "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_impress/05dd4c1d-c489-4c85-8389-a7836c4f0567/38_1.pptx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/0e32f78537a52915f2ee1a64c0537aaa11cabf67142959f3d305b28c0458cded.pptx",
+      "bytes": 6166120,
+      "sha256": "67b6e43fd65bde152c532c5f579cfd04e23855f39bee6c9cb4d0cb6f12e2dd7d"
+    },
+    "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_impress/70bca0cc-c117-427e-b0be-4df7299ebeb6/71_6.pptx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/b71cc9b313f8321f1369538c6a70a89c220bceda574523036c530803236eee34.pptx",
+      "bytes": 318768,
+      "sha256": "9a7345e1fa80d38659414aed0fc3b4d488fdd944d607a66c44a4b78d5bcbd684"
+    },
+    "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_impress/5cfb9197-e72b-454b-900e-c06b0c802b40/33_1.pptx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/758d0ec5fceefdb4cc1b207a2ea2b1bcdc6fc9a87340f4e5e9c579c3b32de4c2.pptx",
+      "bytes": 924819,
+      "sha256": "5c65149ef9a50d76862812b1b445c8923c92122bbf603afc854451ad07cf4c9c"
+    },
+    "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/3ef2b351-8a84-4ff2-8724-d86eae9b842e/Constitution_Template_With_Guidelines.docx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/95799378fc6ce53c760cddb613eb5e0ddf39b6a859925906139b44d54342b0ec.docx",
+      "bytes": 15990,
+      "sha256": "29c478b49fbc9f460ad4a9c4d1b23b71513167c118f0ed5fec3de98c28ba5251"
+    },
+    "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_impress/9ec204e4-f0a3-42f8-8458-b772a6797cab/MLA_Workshop_061X_Works_Cited.pptx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/a1040d77dff1818315b7bf5861353c06dd26d0c0330de5a6f202f9ab2beb767d.pptx",
+      "bytes": 595572,
+      "sha256": "15c5875d7731c3459a2b54e0934a53770e8c84fd206917ad280001bd821ff008"
+    },
+    "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_impress/0a211154-fda0-48d0-9274-eaac4ce5486d/13_0_.pptx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/421933c50a0a06630f7b6d0531be51946c9a95976af20e487975d968c5304a6e.pptx",
+      "bytes": 21578164,
+      "sha256": "ee71e0e479db834ca959f260c70e1058f3e47dce28b62a4b2faf8c42715c1958"
+    },
+    "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/0b17a146-2934-46c7-8727-73ff6b6483e8/H2O_Factsheet_WA.docx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/f66971b879a79a55db3e6a7053998fced7a110a5a374640f832b95b42b28db9a.docx",
+      "bytes": 145259,
+      "sha256": "d853fe6eb1d49cfe6c31108c587a23de239314608c7ca036e38291efc9461e11"
+    },
+    "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/88fe4b2d-3040-4c70-9a70-546a47764b48/CCCH9003_Tutorial_guidelines.docx": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/0f9881a97ccdea0bfb9420e0ed49fcdcbb7659d7190de46cd1fc33af9e0cf202.docx",
+      "bytes": 11120,
+      "sha256": "b0753ca50e8806130c56d3cc3ec607ba58bb9cf2c77d3d384c71afb582a3bfce"
+    },
+    "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/6ada715d-3aae-4a32-a6a7-429b2e43fb93/1.png": {
+      "path": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon/assets/e77ad918b71d8d1cc505bfd885f8ccaa3bc29f794b6a9819d0ec07a3d270d650.png",
+      "bytes": 63177,
+      "sha256": "855529ac2cde75a8ab86c32da7885cd1cc8c9ffdba5917cb2a3885588011beea"
+    }
+  },
+  "asset_errors": {},
+  "tasks": [
+    {
+      "name": "control/gimp/gimp_T1",
+      "source_sha256": "9e5c67a904d9b1cffa1246c24a39afda6ccdd730cc2e216e53a8f55b456d7bc9",
+      "errors": []
+    },
+    {
+      "name": "control/gimp/gimp_T2",
+      "source_sha256": "100b5e477e68ab62447fb3e64d73a38462bc6d8c26e5bfa9eddc053791bcca29",
+      "errors": []
+    },
+    {
+      "name": "control/gimp/gimp_T3",
+      "source_sha256": "2e08a28342e198e8e6c8c55284ca59b97b89911615abd9df2711bbf488c4f95b",
+      "errors": []
+    },
+    {
+      "name": "control/gimp/gimp_T4",
+      "source_sha256": "f9071db9cb5687b0eca3bcaee567020ab1c9289dba922a21874beacffc37afb5",
+      "errors": []
+    },
+    {
+      "name": "control/gimp/gimp_T5",
+      "source_sha256": "d34a6439660b7a24ee885b3d7308c0de4908d6d82ff21866b1631a5231b54cfe",
+      "errors": [
+        "Missing upstream evaluator: check_palette_only"
+      ]
+    },
+    {
+      "name": "control/gimp/gimp_T6",
+      "source_sha256": "f345cb0a037e299d0c2d5f36fc3d6d967da83757415630621d547e65154af445",
+      "errors": [
+        "Missing upstream evaluator: check_rect_overlay_position_and_size"
+      ]
+    },
+    {
+      "name": "control/libreoffice_calc/libreoffice_calc_T1",
+      "source_sha256": "79eb02fda89845a883c2ee4863c9cf4c0ae0467b5a4945c037c87e0e0ab36e89",
+      "errors": []
+    },
+    {
+      "name": "control/libreoffice_calc/libreoffice_calc_T2",
+      "source_sha256": "cf76abab795036c3e7e1031c426ec303501342e42a0c44980fa230fa362e7af0",
+      "errors": []
+    },
+    {
+      "name": "control/libreoffice_calc/libreoffice_calc_T3",
+      "source_sha256": "030b21539222acdfc7bcc9d451d2b8112d5dd2da995f148ac16f31603df45565",
+      "errors": []
+    },
+    {
+      "name": "control/libreoffice_calc/libreoffice_calc_T4",
+      "source_sha256": "0a18d66d6c354dab6aa27a187e3d19cdc7af24f8b3a0f2c08a114e6c41e484c1",
+      "errors": []
+    },
+    {
+      "name": "control/libreoffice_calc/libreoffice_calc_T5",
+      "source_sha256": "25ec3356172c0d43b701a702b0487e03287e22e4b73aca59c7e7bedcfa6a595e",
+      "errors": []
+    },
+    {
+      "name": "control/libreoffice_calc/libreoffice_calc_T6",
+      "source_sha256": "e1e378c0d34be391399c8af4d462d2a5e169b63c534cc152442144dde8c1822a",
+      "errors": []
+    },
+    {
+      "name": "control/libreoffice_calc/libreoffice_calc_T7",
+      "source_sha256": "21a956c8a747a441d94f83ef4eb6fbc15b607808d88d05778108e5967611887f",
+      "errors": []
+    },
+    {
+      "name": "control/libreoffice_calc/libreoffice_calc_T8",
+      "source_sha256": "ed9917e151b9033d188bbef3afbfcebd7ec29660cb74f4ae8c43b83499e326d9",
+      "errors": []
+    },
+    {
+      "name": "control/libreoffice_calc/libreoffice_calc_T9",
+      "source_sha256": "b454b7841c6d88be54cdb7cdd01e84c331701bfc4c3e590449fa37a2a48b894e",
+      "errors": []
+    },
+    {
+      "name": "control/libreoffice_impress/libreoffice_impress_T1",
+      "source_sha256": "f43933d933047e5d0d8302e81d97768bb339627bebc9b967936b06fe289e8e79",
+      "errors": []
+    },
+    {
+      "name": "control/libreoffice_impress/libreoffice_impress_T2",
+      "source_sha256": "9370ca85f1cf253394dccd6314e077c7d96b32bb95bd450fccbc5dbfd062d18a",
+      "errors": []
+    },
+    {
+      "name": "control/libreoffice_impress/libreoffice_impress_T3",
+      "source_sha256": "55267c2ee8d4b35cf3f60195cc42c53ba51d530788221850f5f3bd7aa9bf8a04",
+      "errors": []
+    },
+    {
+      "name": "control/libreoffice_impress/libreoffice_impress_T4",
+      "source_sha256": "1653f066ced4f0d990e04a6449ff43e27abf46c2f3adb01b12826bfac9ef0475",
+      "errors": []
+    },
+    {
+      "name": "control/libreoffice_impress/libreoffice_impress_T5",
+      "source_sha256": "05be0f1a8004dbd8614de9412d69126b1b160ffde83170915181d61b9b24f551",
+      "errors": []
+    },
+    {
+      "name": "control/libreoffice_impress/libreoffice_impress_T6",
+      "source_sha256": "07bcac12bba2044c63b37e2ed47c875560f9c80eb64e7e8982a7af83aaf8c2d6",
+      "errors": []
+    },
+    {
+      "name": "control/libreoffice_impress/libreoffice_impress_T7",
+      "source_sha256": "1b3a811773437fcc813f2a0dac253ef1af313021e959add87d76d93c46445749",
+      "errors": []
+    },
+    {
+      "name": "control/libreoffice_writer/libreoffice_writer_T1",
+      "source_sha256": "b238e17d1f399182f7df68777f1fc1674f82ddcdecd1fd1837285d6534695a8d",
+      "errors": []
+    },
+    {
+      "name": "control/libreoffice_writer/libreoffice_writer_T2",
+      "source_sha256": "cb35ffc1fd06df357f90f253661b561e9dc1666a724b5d17c23dff58186d100e",
+      "errors": []
+    },
+    {
+      "name": "control/libreoffice_writer/libreoffice_writer_T3",
+      "source_sha256": "e6582827c694a24a95b369ba69d18a3591d307f11b6988e2e81b45ddd7620a0f",
+      "errors": []
+    },
+    {
+      "name": "control/libreoffice_writer/libreoffice_writer_T4",
+      "source_sha256": "1c15807babbfa0bf9b8429e535e2e1aceb6db2d553856852ebb81d18861bee3e",
+      "errors": []
+    },
+    {
+      "name": "control/libreoffice_writer/libreoffice_writer_T5",
+      "source_sha256": "4f581eee89053132681a2b25233bdcc314563c05be713d0fac4e7b3504b41311",
+      "errors": []
+    },
+    {
+      "name": "control/libreoffice_writer/libreoffice_writer_T6",
+      "source_sha256": "993afd85d91045558ba24b12c5cb0ddc6ae4ea7d4cba4e12ecf8bf6c15610702",
+      "errors": []
+    },
+    {
+      "name": "control/libreoffice_writer/libreoffice_writer_T7",
+      "source_sha256": "d0b5493e696efde452c890901f228a3d52dd84e1f4e9ad5852fe74d12d586abd",
+      "errors": []
+    },
+    {
+      "name": "control/libreoffice_writer/libreoffice_writer_T8",
+      "source_sha256": "55d4aff6720494eb489aea2308f24d6fb7e9eb25851693a9d327f0c8a7a7e57c",
+      "errors": []
+    },
+    {
+      "name": "evolved/gimp/gimp_T1",
+      "source_sha256": "9e5c67a904d9b1cffa1246c24a39afda6ccdd730cc2e216e53a8f55b456d7bc9",
+      "errors": []
+    },
+    {
+      "name": "evolved/gimp/gimp_T2",
+      "source_sha256": "100b5e477e68ab62447fb3e64d73a38462bc6d8c26e5bfa9eddc053791bcca29",
+      "errors": []
+    },
+    {
+      "name": "evolved/gimp/gimp_T3",
+      "source_sha256": "2e08a28342e198e8e6c8c55284ca59b97b89911615abd9df2711bbf488c4f95b",
+      "errors": []
+    },
+    {
+      "name": "evolved/gimp/gimp_T4",
+      "source_sha256": "f9071db9cb5687b0eca3bcaee567020ab1c9289dba922a21874beacffc37afb5",
+      "errors": []
+    },
+    {
+      "name": "evolved/gimp/gimp_T5",
+      "source_sha256": "d34a6439660b7a24ee885b3d7308c0de4908d6d82ff21866b1631a5231b54cfe",
+      "errors": [
+        "Missing upstream evaluator: check_palette_only"
+      ]
+    },
+    {
+      "name": "evolved/gimp/gimp_T6",
+      "source_sha256": "f345cb0a037e299d0c2d5f36fc3d6d967da83757415630621d547e65154af445",
+      "errors": [
+        "Missing upstream evaluator: check_rect_overlay_position_and_size"
+      ]
+    },
+    {
+      "name": "evolved/libreoffice_calc/libreoffice_calc_T1",
+      "source_sha256": "79eb02fda89845a883c2ee4863c9cf4c0ae0467b5a4945c037c87e0e0ab36e89",
+      "errors": []
+    },
+    {
+      "name": "evolved/libreoffice_calc/libreoffice_calc_T2",
+      "source_sha256": "cf76abab795036c3e7e1031c426ec303501342e42a0c44980fa230fa362e7af0",
+      "errors": []
+    },
+    {
+      "name": "evolved/libreoffice_calc/libreoffice_calc_T3",
+      "source_sha256": "030b21539222acdfc7bcc9d451d2b8112d5dd2da995f148ac16f31603df45565",
+      "errors": []
+    },
+    {
+      "name": "evolved/libreoffice_calc/libreoffice_calc_T4",
+      "source_sha256": "0a18d66d6c354dab6aa27a187e3d19cdc7af24f8b3a0f2c08a114e6c41e484c1",
+      "errors": []
+    },
+    {
+      "name": "evolved/libreoffice_calc/libreoffice_calc_T5",
+      "source_sha256": "25ec3356172c0d43b701a702b0487e03287e22e4b73aca59c7e7bedcfa6a595e",
+      "errors": []
+    },
+    {
+      "name": "evolved/libreoffice_calc/libreoffice_calc_T6",
+      "source_sha256": "e1e378c0d34be391399c8af4d462d2a5e169b63c534cc152442144dde8c1822a",
+      "errors": []
+    },
+    {
+      "name": "evolved/libreoffice_calc/libreoffice_calc_T7",
+      "source_sha256": "21a956c8a747a441d94f83ef4eb6fbc15b607808d88d05778108e5967611887f",
+      "errors": []
+    },
+    {
+      "name": "evolved/libreoffice_calc/libreoffice_calc_T8",
+      "source_sha256": "ed9917e151b9033d188bbef3afbfcebd7ec29660cb74f4ae8c43b83499e326d9",
+      "errors": []
+    },
+    {
+      "name": "evolved/libreoffice_calc/libreoffice_calc_T9",
+      "source_sha256": "b454b7841c6d88be54cdb7cdd01e84c331701bfc4c3e590449fa37a2a48b894e",
+      "errors": []
+    },
+    {
+      "name": "evolved/libreoffice_impress/libreoffice_impress_T1",
+      "source_sha256": "f43933d933047e5d0d8302e81d97768bb339627bebc9b967936b06fe289e8e79",
+      "errors": []
+    },
+    {
+      "name": "evolved/libreoffice_impress/libreoffice_impress_T2",
+      "source_sha256": "9370ca85f1cf253394dccd6314e077c7d96b32bb95bd450fccbc5dbfd062d18a",
+      "errors": []
+    },
+    {
+      "name": "evolved/libreoffice_impress/libreoffice_impress_T3",
+      "source_sha256": "55267c2ee8d4b35cf3f60195cc42c53ba51d530788221850f5f3bd7aa9bf8a04",
+      "errors": []
+    },
+    {
+      "name": "evolved/libreoffice_impress/libreoffice_impress_T4",
+      "source_sha256": "1653f066ced4f0d990e04a6449ff43e27abf46c2f3adb01b12826bfac9ef0475",
+      "errors": []
+    },
+    {
+      "name": "evolved/libreoffice_impress/libreoffice_impress_T5",
+      "source_sha256": "05be0f1a8004dbd8614de9412d69126b1b160ffde83170915181d61b9b24f551",
+      "errors": []
+    },
+    {
+      "name": "evolved/libreoffice_impress/libreoffice_impress_T6",
+      "source_sha256": "07bcac12bba2044c63b37e2ed47c875560f9c80eb64e7e8982a7af83aaf8c2d6",
+      "errors": []
+    },
+    {
+      "name": "evolved/libreoffice_impress/libreoffice_impress_T7",
+      "source_sha256": "1b3a811773437fcc813f2a0dac253ef1af313021e959add87d76d93c46445749",
+      "errors": []
+    },
+    {
+      "name": "evolved/libreoffice_writer/libreoffice_writer_T1",
+      "source_sha256": "b238e17d1f399182f7df68777f1fc1674f82ddcdecd1fd1837285d6534695a8d",
+      "errors": []
+    },
+    {
+      "name": "evolved/libreoffice_writer/libreoffice_writer_T2",
+      "source_sha256": "cb35ffc1fd06df357f90f253661b561e9dc1666a724b5d17c23dff58186d100e",
+      "errors": []
+    },
+    {
+      "name": "evolved/libreoffice_writer/libreoffice_writer_T3",
+      "source_sha256": "e6582827c694a24a95b369ba69d18a3591d307f11b6988e2e81b45ddd7620a0f",
+      "errors": []
+    },
+    {
+      "name": "evolved/libreoffice_writer/libreoffice_writer_T4",
+      "source_sha256": "1c15807babbfa0bf9b8429e535e2e1aceb6db2d553856852ebb81d18861bee3e",
+      "errors": []
+    },
+    {
+      "name": "evolved/libreoffice_writer/libreoffice_writer_T5",
+      "source_sha256": "4f581eee89053132681a2b25233bdcc314563c05be713d0fac4e7b3504b41311",
+      "errors": []
+    },
+    {
+      "name": "evolved/libreoffice_writer/libreoffice_writer_T6",
+      "source_sha256": "993afd85d91045558ba24b12c5cb0ddc6ae4ea7d4cba4e12ecf8bf6c15610702",
+      "errors": []
+    },
+    {
+      "name": "evolved/libreoffice_writer/libreoffice_writer_T7",
+      "source_sha256": "d0b5493e696efde452c890901f228a3d52dd84e1f4e9ad5852fe74d12d586abd",
+      "errors": []
+    },
+    {
+      "name": "evolved/libreoffice_writer/libreoffice_writer_T8",
+      "source_sha256": "55d4aff6720494eb489aea2308f24d6fb7e9eb25851693a9d327f0c8a7a7e57c",
+      "errors": []
+    }
+  ]
+}

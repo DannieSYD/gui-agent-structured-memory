@@ -1,0 +1,25 @@
+{
+  "pid": 983283,
+  "launched_at": 1793036949.4654646,
+  "command": [
+    "/xuanwu-tank/center/dannie/projects/26summer/projects/self-evolving-agents/harness-repro/benchmarks/OSWorld/.venv/bin/python",
+    "-u",
+    "-m",
+    "examples.desktop_recovery",
+    "--baseline",
+    "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-long-horizon-kimi-baseline-v1",
+    "--prepared",
+    "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon",
+    "--osworld-repo",
+    "/xuanwu-tank/center/dannie/projects/26summer/projects/self-evolving-agents/harness-repro/benchmarks/OSWorld",
+    "--vm",
+    "/xuanwu-tank/center/dannie/projects/26summer/projects/self-evolving-agents/harness-repro/benchmarks/OSWorld/docker_vm_data/Ubuntu.qcow2",
+    "--output-dir",
+    "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-infra-recovery-baseline-v1"
+  ],
+  "cwd": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/OpenVLHarness",
+  "output_dir": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-infra-recovery-baseline-v1",
+  "log": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-infra-recovery-baseline-v1.log",
+  "api_key_source": "hidden stdin; child environment only",
+  "uses_local_gpu": false
+}

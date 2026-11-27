@@ -1,0 +1,237 @@
+{
+  "generated_at": "2026-10-23T20:29:21.754303+00:00",
+  "scope": "Local Markdown links in five final user-facing report/prototype/interface documents. Code spans and remote links are excluded.",
+  "checked_local_links": 40,
+  "all_local_links_exist": true,
+  "files": [
+    {
+      "source": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-error-analysis-v1/report.md",
+      "sha256": "42f2743596015849abfd4d0bf6d2bd0eb39fd9acc7d50dfcbea523ac8f028809",
+      "local_links": [
+        {
+          "target": "../osexpert-self-evolve-paired-v1/comparison_report.md",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/comparison_report.md",
+          "exists": true
+        },
+        {
+          "target": "../osexpert-self-evolve-paired-v1/calc_t3_pair_verification.json",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/calc_t3_pair_verification.json",
+          "exists": true
+        },
+        {
+          "target": "../osexpert-self-evolve-paired-v1/gui_terminal_input_audit.json",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/gui_terminal_input_audit.json",
+          "exists": true
+        },
+        {
+          "target": "../osexpert-self-evolve-paired-v1/writer_t4_token_limit_observations.json",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/writer_t4_token_limit_observations.json",
+          "exists": true
+        },
+        {
+          "target": "../osexpert-self-evolve-paired-v1/calc_t4_control_diagnostics.json",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/calc_t4_control_diagnostics.json",
+          "exists": true
+        },
+        {
+          "target": "../osexpert-self-evolve-paired-v1/calc_t2_evolved_latency_verification.json",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/calc_t2_evolved_latency_verification.json",
+          "exists": true
+        },
+        {
+          "target": "writer_t3_break_review.json",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-error-analysis-v1/writer_t3_break_review.json",
+          "exists": true
+        },
+        {
+          "target": "../osexpert-self-evolve-paired-v1/calc_t6_evolved_rule_diagnostics.json",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/calc_t6_evolved_rule_diagnostics.json",
+          "exists": true
+        },
+        {
+          "target": "../osexpert-self-evolve-paired-v1/writer_t8_blank_spacing_diagnostic.json",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/writer_t8_blank_spacing_diagnostic.json",
+          "exists": true
+        },
+        {
+          "target": "../osexpert-self-evolve-paired-v1/writer_t8_pair_verification.json",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/writer_t8_pair_verification.json",
+          "exists": true
+        },
+        {
+          "target": "../osexpert-self-evolve-paired-v1/writer_t6_artifact_diagnostics.json",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/writer_t6_artifact_diagnostics.json",
+          "exists": true
+        },
+        {
+          "target": "../osexpert-self-evolve-paired-v1/writer_t6_evolved_verification.json",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/writer_t6_evolved_verification.json",
+          "exists": true
+        },
+        {
+          "target": "../osexpert-self-evolve-paired-v1/writer_t6_pair_verification.json",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/writer_t6_pair_verification.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "source": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/comparison_report.md",
+      "sha256": "9b4976fc4163204e7b182ef0d2dad3a638e69a377b041b741bd326753e5f518b",
+      "local_links": [
+        {
+          "target": "../../OpenVLHarness/docs/desktop_self_evolve.md",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/OpenVLHarness/docs/desktop_self_evolve.md",
+          "exists": true
+        },
+        {
+          "target": "final_cost_audit.json",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/final_cost_audit.json",
+          "exists": true
+        },
+        {
+          "target": "startup_readiness_observations.json",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/startup_readiness_observations.json",
+          "exists": true
+        },
+        {
+          "target": "impress_t7_semantic_diagnostics.json",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/impress_t7_semantic_diagnostics.json",
+          "exists": true
+        },
+        {
+          "target": "impress_t7_style_diagnostics.json",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/impress_t7_style_diagnostics.json",
+          "exists": true
+        },
+        {
+          "target": "gimp_t4_ssim_diagnostics.json",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/gimp_t4_ssim_diagnostics.json",
+          "exists": true
+        },
+        {
+          "target": "writer_t7_pair_diagnostics.json",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/writer_t7_pair_diagnostics.json",
+          "exists": true
+        },
+        {
+          "target": "impress_t2_pair_verification.json",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/impress_t2_pair_verification.json",
+          "exists": true
+        },
+        {
+          "target": "impress_t6_pair_diagnostics.json",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/impress_t6_pair_diagnostics.json",
+          "exists": true
+        },
+        {
+          "target": "writer_t4_pair_diagnostics.json",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/writer_t4_pair_diagnostics.json",
+          "exists": true
+        },
+        {
+          "target": "impress_t1_infrastructure_diagnostics.json",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/impress_t1_infrastructure_diagnostics.json",
+          "exists": true
+        },
+        {
+          "target": "calc_t4_pair_diagnostics.json",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/calc_t4_pair_diagnostics.json",
+          "exists": true
+        },
+        {
+          "target": "gimp_t3_pair_diagnostics.json",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/gimp_t3_pair_diagnostics.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "source": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/diagnostic_notes.md",
+      "sha256": "befdbf9942d1daf0e405d8af96bf448a2ff1f20643a4b63c1891180b236304c9",
+      "local_links": [
+        {
+          "target": "../../OpenVLHarness/docs/desktop_self_evolve.md",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/OpenVLHarness/docs/desktop_self_evolve.md",
+          "exists": true
+        },
+        {
+          "target": "final_cost_audit.json",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/final_cost_audit.json",
+          "exists": true
+        },
+        {
+          "target": "startup_readiness_observations.json",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/startup_readiness_observations.json",
+          "exists": true
+        },
+        {
+          "target": "impress_t7_semantic_diagnostics.json",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/impress_t7_semantic_diagnostics.json",
+          "exists": true
+        },
+        {
+          "target": "impress_t7_style_diagnostics.json",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/impress_t7_style_diagnostics.json",
+          "exists": true
+        },
+        {
+          "target": "gimp_t4_ssim_diagnostics.json",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/gimp_t4_ssim_diagnostics.json",
+          "exists": true
+        },
+        {
+          "target": "writer_t7_pair_diagnostics.json",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/writer_t7_pair_diagnostics.json",
+          "exists": true
+        },
+        {
+          "target": "impress_t2_pair_verification.json",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/impress_t2_pair_verification.json",
+          "exists": true
+        },
+        {
+          "target": "impress_t6_pair_diagnostics.json",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/impress_t6_pair_diagnostics.json",
+          "exists": true
+        },
+        {
+          "target": "writer_t4_pair_diagnostics.json",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/writer_t4_pair_diagnostics.json",
+          "exists": true
+        },
+        {
+          "target": "impress_t1_infrastructure_diagnostics.json",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/impress_t1_infrastructure_diagnostics.json",
+          "exists": true
+        },
+        {
+          "target": "calc_t4_pair_diagnostics.json",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/calc_t4_pair_diagnostics.json",
+          "exists": true
+        },
+        {
+          "target": "gimp_t3_pair_diagnostics.json",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/gimp_t3_pair_diagnostics.json",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "source": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/OpenVLHarness/docs/desktop_self_evolve.md",
+      "sha256": "cf749e2955d242a8b90f66f9c96a9a70eaae455b3e2bb88fc173f08656f6bbde",
+      "local_links": [
+        {
+          "target": "osexpert.md",
+          "resolved": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/OpenVLHarness/docs/osexpert.md",
+          "exists": true
+        }
+      ]
+    },
+    {
+      "source": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/OpenVLHarness/docs/osworld.md",
+      "sha256": "7f1514640e5ee15647a457e82dd51ce3f86c942265fc3d86abd961ed000e360d",
+      "local_links": []
+    }
+  ]
+}

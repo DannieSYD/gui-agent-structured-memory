@@ -1,0 +1,108 @@
+{
+  "type": [
+    "long_horizon"
+  ],
+  "State_Init_INST": [],
+  "State_Init_actions": [],
+  "instruction": "Help me freeze the range A1:B1 on this sheet to keep the headers always visible. Then create “Sheet2” immediately after “Sheet1”, and copy only the “Devices” section of the table to Sheet2 starting from cell A1 (do not copy the title or the “Payment” section).",
+  "initialization": [],
+  "config": [
+    {
+      "type": "launch",
+      "parameters": {
+        "command": [
+          "bash",
+          "-c",
+          "rm -rf /home/user/Downloads/*  && rm -rf /home/user/Desktop/*"
+        ]
+      }
+    },
+    {
+      "type": "download",
+      "parameters": {
+        "files": [
+          {
+            "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_calc/4188d3a4-077d-46b7-9c86-23e1a036f6c1/Freeze_row_column2.xlsx",
+            "path": "/home/user/Freeze_row_column.xlsx"
+          }
+        ]
+      }
+    },
+    {
+      "type": "open",
+      "parameters": {
+        "path": "/home/user/Freeze_row_column.xlsx"
+      }
+    }
+  ],
+  "evaluator": {
+    "postconfig": [
+      {
+        "type": "activate_window",
+        "parameters": {
+          "window_name": "Freeze_row_column.xlsx - LibreOffice Calc",
+          "strict": true
+        }
+      },
+      {
+        "type": "sleep",
+        "parameters": {
+          "seconds": 0.5
+        }
+      },
+      {
+        "type": "execute",
+        "parameters": {
+          "command": [
+            "python",
+            "-c",
+            "import pyautogui; pyautogui.hotkey(\"ctrl\", \"s\");"
+          ]
+        }
+      },
+      {
+        "type": "sleep",
+        "parameters": {
+          "seconds": 0.5
+        }
+      }
+    ],
+    "postconfig_INST": [],
+    "postconfig_actions": [],
+    "func": "compare_table",
+    "expected": {
+      "type": "cloud_file",
+      "path": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_gold_gt/libreoffice_calcT5.xlsx",
+      "dest": "libreoffice_calcT5.xlsx"
+    },
+    "result": {
+      "type": "vm_file",
+      "path": "/home/user/Freeze_row_column.xlsx",
+      "dest": "Freeze_row_column.xlsx"
+    },
+    "options": {
+      "rules": [
+        {
+          "type": "freeze",
+          "sheet_idx0": 0,
+          "sheet_idx1": "EI0"
+        },
+        {
+          "type": "sheet_data",
+          "sheet_idx0": 0,
+          "sheet_idx1": "EI0"
+        },
+        {
+          "type": "sheet_data",
+          "sheet_idx0": "RNSheet2",
+          "sheet_idx1": "ENSheet2"
+        }
+      ]
+    }
+  },
+  "Human_Speed": [
+    15
+  ],
+  "id": "osexpert_libreoffice_calc_libreoffice_calc_T5",
+  "_preflight_errors": []
+}

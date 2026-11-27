@@ -1,0 +1,19 @@
+{
+  "verified_at": "2026-10-23T20:21:03.317685+00:00",
+  "baseline_summary_sha256": "8419d603205556e8c71f7353927246e9ed3f38deaade56fc81aa4f5f4fa67659",
+  "baseline_summary_matches_original": true,
+  "frozen_cache_files_expected": 82,
+  "frozen_cache_files_present": 82,
+  "checksum_or_size_mismatches": [],
+  "unexpected_frozen_cache_files": [],
+  "current_runtime_sources_match_manifest": {
+    "desktop_experiment.py": true,
+    "desktop_eval.py": true,
+    "desktop_evolve.py": true,
+    "osworld.py": true
+  },
+  "source_library_sha256": "68e727485770db7f3c4d597eab523b5b4145650269463794daec615ca6083761",
+  "library_matches_manifest_and_run_copy": true,
+  "development_corpus_hash_matches_library": true,
+  "all_checks_passed": true
+}

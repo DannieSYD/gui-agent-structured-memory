@@ -1,0 +1,41 @@
+{
+  "source_directory": "runs/osexpert-calc-t8-structured-memory-analysis-v2",
+  "files": [
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v2/WORKLOG.md",
+      "bytes": 22752,
+      "sha256": "1b4a2930f817e4c2aa7227f3f5d947b50c00fb7c8bcdbcbacc431c41e0893908",
+      "source_sha256": "1b4a2930f817e4c2aa7227f3f5d947b50c00fb7c8bcdbcbacc431c41e0893908"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v2/analyze.py",
+      "bytes": 13372,
+      "sha256": "87cb39b0eed24a195d3e171298b039d74e5eff3201811031031adf3ab795b0e1",
+      "source_sha256": "87cb39b0eed24a195d3e171298b039d74e5eff3201811031031adf3ab795b0e1"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v2/report.json",
+      "bytes": 43994,
+      "sha256": "a92ed45055ec5c3c91a3afaec9d1fd4e1398f82add8548219255db0a2bb0bd9b",
+      "source_sha256": "a92ed45055ec5c3c91a3afaec9d1fd4e1398f82add8548219255db0a2bb0bd9b"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v2/v2_first_attempt_integrity.json",
+      "bytes": 9207,
+      "sha256": "8d8bb7ff4ea22dd70a89e53e137b24465dfdc6d1f675fcdab8445d08de71f9d5",
+      "source_sha256": "8d8bb7ff4ea22dd70a89e53e137b24465dfdc6d1f675fcdab8445d08de71f9d5"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v2/validation.json",
+      "bytes": 547,
+      "sha256": "3aa9cf65d7bd0daf54f32506d96494c229c407f4c44aac9437dfe4004f8a313f",
+      "source_sha256": "3aa9cf65d7bd0daf54f32506d96494c229c407f4c44aac9437dfe4004f8a313f"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-structured-memory-analysis-v2/validation_sources/test_desktop_structured_memory_v2.py",
+      "bytes": 14684,
+      "sha256": "836450c672b658f1e31b842989102923135a4adf4817038f4e778ac4bcc0b484",
+      "source_sha256": "836450c672b658f1e31b842989102923135a4adf4817038f4e778ac4bcc0b484"
+    }
+  ]
+}

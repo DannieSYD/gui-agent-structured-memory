@@ -1,0 +1,2596 @@
+{
+  "not_a_new_evaluation": true,
+  "purpose": "Offline diagnostic preflight against already completed control artifacts",
+  "diagnostics": {
+    "after_inference_only": true,
+    "result_available": true,
+    "reference_available": true,
+    "native_rules": [
+      {
+        "rule": {
+          "type": "sheet_data",
+          "sheet_idx0": 0,
+          "sheet_idx1": "EI0"
+        },
+        "score": 1.0
+      },
+      {
+        "rule": {
+          "type": "row_props",
+          "sheet_idx0": 0,
+          "sheet_idx1": "EI0",
+          "props": [
+            "hidden"
+          ]
+        },
+        "score": 0.0
+      },
+      {
+        "rule": {
+          "type": "sheet_data",
+          "sheet_idx0": "RNSheet2",
+          "sheet_idx1": "ENSheet2"
+        },
+        "score": 1.0
+      },
+      {
+        "rule": {
+          "type": "style",
+          "sheet_idx0": "RNSheet2",
+          "sheet_idx1": "ENSheet2",
+          "props": [
+            "bgcolor"
+          ]
+        },
+        "score": 0.0
+      }
+    ],
+    "cell_value_change_count": 0,
+    "cell_value_changes": [],
+    "hidden_rows": {
+      "Sheet1": [],
+      "Sheet2": []
+    },
+    "autofilter": {
+      "Sheet1": null,
+      "Sheet2": null
+    },
+    "direct_solid_fills": {
+      "Sheet1": [],
+      "Sheet2": [
+        {
+          "cell": "B4",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "B5",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "B6",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "B7",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "B12",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "F13",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "F14",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "B18",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "B19",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "F20",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "F21",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "F22",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "F23",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "F24",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "B25",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "F25",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "B26",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "F26",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "B27",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "F27",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "B28",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "B29",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "B30",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "B31",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "B32",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "F33",
+          "rgb": "FFFF0000"
+        }
+      ]
+    },
+    "conditional_formats": {
+      "Sheet1": [],
+      "Sheet2": []
+    },
+    "non_background_style_difference_count": 302,
+    "non_background_style_differences": [
+      {
+        "sheet": "Sheet1",
+        "cell": "B1",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C1",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D1",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E1",
+        "properties": [
+          "font",
+          "border",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B2",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C2",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D2",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E2",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B3",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C3",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D3",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E3",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B4",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C4",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D4",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E4",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B5",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C5",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D5",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E5",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B6",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C6",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D6",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E6",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B7",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C7",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D7",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E7",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B8",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C8",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D8",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E8",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B9",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C9",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D9",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E9",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B10",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C10",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D10",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E10",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B11",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C11",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D11",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E11",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B12",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C12",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D12",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E12",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B13",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C13",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D13",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E13",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B14",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C14",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D14",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E14",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B15",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C15",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D15",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E15",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B16",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C16",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D16",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E16",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B17",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C17",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D17",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E17",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B18",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C18",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D18",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E18",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B19",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C19",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D19",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E19",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B20",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C20",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D20",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E20",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B21",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C21",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D21",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E21",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B22",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C22",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D22",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E22",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B23",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C23",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D23",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E23",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B24",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C24",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D24",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E24",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B25",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C25",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D25",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E25",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B26",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C26",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D26",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E26",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B27",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C27",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D27",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E27",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B28",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C28",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D28",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E28",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B29",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C29",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D29",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E29",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B30",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C30",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D30",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E30",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B31",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C31",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D31",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E31",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B32",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C32",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D32",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E32",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B33",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C33",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D33",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E33",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B34",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C34",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D34",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E34",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B35",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C35",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D35",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E35",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B36",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C36",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D36",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E36",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B2",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C2",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D2",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E2",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F2",
+        "properties": [
+          "font",
+          "border",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B3",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C3",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D3",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E3",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F3",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B4",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C4",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D4",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E4",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F4",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B5",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C5",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D5",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E5",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F5",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B6",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C6",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D6",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E6",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F6",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B7",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C7",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D7",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E7",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F7",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B8",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C8",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D8",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E8",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F8",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B9",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C9",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D9",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E9",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F9",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B10",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C10",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D10",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E10",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F10",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B11",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C11",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D11",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E11",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F11",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B12",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C12",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D12",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E12",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F12",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B13",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C13",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D13",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E13",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F13",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B14",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C14",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D14",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E14",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F14",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B15",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C15",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D15",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E15",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F15",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B16",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C16",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D16",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E16",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F16",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B17",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C17",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D17",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E17",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F17",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B18",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C18",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D18",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E18",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F18",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B19",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C19",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D19",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E19",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F19",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B20",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C20",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D20",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E20",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F20",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B21",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C21",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D21",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E21",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F21",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B22",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C22",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D22",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E22",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F22",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B23",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C23",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D23",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E23",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F23",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B24",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C24",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D24",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E24",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F24",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B25",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C25",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D25",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E25",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F25",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B26",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C26",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D26",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E26",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F26",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B27",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C27",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D27",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E27",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F27",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B28",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C28",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D28",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E28",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F28",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B29",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C29",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D29",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E29",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F29",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B30",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C30",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D30",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E30",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F30",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B31",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C31",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D31",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E31",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F31",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B32",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C32",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D32",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E32",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F32",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C33",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D33",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F33",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      }
+    ],
+    "result_sha256": "fd0d126590a47334b0132677fce72738f53159af4185a03954b6ee935344cf38",
+    "input_sha256": "a7620492c4de46012c92a06ea59ac1d6df4a2c49cb474cdb70dbae46f0675866",
+    "style_scope": "Native style rule plus direct fills/conditional rules; blank regions are included by the unchanged native metric."
+  }
+}

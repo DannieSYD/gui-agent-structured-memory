@@ -1,0 +1,4 @@
+{
+  "policy": "Credential files excluded. Full credential-like token values screened, including compressed payloads. Encrypted payload substrings are preserved.",
+  "files": []
+}

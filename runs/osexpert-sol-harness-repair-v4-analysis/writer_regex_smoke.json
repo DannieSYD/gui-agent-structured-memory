@@ -1,0 +1,9 @@
+{
+  "model_requests": 0,
+  "method": "GUI Find and Replace only",
+  "pattern": "^(\\S+\\s+\\S+\\s+\\S+)\\s+",
+  "replacement": "$1\\t",
+  "paragraph_count": 10,
+  "source_tokens_preserved": true,
+  "all_paragraphs_split_after_three_words": true
+}

@@ -1,0 +1,56 @@
+{
+  "scope": "Direct DOCX run properties, matching the native italic checker; no scores changed.",
+  "documents": {
+    "input": {
+      "path": "runs/osexpert-self-evolve-paired-v1/cache/evolved/osexpert_libreoffice_writer_libreoffice_writer_T6/4c9e9e31-c6e9-5efa-9a3c-7d38cd946f2f_Dolch_Sight_Words_Primer.docx",
+      "sha256": "b55777cdb53d31478dafef559485a07c27c9da9407c77a9bb87ad713be67f066",
+      "body_italic_runs": [
+        {
+          "text": "pre-primer list",
+          "half_point_size": "27"
+        },
+        {
+          "text": "pre-primer list",
+          "half_point_size": "27"
+        },
+        {
+          "text": "common English words",
+          "half_point_size": "27"
+        }
+      ],
+      "table_italic_runs": [],
+      "table_paragraph_style_ids": [],
+      "table_run_style_ids": [],
+      "default_run_italic": false
+    },
+    "gold": {
+      "path": "runs/osexpert-self-evolve-paired-v1/cache/evolved/osexpert_libreoffice_writer_libreoffice_writer_T6/libreoffice_writerT6.docx",
+      "sha256": "456be2a243597c51e7571b643a47d52606d580b7f2e35db4e9cb144bf575573a",
+      "body_italic_runs": [
+        {
+          "text": "pre-primer list",
+          "half_point_size": "28"
+        },
+        {
+          "text": "pre-primer list",
+          "half_point_size": "28"
+        },
+        {
+          "text": "common English words",
+          "half_point_size": "28"
+        }
+      ],
+      "table_italic_runs": [],
+      "table_paragraph_style_ids": [
+        "Normal"
+      ],
+      "table_run_style_ids": [],
+      "default_run_italic": false
+    }
+  },
+  "native_function_sha256": {
+    "compare_docx_images": "c00577e97dc4622239aa5196524d375778fed37dec14952993f01c068162c3f7",
+    "check_italic_font_size_14": "cc161d2af743919a49bd1c6a1953a038d7daccddc7de4e11a8a7f63febcb3ed1"
+  },
+  "conclusion": "Input contains three direct italic body runs at 13.5pt, gold has matching three at 14pt, and no direct italic table runs. The suspected table-only omission does not explain this task; check actual saved candidate and image placement after completion."
+}

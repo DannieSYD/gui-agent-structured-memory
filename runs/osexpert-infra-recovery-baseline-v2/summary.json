@@ -1,0 +1,521 @@
+{
+  "model": "kimi-k3",
+  "base_url": "https://api-staging.flashflame.ai/v1",
+  "benchmark": "OSExpert-Eval/Long-Horizon infrastructure recovery baseline",
+  "created_at": "2026-10-26T19:02:33.598829+00:00",
+  "baseline_summary_sha256": "8419d603205556e8c71f7353927246e9ed3f38deaade56fc81aa4f5f4fa67659",
+  "task_names": [
+    "gimp/gimp_T1",
+    "gimp/gimp_T3",
+    "gimp/gimp_T4",
+    "libreoffice_calc/libreoffice_calc_T1",
+    "libreoffice_impress/libreoffice_impress_T5",
+    "libreoffice_impress/libreoffice_impress_T6",
+    "libreoffice_writer/libreoffice_writer_T2",
+    "libreoffice_writer/libreoffice_writer_T3",
+    "libreoffice_writer/libreoffice_writer_T7"
+  ],
+  "tasks": [
+    {
+      "task": "gimp/gimp_T1",
+      "original_task": "gimp/gimp_T1",
+      "variant": "baseline_recovery",
+      "fold": "transfer",
+      "audit_exclusion": null,
+      "instruction": "I'm customizing GIMP to better fit my workflow. Could you help me set the minimum number of undo steps to 100, help change GIMP’s theme from dark to light, and remove the dock on the left side of the screen in GIMP?",
+      "score": 0.0,
+      "setup_seconds": 1.6138,
+      "lesson_ids": [],
+      "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+      "prediction": "Done",
+      "steps": 22,
+      "usage": {
+        "total": {
+          "prompt_tokens": 1203437,
+          "completion_tokens": 14524,
+          "total_tokens": 1217961,
+          "completion_tokens_details": {
+            "reasoning_tokens": 12959
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1126400
+          },
+          "cached_tokens": 1126400
+        }
+      },
+      "agent_error": null,
+      "api": {
+        "requests": 29,
+        "attempts": 32,
+        "seconds": 588.0457,
+        "http_seconds": 343.9423,
+        "retry_wait_seconds": 244.1034,
+        "client_wait_seconds": 243.8709,
+        "http429": 3,
+        "non_http_time_includes": "project pacing, retry backoff and minor client overhead"
+      },
+      "desktop_seconds": 100.0569,
+      "status": "completed",
+      "grading_seconds": 3.056,
+      "seconds": 693.71
+    },
+    {
+      "task": "gimp/gimp_T3",
+      "original_task": "gimp/gimp_T3",
+      "variant": "baseline_recovery",
+      "fold": "transfer",
+      "audit_exclusion": null,
+      "instruction": "Could you help me edit this photo by making the background transparent, reducing the brightness to -40, and increasing the contrast from 0 to 15 so the main subject stands out more?",
+      "score": 0.0,
+      "setup_seconds": 25.5448,
+      "lesson_ids": [],
+      "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+      "prediction": "Done",
+      "steps": 18,
+      "usage": {
+        "total": {
+          "prompt_tokens": 780061,
+          "completion_tokens": 12439,
+          "total_tokens": 792500,
+          "prompt_tokens_details": {
+            "cached_tokens": 717312
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 11382
+          },
+          "cached_tokens": 717312
+        }
+      },
+      "agent_error": null,
+      "api": {
+        "requests": 21,
+        "attempts": 24,
+        "seconds": 535.4669,
+        "http_seconds": 394.4106,
+        "retry_wait_seconds": 141.0563,
+        "client_wait_seconds": 140.8955,
+        "http429": 3,
+        "non_http_time_includes": "project pacing, retry backoff and minor client overhead"
+      },
+      "desktop_seconds": 78.9812,
+      "status": "completed",
+      "grading_seconds": 20.9665,
+      "seconds": 661.59
+    },
+    {
+      "task": "gimp/gimp_T4",
+      "original_task": "gimp/gimp_T4",
+      "variant": "baseline_recovery",
+      "fold": "transfer",
+      "audit_exclusion": null,
+      "instruction": "Please rotate my figure to mirror this image horizontally, and could you then save the photo to my Desktop and rename the exported file to export.jpg?",
+      "score": 0.0,
+      "setup_seconds": 22.9306,
+      "lesson_ids": [],
+      "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+      "prediction": "Done",
+      "steps": 14,
+      "usage": {
+        "total": {
+          "prompt_tokens": 484735,
+          "completion_tokens": 3283,
+          "total_tokens": 488018,
+          "prompt_tokens_details": {
+            "cached_tokens": 436736
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 2368
+          },
+          "cached_tokens": 436736
+        }
+      },
+      "agent_error": null,
+      "api": {
+        "requests": 18,
+        "attempts": 18,
+        "seconds": 282.9078,
+        "http_seconds": 136.4237,
+        "retry_wait_seconds": 146.484,
+        "client_wait_seconds": 146.3503,
+        "http429": 0,
+        "non_http_time_includes": "project pacing, retry backoff and minor client overhead"
+      },
+      "desktop_seconds": 63.6256,
+      "status": "completed",
+      "grading_seconds": 0.563,
+      "seconds": 370.45
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T1",
+      "original_task": "libreoffice_calc/libreoffice_calc_T1",
+      "variant": "baseline_recovery",
+      "fold": "transfer",
+      "audit_exclusion": null,
+      "instruction": "Compute and fill the missing totals for the rows and columns. Also zoom out slightly—the cells are too large and it’s hard to click the correct one.",
+      "score": 1.0,
+      "setup_seconds": 28.7057,
+      "lesson_ids": [],
+      "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+      "prediction": "Done",
+      "steps": 12,
+      "usage": {
+        "total": {
+          "prompt_tokens": 340132,
+          "completion_tokens": 8938,
+          "total_tokens": 349070,
+          "prompt_tokens_details": {
+            "cached_tokens": 298496
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 7389
+          },
+          "cached_tokens": 298496
+        }
+      },
+      "agent_error": null,
+      "api": {
+        "requests": 14,
+        "attempts": 16,
+        "seconds": 341.8829,
+        "http_seconds": 235.4946,
+        "retry_wait_seconds": 106.3883,
+        "client_wait_seconds": 106.2802,
+        "http429": 2,
+        "non_http_time_includes": "project pacing, retry backoff and minor client overhead"
+      },
+      "desktop_seconds": 43.58,
+      "status": "completed",
+      "grading_seconds": 1.6738,
+      "seconds": 416.12
+    },
+    {
+      "task": "libreoffice_impress/libreoffice_impress_T5",
+      "original_task": "libreoffice_impress/libreoffice_impress_T5",
+      "variant": "baseline_recovery",
+      "fold": "transfer",
+      "audit_exclusion": null,
+      "instruction": "In the first slide, insert a 5-row, 2-column table inside the main text textbox (not the title textbox). Also, make the background color of slide 2 the same as the color of its title.",
+      "score": 1.0,
+      "setup_seconds": 27.9435,
+      "lesson_ids": [],
+      "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+      "prediction": "Done",
+      "steps": 27,
+      "usage": {
+        "total": {
+          "prompt_tokens": 1445218,
+          "completion_tokens": 7041,
+          "total_tokens": 1452259,
+          "prompt_tokens_details": {
+            "cached_tokens": 1350656
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 5516
+          },
+          "cached_tokens": 1350656
+        }
+      },
+      "agent_error": null,
+      "api": {
+        "requests": 33,
+        "attempts": 36,
+        "seconds": 638.2275,
+        "http_seconds": 351.834,
+        "retry_wait_seconds": 286.3935,
+        "client_wait_seconds": 286.1284,
+        "http429": 3,
+        "non_http_time_includes": "project pacing, retry backoff and minor client overhead"
+      },
+      "desktop_seconds": 100.0186,
+      "status": "completed",
+      "grading_seconds": 2.1207,
+      "seconds": 768.87
+    },
+    {
+      "task": "libreoffice_impress/libreoffice_impress_T6",
+      "original_task": "libreoffice_impress/libreoffice_impress_T6",
+      "variant": "baseline_recovery",
+      "fold": "transfer",
+      "audit_exclusion": null,
+      "instruction": "Then, add a new blank slide at the end, delete any text boxes, and type “Additional Page” in the title textbox using the same formatting and Position as the previous slide’s title—no other changes on this new slide. I also want to change the color of the first slide’s title by adjusting its current color Hue from 45 to 20, without making any other edits.",
+      "score": 0.0,
+      "setup_seconds": 40.6648,
+      "lesson_ids": [],
+      "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+      "prediction": "Error: Unable to get response from the server.",
+      "steps": 31,
+      "usage": {
+        "total": {
+          "prompt_tokens": 2048645,
+          "completion_tokens": 15963,
+          "total_tokens": 2064608,
+          "completion_tokens_details": {
+            "reasoning_tokens": 13762
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1940480
+          },
+          "cached_tokens": 1940480
+        }
+      },
+      "agent_error": "Task rollout time budget exhausted",
+      "api": {
+        "requests": 35,
+        "attempts": 40,
+        "seconds": 755.4432,
+        "http_seconds": 506.4322,
+        "retry_wait_seconds": 249.011,
+        "client_wait_seconds": 248.7244,
+        "http429": 5,
+        "non_http_time_includes": "project pacing, retry backoff and minor client overhead"
+      },
+      "desktop_seconds": 145.8854,
+      "status": "budget_exhausted",
+      "grading_seconds": 2.1434,
+      "seconds": 944.89
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T2",
+      "original_task": "libreoffice_writer/libreoffice_writer_T2",
+      "variant": "baseline_recovery",
+      "fold": "transfer",
+      "audit_exclusion": null,
+      "instruction": "Can you help me edit this document in LibreOffice Writer? Please add page numbers to every page in the bottom-left footer, change the entire document's font to Times New Roman, and center-align the main heading.",
+      "score": 1.0,
+      "setup_seconds": 31.9496,
+      "lesson_ids": [],
+      "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+      "prediction": "Done",
+      "steps": 25,
+      "usage": {
+        "total": {
+          "prompt_tokens": 1425118,
+          "completion_tokens": 12593,
+          "total_tokens": 1437711,
+          "completion_tokens_details": {
+            "reasoning_tokens": 10535
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1335808
+          },
+          "cached_tokens": 1335808
+        }
+      },
+      "agent_error": null,
+      "api": {
+        "requests": 29,
+        "attempts": 32,
+        "seconds": 610.0381,
+        "http_seconds": 454.806,
+        "retry_wait_seconds": 155.2321,
+        "client_wait_seconds": 155.0063,
+        "http429": 3,
+        "non_http_time_includes": "project pacing, retry backoff and minor client overhead"
+      },
+      "desktop_seconds": 93.0388,
+      "status": "completed",
+      "grading_seconds": 1.6355,
+      "seconds": 737.34
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T3",
+      "original_task": "libreoffice_writer/libreoffice_writer_T3",
+      "variant": "baseline_recovery",
+      "fold": "transfer",
+      "audit_exclusion": "find_default_font receives DOCX instead of registry XML",
+      "instruction": "I'm editing a document in LibreOffice Writer and need help with a few formatting changes. Could you please center-align the heading, insert a blank page right after this one, and set Times New Roman as the default font for the document?",
+      "score": 0.0,
+      "setup_seconds": 26.7717,
+      "lesson_ids": [],
+      "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+      "prediction": "Error: Unable to get response from the server.",
+      "steps": 18,
+      "usage": {
+        "total": {
+          "prompt_tokens": 806539,
+          "completion_tokens": 29213,
+          "total_tokens": 835752,
+          "prompt_tokens_details": {
+            "cached_tokens": 748032
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 28033
+          },
+          "cached_tokens": 748032
+        }
+      },
+      "agent_error": "Task rollout time budget exhausted",
+      "api": {
+        "requests": 21,
+        "attempts": 22,
+        "seconds": 820.5056,
+        "http_seconds": 752.9441,
+        "retry_wait_seconds": 67.5615,
+        "client_wait_seconds": 67.4285,
+        "http429": 1,
+        "non_http_time_includes": "project pacing, retry backoff and minor client overhead"
+      },
+      "desktop_seconds": 79.2941,
+      "status": "budget_exhausted",
+      "grading_seconds": 1.652,
+      "seconds": 928.68
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T7",
+      "original_task": "libreoffice_writer/libreoffice_writer_T7",
+      "variant": "baseline_recovery",
+      "fold": "transfer",
+      "audit_exclusion": null,
+      "instruction": "I'm doing some text processing and need to convert all-uppercase text to lowercase so the document looks consistent and polished. Also, please convert the comma-separated text at the end of the document into a table and add borders to the table. Finally, change the line spacing of all the other text to double spacing, leaving the table unchanged.",
+      "score": 0.0,
+      "setup_seconds": 30.8955,
+      "lesson_ids": [],
+      "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+      "prediction": "Error: Unable to get response from the server.",
+      "steps": 11,
+      "usage": {
+        "total": {
+          "prompt_tokens": 441790,
+          "completion_tokens": 22484,
+          "total_tokens": 464274,
+          "completion_tokens_details": {
+            "reasoning_tokens": 21372
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 397312
+          },
+          "cached_tokens": 397312
+        }
+      },
+      "agent_error": "Task rollout time budget exhausted",
+      "api": {
+        "requests": 22,
+        "attempts": 32,
+        "seconds": 857.2148,
+        "http_seconds": 482.1009,
+        "retry_wait_seconds": 375.1139,
+        "client_wait_seconds": 374.9023,
+        "http429": 10,
+        "non_http_time_includes": "project pacing, retry backoff and minor client overhead"
+      },
+      "desktop_seconds": 42.3407,
+      "status": "budget_exhausted",
+      "grading_seconds": 1.6585,
+      "seconds": 932.74
+    }
+  ],
+  "settings": {
+    "max_steps": 50,
+    "max_iterations": 75,
+    "max_tokens": 4096,
+    "task_timeout": 900,
+    "api_retries": 5,
+    "pause": 2
+  },
+  "excluded_preflight_tasks": [
+    "gimp/gimp_T5",
+    "gimp/gimp_T6"
+  ],
+  "system_prompt": "unchanged baseline; no retrieved lessons",
+  "setup_corrections": {
+    "gimp/gimp_T1": [
+      {
+        "field": "config[0].type",
+        "before": "launch",
+        "after": "execute",
+        "reason": "wait for cleanup before uploading task inputs"
+      }
+    ],
+    "gimp/gimp_T3": [
+      {
+        "field": "config[0].type",
+        "before": "launch",
+        "after": "execute",
+        "reason": "wait for cleanup before uploading task inputs"
+      }
+    ],
+    "gimp/gimp_T4": [
+      {
+        "field": "config[0].type",
+        "before": "launch",
+        "after": "execute",
+        "reason": "wait for cleanup before uploading task inputs"
+      }
+    ],
+    "libreoffice_calc/libreoffice_calc_T1": [
+      {
+        "field": "config[0].type",
+        "before": "launch",
+        "after": "execute",
+        "reason": "wait for cleanup before uploading task inputs"
+      }
+    ],
+    "libreoffice_impress/libreoffice_impress_T5": [
+      {
+        "field": "config[0].type",
+        "before": "launch",
+        "after": "execute",
+        "reason": "wait for cleanup before uploading task inputs"
+      }
+    ],
+    "libreoffice_impress/libreoffice_impress_T6": [
+      {
+        "field": "config[0].type",
+        "before": "launch",
+        "after": "execute",
+        "reason": "wait for cleanup before uploading task inputs"
+      }
+    ],
+    "libreoffice_writer/libreoffice_writer_T2": [
+      {
+        "field": "config[0].type",
+        "before": "launch",
+        "after": "execute",
+        "reason": "wait for cleanup before uploading task inputs"
+      }
+    ],
+    "libreoffice_writer/libreoffice_writer_T3": [
+      {
+        "field": "config[0].type",
+        "before": "launch",
+        "after": "execute",
+        "reason": "wait for cleanup before uploading task inputs"
+      }
+    ],
+    "libreoffice_writer/libreoffice_writer_T7": [
+      {
+        "field": "config[0].type",
+        "before": "launch",
+        "after": "execute",
+        "reason": "wait for cleanup before uploading task inputs"
+      },
+      {
+        "field": "download.path",
+        "before": "/home/user/presentation_instruction_2023_Feb.docx",
+        "after": "/home/user/Desktop/presentation_instruction_2023_Feb.docx"
+      }
+    ]
+  },
+  "grading": "native_metrics_scalar_null_compatibility",
+  "retry_policy": "five additional transient/status/protocol retries; honor Retry-After and shared project pacing",
+  "osworld_commit": "b138d348256078fa634fc3b73567a7337c793e6b",
+  "code_sha256": {
+    "desktop_recovery.py": "abc48024203d15bf49b16fda48e5e82cfd267a719deb55b9ce11ebdd91bd6439",
+    "desktop_experiment.py": "31a26c72296c4d33fb5f1dfe8dd746f261022ceb5e596a5c9863bf2a050f0c6d",
+    "desktop_eval.py": "9a17c08c11faa2a17723c84500c97508f2b9e19fe4b5f097d350937363ef47ea",
+    "desktop_evolve.py": "ae869a6839b6f5c84fcf06f58f86238cd896453b99949444024fa891f853ea9e",
+    "osworld.py": "21a10b298077d0ac587d15ca49b665b9da706fb1fbc1f134e664c3581d4e1946",
+    "desktop_rate_limit.py": "520828130b39df079e7cb6bc8d1fc7b93e2f7b40d99b09efa654f53ab5453df1"
+  },
+  "rate_policy": {
+    "minimum_request_start_interval_seconds": 20.0,
+    "retry_after": "honored, including values above the usual 30-second exponential-backoff cap",
+    "rate_limit_fallback_wait_seconds": 65,
+    "extra_retries": 5,
+    "project_cooldown_shared_across_tasks": true,
+    "persistent_429": "stop batch before remaining tasks",
+    "malformed_200": "retry within the same five-extra-retry budget",
+    "wall_budget": "unchanged 900s; includes client pacing and server-directed cooldown",
+    "remote_tpm_quota": "not exposed by the service; no numeric quota assumed"
+  }
+}

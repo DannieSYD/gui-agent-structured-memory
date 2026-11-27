@@ -1,0 +1,45 @@
+{
+  "task": "evolved/libreoffice_writer/libreoffice_writer_T1",
+  "original_task": "libreoffice_writer/libreoffice_writer_T1",
+  "variant": "evolved",
+  "fold": "development",
+  "audit_exclusion": null,
+  "instruction": "I am editing a small essay for me, and I need to make some changes to make it better. Could you please change the \"2\" in \"H2O\" to a subscript, set all paragraphs to double line spacing, and then insert the image 1.png from my Desktop on a new line right below the end of the article?",
+  "score": 1.0,
+  "setup_seconds": 6.9749,
+  "lesson_ids": [
+    "pyautogui_method_limits",
+    "writer_regex_find_all",
+    "writer_autocorrect_off",
+    "save_finish_zoom_once"
+  ],
+  "system_prompt_sha256": "130af21d56b1df0cb3f014b11075f1c26a80d82ac759203161f3860315282d3e",
+  "prediction": "Done",
+  "steps": 17,
+  "usage": {
+    "total": {
+      "prompt_tokens": 694372,
+      "completion_tokens": 5421,
+      "total_tokens": 699793,
+      "completion_tokens_details": {
+        "reasoning_tokens": 4019
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 623104
+      },
+      "cached_tokens": 623104
+    }
+  },
+  "agent_error": null,
+  "api": {
+    "requests": 21,
+    "attempts": 34,
+    "seconds": 537.6913,
+    "http_seconds": 428.3433,
+    "retry_wait_seconds": 109.3481
+  },
+  "desktop_seconds": 70.328,
+  "status": "completed",
+  "grading_seconds": 4.2637,
+  "seconds": 620.32
+}

@@ -1,0 +1,844 @@
+{
+  "generated_at": "2026-10-23T20:17:11.592827+00:00",
+  "complete": true,
+  "closed_records": 60,
+  "checks": {
+    "unique_closed_records": true,
+    "known_closed_records": true,
+    "action_counts_match_recorded_steps": true,
+    "literal_terminal_commands_set_done_flag": true,
+    "no_desktop_actions_after_terminal_command": true
+  },
+  "all_checks_passed": true,
+  "scope": "Literal commands DONE and FAIL are counted separately. Native scores are unchanged; a native pass or a generic done flag does not establish literal DONE. Active episodes are excluded. No intermediate artifact was regraded.",
+  "arms": {
+    "control": {
+      "closed_records": 30,
+      "statuses": {
+        "budget_exhausted": 11,
+        "completed": 14,
+        "inference_error": 2,
+        "blocked_preflight": 2,
+        "setup_or_evaluation_error": 1
+      },
+      "literal_done_episodes": 14,
+      "literal_fail_episodes": 0,
+      "budget_exit_after_done": [],
+      "native_pass_without_done": [
+        "control/libreoffice_writer/libreoffice_writer_T2"
+      ],
+      "native_pass_after_budget_exit": [
+        "control/libreoffice_writer/libreoffice_writer_T2"
+      ]
+    },
+    "evolved": {
+      "closed_records": 30,
+      "statuses": {
+        "completed": 15,
+        "budget_exhausted": 13,
+        "blocked_preflight": 2
+      },
+      "literal_done_episodes": 17,
+      "literal_fail_episodes": 0,
+      "budget_exit_after_done": [
+        "evolved/libreoffice_writer/libreoffice_writer_T7",
+        "evolved/libreoffice_impress/libreoffice_impress_T1"
+      ],
+      "native_pass_without_done": [
+        "evolved/libreoffice_writer/libreoffice_writer_T2",
+        "evolved/libreoffice_impress/libreoffice_impress_T3"
+      ],
+      "native_pass_after_budget_exit": [
+        "evolved/libreoffice_writer/libreoffice_writer_T2",
+        "evolved/libreoffice_impress/libreoffice_impress_T1",
+        "evolved/libreoffice_impress/libreoffice_impress_T3"
+      ]
+    }
+  },
+  "episodes": [
+    {
+      "task": "evolved/libreoffice_writer/libreoffice_writer_T1",
+      "variant": "evolved",
+      "status": "completed",
+      "score": 1.0,
+      "action_count": 17,
+      "actions_file_present": true,
+      "done_steps": [
+        17
+      ],
+      "fail_steps": [],
+      "generic_done_steps": [
+        17
+      ]
+    },
+    {
+      "task": "control/libreoffice_writer/libreoffice_writer_T1",
+      "variant": "control",
+      "status": "budget_exhausted",
+      "score": 0.0,
+      "action_count": 8,
+      "actions_file_present": true,
+      "done_steps": [],
+      "fail_steps": [],
+      "generic_done_steps": []
+    },
+    {
+      "task": "control/libreoffice_calc/libreoffice_calc_T5",
+      "variant": "control",
+      "status": "completed",
+      "score": 1.0,
+      "action_count": 15,
+      "actions_file_present": true,
+      "done_steps": [
+        15
+      ],
+      "fail_steps": [],
+      "generic_done_steps": [
+        15
+      ]
+    },
+    {
+      "task": "evolved/libreoffice_calc/libreoffice_calc_T5",
+      "variant": "evolved",
+      "status": "completed",
+      "score": 1.0,
+      "action_count": 12,
+      "actions_file_present": true,
+      "done_steps": [
+        12
+      ],
+      "fail_steps": [],
+      "generic_done_steps": [
+        12
+      ]
+    },
+    {
+      "task": "evolved/libreoffice_writer/libreoffice_writer_T2",
+      "variant": "evolved",
+      "status": "budget_exhausted",
+      "score": 1.0,
+      "action_count": 18,
+      "actions_file_present": true,
+      "done_steps": [],
+      "fail_steps": [],
+      "generic_done_steps": []
+    },
+    {
+      "task": "control/libreoffice_writer/libreoffice_writer_T2",
+      "variant": "control",
+      "status": "budget_exhausted",
+      "score": 1.0,
+      "action_count": 21,
+      "actions_file_present": true,
+      "done_steps": [],
+      "fail_steps": [],
+      "generic_done_steps": []
+    },
+    {
+      "task": "control/libreoffice_impress/libreoffice_impress_T7",
+      "variant": "control",
+      "status": "budget_exhausted",
+      "score": 0.0,
+      "action_count": 22,
+      "actions_file_present": true,
+      "done_steps": [],
+      "fail_steps": [],
+      "generic_done_steps": []
+    },
+    {
+      "task": "evolved/libreoffice_impress/libreoffice_impress_T7",
+      "variant": "evolved",
+      "status": "budget_exhausted",
+      "score": 0.0,
+      "action_count": 29,
+      "actions_file_present": true,
+      "done_steps": [],
+      "fail_steps": [],
+      "generic_done_steps": []
+    },
+    {
+      "task": "control/gimp/gimp_T4",
+      "variant": "control",
+      "status": "completed",
+      "score": 0.0,
+      "action_count": 10,
+      "actions_file_present": true,
+      "done_steps": [
+        10
+      ],
+      "fail_steps": [],
+      "generic_done_steps": [
+        10
+      ]
+    },
+    {
+      "task": "evolved/gimp/gimp_T4",
+      "variant": "evolved",
+      "status": "completed",
+      "score": 0.0,
+      "action_count": 12,
+      "actions_file_present": true,
+      "done_steps": [
+        12
+      ],
+      "fail_steps": [],
+      "generic_done_steps": [
+        12
+      ]
+    },
+    {
+      "task": "control/gimp/gimp_T2",
+      "variant": "control",
+      "status": "completed",
+      "score": 1.0,
+      "action_count": 9,
+      "actions_file_present": true,
+      "done_steps": [
+        9
+      ],
+      "fail_steps": [],
+      "generic_done_steps": [
+        9
+      ]
+    },
+    {
+      "task": "evolved/gimp/gimp_T2",
+      "variant": "evolved",
+      "status": "completed",
+      "score": 1.0,
+      "action_count": 12,
+      "actions_file_present": true,
+      "done_steps": [
+        12
+      ],
+      "fail_steps": [],
+      "generic_done_steps": [
+        12
+      ]
+    },
+    {
+      "task": "control/libreoffice_writer/libreoffice_writer_T7",
+      "variant": "control",
+      "status": "budget_exhausted",
+      "score": 0.0,
+      "action_count": 25,
+      "actions_file_present": true,
+      "done_steps": [],
+      "fail_steps": [],
+      "generic_done_steps": []
+    },
+    {
+      "task": "evolved/libreoffice_writer/libreoffice_writer_T7",
+      "variant": "evolved",
+      "status": "budget_exhausted",
+      "score": 0.0,
+      "action_count": 35,
+      "actions_file_present": true,
+      "done_steps": [
+        35
+      ],
+      "fail_steps": [],
+      "generic_done_steps": [
+        35
+      ]
+    },
+    {
+      "task": "evolved/libreoffice_impress/libreoffice_impress_T2",
+      "variant": "evolved",
+      "status": "completed",
+      "score": 1.0,
+      "action_count": 31,
+      "actions_file_present": true,
+      "done_steps": [
+        31
+      ],
+      "fail_steps": [],
+      "generic_done_steps": [
+        31
+      ]
+    },
+    {
+      "task": "control/libreoffice_impress/libreoffice_impress_T2",
+      "variant": "control",
+      "status": "completed",
+      "score": 1.0,
+      "action_count": 27,
+      "actions_file_present": true,
+      "done_steps": [
+        27
+      ],
+      "fail_steps": [],
+      "generic_done_steps": [
+        27
+      ]
+    },
+    {
+      "task": "evolved/libreoffice_impress/libreoffice_impress_T6",
+      "variant": "evolved",
+      "status": "budget_exhausted",
+      "score": 0.0,
+      "action_count": 29,
+      "actions_file_present": true,
+      "done_steps": [],
+      "fail_steps": [],
+      "generic_done_steps": []
+    },
+    {
+      "task": "control/libreoffice_impress/libreoffice_impress_T6",
+      "variant": "control",
+      "status": "budget_exhausted",
+      "score": 0.0,
+      "action_count": 20,
+      "actions_file_present": true,
+      "done_steps": [],
+      "fail_steps": [],
+      "generic_done_steps": []
+    },
+    {
+      "task": "control/libreoffice_calc/libreoffice_calc_T9",
+      "variant": "control",
+      "status": "completed",
+      "score": 0.0,
+      "action_count": 11,
+      "actions_file_present": true,
+      "done_steps": [
+        11
+      ],
+      "fail_steps": [],
+      "generic_done_steps": [
+        11
+      ]
+    },
+    {
+      "task": "evolved/libreoffice_calc/libreoffice_calc_T9",
+      "variant": "evolved",
+      "status": "completed",
+      "score": 0.0,
+      "action_count": 9,
+      "actions_file_present": true,
+      "done_steps": [
+        9
+      ],
+      "fail_steps": [],
+      "generic_done_steps": [
+        9
+      ]
+    },
+    {
+      "task": "control/libreoffice_writer/libreoffice_writer_T4",
+      "variant": "control",
+      "status": "completed",
+      "score": 1.0,
+      "action_count": 19,
+      "actions_file_present": true,
+      "done_steps": [
+        19
+      ],
+      "fail_steps": [],
+      "generic_done_steps": [
+        19
+      ]
+    },
+    {
+      "task": "evolved/libreoffice_writer/libreoffice_writer_T4",
+      "variant": "evolved",
+      "status": "budget_exhausted",
+      "score": 0.0,
+      "action_count": 14,
+      "actions_file_present": true,
+      "done_steps": [],
+      "fail_steps": [],
+      "generic_done_steps": []
+    },
+    {
+      "task": "evolved/libreoffice_impress/libreoffice_impress_T5",
+      "variant": "evolved",
+      "status": "completed",
+      "score": 1.0,
+      "action_count": 21,
+      "actions_file_present": true,
+      "done_steps": [
+        21
+      ],
+      "fail_steps": [],
+      "generic_done_steps": [
+        21
+      ]
+    },
+    {
+      "task": "control/libreoffice_impress/libreoffice_impress_T5",
+      "variant": "control",
+      "status": "completed",
+      "score": 1.0,
+      "action_count": 24,
+      "actions_file_present": true,
+      "done_steps": [
+        24
+      ],
+      "fail_steps": [],
+      "generic_done_steps": [
+        24
+      ]
+    },
+    {
+      "task": "evolved/libreoffice_impress/libreoffice_impress_T1",
+      "variant": "evolved",
+      "status": "budget_exhausted",
+      "score": 1.0,
+      "action_count": 22,
+      "actions_file_present": true,
+      "done_steps": [
+        22
+      ],
+      "fail_steps": [],
+      "generic_done_steps": [
+        22
+      ]
+    },
+    {
+      "task": "control/libreoffice_impress/libreoffice_impress_T1",
+      "variant": "control",
+      "status": "inference_error",
+      "score": 0.0,
+      "action_count": 0,
+      "actions_file_present": false,
+      "done_steps": [],
+      "fail_steps": [],
+      "generic_done_steps": []
+    },
+    {
+      "task": "control/gimp/gimp_T5",
+      "variant": "control",
+      "status": "blocked_preflight",
+      "score": null,
+      "action_count": 0,
+      "actions_file_present": false,
+      "done_steps": [],
+      "fail_steps": [],
+      "generic_done_steps": []
+    },
+    {
+      "task": "evolved/gimp/gimp_T5",
+      "variant": "evolved",
+      "status": "blocked_preflight",
+      "score": null,
+      "action_count": 0,
+      "actions_file_present": false,
+      "done_steps": [],
+      "fail_steps": [],
+      "generic_done_steps": []
+    },
+    {
+      "task": "control/gimp/gimp_T6",
+      "variant": "control",
+      "status": "blocked_preflight",
+      "score": null,
+      "action_count": 0,
+      "actions_file_present": false,
+      "done_steps": [],
+      "fail_steps": [],
+      "generic_done_steps": []
+    },
+    {
+      "task": "evolved/gimp/gimp_T6",
+      "variant": "evolved",
+      "status": "blocked_preflight",
+      "score": null,
+      "action_count": 0,
+      "actions_file_present": false,
+      "done_steps": [],
+      "fail_steps": [],
+      "generic_done_steps": []
+    },
+    {
+      "task": "control/libreoffice_calc/libreoffice_calc_T4",
+      "variant": "control",
+      "status": "budget_exhausted",
+      "score": 0.0,
+      "action_count": 5,
+      "actions_file_present": true,
+      "done_steps": [],
+      "fail_steps": [],
+      "generic_done_steps": []
+    },
+    {
+      "task": "evolved/libreoffice_calc/libreoffice_calc_T4",
+      "variant": "evolved",
+      "status": "completed",
+      "score": 1.0,
+      "action_count": 27,
+      "actions_file_present": true,
+      "done_steps": [
+        27
+      ],
+      "fail_steps": [],
+      "generic_done_steps": [
+        27
+      ]
+    },
+    {
+      "task": "control/libreoffice_writer/libreoffice_writer_T5",
+      "variant": "control",
+      "status": "budget_exhausted",
+      "score": 0.0,
+      "action_count": 15,
+      "actions_file_present": true,
+      "done_steps": [],
+      "fail_steps": [],
+      "generic_done_steps": []
+    },
+    {
+      "task": "evolved/libreoffice_writer/libreoffice_writer_T5",
+      "variant": "evolved",
+      "status": "budget_exhausted",
+      "score": 0.0,
+      "action_count": 17,
+      "actions_file_present": true,
+      "done_steps": [],
+      "fail_steps": [],
+      "generic_done_steps": []
+    },
+    {
+      "task": "evolved/libreoffice_calc/libreoffice_calc_T7",
+      "variant": "evolved",
+      "status": "completed",
+      "score": 1.0,
+      "action_count": 9,
+      "actions_file_present": true,
+      "done_steps": [
+        9
+      ],
+      "fail_steps": [],
+      "generic_done_steps": [
+        9
+      ]
+    },
+    {
+      "task": "control/libreoffice_calc/libreoffice_calc_T7",
+      "variant": "control",
+      "status": "completed",
+      "score": 1.0,
+      "action_count": 9,
+      "actions_file_present": true,
+      "done_steps": [
+        9
+      ],
+      "fail_steps": [],
+      "generic_done_steps": [
+        9
+      ]
+    },
+    {
+      "task": "control/gimp/gimp_T3",
+      "variant": "control",
+      "status": "completed",
+      "score": 0.0,
+      "action_count": 26,
+      "actions_file_present": true,
+      "done_steps": [
+        26
+      ],
+      "fail_steps": [],
+      "generic_done_steps": [
+        26
+      ]
+    },
+    {
+      "task": "evolved/gimp/gimp_T3",
+      "variant": "evolved",
+      "status": "completed",
+      "score": 0.0,
+      "action_count": 21,
+      "actions_file_present": true,
+      "done_steps": [
+        21
+      ],
+      "fail_steps": [],
+      "generic_done_steps": [
+        21
+      ]
+    },
+    {
+      "task": "evolved/libreoffice_calc/libreoffice_calc_T8",
+      "variant": "evolved",
+      "status": "budget_exhausted",
+      "score": 0.0,
+      "action_count": 6,
+      "actions_file_present": true,
+      "done_steps": [],
+      "fail_steps": [],
+      "generic_done_steps": []
+    },
+    {
+      "task": "control/libreoffice_calc/libreoffice_calc_T8",
+      "variant": "control",
+      "status": "budget_exhausted",
+      "score": 0.0,
+      "action_count": 9,
+      "actions_file_present": true,
+      "done_steps": [],
+      "fail_steps": [],
+      "generic_done_steps": []
+    },
+    {
+      "task": "control/gimp/gimp_T1",
+      "variant": "control",
+      "status": "completed",
+      "score": 1.0,
+      "action_count": 13,
+      "actions_file_present": true,
+      "done_steps": [
+        13
+      ],
+      "fail_steps": [],
+      "generic_done_steps": [
+        13
+      ]
+    },
+    {
+      "task": "evolved/gimp/gimp_T1",
+      "variant": "evolved",
+      "status": "completed",
+      "score": 1.0,
+      "action_count": 13,
+      "actions_file_present": true,
+      "done_steps": [
+        13
+      ],
+      "fail_steps": [],
+      "generic_done_steps": [
+        13
+      ]
+    },
+    {
+      "task": "evolved/libreoffice_writer/libreoffice_writer_T6",
+      "variant": "evolved",
+      "status": "budget_exhausted",
+      "score": 0.0,
+      "action_count": 23,
+      "actions_file_present": true,
+      "done_steps": [],
+      "fail_steps": [],
+      "generic_done_steps": []
+    },
+    {
+      "task": "control/libreoffice_writer/libreoffice_writer_T6",
+      "variant": "control",
+      "status": "budget_exhausted",
+      "score": 0.0,
+      "action_count": 22,
+      "actions_file_present": true,
+      "done_steps": [],
+      "fail_steps": [],
+      "generic_done_steps": []
+    },
+    {
+      "task": "evolved/libreoffice_impress/libreoffice_impress_T4",
+      "variant": "evolved",
+      "status": "budget_exhausted",
+      "score": 0.0,
+      "action_count": 39,
+      "actions_file_present": true,
+      "done_steps": [],
+      "fail_steps": [],
+      "generic_done_steps": []
+    },
+    {
+      "task": "control/libreoffice_impress/libreoffice_impress_T4",
+      "variant": "control",
+      "status": "completed",
+      "score": 1.0,
+      "action_count": 33,
+      "actions_file_present": true,
+      "done_steps": [
+        33
+      ],
+      "fail_steps": [],
+      "generic_done_steps": [
+        33
+      ]
+    },
+    {
+      "task": "evolved/libreoffice_calc/libreoffice_calc_T2",
+      "variant": "evolved",
+      "status": "budget_exhausted",
+      "score": 0.0,
+      "action_count": 5,
+      "actions_file_present": true,
+      "done_steps": [],
+      "fail_steps": [],
+      "generic_done_steps": []
+    },
+    {
+      "task": "control/libreoffice_calc/libreoffice_calc_T2",
+      "variant": "control",
+      "status": "completed",
+      "score": 0.0,
+      "action_count": 21,
+      "actions_file_present": true,
+      "done_steps": [
+        21
+      ],
+      "fail_steps": [],
+      "generic_done_steps": [
+        21
+      ]
+    },
+    {
+      "task": "evolved/libreoffice_calc/libreoffice_calc_T6",
+      "variant": "evolved",
+      "status": "completed",
+      "score": 0.0,
+      "action_count": 26,
+      "actions_file_present": true,
+      "done_steps": [
+        26
+      ],
+      "fail_steps": [],
+      "generic_done_steps": [
+        26
+      ]
+    },
+    {
+      "task": "control/libreoffice_calc/libreoffice_calc_T6",
+      "variant": "control",
+      "status": "inference_error",
+      "score": 0.0,
+      "action_count": 28,
+      "actions_file_present": true,
+      "done_steps": [],
+      "fail_steps": [],
+      "generic_done_steps": []
+    },
+    {
+      "task": "control/libreoffice_impress/libreoffice_impress_T3",
+      "variant": "control",
+      "status": "completed",
+      "score": 1.0,
+      "action_count": 18,
+      "actions_file_present": true,
+      "done_steps": [
+        18
+      ],
+      "fail_steps": [],
+      "generic_done_steps": [
+        18
+      ]
+    },
+    {
+      "task": "evolved/libreoffice_impress/libreoffice_impress_T3",
+      "variant": "evolved",
+      "status": "budget_exhausted",
+      "score": 1.0,
+      "action_count": 18,
+      "actions_file_present": true,
+      "done_steps": [],
+      "fail_steps": [],
+      "generic_done_steps": []
+    },
+    {
+      "task": "evolved/libreoffice_calc/libreoffice_calc_T1",
+      "variant": "evolved",
+      "status": "completed",
+      "score": 1.0,
+      "action_count": 14,
+      "actions_file_present": true,
+      "done_steps": [
+        14
+      ],
+      "fail_steps": [],
+      "generic_done_steps": [
+        14
+      ]
+    },
+    {
+      "task": "control/libreoffice_calc/libreoffice_calc_T1",
+      "variant": "control",
+      "status": "completed",
+      "score": 1.0,
+      "action_count": 12,
+      "actions_file_present": true,
+      "done_steps": [
+        12
+      ],
+      "fail_steps": [],
+      "generic_done_steps": [
+        12
+      ]
+    },
+    {
+      "task": "evolved/libreoffice_writer/libreoffice_writer_T3",
+      "variant": "evolved",
+      "status": "completed",
+      "score": 0.0,
+      "action_count": 20,
+      "actions_file_present": true,
+      "done_steps": [
+        20
+      ],
+      "fail_steps": [],
+      "generic_done_steps": [
+        20
+      ]
+    },
+    {
+      "task": "control/libreoffice_writer/libreoffice_writer_T3",
+      "variant": "control",
+      "status": "budget_exhausted",
+      "score": 0.0,
+      "action_count": 4,
+      "actions_file_present": true,
+      "done_steps": [],
+      "fail_steps": [],
+      "generic_done_steps": []
+    },
+    {
+      "task": "evolved/libreoffice_writer/libreoffice_writer_T8",
+      "variant": "evolved",
+      "status": "budget_exhausted",
+      "score": 0.0,
+      "action_count": 9,
+      "actions_file_present": true,
+      "done_steps": [],
+      "fail_steps": [],
+      "generic_done_steps": []
+    },
+    {
+      "task": "control/libreoffice_writer/libreoffice_writer_T8",
+      "variant": "control",
+      "status": "budget_exhausted",
+      "score": 0.0,
+      "action_count": 31,
+      "actions_file_present": true,
+      "done_steps": [],
+      "fail_steps": [],
+      "generic_done_steps": []
+    },
+    {
+      "task": "evolved/libreoffice_calc/libreoffice_calc_T3",
+      "variant": "evolved",
+      "status": "completed",
+      "score": 1.0,
+      "action_count": 21,
+      "actions_file_present": true,
+      "done_steps": [
+        21
+      ],
+      "fail_steps": [],
+      "generic_done_steps": [
+        21
+      ]
+    },
+    {
+      "task": "control/libreoffice_calc/libreoffice_calc_T3",
+      "variant": "control",
+      "status": "setup_or_evaluation_error",
+      "score": null,
+      "action_count": 13,
+      "actions_file_present": true,
+      "done_steps": [],
+      "fail_steps": [],
+      "generic_done_steps": []
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "kind": "read_only_model_access_check",
+  "model": "gpt-6.1-sol",
+  "credential_fingerprint": "bef251a0b8e6d94a2cd721bf50addd495c84c302ffa9207b6e29de68bc079679",
+  "inference_requests": 0,
+  "network_error": "HTTPSConnectionPool(host='api.openai.com', port=443): Max retries exceeded with url: /v1/models/gpt-6.1-sol (Caused by NameResolutionError(\"HTTPSConnection(host='api.openai.com', port=443): Failed to resolve 'api.openai.com' ([Errno -2] Name or service not known)\"))"
+}

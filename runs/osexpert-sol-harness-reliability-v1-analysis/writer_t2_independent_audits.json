@@ -1,0 +1,187 @@
+[
+  {
+    "arm": "H0P0",
+    "audit_version": "writer-t2-independent-v1",
+    "status": "passed",
+    "passed": true,
+    "checks": {
+      "exactly_two_rendered_pages": true,
+      "title_preserved": true,
+      "no_title_page_number": true,
+      "no_new_body_page_fields": true,
+      "both_footer_fields": true,
+      "both_numbers_bottom_left": true
+    },
+    "pages": [
+      {
+        "page": 1,
+        "footer_kind": "first",
+        "expected_number": "1",
+        "page_field_in_footer": true,
+        "number_rendered_at_bottom_left": true,
+        "number_boxes": [
+          [
+            100.9000015258789,
+            808.1007690429688,
+            106.9000015258789,
+            820.1007690429688
+          ]
+        ]
+      },
+      {
+        "page": 2,
+        "footer_kind": "default",
+        "expected_number": "2",
+        "page_field_in_footer": true,
+        "number_rendered_at_bottom_left": true,
+        "number_boxes": [
+          [
+            100.9000015258789,
+            808.1007690429688,
+            106.9000015258789,
+            820.1007690429688
+          ]
+        ]
+      }
+    ],
+    "saved_docx_sha256": "7ebc196f5c37b830ab471d456d1128030bf4a5aa44f4740c658cf6a6f3397a92",
+    "rendered_pdf_sha256": "24dd05bbe9a987d36f061a6d38f8d450c4f014e3cd4ada196a5e91b1d5c2b1d8"
+  },
+  {
+    "arm": "H0P1",
+    "audit_version": "writer-t2-independent-v1",
+    "status": "passed",
+    "passed": true,
+    "checks": {
+      "exactly_two_rendered_pages": true,
+      "title_preserved": true,
+      "no_title_page_number": true,
+      "no_new_body_page_fields": true,
+      "both_footer_fields": true,
+      "both_numbers_bottom_left": true
+    },
+    "pages": [
+      {
+        "page": 1,
+        "footer_kind": "first",
+        "expected_number": "1",
+        "page_field_in_footer": true,
+        "number_rendered_at_bottom_left": true,
+        "number_boxes": [
+          [
+            100.9000015258789,
+            808.1007690429688,
+            106.9000015258789,
+            820.1007690429688
+          ]
+        ]
+      },
+      {
+        "page": 2,
+        "footer_kind": "default",
+        "expected_number": "2",
+        "page_field_in_footer": true,
+        "number_rendered_at_bottom_left": true,
+        "number_boxes": [
+          [
+            100.9000015258789,
+            808.1007690429688,
+            106.9000015258789,
+            820.1007690429688
+          ]
+        ]
+      }
+    ],
+    "saved_docx_sha256": "e51a9501b4ede380f47c08174c84eed957e01e50b105195911709c41346ee76b",
+    "rendered_pdf_sha256": "47100b28270d0591016da8a797bd8bf1fecc202c5602543918e1dd85bf6a023d"
+  },
+  {
+    "arm": "H1P0",
+    "audit_version": "writer-t2-independent-v1",
+    "status": "failed",
+    "passed": false,
+    "checks": {
+      "exactly_two_rendered_pages": true,
+      "title_preserved": true,
+      "no_title_page_number": true,
+      "no_new_body_page_fields": true,
+      "both_footer_fields": false,
+      "both_numbers_bottom_left": false
+    },
+    "pages": [
+      {
+        "page": 1,
+        "footer_kind": "first",
+        "expected_number": "1",
+        "page_field_in_footer": false,
+        "number_rendered_at_bottom_left": false,
+        "number_boxes": []
+      },
+      {
+        "page": 2,
+        "footer_kind": "default",
+        "expected_number": "2",
+        "page_field_in_footer": true,
+        "number_rendered_at_bottom_left": true,
+        "number_boxes": [
+          [
+            100.9000015258789,
+            808.1007690429688,
+            106.9000015258789,
+            820.1007690429688
+          ]
+        ]
+      }
+    ],
+    "saved_docx_sha256": "3fa926b44a8e24fee172c37907f4c8836293882d20814a95633c57cd8fe0230c",
+    "rendered_pdf_sha256": "097c37385bd04886e9b74cf987ff3dd4831a956ba0c739b3590081e5e14e8a08"
+  },
+  {
+    "arm": "H1P1",
+    "audit_version": "writer-t2-independent-v1",
+    "status": "passed",
+    "passed": true,
+    "checks": {
+      "exactly_two_rendered_pages": true,
+      "title_preserved": true,
+      "no_title_page_number": true,
+      "no_new_body_page_fields": true,
+      "both_footer_fields": true,
+      "both_numbers_bottom_left": true
+    },
+    "pages": [
+      {
+        "page": 1,
+        "footer_kind": "first",
+        "expected_number": "1",
+        "page_field_in_footer": true,
+        "number_rendered_at_bottom_left": true,
+        "number_boxes": [
+          [
+            100.9000015258789,
+            808.1007690429688,
+            106.9000015258789,
+            820.1007690429688
+          ]
+        ]
+      },
+      {
+        "page": 2,
+        "footer_kind": "default",
+        "expected_number": "2",
+        "page_field_in_footer": true,
+        "number_rendered_at_bottom_left": true,
+        "number_boxes": [
+          [
+            100.9000015258789,
+            808.1007690429688,
+            106.9000015258789,
+            820.1007690429688
+          ]
+        ]
+      }
+    ],
+    "saved_docx_sha256": "bee720fddcfa0255a7ec3a0b584dfe54d683e749f38789c70837adf4975d678e",
+    "rendered_pdf_sha256": "1609999cf88282c676e476cff20da0cc07eb76eae07146bf7f36e060a5ac49a4"
+  }
+]

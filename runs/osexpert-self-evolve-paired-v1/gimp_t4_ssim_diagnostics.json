@@ -1,0 +1,26 @@
+{
+  "task": "gimp/gimp_T4",
+  "image_shape": [
+    894,
+    530,
+    3
+  ],
+  "same_orientation_original_ssim": 0.12916593293709033,
+  "horizontal_mirror_reference_ssim": 0.9852910930331626,
+  "vertical_mirror_reference_ssim": 0.09244203411789549,
+  "rotate_180_reference_ssim": 0.11714681000238009,
+  "perfect_horizontal_mirror_vs_original_ssim": 0.1292925899646396,
+  "perfect_mirror_rule1_requires_ssim_at_least": 0.9,
+  "mirror_rule2_requires_ssim_at_least": 0.99,
+  "native_control_components": [
+    {
+      "function": "check_file_exists_and_structure_sim",
+      "score": 0.0
+    },
+    {
+      "function": "check_image_mirror",
+      "score": 0.0
+    }
+  ],
+  "diagnostic_only": true
+}

@@ -1,0 +1,10 @@
+{
+  "task": "gimp/gimp_T5",
+  "instruction": "Could you help me set the image to Palette-Based, and then shift the text box to the left? I keep accidentally selecting the image layer beneath it when I try to move the text.",
+  "score": null,
+  "status": "blocked_preflight",
+  "errors": [
+    "Missing upstream evaluator: check_palette_only"
+  ],
+  "seconds": 0
+}

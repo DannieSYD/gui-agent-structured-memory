@@ -1,0 +1,342 @@
+{
+  "task": "libreoffice_impress/libreoffice_impress_T3",
+  "fold": "transfer",
+  "native_paired_outcome": "control1/evolved1:tie",
+  "scope": "Native score, requested saved-file attributes and operational outcomes are separate.",
+  "arms": {
+    "control": {
+      "task": "control/libreoffice_impress/libreoffice_impress_T3",
+      "fold": "transfer",
+      "scope": "Requested attributes and table-content preservation, not full visual equivalence; inherited None is not assumed false.",
+      "path": "runs/osexpert-self-evolve-paired-v1/cache/control/osexpert_libreoffice_impress_libreoffice_impress_T3/33_1.pptx",
+      "sha256": "64a94af65f7b9d241284d22187ada1b573e3a0dc91164d2f33e3fbc51e0159db",
+      "slide_count": 5,
+      "slide1_text_shapes": [
+        {
+          "name": "Google Shape;90;p13",
+          "text": "VIRTUAL QUIZ",
+          "runs": [
+            {
+              "text": "VIRTUAL QUIZ",
+              "bold": true,
+              "size_pt": 44.0,
+              "underline": "True"
+            }
+          ]
+        },
+        {
+          "name": "Google Shape;96;p13",
+          "text": "START",
+          "runs": [
+            {
+              "text": "START",
+              "bold": true,
+              "size_pt": 46.1,
+              "underline": "None"
+            }
+          ]
+        }
+      ],
+      "slide4_tables": [
+        {
+          "name": "Google Shape;351;p24",
+          "rows": [
+            [
+              "T1",
+              "T2",
+              "T3",
+              "T4"
+            ],
+            [
+              "42",
+              "49",
+              "74",
+              "12"
+            ],
+            [
+              "89",
+              "166",
+              "196",
+              "432"
+            ],
+            [
+              "275",
+              "395",
+              "397",
+              "653"
+            ]
+          ]
+        }
+      ],
+      "checks": {
+        "slide4_first_row_labels": true,
+        "other_table_rows_preserved": true,
+        "all_nonempty_slide1_runs_explicitly_bold": true,
+        "title_size_44pt": true,
+        "title_explicitly_underlined": true
+      },
+      "summary": {
+        "task": "control/libreoffice_impress/libreoffice_impress_T3",
+        "original_task": "libreoffice_impress/libreoffice_impress_T3",
+        "variant": "control",
+        "fold": "transfer",
+        "audit_exclusion": null,
+        "instruction": "Change the first row of table to \"T1\",\"T2\",\"T3\",\"T4\" on slide 4. Bold all the text on slide 1, and make the title 44pt and underlined on slide 1.",
+        "score": 1.0,
+        "setup_seconds": 22.549,
+        "lesson_ids": [],
+        "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+        "prediction": "Done",
+        "steps": 18,
+        "usage": {
+          "total": {
+            "prompt_tokens": 677859,
+            "completion_tokens": 6258,
+            "total_tokens": 684117,
+            "completion_tokens_details": {
+              "reasoning_tokens": 4448
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 612352
+            },
+            "cached_tokens": 612352
+          }
+        },
+        "agent_error": null,
+        "api": {
+          "requests": 20,
+          "attempts": 29,
+          "seconds": 517.8893,
+          "http_seconds": 448.847,
+          "retry_wait_seconds": 69.0423
+        },
+        "desktop_seconds": 75.4209,
+        "status": "completed",
+        "grading_seconds": 2.3804,
+        "seconds": 618.75
+      },
+      "native_components": [
+        {
+          "function": "compare_pptx_files",
+          "score": 1.0
+        }
+      ],
+      "http_status_counts": {
+        "200": 20,
+        "503": 9
+      },
+      "max_attempts_for_one_request": 4,
+      "failed_tool_calls": 1,
+      "no_action_length_responses": [],
+      "done_called": true,
+      "fail_called": false,
+      "interpretation": "Both paired native scores1 and all requested saved-file property checks pass; inspect status and timing separately. See impress_t3_pair_verification.json.",
+      "failed_tool_turns": 1,
+      "tool_errors": [
+        {
+          "turn": 13,
+          "calls": [
+            {
+              "id": "call_000000006adba205a352",
+              "name": "Zoom_In_Tool",
+              "raw_arguments": "{\"image_id\":\"tool_generated_image_12\",\"coords\":[1520, 260, 1730, 310],\"padding\":60}",
+              "args": {
+                "image_id": "tool_generated_image_12",
+                "coords": [
+                  1520,
+                  260,
+                  1730,
+                  310
+                ],
+                "padding": 60
+              },
+              "parse_error": null
+            }
+          ],
+          "errors": [
+            {
+              "code": "tool_execution_error",
+              "message": "coords result in empty crop"
+            }
+          ]
+        }
+      ],
+      "successful_tool_counts": {
+        "Desktop_Action": 18
+      }
+    },
+    "evolved": {
+      "task": "evolved/libreoffice_impress/libreoffice_impress_T3",
+      "fold": "transfer",
+      "scope": "Requested attributes and table preservation, not complete visual equivalence.",
+      "path": "runs/osexpert-self-evolve-paired-v1/cache/evolved/osexpert_libreoffice_impress_libreoffice_impress_T3/33_1.pptx",
+      "sha256": "61b2407a1cc556fb495044ddfea0c81eebb8e2b59d2ef99ba0034b80e37b99cc",
+      "slide1_text_shapes": [
+        {
+          "name": "Google Shape;90;p13",
+          "text": "VIRTUAL QUIZ",
+          "runs": [
+            {
+              "text": "VIRTUAL QUIZ",
+              "bold": true,
+              "size_pt": 44.0,
+              "underline": "True"
+            }
+          ]
+        },
+        {
+          "name": "Google Shape;96;p13",
+          "text": "START",
+          "runs": [
+            {
+              "text": "START",
+              "bold": true,
+              "size_pt": 46.1,
+              "underline": "None"
+            }
+          ]
+        }
+      ],
+      "slide4_tables": [
+        {
+          "name": "Google Shape;351;p24",
+          "rows": [
+            [
+              "T1",
+              "T2",
+              "T3",
+              "T4"
+            ],
+            [
+              "42",
+              "49",
+              "74",
+              "12"
+            ],
+            [
+              "89",
+              "166",
+              "196",
+              "432"
+            ],
+            [
+              "275",
+              "395",
+              "397",
+              "653"
+            ]
+          ]
+        }
+      ],
+      "checks": {
+        "slide4_first_row_labels": true,
+        "other_table_rows_preserved": true,
+        "all_nonempty_slide1_runs_explicitly_bold": true,
+        "title_size_44pt": true,
+        "title_explicitly_underlined": true
+      },
+      "summary": {
+        "task": "evolved/libreoffice_impress/libreoffice_impress_T3",
+        "original_task": "libreoffice_impress/libreoffice_impress_T3",
+        "variant": "evolved",
+        "fold": "transfer",
+        "audit_exclusion": null,
+        "instruction": "Change the first row of table to \"T1\",\"T2\",\"T3\",\"T4\" on slide 4. Bold all the text on slide 1, and make the title 44pt and underlined on slide 1.",
+        "score": 1.0,
+        "setup_seconds": 21.8293,
+        "lesson_ids": [
+          "pyautogui_method_limits",
+          "impress_tab_select_objects",
+          "save_finish_zoom_once"
+        ],
+        "system_prompt_sha256": "886804558bc467e85143d783ce51c8773a7ddb8c7160fe4e6c27daf8a2589173",
+        "prediction": "Error: Unable to get response from the server.",
+        "steps": 18,
+        "usage": {
+          "total": {
+            "prompt_tokens": 1002999,
+            "completion_tokens": 13068,
+            "total_tokens": 1016067,
+            "completion_tokens_details": {
+              "reasoning_tokens": 10397
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 910848
+            },
+            "cached_tokens": 910848
+          }
+        },
+        "agent_error": "Task rollout time budget exhausted",
+        "api": {
+          "requests": 25,
+          "attempts": 25,
+          "seconds": 815.5072,
+          "http_seconds": 812.4085,
+          "retry_wait_seconds": 3.0987
+        },
+        "desktop_seconds": 86.8697,
+        "status": "budget_exhausted",
+        "grading_seconds": 2.2772,
+        "seconds": 927.36
+      },
+      "native_components": [
+        {
+          "function": "compare_pptx_files",
+          "score": 1.0
+        }
+      ],
+      "http_status_counts": {
+        "200": 24,
+        "transport_error": 1
+      },
+      "failed_tool_calls": 1,
+      "failed_tool_turns": 1,
+      "tool_errors": [
+        {
+          "turn": 20,
+          "calls": [
+            {
+              "id": "call_000000006adba5eda464",
+              "name": "Zoom_In_Tool",
+              "raw_arguments": "{\"coords\":[650, 1060, 700, 1078],\"image_id\":\"tool_generated_image_19\",\"padding\":60}",
+              "args": {
+                "coords": [
+                  650,
+                  1060,
+                  700,
+                  1078
+                ],
+                "image_id": "tool_generated_image_19",
+                "padding": 60
+              },
+              "parse_error": null
+            }
+          ],
+          "errors": [
+            {
+              "code": "tool_execution_error",
+              "message": "coords result in empty crop"
+            }
+          ]
+        }
+      ],
+      "successful_tool_counts": {
+        "Desktop_Action": 18,
+        "Zoom_In_Tool": 5
+      },
+      "no_action_length_responses": [],
+      "done_called": false,
+      "fail_called": false,
+      "interpretation": "Both paired native scores1 and all requested saved-file property checks pass; inspect status and timing separately. See impress_t3_pair_verification.json."
+    }
+  },
+  "evolved_minus_control": {
+    "wall_seconds": 308.61,
+    "api_seconds": 297.6179,
+    "desktop_seconds": 11.4488,
+    "logical_requests": 5,
+    "prompt_tokens": 325140,
+    "reasoning_tokens": 5949
+  },
+  "interpretation": "Both saved artifacts pass native and requested-property checks, no new win/regression. Control completes with DONE; evolved reaches rollout deadline without DONE. Longer episode/API time and extra requests are observed costs, not proof of a causal retrieval slowdown."
+}

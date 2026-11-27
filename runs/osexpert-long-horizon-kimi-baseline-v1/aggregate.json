@@ -1,0 +1,46 @@
+{
+  "generated_at": "2026-10-23T03:49:16.316517+00:00",
+  "state": "finished",
+  "current_task": null,
+  "benchmark": "OSExpert-Eval/Long-Horizon",
+  "model": "kimi-k3",
+  "defined_tasks": 30,
+  "eligible_tasks": 28,
+  "preflight_blocked_tasks": [
+    "gimp/gimp_T5",
+    "gimp/gimp_T6"
+  ],
+  "finished_tasks": 30,
+  "task_status_counts": {
+    "inference_error": 6,
+    "completed": 7,
+    "blocked_preflight": 2,
+    "budget_exhausted": 12,
+    "setup_or_evaluation_error": 3
+  },
+  "valid_model_evaluations": 19,
+  "successful_tasks": 11,
+  "success_rate_on_valid_evaluations": 0.5789473684210527,
+  "valid_evaluation_coverage": 0.6785714285714286,
+  "time_seconds": {
+    "total_task_wall": 19521.23,
+    "setup": 626.56,
+    "model_with_retries": 16942.458,
+    "retry_wait": 1580.011,
+    "desktop": 1814.719,
+    "grading": 84.322
+  },
+  "model_requests": 563,
+  "http_attempts": 695,
+  "infrastructure_error_tasks": [
+    "gimp/gimp_T1",
+    "gimp/gimp_T3",
+    "gimp/gimp_T4",
+    "libreoffice_calc/libreoffice_calc_T1",
+    "libreoffice_impress/libreoffice_impress_T5",
+    "libreoffice_impress/libreoffice_impress_T6",
+    "libreoffice_writer/libreoffice_writer_T2",
+    "libreoffice_writer/libreoffice_writer_T3",
+    "libreoffice_writer/libreoffice_writer_T7"
+  ]
+}

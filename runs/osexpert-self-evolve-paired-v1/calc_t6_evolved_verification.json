@@ -1,0 +1,103 @@
+{
+  "task": "evolved/libreoffice_calc/libreoffice_calc_T6",
+  "scope": "Original native rule decomposition and saved-workbook properties; no replacement official score or primary win claim.",
+  "summary": {
+    "task": "evolved/libreoffice_calc/libreoffice_calc_T6",
+    "original_task": "libreoffice_calc/libreoffice_calc_T6",
+    "variant": "evolved",
+    "fold": "transfer",
+    "audit_exclusion": "gold chart is discarded by native openpyxl reader",
+    "instruction": "Sort the data in Sheet1 according to column A in ascending order and then create a line chart with the “Date Time” column on the X-axis and quantity on the Y-axis. Then create a new sheet named “Sheet2” to the right of “Sheet1” and merge cells A1:C1 to write the header “Investment Summary”. Beneath that, merge cells A2:B2 to write “High Interest Rate” and merge cells C2:D2 to form “Low Interest Rate”.",
+    "score": 0.0,
+    "setup_seconds": 20.774,
+    "lesson_ids": [
+      "pyautogui_method_limits",
+      "calc_hide_rows_safely",
+      "save_finish_zoom_once"
+    ],
+    "system_prompt_sha256": "4131e1d41954438696aa25b29a42a07be6b8833eccd1ccc79a73a5e72089e786",
+    "prediction": "Done",
+    "steps": 26,
+    "usage": {
+      "total": {
+        "prompt_tokens": 1510743,
+        "completion_tokens": 9013,
+        "total_tokens": 1519756,
+        "prompt_tokens_details": {
+          "cached_tokens": 1404928
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 7006
+        },
+        "cached_tokens": 1404928
+      }
+    },
+    "agent_error": null,
+    "api": {
+      "requests": 30,
+      "attempts": 31,
+      "seconds": 651.4211,
+      "http_seconds": 649.1971,
+      "retry_wait_seconds": 2.224
+    },
+    "desktop_seconds": 114.436,
+    "status": "completed",
+    "grading_seconds": 1.6711,
+    "seconds": 789.09
+  },
+  "excluded_before_evaluation": "gold chart is discarded by native openpyxl reader",
+  "native_rule_scores": [
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "all_non_chart_native_rules_pass": true,
+  "chart_counts_read_by_openpyxl": {
+    "result": 1,
+    "gold": 0
+  },
+  "chart_xml": [
+    {
+      "member": "xl/charts/chart3.xml",
+      "has_line_chart": true,
+      "category_formulae": [
+        "Sheet1!$A$2:$A$36"
+      ],
+      "value_formulae": [
+        "Sheet1!$E$2:$E$36"
+      ],
+      "titles": []
+    }
+  ],
+  "sheet_order": [
+    "Sheet1",
+    "Sheet2"
+  ],
+  "sheet1_column_a_ascending": true,
+  "sheet2_merges": [
+    "A1:C1",
+    "A2:B2",
+    "C2:D2"
+  ],
+  "sheet2_headers": {
+    "A1": "Investment Summary",
+    "A2": "High Interest Rate",
+    "C2": "Low Interest Rate"
+  },
+  "no_action_length_responses": 0,
+  "http_status_counts": {
+    "200": 30,
+    "503": 1
+  },
+  "failed_tool_calls": 0,
+  "done_called": true,
+  "interpretation": "Ten non-chart native rules pass; saved line chart uses DateTime A2:A36 as categories and Quantity E2:E36 as values, and native reader loads one result chart but discards malformed gold chart. Retain raw zero, predeclared exclusion and measured costs; do not credit a primary success or transfer gain."
+}

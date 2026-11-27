@@ -1,0 +1,39 @@
+{
+  "task": "gimp/gimp_T2",
+  "status": "completed",
+  "score": 1.0,
+  "model": "gpt-6.1-sol",
+  "native_grader_changed": false,
+  "settings": {
+    "model": "gpt-6.1-sol",
+    "max_iterations": 75,
+    "max_output_tokens": 4096,
+    "request_timeout": 180,
+    "additional_retries": 10,
+    "reasoning_effort": "medium",
+    "service_tier": "default",
+    "task_wall_deadline": null,
+    "desktop_step_limit": null,
+    "maximum_parallel_tasks": 1,
+    "experience_library": null
+  },
+  "inference_status": "completed",
+  "agent_error": null,
+  "model_requests": 8,
+  "physical_attempts": 8,
+  "desktop_batches": 7,
+  "fatal_api_error": null,
+  "prediction": "Done",
+  "terminal_executed": true,
+  "terminal_control": "DONE",
+  "wall_seconds": 130.144,
+  "budget_delta": {
+    "physical_attempts": 8,
+    "known_usage_cost_upper_usd": 0.06521,
+    "unknown_usage_attempts": 0,
+    "inflight_reservations": 0,
+    "cost_exposure_upper_usd": 0.06521,
+    "input_tokens_known": 98940,
+    "output_tokens_known": 326
+  }
+}

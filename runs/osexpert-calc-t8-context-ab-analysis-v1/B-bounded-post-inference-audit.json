@@ -1,0 +1,5338 @@
+{
+  "label": "B-bounded",
+  "summary": {
+    "arm": "memory",
+    "task": "libreoffice_calc/libreoffice_calc_T8",
+    "score": 0.0,
+    "status": "budget_exhausted",
+    "settings": {
+      "max_iterations": 75,
+      "max_tokens": 4096,
+      "api_retries": 10,
+      "request_timeout": 180,
+      "task_timeout": null,
+      "max_steps": null,
+      "pause": 2,
+      "strict_turn_limit": true,
+      "minimum_request_start_interval_seconds": 60
+    },
+    "fresh_inference": true,
+    "native_grader_changed": false,
+    "system_prompt_sha256": "050e8ff3d3ef6503de07c5ba7cd436ad651e509c911f40a19b39cb36dc1b0d52",
+    "prediction": "Native evaluation after inference: 0.0. Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: req_sheet1_hide: In Sheet1, all rows that contain #N/A placeholder cells are hidden (non-visible) in the table; the #N/A cells themselves are not deleted and no filter is applied. [unassessed or invalidated requirement]; req_sheet2_weekend: In Sheet2's partial calendar, every cell that represents a Saturday or Sunday has background color exactly #ff0000; non-weekend cells are not red-highlighted. [unassessed or invalidated requirement]; req_save: The workbook file is saved in its original xlsx format with the applied changes. [unassessed or invalidated requirement]; req_no_touch_irrelevant: Cells/regions outside the N/A-hiding action and outside the weekend-highlighting action remain unchanged, including blank cells. [unassessed or invalidated requirement]; req_no_delete: No cell content is deleted anywhere in the workbook; no autofilter is applied in Sheet1. [unassessed or invalidated requirement]",
+    "agent_error": "Reached max_iterations (75) without a final answer.",
+    "steps": 30,
+    "api": {
+      "requests": 75,
+      "attempts": 85,
+      "seconds": 7037.2011,
+      "http_seconds": 3454.6457,
+      "retry_wait_seconds": 3582.5553,
+      "client_wait_seconds": 3581.2747,
+      "http429": 8,
+      "non_http_time_includes": "project pacing, retry backoff and minor client overhead"
+    },
+    "usage": {
+      "total": {
+        "prompt_tokens": 855647,
+        "completion_tokens": 96717,
+        "total_tokens": 952364,
+        "completion_tokens_details": {
+          "reasoning_tokens": 84373
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 252928
+        },
+        "cached_tokens": 252928
+      }
+    },
+    "raw_model_prediction": "Error: Reached the iteration limit without a final answer.",
+    "user_visible_conclusion": {
+      "status": "ended_with_unverified_requirements",
+      "requirements": [
+        {
+          "node_id": "task",
+          "requirement_id": "req_sheet1_hide",
+          "proposition": "In Sheet1, all rows that contain #N/A placeholder cells are hidden (non-visible) in the table; the #N/A cells themselves are not deleted and no filter is applied.",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "req_sheet2_weekend",
+          "proposition": "In Sheet2's partial calendar, every cell that represents a Saturday or Sunday has background color exactly #ff0000; non-weekend cells are not red-highlighted.",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "req_save",
+          "proposition": "The workbook file is saved in its original xlsx format with the applied changes.",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "req_no_touch_irrelevant",
+          "proposition": "Cells/regions outside the N/A-hiding action and outside the weekend-highlighting action remain unchanged, including blank cells.",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "req_no_delete",
+          "proposition": "No cell content is deleted anywhere in the workbook; no autofilter is applied in Sheet1.",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        }
+      ],
+      "unverified_requirements": [
+        {
+          "node_id": "task",
+          "requirement_id": "req_sheet1_hide",
+          "proposition": "In Sheet1, all rows that contain #N/A placeholder cells are hidden (non-visible) in the table; the #N/A cells themselves are not deleted and no filter is applied.",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "req_sheet2_weekend",
+          "proposition": "In Sheet2's partial calendar, every cell that represents a Saturday or Sunday has background color exactly #ff0000; non-weekend cells are not red-highlighted.",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "req_save",
+          "proposition": "The workbook file is saved in its original xlsx format with the applied changes.",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "req_no_touch_irrelevant",
+          "proposition": "Cells/regions outside the N/A-hiding action and outside the weekend-highlighting action remain unchanged, including blank cells.",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "req_no_delete",
+          "proposition": "No cell content is deleted anywhere in the workbook; no autofilter is applied in Sheet1.",
+          "verified": false,
+          "level": null,
+          "issues": [
+            "unassessed or invalidated requirement"
+          ]
+        }
+      ],
+      "unresolved_reviews": [],
+      "user_visible_text": "Native evaluation after inference: 0.0. Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: req_sheet1_hide: In Sheet1, all rows that contain #N/A placeholder cells are hidden (non-visible) in the table; the #N/A cells themselves are not deleted and no filter is applied. [unassessed or invalidated requirement]; req_sheet2_weekend: In Sheet2's partial calendar, every cell that represents a Saturday or Sunday has background color exactly #ff0000; non-weekend cells are not red-highlighted. [unassessed or invalidated requirement]; req_save: The workbook file is saved in its original xlsx format with the applied changes. [unassessed or invalidated requirement]; req_no_touch_irrelevant: Cells/regions outside the N/A-hiding action and outside the weekend-highlighting action remain unchanged, including blank cells. [unassessed or invalidated requirement]; req_no_delete: No cell content is deleted anywhere in the workbook; no autofilter is applied in Sheet1. [unassessed or invalidated requirement]",
+      "external_verification": false,
+      "raw_model_prediction": "Error: Reached the iteration limit without a final answer.",
+      "native_score_after_inference": 0.0,
+      "agent_error": "Reached max_iterations (75) without a final answer.",
+      "rendering_policy": "always disclose unresolved items; raw trajectory answer retained separately"
+    },
+    "memory_evidence": {
+      "snapshots": 66,
+      "records": 66,
+      "model_requests_with_memory_input": 75,
+      "reference_read_operations": 5,
+      "reference_kinds_actually_read": [
+        "image",
+        "mermaid",
+        "text"
+      ],
+      "crop_files": 4,
+      "actual_reference_usage_verified": true,
+      "subtask_completion_is_model_verified": false,
+      "model_assessments_are_independent_validation": false,
+      "logical_parallelism_only": true,
+      "desktop_operations_serial": true,
+      "claim_assurance_counts": {
+        "M": 0,
+        "P": 0
+      },
+      "unconfirmed_claims": 5
+    },
+    "seconds": 7209.38,
+    "context_arm": "B-bounded",
+    "context_serialization_failure": false
+  },
+  "proof_audit": {
+    "crop_checks": [
+      {
+        "evidence_id": "evidence_3219bc93dce33ae3",
+        "exact_root_pixels_match": true
+      },
+      {
+        "evidence_id": "evidence_762134364429ec6a",
+        "exact_root_pixels_match": true
+      },
+      {
+        "evidence_id": "evidence_1f888aae51e61913",
+        "exact_root_pixels_match": true
+      },
+      {
+        "evidence_id": "evidence_adfec76ad9ad602f",
+        "exact_root_pixels_match": true
+      }
+    ],
+    "checked_views": [],
+    "pixel_rechecks_checked": 0,
+    "positive_claim_events": {
+      "M": 0,
+      "P": 0
+    },
+    "semantic_mapping_remains_model_judged": true,
+    "native_grade_is_separate": true
+  },
+  "HTTP": {
+    "200": 75,
+    "503": 1,
+    "None": 1,
+    "429": 8
+  },
+  "strategy_outcome_defined": true,
+  "valid_responses": 75,
+  "attempts": 85,
+  "provider_usage_known_attempts": 75,
+  "provider_usage_unknown_attempts": 10,
+  "known_provider_token_totals": {
+    "input": 855647,
+    "output": 96717,
+    "cached_input": 252928,
+    "uncached_input": 569542
+  },
+  "known_usage_missing_fields": {
+    "input": 0,
+    "output": 0,
+    "cached_input": 3,
+    "uncached_input": 3
+  },
+  "prompt_tokens_with_unknown_cache_partition": 33177,
+  "successful_response_token_totals": {
+    "input": 855647,
+    "output": 96717,
+    "cached_input": 252928,
+    "uncached_input": 569542
+  },
+  "all_attempt_estimated_text_tokens": 735654,
+  "all_attempt_wire_bytes": 31508251,
+  "all_attempt_image_blocks": 115,
+  "all_attempt_snapshot_markers": 85,
+  "phase_model_usage": {
+    "recall+decompose": {
+      "attempts_with_usage": 1,
+      "input": 6373,
+      "output": 1368
+    },
+    "recall": {
+      "attempts_with_usage": 5,
+      "input": 51751,
+      "output": 1950
+    },
+    "decompose": {
+      "attempts_with_usage": 4,
+      "input": 36780,
+      "output": 3658
+    },
+    "bind_target": {
+      "attempts_with_usage": 4,
+      "input": 49058,
+      "output": 8033
+    },
+    "Desktop_Action": {
+      "attempts_with_usage": 34,
+      "input": 383587,
+      "output": 29049
+    },
+    "Zoom_In_Tool": {
+      "attempts_with_usage": 14,
+      "input": 171868,
+      "output": 14316
+    },
+    "answer_or_reasoning_only": {
+      "attempts_with_usage": 8,
+      "input": 97281,
+      "output": 32768
+    },
+    "recall+Desktop_Action": {
+      "attempts_with_usage": 1,
+      "input": 11979,
+      "output": 259
+    },
+    "focus": {
+      "attempts_with_usage": 2,
+      "input": 25174,
+      "output": 1168
+    },
+    "inspect": {
+      "attempts_with_usage": 1,
+      "input": 11700,
+      "output": 115
+    },
+    "Zoom_In_Tool+Zoom_In_Tool": {
+      "attempts_with_usage": 1,
+      "input": 10096,
+      "output": 4033
+    }
+  },
+  "curves": [
+    {
+      "turn": 1,
+      "valid_response": true,
+      "provider_input": 6373,
+      "provider_output": 1368,
+      "cached_input": null,
+      "uncached_input": null,
+      "estimated_text_tokens": 3671,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 289108,
+      "attempts": 1,
+      "phase": "recall+decompose",
+      "recent_groups": 0,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 3,
+      "actual_history_groups": 0
+    },
+    {
+      "turn": 2,
+      "valid_response": true,
+      "provider_input": 7955,
+      "provider_output": 111,
+      "cached_input": 3072,
+      "uncached_input": 4883,
+      "estimated_text_tokens": 5229,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 295494,
+      "attempts": 1,
+      "phase": "recall",
+      "recent_groups": 1,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 6,
+      "actual_history_groups": 1
+    },
+    {
+      "turn": 3,
+      "valid_response": true,
+      "provider_input": 8468,
+      "provider_output": 905,
+      "cached_input": 3072,
+      "uncached_input": 5396,
+      "estimated_text_tokens": 5744,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 297310,
+      "attempts": 1,
+      "phase": "decompose",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 9,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 4,
+      "valid_response": true,
+      "provider_input": 7959,
+      "provider_output": 958,
+      "cached_input": 3072,
+      "uncached_input": 4887,
+      "estimated_text_tokens": 5293,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 295482,
+      "attempts": 2,
+      "phase": "decompose",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 8,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 5,
+      "valid_response": true,
+      "provider_input": 10671,
+      "provider_output": 826,
+      "cached_input": 3072,
+      "uncached_input": 7599,
+      "estimated_text_tokens": 8178,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 308226,
+      "attempts": 1,
+      "phase": "bind_target",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 8,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 6,
+      "valid_response": true,
+      "provider_input": 10624,
+      "provider_output": 3246,
+      "cached_input": 3072,
+      "uncached_input": 7552,
+      "estimated_text_tokens": 8031,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 307445,
+      "attempts": 1,
+      "phase": "bind_target",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 8,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 7,
+      "valid_response": true,
+      "provider_input": 12932,
+      "provider_output": 2668,
+      "cached_input": 3072,
+      "uncached_input": 9860,
+      "estimated_text_tokens": 10296,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 314452,
+      "attempts": 1,
+      "phase": "bind_target",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 7,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 8,
+      "valid_response": true,
+      "provider_input": 14831,
+      "provider_output": 1293,
+      "cached_input": 3072,
+      "uncached_input": 11759,
+      "estimated_text_tokens": 12195,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 319485,
+      "attempts": 1,
+      "phase": "bind_target",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 7,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 9,
+      "valid_response": true,
+      "provider_input": 13768,
+      "provider_output": 468,
+      "cached_input": 3072,
+      "uncached_input": 10696,
+      "estimated_text_tokens": 11115,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 316055,
+      "attempts": 1,
+      "phase": "Desktop_Action",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 8,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 10,
+      "valid_response": true,
+      "provider_input": 11598,
+      "provider_output": 279,
+      "cached_input": 3072,
+      "uncached_input": 8526,
+      "estimated_text_tokens": 9047,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 310455,
+      "attempts": 1,
+      "phase": "recall",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 8,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 11,
+      "valid_response": true,
+      "provider_input": 12632,
+      "provider_output": 209,
+      "cached_input": 3072,
+      "uncached_input": 9560,
+      "estimated_text_tokens": 9660,
+      "image_count": 2,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 398833,
+      "attempts": 1,
+      "phase": "Desktop_Action",
+      "recent_groups": 2,
+      "recall_items": [
+        {
+          "source_message_index": 36,
+          "image_sha256": "7a1732e35aa6e7357fbb90c352de739669644d97bbd648c3935538faab262364"
+        }
+      ],
+      "budget_satisfied": true,
+      "message_count": 8,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 12,
+      "valid_response": true,
+      "provider_input": 12400,
+      "provider_output": 243,
+      "cached_input": 3072,
+      "uncached_input": 9328,
+      "estimated_text_tokens": 9416,
+      "image_count": 2,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 449125,
+      "attempts": 1,
+      "phase": "Desktop_Action",
+      "recent_groups": 2,
+      "recall_items": [
+        {
+          "source_message_index": 36,
+          "image_sha256": "7a1732e35aa6e7357fbb90c352de739669644d97bbd648c3935538faab262364"
+        }
+      ],
+      "budget_satisfied": true,
+      "message_count": 9,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 13,
+      "valid_response": true,
+      "provider_input": 9841,
+      "provider_output": 3205,
+      "cached_input": 3072,
+      "uncached_input": 6769,
+      "estimated_text_tokens": 7325,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 355659,
+      "attempts": 1,
+      "phase": "Zoom_In_Tool",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 9,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 14,
+      "valid_response": true,
+      "provider_input": 12869,
+      "provider_output": 111,
+      "cached_input": 3072,
+      "uncached_input": 9797,
+      "estimated_text_tokens": 10433,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 364679,
+      "attempts": 1,
+      "phase": "Zoom_In_Tool",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 8,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 15,
+      "valid_response": true,
+      "provider_input": 12971,
+      "provider_output": 2392,
+      "cached_input": 3072,
+      "uncached_input": 9899,
+      "estimated_text_tokens": 10303,
+      "image_count": 2,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 410377,
+      "attempts": 1,
+      "phase": "Zoom_In_Tool",
+      "recent_groups": 2,
+      "recall_items": [
+        {
+          "source_message_index": 51,
+          "image_sha256": "a50e33fb682b2bd7a9504498f5481e8038dbde310a267963479dde414c4db3d4"
+        }
+      ],
+      "budget_satisfied": true,
+      "message_count": 8,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 16,
+      "valid_response": true,
+      "provider_input": 12434,
+      "provider_output": 4096,
+      "cached_input": 3072,
+      "uncached_input": 9362,
+      "estimated_text_tokens": 9518,
+      "image_count": 3,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 481954,
+      "attempts": 1,
+      "phase": "answer_or_reasoning_only",
+      "recent_groups": 2,
+      "recall_items": [
+        {
+          "source_message_index": 51,
+          "image_sha256": "a50e33fb682b2bd7a9504498f5481e8038dbde310a267963479dde414c4db3d4"
+        },
+        {
+          "source_message_index": 55,
+          "image_sha256": "1f33e93ff6c6ab20808d0eddf06864d6ef1d9a380e1ab71f596ac19e5f4a9eaa"
+        }
+      ],
+      "budget_satisfied": true,
+      "message_count": 9,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 17,
+      "valid_response": true,
+      "provider_input": 12043,
+      "provider_output": 4096,
+      "cached_input": 3072,
+      "uncached_input": 8971,
+      "estimated_text_tokens": 9336,
+      "image_count": 2,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 434997,
+      "attempts": 1,
+      "phase": "answer_or_reasoning_only",
+      "recent_groups": 2,
+      "recall_items": [
+        {
+          "source_message_index": 55,
+          "image_sha256": "1f33e93ff6c6ab20808d0eddf06864d6ef1d9a380e1ab71f596ac19e5f4a9eaa"
+        }
+      ],
+      "budget_satisfied": true,
+      "message_count": 7,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 18,
+      "valid_response": true,
+      "provider_input": 9352,
+      "provider_output": 312,
+      "cached_input": 9216,
+      "uncached_input": 136,
+      "estimated_text_tokens": 6792,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 353747,
+      "attempts": 1,
+      "phase": "recall",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 5,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 19,
+      "valid_response": true,
+      "provider_input": 10616,
+      "provider_output": 342,
+      "cached_input": 3072,
+      "uncached_input": 7544,
+      "estimated_text_tokens": 8075,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 358128,
+      "attempts": 1,
+      "phase": "Desktop_Action",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 7,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 20,
+      "valid_response": true,
+      "provider_input": 13705,
+      "provider_output": 1784,
+      "cached_input": 3072,
+      "uncached_input": 10633,
+      "estimated_text_tokens": 8516,
+      "image_count": 2,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 690001,
+      "attempts": 1,
+      "phase": "Zoom_In_Tool",
+      "recent_groups": 2,
+      "recall_items": [
+        {
+          "source_message_index": 61,
+          "image_sha256": "60238730e1c06f9d445c494521724585bdc5bcc43edd6a5289e8ab393684c9db"
+        }
+      ],
+      "budget_satisfied": true,
+      "message_count": 9,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 21,
+      "valid_response": true,
+      "provider_input": 12505,
+      "provider_output": 1713,
+      "cached_input": 3072,
+      "uncached_input": 9433,
+      "estimated_text_tokens": 9093,
+      "image_count": 2,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 606197,
+      "attempts": 1,
+      "phase": "Desktop_Action",
+      "recent_groups": 2,
+      "recall_items": [
+        {
+          "source_message_index": 69,
+          "image_sha256": "2e32ba52811f8cf69d587ad6e1cfdfb827788b27b010ed989e6541ac404042de"
+        }
+      ],
+      "budget_satisfied": true,
+      "message_count": 9,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 22,
+      "valid_response": true,
+      "provider_input": 13901,
+      "provider_output": 354,
+      "cached_input": 3072,
+      "uncached_input": 10829,
+      "estimated_text_tokens": 10539,
+      "image_count": 2,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 609776,
+      "attempts": 1,
+      "phase": "Desktop_Action",
+      "recent_groups": 2,
+      "recall_items": [
+        {
+          "source_message_index": 69,
+          "image_sha256": "2e32ba52811f8cf69d587ad6e1cfdfb827788b27b010ed989e6541ac404042de"
+        }
+      ],
+      "budget_satisfied": true,
+      "message_count": 8,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 23,
+      "valid_response": true,
+      "provider_input": 11536,
+      "provider_output": 194,
+      "cached_input": 3072,
+      "uncached_input": 8464,
+      "estimated_text_tokens": 9114,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 361092,
+      "attempts": 1,
+      "phase": "Desktop_Action",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 8,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 24,
+      "valid_response": true,
+      "provider_input": 10037,
+      "provider_output": 124,
+      "cached_input": 3072,
+      "uncached_input": 6965,
+      "estimated_text_tokens": 7554,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 363459,
+      "attempts": 1,
+      "phase": "Desktop_Action",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 9,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 25,
+      "valid_response": true,
+      "provider_input": 9807,
+      "provider_output": 3106,
+      "cached_input": 3072,
+      "uncached_input": 6735,
+      "estimated_text_tokens": 7287,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 318148,
+      "attempts": 1,
+      "phase": "Desktop_Action",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 9,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 26,
+      "valid_response": true,
+      "provider_input": 12719,
+      "provider_output": 3293,
+      "cached_input": 3072,
+      "uncached_input": 9647,
+      "estimated_text_tokens": 10279,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 328187,
+      "attempts": 1,
+      "phase": "Desktop_Action",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 9,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 27,
+      "valid_response": true,
+      "provider_input": 15888,
+      "provider_output": 2322,
+      "cached_input": 3072,
+      "uncached_input": 12816,
+      "estimated_text_tokens": 13545,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 343910,
+      "attempts": 1,
+      "phase": "Desktop_Action",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 9,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 28,
+      "valid_response": true,
+      "provider_input": 15104,
+      "provider_output": 694,
+      "cached_input": null,
+      "uncached_input": null,
+      "estimated_text_tokens": 12770,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 342158,
+      "attempts": 1,
+      "phase": "Zoom_In_Tool",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 9,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 29,
+      "valid_response": true,
+      "provider_input": 12931,
+      "provider_output": 676,
+      "cached_input": 3072,
+      "uncached_input": 9859,
+      "estimated_text_tokens": 10099,
+      "image_count": 2,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 372581,
+      "attempts": 1,
+      "phase": "Desktop_Action",
+      "recent_groups": 2,
+      "recall_items": [
+        {
+          "source_message_index": 100,
+          "image_sha256": "b2a64e7a4a2f2d91c2382ce6963e041dfa28eef9df042509903d9b23b65a603e"
+        }
+      ],
+      "budget_satisfied": true,
+      "message_count": 9,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 30,
+      "valid_response": true,
+      "provider_input": 11285,
+      "provider_output": 473,
+      "cached_input": 3072,
+      "uncached_input": 8213,
+      "estimated_text_tokens": 8375,
+      "image_count": 2,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 361512,
+      "attempts": 1,
+      "phase": "Zoom_In_Tool",
+      "recent_groups": 2,
+      "recall_items": [
+        {
+          "source_message_index": 100,
+          "image_sha256": "b2a64e7a4a2f2d91c2382ce6963e041dfa28eef9df042509903d9b23b65a603e"
+        }
+      ],
+      "budget_satisfied": true,
+      "message_count": 9,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 31,
+      "valid_response": true,
+      "provider_input": 10747,
+      "provider_output": 550,
+      "cached_input": 10240,
+      "uncached_input": 507,
+      "estimated_text_tokens": 8139,
+      "image_count": 2,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 334402,
+      "attempts": 2,
+      "phase": "Zoom_In_Tool",
+      "recent_groups": 2,
+      "recall_items": [
+        {
+          "source_message_index": 108,
+          "image_sha256": "276a61708bca15b3bbfad69c26b37ae24d87d883378dea2ed68760bcd7c837a0"
+        }
+      ],
+      "budget_satisfied": true,
+      "message_count": 9,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 32,
+      "valid_response": true,
+      "provider_input": 10702,
+      "provider_output": 591,
+      "cached_input": 3072,
+      "uncached_input": 7630,
+      "estimated_text_tokens": 8019,
+      "image_count": 3,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 343537,
+      "attempts": 1,
+      "phase": "Zoom_In_Tool",
+      "recent_groups": 2,
+      "recall_items": [
+        {
+          "source_message_index": 108,
+          "image_sha256": "276a61708bca15b3bbfad69c26b37ae24d87d883378dea2ed68760bcd7c837a0"
+        },
+        {
+          "source_message_index": 112,
+          "image_sha256": "91296505cbf6cd0423546256d1c03685937ba7d09a8de53364d6bd3fba2a0a79"
+        }
+      ],
+      "budget_satisfied": true,
+      "message_count": 9,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 33,
+      "valid_response": true,
+      "provider_input": 10787,
+      "provider_output": 327,
+      "cached_input": 3072,
+      "uncached_input": 7715,
+      "estimated_text_tokens": 8146,
+      "image_count": 3,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 341635,
+      "attempts": 1,
+      "phase": "Desktop_Action",
+      "recent_groups": 2,
+      "recall_items": [
+        {
+          "source_message_index": 112,
+          "image_sha256": "91296505cbf6cd0423546256d1c03685937ba7d09a8de53364d6bd3fba2a0a79"
+        },
+        {
+          "source_message_index": 116,
+          "image_sha256": "edc00f06aaa8f262f7739d3bb9606d89ffe88da27b6108cc0012270de826e2ca"
+        }
+      ],
+      "budget_satisfied": true,
+      "message_count": 9,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 34,
+      "valid_response": true,
+      "provider_input": 10483,
+      "provider_output": 611,
+      "cached_input": 3072,
+      "uncached_input": 7411,
+      "estimated_text_tokens": 7905,
+      "image_count": 2,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 331739,
+      "attempts": 1,
+      "phase": "Desktop_Action",
+      "recent_groups": 2,
+      "recall_items": [
+        {
+          "source_message_index": 116,
+          "image_sha256": "edc00f06aaa8f262f7739d3bb9606d89ffe88da27b6108cc0012270de826e2ca"
+        }
+      ],
+      "budget_satisfied": true,
+      "message_count": 9,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 35,
+      "valid_response": true,
+      "provider_input": 10427,
+      "provider_output": 157,
+      "cached_input": 3072,
+      "uncached_input": 7355,
+      "estimated_text_tokens": 7924,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 402317,
+      "attempts": 1,
+      "phase": "Desktop_Action",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 9,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 36,
+      "valid_response": true,
+      "provider_input": 10257,
+      "provider_output": 200,
+      "cached_input": 3072,
+      "uncached_input": 7185,
+      "estimated_text_tokens": 7755,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 372575,
+      "attempts": 1,
+      "phase": "Desktop_Action",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 9,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 37,
+      "valid_response": true,
+      "provider_input": 9871,
+      "provider_output": 244,
+      "cached_input": 3072,
+      "uncached_input": 6799,
+      "estimated_text_tokens": 7356,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 370780,
+      "attempts": 1,
+      "phase": "Desktop_Action",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 8,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 38,
+      "valid_response": true,
+      "provider_input": 9958,
+      "provider_output": 122,
+      "cached_input": 3072,
+      "uncached_input": 6886,
+      "estimated_text_tokens": 7449,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 321558,
+      "attempts": 1,
+      "phase": "Desktop_Action",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 8,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 39,
+      "valid_response": true,
+      "provider_input": 9900,
+      "provider_output": 2389,
+      "cached_input": 3072,
+      "uncached_input": 6828,
+      "estimated_text_tokens": 7385,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 320478,
+      "attempts": 1,
+      "phase": "Desktop_Action",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 9,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 40,
+      "valid_response": true,
+      "provider_input": 12045,
+      "provider_output": 551,
+      "cached_input": 3072,
+      "uncached_input": 8973,
+      "estimated_text_tokens": 9643,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 348479,
+      "attempts": 1,
+      "phase": "Desktop_Action",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 9,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 41,
+      "valid_response": true,
+      "provider_input": 12474,
+      "provider_output": 273,
+      "cached_input": 3072,
+      "uncached_input": 9402,
+      "estimated_text_tokens": 10089,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 368635,
+      "attempts": 1,
+      "phase": "Desktop_Action",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 9,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 42,
+      "valid_response": true,
+      "provider_input": 10358,
+      "provider_output": 326,
+      "cached_input": 3072,
+      "uncached_input": 7286,
+      "estimated_text_tokens": 7860,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 393766,
+      "attempts": 2,
+      "phase": "Desktop_Action",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 9,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 43,
+      "valid_response": true,
+      "provider_input": 10158,
+      "provider_output": 368,
+      "cached_input": 3072,
+      "uncached_input": 7086,
+      "estimated_text_tokens": 7653,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 393014,
+      "attempts": 1,
+      "phase": "Desktop_Action",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 8,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 44,
+      "valid_response": true,
+      "provider_input": 10253,
+      "provider_output": 139,
+      "cached_input": 3072,
+      "uncached_input": 7181,
+      "estimated_text_tokens": 7749,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 342226,
+      "attempts": 1,
+      "phase": "Desktop_Action",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 8,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 45,
+      "valid_response": true,
+      "provider_input": 10086,
+      "provider_output": 4028,
+      "cached_input": 3072,
+      "uncached_input": 7014,
+      "estimated_text_tokens": 7578,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 341679,
+      "attempts": 1,
+      "phase": "Desktop_Action",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 9,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 46,
+      "valid_response": true,
+      "provider_input": 13746,
+      "provider_output": 4096,
+      "cached_input": 3072,
+      "uncached_input": 10674,
+      "estimated_text_tokens": 11289,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 354969,
+      "attempts": 1,
+      "phase": "answer_or_reasoning_only",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 9,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 47,
+      "valid_response": true,
+      "provider_input": 13561,
+      "provider_output": 105,
+      "cached_input": 3072,
+      "uncached_input": 10489,
+      "estimated_text_tokens": 11081,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 354128,
+      "attempts": 1,
+      "phase": "Desktop_Action",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 7,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 48,
+      "valid_response": true,
+      "provider_input": 9638,
+      "provider_output": 4096,
+      "cached_input": 3072,
+      "uncached_input": 6566,
+      "estimated_text_tokens": 7099,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 341320,
+      "attempts": 1,
+      "phase": "answer_or_reasoning_only",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 7,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 49,
+      "valid_response": true,
+      "provider_input": 9638,
+      "provider_output": 102,
+      "cached_input": 9216,
+      "uncached_input": 422,
+      "estimated_text_tokens": 7099,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 341320,
+      "attempts": 1,
+      "phase": "Desktop_Action",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 7,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 50,
+      "valid_response": true,
+      "provider_input": 9635,
+      "provider_output": 136,
+      "cached_input": 3072,
+      "uncached_input": 6563,
+      "estimated_text_tokens": 7095,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 341546,
+      "attempts": 1,
+      "phase": "Desktop_Action",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 7,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 51,
+      "valid_response": true,
+      "provider_input": 9817,
+      "provider_output": 2264,
+      "cached_input": 3072,
+      "uncached_input": 6745,
+      "estimated_text_tokens": 7296,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 340777,
+      "attempts": 1,
+      "phase": "Desktop_Action",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 9,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 52,
+      "valid_response": true,
+      "provider_input": 11979,
+      "provider_output": 259,
+      "cached_input": 3072,
+      "uncached_input": 8907,
+      "estimated_text_tokens": 9551,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 349766,
+      "attempts": 1,
+      "phase": "recall+Desktop_Action",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 9,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 53,
+      "valid_response": true,
+      "provider_input": 12149,
+      "provider_output": 4096,
+      "cached_input": 3072,
+      "uncached_input": 9077,
+      "estimated_text_tokens": 9709,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 350410,
+      "attempts": 1,
+      "phase": "answer_or_reasoning_only",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 9,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 54,
+      "valid_response": true,
+      "provider_input": 9839,
+      "provider_output": 824,
+      "cached_input": 9216,
+      "uncached_input": 623,
+      "estimated_text_tokens": 7289,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 340605,
+      "attempts": 1,
+      "phase": "recall",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 7,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 55,
+      "valid_response": true,
+      "provider_input": 12997,
+      "provider_output": 127,
+      "cached_input": 3072,
+      "uncached_input": 9925,
+      "estimated_text_tokens": 8771,
+      "image_count": 2,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 489440,
+      "attempts": 1,
+      "phase": "focus",
+      "recent_groups": 2,
+      "recall_items": [
+        {
+          "source_message_index": 193,
+          "image_sha256": "26658c90ba1a2d92a79cccb808fe613c0b8a5d871e94b8f5254d330b2bf441b5"
+        }
+      ],
+      "budget_satisfied": true,
+      "message_count": 7,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 56,
+      "valid_response": true,
+      "provider_input": 13197,
+      "provider_output": 4096,
+      "cached_input": 3072,
+      "uncached_input": 10125,
+      "estimated_text_tokens": 8985,
+      "image_count": 2,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 490280,
+      "attempts": 1,
+      "phase": "answer_or_reasoning_only",
+      "recent_groups": 2,
+      "recall_items": [
+        {
+          "source_message_index": 193,
+          "image_sha256": "26658c90ba1a2d92a79cccb808fe613c0b8a5d871e94b8f5254d330b2bf441b5"
+        }
+      ],
+      "budget_satisfied": true,
+      "message_count": 9,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 57,
+      "valid_response": true,
+      "provider_input": 9687,
+      "provider_output": 182,
+      "cached_input": 3072,
+      "uncached_input": 6615,
+      "estimated_text_tokens": 7144,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 339978,
+      "attempts": 1,
+      "phase": "Desktop_Action",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 7,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 58,
+      "valid_response": true,
+      "provider_input": 9715,
+      "provider_output": 4096,
+      "cached_input": 3072,
+      "uncached_input": 6643,
+      "estimated_text_tokens": 7170,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 340156,
+      "attempts": 1,
+      "phase": "answer_or_reasoning_only",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 7,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 59,
+      "valid_response": true,
+      "provider_input": 9715,
+      "provider_output": 855,
+      "cached_input": 9216,
+      "uncached_input": 499,
+      "estimated_text_tokens": 7170,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 340156,
+      "attempts": 2,
+      "phase": "decompose",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 7,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 60,
+      "valid_response": true,
+      "provider_input": 10638,
+      "provider_output": 940,
+      "cached_input": 3072,
+      "uncached_input": 7566,
+      "estimated_text_tokens": 8034,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 344010,
+      "attempts": 2,
+      "phase": "decompose",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 6,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 61,
+      "valid_response": true,
+      "provider_input": 11700,
+      "provider_output": 115,
+      "cached_input": null,
+      "uncached_input": null,
+      "estimated_text_tokens": 9149,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 348636,
+      "attempts": 6,
+      "phase": "inspect",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 7,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 62,
+      "valid_response": true,
+      "provider_input": 12177,
+      "provider_output": 1041,
+      "cached_input": 3072,
+      "uncached_input": 9105,
+      "estimated_text_tokens": 9754,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 350335,
+      "attempts": 1,
+      "phase": "focus",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 8,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 63,
+      "valid_response": true,
+      "provider_input": 12300,
+      "provider_output": 145,
+      "cached_input": 3072,
+      "uncached_input": 9228,
+      "estimated_text_tokens": 9855,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 349199,
+      "attempts": 1,
+      "phase": "Zoom_In_Tool",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 9,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 64,
+      "valid_response": true,
+      "provider_input": 10989,
+      "provider_output": 110,
+      "cached_input": 3072,
+      "uncached_input": 7917,
+      "estimated_text_tokens": 8457,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 343930,
+      "attempts": 1,
+      "phase": "Zoom_In_Tool",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 8,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 65,
+      "valid_response": true,
+      "provider_input": 10625,
+      "provider_output": 2163,
+      "cached_input": 3072,
+      "uncached_input": 7553,
+      "estimated_text_tokens": 7501,
+      "image_count": 2,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 493022,
+      "attempts": 1,
+      "phase": "Zoom_In_Tool",
+      "recent_groups": 2,
+      "recall_items": [
+        {
+          "source_message_index": 224,
+          "image_sha256": "d841c756ad666d892a2e121a4e0d2a2e7a8bb0ae6154ce64daf25c5affef5bce"
+        }
+      ],
+      "budget_satisfied": true,
+      "message_count": 8,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 66,
+      "valid_response": true,
+      "provider_input": 12883,
+      "provider_output": 1438,
+      "cached_input": 3072,
+      "uncached_input": 9811,
+      "estimated_text_tokens": 9612,
+      "image_count": 3,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 549488,
+      "attempts": 1,
+      "phase": "Zoom_In_Tool",
+      "recent_groups": 2,
+      "recall_items": [
+        {
+          "source_message_index": 224,
+          "image_sha256": "d841c756ad666d892a2e121a4e0d2a2e7a8bb0ae6154ce64daf25c5affef5bce"
+        },
+        {
+          "source_message_index": 228,
+          "image_sha256": "f8da18d59a3c9e9aa1fb58f38f40ba2dab4aba11ab8e53e0638dce701e3d72e2"
+        }
+      ],
+      "budget_satisfied": true,
+      "message_count": 9,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 67,
+      "valid_response": true,
+      "provider_input": 13786,
+      "provider_output": 552,
+      "cached_input": 3072,
+      "uncached_input": 10714,
+      "estimated_text_tokens": 10942,
+      "image_count": 3,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 437398,
+      "attempts": 1,
+      "phase": "Zoom_In_Tool",
+      "recent_groups": 2,
+      "recall_items": [
+        {
+          "source_message_index": 228,
+          "image_sha256": "f8da18d59a3c9e9aa1fb58f38f40ba2dab4aba11ab8e53e0638dce701e3d72e2"
+        },
+        {
+          "source_message_index": 232,
+          "image_sha256": "ef2e622aec385657676155ea2fa1cd9866707bb9658000624e035b9591b1e2db"
+        }
+      ],
+      "budget_satisfied": true,
+      "message_count": 9,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 68,
+      "valid_response": true,
+      "provider_input": 12087,
+      "provider_output": 103,
+      "cached_input": 3072,
+      "uncached_input": 9015,
+      "estimated_text_tokens": 9310,
+      "image_count": 3,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 403365,
+      "attempts": 1,
+      "phase": "Desktop_Action",
+      "recent_groups": 2,
+      "recall_items": [
+        {
+          "source_message_index": 232,
+          "image_sha256": "ef2e622aec385657676155ea2fa1cd9866707bb9658000624e035b9591b1e2db"
+        },
+        {
+          "source_message_index": 236,
+          "image_sha256": "2cab3d8f25c138a2d35e76d7fe22352d7e24df70a49b0e762a8c0e7fc2352cc9"
+        }
+      ],
+      "budget_satisfied": true,
+      "message_count": 9,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 69,
+      "valid_response": true,
+      "provider_input": 10583,
+      "provider_output": 194,
+      "cached_input": 3072,
+      "uncached_input": 7511,
+      "estimated_text_tokens": 7958,
+      "image_count": 2,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 370185,
+      "attempts": 1,
+      "phase": "Desktop_Action",
+      "recent_groups": 2,
+      "recall_items": [
+        {
+          "source_message_index": 236,
+          "image_sha256": "2cab3d8f25c138a2d35e76d7fe22352d7e24df70a49b0e762a8c0e7fc2352cc9"
+        }
+      ],
+      "budget_satisfied": true,
+      "message_count": 9,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 70,
+      "valid_response": true,
+      "provider_input": 10096,
+      "provider_output": 4033,
+      "cached_input": 3072,
+      "uncached_input": 7024,
+      "estimated_text_tokens": 7579,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 348347,
+      "attempts": 1,
+      "phase": "Zoom_In_Tool+Zoom_In_Tool",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 9,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 71,
+      "valid_response": true,
+      "provider_input": 14061,
+      "provider_output": 108,
+      "cached_input": 3072,
+      "uncached_input": 10989,
+      "estimated_text_tokens": 11573,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 361837,
+      "attempts": 1,
+      "phase": "Zoom_In_Tool",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 9,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 72,
+      "valid_response": true,
+      "provider_input": 14359,
+      "provider_output": 4096,
+      "cached_input": 3072,
+      "uncached_input": 11287,
+      "estimated_text_tokens": 11497,
+      "image_count": 2,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 427248,
+      "attempts": 1,
+      "phase": "answer_or_reasoning_only",
+      "recent_groups": 2,
+      "recall_items": [
+        {
+          "source_message_index": 252,
+          "image_sha256": "24809efff42ebc191b217fbe4ac86b7b587482ff4b92a3265dfaaac0bd92b1eb"
+        }
+      ],
+      "budget_satisfied": true,
+      "message_count": 9,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 73,
+      "valid_response": true,
+      "provider_input": 10245,
+      "provider_output": 2784,
+      "cached_input": 3072,
+      "uncached_input": 7173,
+      "estimated_text_tokens": 7339,
+      "image_count": 2,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 413159,
+      "attempts": 1,
+      "phase": "Desktop_Action",
+      "recent_groups": 2,
+      "recall_items": [
+        {
+          "source_message_index": 252,
+          "image_sha256": "24809efff42ebc191b217fbe4ac86b7b587482ff4b92a3265dfaaac0bd92b1eb"
+        }
+      ],
+      "budget_satisfied": true,
+      "message_count": 7,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 74,
+      "valid_response": true,
+      "provider_input": 12537,
+      "provider_output": 400,
+      "cached_input": 3072,
+      "uncached_input": 9465,
+      "estimated_text_tokens": 10063,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 365199,
+      "attempts": 1,
+      "phase": "Desktop_Action",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 7,
+      "actual_history_groups": 2
+    },
+    {
+      "turn": 75,
+      "valid_response": true,
+      "provider_input": 13007,
+      "provider_output": 424,
+      "cached_input": 3072,
+      "uncached_input": 9935,
+      "estimated_text_tokens": 10564,
+      "image_count": 1,
+      "duplicate_images": 0,
+      "snapshot_count": 1,
+      "unique_snapshots": 1,
+      "wire_bytes": 352194,
+      "attempts": 1,
+      "phase": "recall",
+      "recent_groups": 2,
+      "recall_items": [],
+      "budget_satisfied": true,
+      "message_count": 10,
+      "actual_history_groups": 2
+    }
+  ],
+  "failed_or_invalid_attempts": [
+    {
+      "event": "api_attempt",
+      "request": 4,
+      "attempt": 1,
+      "started_at_epoch": 1793220556.8216782,
+      "provider_usage": null,
+      "usage_known": false,
+      "sent_to_provider": true,
+      "wire_sha256": "e1382d1f88df39e67b06a1520d959feba0c5bd005086485daa9b3d09bd8febdd",
+      "payload_manifest": "payload-e1382d1f88df39e67b06a1520d959feba0c5bd005086485daa9b3d09bd8febdd.json.gz",
+      "payload_prepare_audit_seconds": 0.02451377920806408,
+      "http_wire_seconds": 0.16290490701794624,
+      "status_code": 503,
+      "rate_headers": {
+        "date": "Wed, 28 Oct 2026 20:49:17 GMT"
+      },
+      "redirect_count": 0,
+      "response_body_sha256": "219707c67eb9bc2f3ed9a10b6b5464d133ac08b29eb78ddf7195c5b47ac52351",
+      "error_type": "HTTPStatusError",
+      "error": "Model request failed: 503 deployment unreachable",
+      "seconds": 0.1876
+    },
+    {
+      "event": "api_attempt",
+      "request": 31,
+      "attempt": 1,
+      "started_at_epoch": 1793222553.3398967,
+      "provider_usage": null,
+      "usage_known": false,
+      "sent_to_provider": true,
+      "wire_sha256": "037116f0f6f1e7596f16cdc1cedd3346986863bcd15bed2854752441eaadcbe0",
+      "payload_manifest": "payload-037116f0f6f1e7596f16cdc1cedd3346986863bcd15bed2854752441eaadcbe0.json.gz",
+      "payload_prepare_audit_seconds": 0.03721036575734615,
+      "error_type": "ChunkedEncodingError",
+      "error": "Response ended prematurely",
+      "seconds": 92.3183
+    },
+    {
+      "event": "api_attempt",
+      "request": 42,
+      "attempt": 1,
+      "started_at_epoch": 1793223337.875186,
+      "provider_usage": null,
+      "usage_known": false,
+      "sent_to_provider": true,
+      "wire_sha256": "7972ad5dd0837c5e2f2ae2d34d36c043ccb522b8d00121c13044677f82997250",
+      "payload_manifest": "payload-7972ad5dd0837c5e2f2ae2d34d36c043ccb522b8d00121c13044677f82997250.json.gz",
+      "payload_prepare_audit_seconds": 0.0644666887819767,
+      "http_wire_seconds": 0.39108371175825596,
+      "status_code": 429,
+      "rate_headers": {
+        "date": "Wed, 28 Oct 2026 21:35:38 GMT",
+        "retry-after": "1"
+      },
+      "redirect_count": 0,
+      "response_body_sha256": "1933422868c2ef71d70bd205c5ca9936c3fad9fd5d29c74e1c85dba81d863161",
+      "retry_after_seconds": 1.0,
+      "cooldown_seconds": 1.3076680037739414,
+      "error_type": "HTTPStatusError",
+      "error": "Model request failed: 429 rate limit exceeded: project prj_01M4S8JZDDQAAD431JRYSB8G2Y's limit on requests per minute",
+      "seconds": 0.4558
+    },
+    {
+      "event": "api_attempt",
+      "request": 59,
+      "attempt": 1,
+      "started_at_epoch": 1793225027.9214103,
+      "provider_usage": null,
+      "usage_known": false,
+      "sent_to_provider": true,
+      "wire_sha256": "c554579d9283b97b0fe3978f8b31d2c63f37940114d0bda163047c65cdf2d761",
+      "payload_manifest": "payload-c554579d9283b97b0fe3978f8b31d2c63f37940114d0bda163047c65cdf2d761.json.gz",
+      "payload_prepare_audit_seconds": 0.03932606801390648,
+      "http_wire_seconds": 0.41071493923664093,
+      "status_code": 429,
+      "rate_headers": {
+        "date": "Wed, 28 Oct 2026 22:03:48 GMT",
+        "retry-after": "2"
+      },
+      "redirect_count": 0,
+      "response_body_sha256": "1933422868c2ef71d70bd205c5ca9936c3fad9fd5d29c74e1c85dba81d863161",
+      "retry_after_seconds": 2.0,
+      "cooldown_seconds": 2.1231879399705837,
+      "error_type": "HTTPStatusError",
+      "error": "Model request failed: 429 rate limit exceeded: project prj_01M4S8JZDDQAAD431JRYSB8G2Y's limit on requests per minute",
+      "seconds": 0.4503
+    },
+    {
+      "event": "api_attempt",
+      "request": 60,
+      "attempt": 1,
+      "started_at_epoch": 1793225155.6827307,
+      "provider_usage": null,
+      "usage_known": false,
+      "sent_to_provider": true,
+      "wire_sha256": "be768c508f7ae1c8af1861b3e1f6391c6623f87f90ca7a98dbdbaa84194e6532",
+      "payload_manifest": "payload-be768c508f7ae1c8af1861b3e1f6391c6623f87f90ca7a98dbdbaa84194e6532.json.gz",
+      "payload_prepare_audit_seconds": 0.04840999096632004,
+      "http_wire_seconds": 0.1717401035130024,
+      "status_code": 429,
+      "rate_headers": {
+        "date": "Wed, 28 Oct 2026 22:05:55 GMT",
+        "retry-after": "1"
+      },
+      "redirect_count": 0,
+      "response_body_sha256": "1933422868c2ef71d70bd205c5ca9936c3fad9fd5d29c74e1c85dba81d863161",
+      "retry_after_seconds": 1.0,
+      "cooldown_seconds": 1.7614799166522537,
+      "error_type": "HTTPStatusError",
+      "error": "Model request failed: 429 rate limit exceeded: project prj_01M4S8JZDDQAAD431JRYSB8G2Y's limit on requests per minute",
+      "seconds": 0.2203
+    },
+    {
+      "event": "api_attempt",
+      "request": 61,
+      "attempt": 1,
+      "started_at_epoch": 1793225285.7080002,
+      "provider_usage": null,
+      "usage_known": false,
+      "sent_to_provider": true,
+      "wire_sha256": "f7b8ce1d394522450130d638450d9d68033cd476c3dc62f5f1eb215bd7da1370",
+      "payload_manifest": "payload-f7b8ce1d394522450130d638450d9d68033cd476c3dc62f5f1eb215bd7da1370.json.gz",
+      "payload_prepare_audit_seconds": 0.043968016281723976,
+      "http_wire_seconds": 0.1771573144942522,
+      "status_code": 429,
+      "rate_headers": {
+        "date": "Wed, 28 Oct 2026 22:08:05 GMT",
+        "retry-after": "1"
+      },
+      "redirect_count": 0,
+      "response_body_sha256": "1933422868c2ef71d70bd205c5ca9936c3fad9fd5d29c74e1c85dba81d863161",
+      "retry_after_seconds": 1.0,
+      "cooldown_seconds": 1.4837015657604258,
+      "error_type": "HTTPStatusError",
+      "error": "Model request failed: 429 rate limit exceeded: project prj_01M4S8JZDDQAAD431JRYSB8G2Y's limit on requests per minute",
+      "seconds": 0.2213
+    },
+    {
+      "event": "api_attempt",
+      "request": 61,
+      "attempt": 2,
+      "started_at_epoch": 1793225353.1908405,
+      "provider_usage": null,
+      "usage_known": false,
+      "sent_to_provider": true,
+      "wire_sha256": "f7b8ce1d394522450130d638450d9d68033cd476c3dc62f5f1eb215bd7da1370",
+      "payload_manifest": "payload-f7b8ce1d394522450130d638450d9d68033cd476c3dc62f5f1eb215bd7da1370.json.gz",
+      "payload_prepare_audit_seconds": 0.03797454573214054,
+      "http_wire_seconds": 0.15330740809440613,
+      "status_code": 429,
+      "rate_headers": {
+        "date": "Wed, 28 Oct 2026 22:09:13 GMT",
+        "retry-after": "1"
+      },
+      "redirect_count": 0,
+      "response_body_sha256": "1933422868c2ef71d70bd205c5ca9936c3fad9fd5d29c74e1c85dba81d863161",
+      "retry_after_seconds": 1.0,
+      "cooldown_seconds": 1.772873666495334,
+      "error_type": "HTTPStatusError",
+      "error": "Model request failed: 429 rate limit exceeded: project prj_01M4S8JZDDQAAD431JRYSB8G2Y's limit on requests per minute",
+      "seconds": 0.1914
+    },
+    {
+      "event": "api_attempt",
+      "request": 61,
+      "attempt": 3,
+      "started_at_epoch": 1793225484.80733,
+      "provider_usage": null,
+      "usage_known": false,
+      "sent_to_provider": true,
+      "wire_sha256": "f7b8ce1d394522450130d638450d9d68033cd476c3dc62f5f1eb215bd7da1370",
+      "payload_manifest": "payload-f7b8ce1d394522450130d638450d9d68033cd476c3dc62f5f1eb215bd7da1370.json.gz",
+      "payload_prepare_audit_seconds": 0.04060918278992176,
+      "http_wire_seconds": 0.16589941084384918,
+      "status_code": 429,
+      "rate_headers": {
+        "date": "Wed, 28 Oct 2026 22:11:25 GMT",
+        "retry-after": "1"
+      },
+      "redirect_count": 0,
+      "response_body_sha256": "1933422868c2ef71d70bd205c5ca9936c3fad9fd5d29c74e1c85dba81d863161",
+      "retry_after_seconds": 1.0,
+      "cooldown_seconds": 1.3323518455300163,
+      "error_type": "HTTPStatusError",
+      "error": "Model request failed: 429 rate limit exceeded: project prj_01M4S8JZDDQAAD431JRYSB8G2Y's limit on requests per minute",
+      "seconds": 0.2067
+    },
+    {
+      "event": "api_attempt",
+      "request": 61,
+      "attempt": 4,
+      "started_at_epoch": 1793225748.3350136,
+      "provider_usage": null,
+      "usage_known": false,
+      "sent_to_provider": true,
+      "wire_sha256": "f7b8ce1d394522450130d638450d9d68033cd476c3dc62f5f1eb215bd7da1370",
+      "payload_manifest": "payload-f7b8ce1d394522450130d638450d9d68033cd476c3dc62f5f1eb215bd7da1370.json.gz",
+      "payload_prepare_audit_seconds": 0.0377384964376688,
+      "http_wire_seconds": 0.1583656258881092,
+      "status_code": 429,
+      "rate_headers": {
+        "date": "Wed, 28 Oct 2026 22:15:48 GMT",
+        "retry-after": "1"
+      },
+      "redirect_count": 0,
+      "response_body_sha256": "1933422868c2ef71d70bd205c5ca9936c3fad9fd5d29c74e1c85dba81d863161",
+      "retry_after_seconds": 1.0,
+      "cooldown_seconds": 1.6669001564274057,
+      "error_type": "HTTPStatusError",
+      "error": "Model request failed: 429 rate limit exceeded: project prj_01M4S8JZDDQAAD431JRYSB8G2Y's limit on requests per minute",
+      "seconds": 0.1963
+    },
+    {
+      "event": "api_attempt",
+      "request": 61,
+      "attempt": 5,
+      "started_at_epoch": 1793226050.5201674,
+      "provider_usage": null,
+      "usage_known": false,
+      "sent_to_provider": true,
+      "wire_sha256": "f7b8ce1d394522450130d638450d9d68033cd476c3dc62f5f1eb215bd7da1370",
+      "payload_manifest": "payload-f7b8ce1d394522450130d638450d9d68033cd476c3dc62f5f1eb215bd7da1370.json.gz",
+      "payload_prepare_audit_seconds": 0.03767039440572262,
+      "http_wire_seconds": 0.15248433500528336,
+      "status_code": 429,
+      "rate_headers": {
+        "date": "Wed, 28 Oct 2026 22:20:50 GMT",
+        "retry-after": "1"
+      },
+      "redirect_count": 0,
+      "response_body_sha256": "1933422868c2ef71d70bd205c5ca9936c3fad9fd5d29c74e1c85dba81d863161",
+      "retry_after_seconds": 1.0,
+      "cooldown_seconds": 1.9696569356565532,
+      "error_type": "HTTPStatusError",
+      "error": "Model request failed: 429 rate limit exceeded: project prj_01M4S8JZDDQAAD431JRYSB8G2Y's limit on requests per minute",
+      "seconds": 0.1903
+    }
+  ],
+  "error_recovery": [
+    {
+      "request": 4,
+      "attempt": 1,
+      "status": 503,
+      "error_type": "HTTPStatusError",
+      "valid_response_later": true,
+      "same_body_hash_on_retry": true
+    },
+    {
+      "request": 31,
+      "attempt": 1,
+      "status": null,
+      "error_type": "ChunkedEncodingError",
+      "valid_response_later": true,
+      "same_body_hash_on_retry": true
+    },
+    {
+      "request": 42,
+      "attempt": 1,
+      "status": 429,
+      "error_type": "HTTPStatusError",
+      "valid_response_later": true,
+      "same_body_hash_on_retry": true
+    },
+    {
+      "request": 59,
+      "attempt": 1,
+      "status": 429,
+      "error_type": "HTTPStatusError",
+      "valid_response_later": true,
+      "same_body_hash_on_retry": true
+    },
+    {
+      "request": 60,
+      "attempt": 1,
+      "status": 429,
+      "error_type": "HTTPStatusError",
+      "valid_response_later": true,
+      "same_body_hash_on_retry": true
+    },
+    {
+      "request": 61,
+      "attempt": 1,
+      "status": 429,
+      "error_type": "HTTPStatusError",
+      "valid_response_later": true,
+      "same_body_hash_on_retry": true
+    },
+    {
+      "request": 61,
+      "attempt": 2,
+      "status": 429,
+      "error_type": "HTTPStatusError",
+      "valid_response_later": true,
+      "same_body_hash_on_retry": true
+    },
+    {
+      "request": 61,
+      "attempt": 3,
+      "status": 429,
+      "error_type": "HTTPStatusError",
+      "valid_response_later": true,
+      "same_body_hash_on_retry": true
+    },
+    {
+      "request": 61,
+      "attempt": 4,
+      "status": 429,
+      "error_type": "HTTPStatusError",
+      "valid_response_later": true,
+      "same_body_hash_on_retry": true
+    },
+    {
+      "request": 61,
+      "attempt": 5,
+      "status": 429,
+      "error_type": "HTTPStatusError",
+      "valid_response_later": true,
+      "same_body_hash_on_retry": true
+    }
+  ],
+  "reasoning_only_output_limit": 8,
+  "context_compile_wall_seconds_known": 15.67641612328589,
+  "context_compile_missing_durations": 0,
+  "wire_prepare_audit_wall_seconds": 4.177605776116252,
+  "http_wire_seconds_known": 3358.171965131536,
+  "http_wire_missing_durations": 1,
+  "HTTP_and_response_processing_wall_seconds": 3450.468094223884,
+  "pacing_seconds": 3581.2747,
+  "minimum_observed_attempt_start_interval": 59.94240212440491,
+  "memory_calls": 16,
+  "memory_failed_calls": 6,
+  "memory_operations": {
+    "recall": 5,
+    "decompose": 4,
+    "bind_target": 4,
+    "focus": 2,
+    "inspect": 1
+  },
+  "failed_tool_records": [
+    {
+      "record_id": "record_0002",
+      "tool": "Task_Memory",
+      "error_kind": "protocol",
+      "exact_error": "Requirement req_no_touch_irrelevant: quote is absent from the original input. Recall the original text; preserve its exact characters rather than inventing a quote.; correct this operation or inspect missing evidence. Task facts unchanged; no recovery child is required."
+    },
+    {
+      "record_id": "record_0004",
+      "tool": "Task_Memory",
+      "error_kind": "protocol",
+      "exact_error": "Flat anchors cannot identify a view; correct this operation or inspect missing evidence. Task facts unchanged; no recovery child is required."
+    },
+    {
+      "record_id": "record_0005",
+      "tool": "Task_Memory",
+      "error_kind": "protocol",
+      "exact_error": "Flat anchors cannot identify a view; correct this operation or inspect missing evidence. Task facts unchanged; no recovery child is required."
+    },
+    {
+      "record_id": "record_0006",
+      "tool": "Task_Memory",
+      "error_kind": "protocol",
+      "exact_error": "Flat anchors cannot identify a view; correct this operation or inspect missing evidence. Task facts unchanged; no recovery child is required."
+    },
+    {
+      "record_id": "record_0008",
+      "tool": "Desktop_Action",
+      "error_kind": "protocol",
+      "exact_error": "Use recall for missing reference kinds: image, mermaid"
+    },
+    {
+      "record_id": "record_0012",
+      "tool": "Zoom_In_Tool",
+      "error_kind": null,
+      "exact_error": "{\"code\": \"tool_execution_error\", \"message\": \"padding must be at least 50\"}"
+    },
+    {
+      "record_id": "record_0018",
+      "tool": "Desktop_Action",
+      "error_kind": "protocol",
+      "exact_error": "Use only pyautogui calls with literal arguments and time.sleep"
+    },
+    {
+      "record_id": "record_0033",
+      "tool": "Desktop_Action",
+      "error_kind": "protocol",
+      "exact_error": "Use only pyautogui calls with literal arguments and time.sleep"
+    },
+    {
+      "record_id": "record_0039",
+      "tool": "Desktop_Action",
+      "error_kind": "protocol",
+      "exact_error": "Use only pyautogui calls with literal arguments and time.sleep"
+    },
+    {
+      "record_id": "record_0050",
+      "tool": "Task_Memory",
+      "error_kind": "protocol",
+      "exact_error": "nodes.0: Additional properties are not allowed ('claims', 'current_coverage_review', 'detail', 'error_unresolved', 'review_issues', 'status', 'uncovered_requirements', 'verified' were unexpected); correct this operation or inspect missing evidence. Task facts unchanged; no recovery child is required."
+    },
+    {
+      "record_id": "record_0051",
+      "tool": "Task_Memory",
+      "error_kind": "protocol",
+      "exact_error": "Original proposition/scope/mode/view slots are immutable; append a refinement rather than weakening or shrinking them; correct this operation or inspect missing evidence. Task facts unchanged; no recovery child is required."
+    },
+    {
+      "record_id": "record_0054",
+      "tool": "Zoom_In_Tool",
+      "error_kind": null,
+      "exact_error": "{\"code\": \"tool_execution_error\", \"message\": \"padding must be at least 50\"}"
+    }
+  ],
+  "tool_error_counts": {
+    "Task_Memory": 6,
+    "Desktop_Action": 4,
+    "Zoom_In_Tool": 2
+  },
+  "auxiliary_model_requests": 0,
+  "artifact_diagnostics": {
+    "after_inference_only": true,
+    "result_available": true,
+    "reference_available": true,
+    "native_rules": [
+      {
+        "rule": {
+          "type": "sheet_data",
+          "sheet_idx0": 0,
+          "sheet_idx1": "EI0"
+        },
+        "score": 1.0
+      },
+      {
+        "rule": {
+          "type": "row_props",
+          "sheet_idx0": 0,
+          "sheet_idx1": "EI0",
+          "props": [
+            "hidden"
+          ]
+        },
+        "score": 1.0
+      },
+      {
+        "rule": {
+          "type": "sheet_data",
+          "sheet_idx0": "RNSheet2",
+          "sheet_idx1": "ENSheet2"
+        },
+        "score": 1.0
+      },
+      {
+        "rule": {
+          "type": "style",
+          "sheet_idx0": "RNSheet2",
+          "sheet_idx1": "ENSheet2",
+          "props": [
+            "bgcolor"
+          ]
+        },
+        "score": 0.0
+      }
+    ],
+    "cell_value_change_count": 0,
+    "cell_value_changes": [],
+    "hidden_rows": {
+      "Sheet1": [
+        3,
+        6,
+        8,
+        9,
+        12,
+        14,
+        18,
+        19,
+        20,
+        24,
+        27,
+        32,
+        33
+      ],
+      "Sheet2": []
+    },
+    "autofilter": {
+      "Sheet1": null,
+      "Sheet2": null
+    },
+    "direct_solid_fills": {
+      "Sheet1": [],
+      "Sheet2": [
+        {
+          "cell": "C4",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "C5",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "B6",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "B7",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "D8",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "D9",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "C11",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "C12",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "B13",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "B14",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "D15",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "D16",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "C18",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "C19",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "B20",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "B21",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "D22",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "D23",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "C25",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "B26",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "C26",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "B27",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "N28",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "D29",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "D30",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "C32",
+          "rgb": "FFFF0000"
+        },
+        {
+          "cell": "C33",
+          "rgb": "FFFF0000"
+        }
+      ]
+    },
+    "conditional_formats": {
+      "Sheet1": [],
+      "Sheet2": []
+    },
+    "non_background_style_difference_count": 303,
+    "non_background_style_differences": [
+      {
+        "sheet": "Sheet1",
+        "cell": "B1",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C1",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D1",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E1",
+        "properties": [
+          "font",
+          "border",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B2",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C2",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D2",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E2",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B3",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C3",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D3",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E3",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B4",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C4",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D4",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E4",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B5",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C5",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D5",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E5",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B6",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C6",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D6",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E6",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B7",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C7",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D7",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E7",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B8",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C8",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D8",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E8",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B9",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C9",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D9",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E9",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B10",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C10",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D10",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E10",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B11",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C11",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D11",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E11",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B12",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C12",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D12",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E12",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B13",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C13",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D13",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E13",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B14",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C14",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D14",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E14",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B15",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C15",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D15",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E15",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B16",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C16",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D16",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E16",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B17",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C17",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D17",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E17",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B18",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C18",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D18",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E18",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B19",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C19",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D19",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E19",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B20",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C20",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D20",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E20",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B21",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C21",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D21",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E21",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B22",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C22",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D22",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E22",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B23",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C23",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D23",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E23",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B24",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C24",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D24",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E24",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B25",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C25",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D25",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E25",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B26",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C26",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D26",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E26",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B27",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C27",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D27",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E27",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B28",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C28",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D28",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E28",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B29",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C29",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D29",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E29",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B30",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C30",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D30",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E30",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B31",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C31",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D31",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E31",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B32",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C32",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D32",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E32",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B33",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C33",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D33",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E33",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B34",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C34",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D34",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E34",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B35",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C35",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D35",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E35",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "B36",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "C36",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "D36",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet1",
+        "cell": "E36",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B2",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C2",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D2",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E2",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F2",
+        "properties": [
+          "font",
+          "border",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B3",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C3",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D3",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E3",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F3",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B4",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C4",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D4",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E4",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F4",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B5",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C5",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D5",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E5",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F5",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B6",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C6",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D6",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E6",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F6",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B7",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C7",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D7",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E7",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F7",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B8",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C8",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D8",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E8",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F8",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B9",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C9",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D9",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E9",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F9",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B10",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C10",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D10",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E10",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F10",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B11",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C11",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D11",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E11",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F11",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B12",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C12",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D12",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E12",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F12",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B13",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C13",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D13",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E13",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F13",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B14",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C14",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D14",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E14",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F14",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B15",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C15",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D15",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E15",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F15",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B16",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C16",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D16",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E16",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F16",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B17",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C17",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D17",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E17",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F17",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B18",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C18",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D18",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E18",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F18",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B19",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C19",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D19",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E19",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F19",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B20",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C20",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D20",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E20",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F20",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B21",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C21",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D21",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E21",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F21",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B22",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C22",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D22",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E22",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F22",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B23",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C23",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D23",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E23",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F23",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B24",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C24",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D24",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E24",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F24",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B25",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C25",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D25",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E25",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F25",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B26",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C26",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D26",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E26",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F26",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B27",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C27",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D27",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E27",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F27",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B28",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C28",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D28",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E28",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F28",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "N28",
+        "properties": [
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B29",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C29",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D29",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E29",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F29",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B30",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C30",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D30",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E30",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F30",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B31",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C31",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D31",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E31",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F31",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "B32",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C32",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D32",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "E32",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F32",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "C33",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "D33",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      },
+      {
+        "sheet": "Sheet2",
+        "cell": "F33",
+        "properties": [
+          "font",
+          "alignment"
+        ]
+      }
+    ],
+    "result_sha256": "a1ed6d7f6b92927bdd7dae75a8d3accfea7bb4af10fbddf6ce8dc98c425b64d1",
+    "input_sha256": "a7620492c4de46012c92a06ea59ac1d6df4a2c49cb474cdb70dbae46f0675866",
+    "style_scope": "Native style rule plus direct fills/conditional rules; blank regions are included by the unchanged native metric."
+  },
+  "artifact_value_audit": {
+    "available": true,
+    "source_sha256": "a7620492c4de46012c92a06ea59ac1d6df4a2c49cb474cdb70dbae46f0675866",
+    "result_sha256": "a1ed6d7f6b92927bdd7dae75a8d3accfea7bb4af10fbddf6ce8dc98c425b64d1",
+    "cache_directory": "runs/osexpert-calc-t8-context-ab-v1/B-bounded/cache/memory/osexpert_libreoffice_calc_libreoffice_calc_T8",
+    "value_or_formula_changes": 0,
+    "changes": [],
+    "NA_cells": [
+      {
+        "cell": "D3",
+        "formula_retained": true,
+        "formula": "=NA()",
+        "cached_output": "#N/A",
+        "number_format": "General",
+        "font_color": "FF374151",
+        "row_hidden": true
+      },
+      {
+        "cell": "E3",
+        "formula_retained": true,
+        "formula": "=D3-C3",
+        "cached_output": "#N/A",
+        "number_format": "General",
+        "font_color": "FF374151",
+        "row_hidden": true
+      },
+      {
+        "cell": "D6",
+        "formula_retained": true,
+        "formula": "=NA()",
+        "cached_output": "#N/A",
+        "number_format": "General",
+        "font_color": "FF374151",
+        "row_hidden": true
+      },
+      {
+        "cell": "E6",
+        "formula_retained": true,
+        "formula": "=D6-C6",
+        "cached_output": "#N/A",
+        "number_format": "General",
+        "font_color": "FF374151",
+        "row_hidden": true
+      },
+      {
+        "cell": "D8",
+        "formula_retained": true,
+        "formula": "=NA()",
+        "cached_output": "#N/A",
+        "number_format": "General",
+        "font_color": "FF374151",
+        "row_hidden": true
+      },
+      {
+        "cell": "E8",
+        "formula_retained": true,
+        "formula": "=D8-C8",
+        "cached_output": "#N/A",
+        "number_format": "General",
+        "font_color": "FF374151",
+        "row_hidden": true
+      },
+      {
+        "cell": "D9",
+        "formula_retained": true,
+        "formula": "=NA()",
+        "cached_output": "#N/A",
+        "number_format": "General",
+        "font_color": "FF374151",
+        "row_hidden": true
+      },
+      {
+        "cell": "E9",
+        "formula_retained": true,
+        "formula": "=D9-C9",
+        "cached_output": "#N/A",
+        "number_format": "General",
+        "font_color": "FF374151",
+        "row_hidden": true
+      },
+      {
+        "cell": "D12",
+        "formula_retained": true,
+        "formula": "=NA()",
+        "cached_output": "#N/A",
+        "number_format": "General",
+        "font_color": "FF374151",
+        "row_hidden": true
+      },
+      {
+        "cell": "E12",
+        "formula_retained": true,
+        "formula": "=D12-C12",
+        "cached_output": "#N/A",
+        "number_format": "General",
+        "font_color": "FF374151",
+        "row_hidden": true
+      },
+      {
+        "cell": "D14",
+        "formula_retained": true,
+        "formula": "=NA()",
+        "cached_output": "#N/A",
+        "number_format": "General",
+        "font_color": "FF374151",
+        "row_hidden": true
+      },
+      {
+        "cell": "E14",
+        "formula_retained": true,
+        "formula": "=D14-C14",
+        "cached_output": "#N/A",
+        "number_format": "General",
+        "font_color": "FF374151",
+        "row_hidden": true
+      },
+      {
+        "cell": "D18",
+        "formula_retained": true,
+        "formula": "=NA()",
+        "cached_output": "#N/A",
+        "number_format": "General",
+        "font_color": "FF374151",
+        "row_hidden": true
+      },
+      {
+        "cell": "E18",
+        "formula_retained": true,
+        "formula": "=D18-C18",
+        "cached_output": "#N/A",
+        "number_format": "General",
+        "font_color": "FF374151",
+        "row_hidden": true
+      },
+      {
+        "cell": "D19",
+        "formula_retained": true,
+        "formula": "=NA()",
+        "cached_output": "#N/A",
+        "number_format": "General",
+        "font_color": "FF374151",
+        "row_hidden": true
+      },
+      {
+        "cell": "E19",
+        "formula_retained": true,
+        "formula": "=D19-C19",
+        "cached_output": "#N/A",
+        "number_format": "General",
+        "font_color": "FF374151",
+        "row_hidden": true
+      },
+      {
+        "cell": "D20",
+        "formula_retained": true,
+        "formula": "=NA()",
+        "cached_output": "#N/A",
+        "number_format": "General",
+        "font_color": "FF374151",
+        "row_hidden": true
+      },
+      {
+        "cell": "E20",
+        "formula_retained": true,
+        "formula": "=D20-C20",
+        "cached_output": "#N/A",
+        "number_format": "General",
+        "font_color": "FF374151",
+        "row_hidden": true
+      },
+      {
+        "cell": "D24",
+        "formula_retained": true,
+        "formula": "=NA()",
+        "cached_output": "#N/A",
+        "number_format": "General",
+        "font_color": "FF374151",
+        "row_hidden": true
+      },
+      {
+        "cell": "E24",
+        "formula_retained": true,
+        "formula": "=D24-C24",
+        "cached_output": "#N/A",
+        "number_format": "General",
+        "font_color": "FF374151",
+        "row_hidden": true
+      },
+      {
+        "cell": "D27",
+        "formula_retained": true,
+        "formula": "=NA()",
+        "cached_output": "#N/A",
+        "number_format": "General",
+        "font_color": "FF374151",
+        "row_hidden": true
+      },
+      {
+        "cell": "E27",
+        "formula_retained": true,
+        "formula": "=D27-C27",
+        "cached_output": "#N/A",
+        "number_format": "General",
+        "font_color": "FF374151",
+        "row_hidden": true
+      },
+      {
+        "cell": "D32",
+        "formula_retained": true,
+        "formula": "=NA()",
+        "cached_output": "#N/A",
+        "number_format": "General",
+        "font_color": "FF374151",
+        "row_hidden": true
+      },
+      {
+        "cell": "E32",
+        "formula_retained": true,
+        "formula": "=D32-C32",
+        "cached_output": "#N/A",
+        "number_format": "General",
+        "font_color": "FF374151",
+        "row_hidden": true
+      },
+      {
+        "cell": "D33",
+        "formula_retained": true,
+        "formula": "=NA()",
+        "cached_output": "#N/A",
+        "number_format": "General",
+        "font_color": "FF374151",
+        "row_hidden": true
+      },
+      {
+        "cell": "E33",
+        "formula_retained": true,
+        "formula": "=D33-C33",
+        "cached_output": "#N/A",
+        "number_format": "General",
+        "font_color": "FF374151",
+        "row_hidden": true
+      }
+    ],
+    "NA_white_font_count": 0,
+    "hidden_rows": {
+      "Sheet1": [
+        3,
+        6,
+        8,
+        9,
+        12,
+        14,
+        18,
+        19,
+        20,
+        24,
+        27,
+        32,
+        33
+      ],
+      "Sheet2": []
+    },
+    "autofilter": {
+      "Sheet1": null,
+      "Sheet2": null
+    }
+  },
+  "native_rule_scores": [
+    1.0,
+    1.0,
+    1.0,
+    0.0
+  ],
+  "all_prepared_bodies_reconstructed_and_hash_verified": true,
+  "source_archive_messages_reconstructed_and_hash_verified": 264,
+  "same_request_retries_have_identical_body": true,
+  "unique_prepared_bodies": 75
+}

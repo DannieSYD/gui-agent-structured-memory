@@ -1,0 +1,1793 @@
+{
+  "source_directory": "runs/osexpert-infra-recovery-baseline-v2",
+  "files": [
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/baseline_integrity.json",
+      "bytes": 103,
+      "sha256": "557a99c4225eb781eb64bb81f56d4313e3dde2030496d7408b7cec539491359d",
+      "source_sha256": "557a99c4225eb781eb64bb81f56d4313e3dde2030496d7408b7cec539491359d"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/environment.log",
+      "bytes": 142105,
+      "sha256": "66b48822856993888c6ecbc19517a58880d95cd8a880d2073789888948b0fe78",
+      "source_sha256": "66b48822856993888c6ecbc19517a58880d95cd8a880d2073789888948b0fe78"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/input_assets.json",
+      "bytes": 4129,
+      "sha256": "7c3ca4243feb802490a7d5999b4ef67c82a0b7032026ee2f3dbd161474a7e69f",
+      "source_sha256": "7c3ca4243feb802490a7d5999b4ef67c82a0b7032026ee2f3dbd161474a7e69f"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/progress.json",
+      "bytes": 267,
+      "sha256": "95e956cdabf08aa49782015cd2c79968bfce1f295efcd86abe943b278fac18bc",
+      "source_sha256": "95e956cdabf08aa49782015cd2c79968bfce1f295efcd86abe943b278fac18bc"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/readiness.json",
+      "bytes": 2956,
+      "sha256": "de62fb33a20633f174d4c08cf89faad7dc0fb8d1e7245181462f0b929307f5c5",
+      "source_sha256": "de62fb33a20633f174d4c08cf89faad7dc0fb8d1e7245181462f0b929307f5c5"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/run_manifest.json",
+      "bytes": 4606,
+      "sha256": "909d222c14378b34c091a49ad5dbccd75b653e27586e7d6dca224a1fc6cff9fc",
+      "source_sha256": "909d222c14378b34c091a49ad5dbccd75b653e27586e7d6dca224a1fc6cff9fc"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/summary.json",
+      "bytes": 18753,
+      "sha256": "cd2e3d07c254538904bbb55c89640e5309b823c21c2be58156c098450f80ecce",
+      "source_sha256": "cd2e3d07c254538904bbb55c89640e5309b823c21c2be58156c098450f80ecce"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/cache/osexpert_gimp_gimp_T1/gimprc",
+      "bytes": 846,
+      "sha256": "e4bafa06946ef62203b1db97d4bfb899247859e422250131d9cc38e9bd41899f",
+      "source_sha256": "e4bafa06946ef62203b1db97d4bfb899247859e422250131d9cc38e9bd41899f"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/cache/osexpert_gimp_gimp_T1/sessionrc",
+      "bytes": 2425,
+      "sha256": "d307c9a32667efc5c8d89dc6aca6aacc87526a0e61d89bdfd0d7598134f84e5a",
+      "source_sha256": "d307c9a32667efc5c8d89dc6aca6aacc87526a0e61d89bdfd0d7598134f84e5a"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/cache/osexpert_gimp_gimp_T3/4ea2009a-0b28-56fb-93cd-87e0614158a5_dog_with_background.png",
+      "bytes": 1139372,
+      "sha256": "e08ef7f647e9394682f3ee4858137c69cc931d2ace8b7bc618e25da83618d581",
+      "source_sha256": "e08ef7f647e9394682f3ee4858137c69cc931d2ace8b7bc618e25da83618d581"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/cache/osexpert_gimp_gimp_T3/dog_without_background.png",
+      "bytes": 557033,
+      "sha256": "e649c62e8a5b3d4793b21453c7e72b24a442b15dd40ab4cbea59f73d90a94391",
+      "source_sha256": "e649c62e8a5b3d4793b21453c7e72b24a442b15dd40ab4cbea59f73d90a94391"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/cache/osexpert_gimp_gimp_T3/gimpT3.png",
+      "bytes": 707930,
+      "sha256": "cea859b261660a01737f9886b9da62627ef9c57cceaac79d54ee0ebf9f635753",
+      "source_sha256": "cea859b261660a01737f9886b9da62627ef9c57cceaac79d54ee0ebf9f635753"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/cache/osexpert_gimp_gimp_T4/The_Lost_River_Of_Dreams.jpg",
+      "bytes": 129365,
+      "sha256": "884c9747c1e21ccdfc6663121758f1dbe358a1852483868fd76b6401ba349496",
+      "source_sha256": "884c9747c1e21ccdfc6663121758f1dbe358a1852483868fd76b6401ba349496"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/cache/osexpert_gimp_gimp_T4/af3d9c15-90de-5310-9a25-7c326e6395cb_The_Lost_River_Of_Dreams.jpg",
+      "bytes": 129365,
+      "sha256": "884c9747c1e21ccdfc6663121758f1dbe358a1852483868fd76b6401ba349496",
+      "source_sha256": "884c9747c1e21ccdfc6663121758f1dbe358a1852483868fd76b6401ba349496"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/cache/osexpert_gimp_gimp_T4/export.jpg",
+      "bytes": 203087,
+      "sha256": "3656a5699dc98d43fa17c412291d6c7d922d9a72d9a4a90e75d92d1bbcdd3103",
+      "source_sha256": "3656a5699dc98d43fa17c412291d6c7d922d9a72d9a4a90e75d92d1bbcdd3103"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/cache/osexpert_libreoffice_calc_libreoffice_calc_T1/Quarterly_Product_Sales_by_Zone.xlsx",
+      "bytes": 6324,
+      "sha256": "cbb387b63b52385fca98be9a17d7127e3151ae7b7a00eddd9145f23a047b93fd",
+      "source_sha256": "cbb387b63b52385fca98be9a17d7127e3151ae7b7a00eddd9145f23a047b93fd"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/cache/osexpert_libreoffice_calc_libreoffice_calc_T1/Quarterly_Product_Sales_by_Zone_gold.xlsx",
+      "bytes": 9334,
+      "sha256": "14bfa146f541d07809894ee19c02d192d4c5c2092a41397e47b580be47091031",
+      "source_sha256": "14bfa146f541d07809894ee19c02d192d4c5c2092a41397e47b580be47091031"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/cache/osexpert_libreoffice_calc_libreoffice_calc_T1/a56b8ba4-5f85-50ab-a52e-06504bca08e7_Quarterly_Product_Sales_by_Zone.xlsx",
+      "bytes": 8433,
+      "sha256": "5d9a9c34481ff340a0193311f7c4d0997a7f9cc76e679134086a23e559a376f8",
+      "source_sha256": "5d9a9c34481ff340a0193311f7c4d0997a7f9cc76e679134086a23e559a376f8"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/cache/osexpert_libreoffice_impress_libreoffice_impress_T5/38ac6847-953d-5001-8d3c-0b3b746e0c72_71_6.pptx",
+      "bytes": 318768,
+      "sha256": "9a7345e1fa80d38659414aed0fc3b4d488fdd944d607a66c44a4b78d5bcbd684",
+      "source_sha256": "9a7345e1fa80d38659414aed0fc3b4d488fdd944d607a66c44a4b78d5bcbd684"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/cache/osexpert_libreoffice_impress_libreoffice_impress_T5/71_6.pptx",
+      "bytes": 319017,
+      "sha256": "7b3823313538a24a0fa13d8cde874070b490decfd3c727aeb8626791c4e4e605",
+      "source_sha256": "7b3823313538a24a0fa13d8cde874070b490decfd3c727aeb8626791c4e4e605"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/cache/osexpert_libreoffice_impress_libreoffice_impress_T5/libreoffice_impressT5.pptx",
+      "bytes": 319027,
+      "sha256": "1d5d3e08b108f9d62ebedc28edd6871022d7e8ea4cd3d2eed8a80592a282b664",
+      "source_sha256": "1d5d3e08b108f9d62ebedc28edd6871022d7e8ea4cd3d2eed8a80592a282b664"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/cache/osexpert_libreoffice_impress_libreoffice_impress_T6/New_Club_Spring_2018_Training.pptx",
+      "bytes": 169957,
+      "sha256": "559c1dfa23dd42c65164c8ad4cde64f9ae6ed25daf9748cd8e167eada602aad2",
+      "source_sha256": "559c1dfa23dd42c65164c8ad4cde64f9ae6ed25daf9748cd8e167eada602aad2"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/cache/osexpert_libreoffice_impress_libreoffice_impress_T6/a5930dc0-3217-5a8f-910a-6dd99726b460_New_Club_Spring_2018_Training.pptx",
+      "bytes": 168399,
+      "sha256": "88355998b185700438671757b3ad61e4626f65b86b138caf1cb42f449ce68ee2",
+      "source_sha256": "88355998b185700438671757b3ad61e4626f65b86b138caf1cb42f449ce68ee2"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/cache/osexpert_libreoffice_impress_libreoffice_impress_T6/libreoffice_impressT6.pptx",
+      "bytes": 169750,
+      "sha256": "c8c30e23a0102a23b423b63141dff3346037356a73bc7628f42853a20f40455d",
+      "source_sha256": "c8c30e23a0102a23b423b63141dff3346037356a73bc7628f42853a20f40455d"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/cache/osexpert_libreoffice_writer_libreoffice_writer_T2/Constitution_Template_With_Guidelines.docx",
+      "bytes": 15417,
+      "sha256": "fa9c5c8e7fdc3cf8a0ab53db33b71a4729385cc0c387ef515e1e659b62cbb425",
+      "source_sha256": "fa9c5c8e7fdc3cf8a0ab53db33b71a4729385cc0c387ef515e1e659b62cbb425"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/cache/osexpert_libreoffice_writer_libreoffice_writer_T2/ba728a03-7def-537f-acc1-25b15552a3a0_Constitution_Template_With_Guidelines.docx",
+      "bytes": 15990,
+      "sha256": "29c478b49fbc9f460ad4a9c4d1b23b71513167c118f0ed5fec3de98c28ba5251",
+      "source_sha256": "29c478b49fbc9f460ad4a9c4d1b23b71513167c118f0ed5fec3de98c28ba5251"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/cache/osexpert_libreoffice_writer_libreoffice_writer_T3/Constitution_Template_With_Guidelines.docx",
+      "bytes": 15122,
+      "sha256": "86963500c75f1fb4f6694ceff58b6dc312feaad6f4e3cb116e72e588fa76e3d5",
+      "source_sha256": "86963500c75f1fb4f6694ceff58b6dc312feaad6f4e3cb116e72e588fa76e3d5"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/cache/osexpert_libreoffice_writer_libreoffice_writer_T3/ba728a03-7def-537f-acc1-25b15552a3a0_Constitution_Template_With_Guidelines.docx",
+      "bytes": 15990,
+      "sha256": "29c478b49fbc9f460ad4a9c4d1b23b71513167c118f0ed5fec3de98c28ba5251",
+      "source_sha256": "29c478b49fbc9f460ad4a9c4d1b23b71513167c118f0ed5fec3de98c28ba5251"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/cache/osexpert_libreoffice_writer_libreoffice_writer_T7/670ed1aa-e9ae-5c01-a2bf-250c5d16d465_presentation_instruction_2023_Feb.docx",
+      "bytes": 13563,
+      "sha256": "b477c8141c54f96035451bdfaac3fa87091d5578128a56e6cb525271cf7e0527",
+      "source_sha256": "b477c8141c54f96035451bdfaac3fa87091d5578128a56e6cb525271cf7e0527"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/cache/osexpert_libreoffice_writer_libreoffice_writer_T7/libreoffice_writerT7.docx",
+      "bytes": 11696,
+      "sha256": "1487ce2152485baac42da2479ff1d61c0aad4bafccd9034da029bb9f29237507",
+      "source_sha256": "1487ce2152485baac42da2479ff1d61c0aad4bafccd9034da029bb9f29237507"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/cache/osexpert_libreoffice_writer_libreoffice_writer_T7/presentation_instruction_2023_Feb.docx",
+      "bytes": 13563,
+      "sha256": "b477c8141c54f96035451bdfaac3fa87091d5578128a56e6cb525271cf7e0527",
+      "source_sha256": "b477c8141c54f96035451bdfaac3fa87091d5578128a56e6cb525271cf7e0527"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T1/0000.png",
+      "bytes": 1669421,
+      "sha256": "1fb41103ae224870a73b2d63c4eb5b09a493d58b4876ccac7fb7a44659ac9bd5",
+      "source_sha256": "1fb41103ae224870a73b2d63c4eb5b09a493d58b4876ccac7fb7a44659ac9bd5"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T1/0001.png",
+      "bytes": 160182,
+      "sha256": "ad51e0300b0015da85979e20ec889a8fe10023a78f6bdcd2ed21050aeb100b9d",
+      "source_sha256": "ad51e0300b0015da85979e20ec889a8fe10023a78f6bdcd2ed21050aeb100b9d"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T1/0002.png",
+      "bytes": 182164,
+      "sha256": "3bb8bb368dbd236344b3e93b83ebb71e0bfe4cb43eac55b9a7ead25a0651f5b9",
+      "source_sha256": "3bb8bb368dbd236344b3e93b83ebb71e0bfe4cb43eac55b9a7ead25a0651f5b9"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T1/0003.png",
+      "bytes": 212418,
+      "sha256": "c8c090128c0e66f727bd1f38b3b74c6f7995c422c20c800230af508294d1e808",
+      "source_sha256": "c8c090128c0e66f727bd1f38b3b74c6f7995c422c20c800230af508294d1e808"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T1/0004.png",
+      "bytes": 212202,
+      "sha256": "57344e05e7d5ea1d249a465d0bcc5048d46075386d02fd47686c01b8aed8c009",
+      "source_sha256": "57344e05e7d5ea1d249a465d0bcc5048d46075386d02fd47686c01b8aed8c009"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T1/0005.png",
+      "bytes": 212119,
+      "sha256": "f65d17d3008d0f225080609b58407f06c82eb60529e80a2b86ebeb6a4c3cb0fd",
+      "source_sha256": "f65d17d3008d0f225080609b58407f06c82eb60529e80a2b86ebeb6a4c3cb0fd"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T1/0006.png",
+      "bytes": 197703,
+      "sha256": "f7925151fd43e63dab965ee36060149ec6a9a81133dc250b1fb1ac40c9638a8e",
+      "source_sha256": "f7925151fd43e63dab965ee36060149ec6a9a81133dc250b1fb1ac40c9638a8e"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T1/0007.png",
+      "bytes": 163095,
+      "sha256": "7afcdf9fdb812dfcfb80591349f3cb5069e916dca1635401d62cf440bdbdd43a",
+      "source_sha256": "7afcdf9fdb812dfcfb80591349f3cb5069e916dca1635401d62cf440bdbdd43a"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T1/0008.png",
+      "bytes": 167429,
+      "sha256": "9d46543e5fce6bc1bb89d46d840fcbcb302cdc1a04c4a90ed416edf3e0e79258",
+      "source_sha256": "9d46543e5fce6bc1bb89d46d840fcbcb302cdc1a04c4a90ed416edf3e0e79258"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T1/0009.png",
+      "bytes": 178336,
+      "sha256": "a9316deb5bdd6a46e0a5d5d6caeaf7d42f0213ab45e940cc69daf42a384c66cd",
+      "source_sha256": "a9316deb5bdd6a46e0a5d5d6caeaf7d42f0213ab45e940cc69daf42a384c66cd"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T1/0010.png",
+      "bytes": 165163,
+      "sha256": "0a1952c41c6077f5bd6b1c5ff8fa58b018cc90dbd8b50014a48db85ed4814539",
+      "source_sha256": "0a1952c41c6077f5bd6b1c5ff8fa58b018cc90dbd8b50014a48db85ed4814539"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T1/0011.png",
+      "bytes": 177582,
+      "sha256": "af5b9cbdce0073102319cd101f54033689d4468d10d939730e8f2433b133c29d",
+      "source_sha256": "af5b9cbdce0073102319cd101f54033689d4468d10d939730e8f2433b133c29d"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T1/0012.png",
+      "bytes": 177651,
+      "sha256": "d2ab5c9db18c1fcab148623e344d4789cd08b36095845b2b5b1ee0a565eac4cf",
+      "source_sha256": "d2ab5c9db18c1fcab148623e344d4789cd08b36095845b2b5b1ee0a565eac4cf"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T1/0013.png",
+      "bytes": 1247364,
+      "sha256": "791caf9b738bef2a88f6586128ad83622d3ee047f8a9b13ae58776e2584e4bc5",
+      "source_sha256": "791caf9b738bef2a88f6586128ad83622d3ee047f8a9b13ae58776e2584e4bc5"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T1/0014.png",
+      "bytes": 1326552,
+      "sha256": "1d5f9767541ebdad765fe7bb2c422805f51c4eee6f5f8a4b9c920110c73cc95b",
+      "source_sha256": "1d5f9767541ebdad765fe7bb2c422805f51c4eee6f5f8a4b9c920110c73cc95b"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T1/0015.png",
+      "bytes": 1336838,
+      "sha256": "8b41c79afc163fbb048e452a799468fabadb61d8358e51ef9024b8dc476cc0b2",
+      "source_sha256": "8b41c79afc163fbb048e452a799468fabadb61d8358e51ef9024b8dc476cc0b2"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T1/0016.png",
+      "bytes": 1668838,
+      "sha256": "c1ed6132f884300cd412733eb55e8df8abdc62dbf164261c15a64f7d99f737c7",
+      "source_sha256": "c1ed6132f884300cd412733eb55e8df8abdc62dbf164261c15a64f7d99f737c7"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T1/0017.png",
+      "bytes": 1112457,
+      "sha256": "607c674125174391917fbb4085b3c49fe3a02948fbbb5cc54f7728fe01412db6",
+      "source_sha256": "607c674125174391917fbb4085b3c49fe3a02948fbbb5cc54f7728fe01412db6"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T1/0018.png",
+      "bytes": 1426817,
+      "sha256": "51b31e4d5d548863739197f5c776d41abdec3c0e39b9ac4df0b2caf02ae601f8",
+      "source_sha256": "51b31e4d5d548863739197f5c776d41abdec3c0e39b9ac4df0b2caf02ae601f8"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T1/0019.png",
+      "bytes": 1486501,
+      "sha256": "f76b24c48a136aee8948db5499d55c980c3a7a7dbaa0f5f0a455ddc1f05d31c9",
+      "source_sha256": "f76b24c48a136aee8948db5499d55c980c3a7a7dbaa0f5f0a455ddc1f05d31c9"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T1/0020.png",
+      "bytes": 1455873,
+      "sha256": "09e253ce42acb01c55afd1f061da7c8ff80fe15e1b8718a196bf899671f68934",
+      "source_sha256": "09e253ce42acb01c55afd1f061da7c8ff80fe15e1b8718a196bf899671f68934"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T1/0021.png",
+      "bytes": 1669773,
+      "sha256": "e2e8b1f8d34d66ed30b926852e9427de9c239b275ca92c8d81a56340271eda38",
+      "source_sha256": "e2e8b1f8d34d66ed30b926852e9427de9c239b275ca92c8d81a56340271eda38"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T1/0022.png",
+      "bytes": 1669773,
+      "sha256": "e2e8b1f8d34d66ed30b926852e9427de9c239b275ca92c8d81a56340271eda38",
+      "source_sha256": "e2e8b1f8d34d66ed30b926852e9427de9c239b275ca92c8d81a56340271eda38"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T1/actions.jsonl",
+      "bytes": 8381,
+      "sha256": "21c4b1c954c4de288db96fd53195f92115978136c71f570f397ac3529a763f53",
+      "source_sha256": "21c4b1c954c4de288db96fd53195f92115978136c71f570f397ac3529a763f53"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T1/agent_policy.json",
+      "bytes": 893,
+      "sha256": "a1e2f938db95adacdc15a1fa76d2034c84abbc06be3226aff6c8f610a0e2e500",
+      "source_sha256": "a1e2f938db95adacdc15a1fa76d2034c84abbc06be3226aff6c8f610a0e2e500"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T1/api_requests.jsonl",
+      "bytes": 21664,
+      "sha256": "5451e48ca26d47dacb06c6e6b71f164f7e6a1f06e48d7a33b99c0006404de358",
+      "source_sha256": "5451e48ca26d47dacb06c6e6b71f164f7e6a1f06e48d7a33b99c0006404de358"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T1/grading_components.json",
+      "bytes": 197,
+      "sha256": "bfca670d0f0d0dc90ab6e9957e526e884f382feb931ebf803d74c638f199b218",
+      "source_sha256": "bfca670d0f0d0dc90ab6e9957e526e884f382feb931ebf803d74c638f199b218"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T1/result.txt",
+      "bytes": 3,
+      "sha256": "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7",
+      "source_sha256": "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T1/summary.json",
+      "bytes": 1320,
+      "sha256": "b29443bb1a694c65708e83deb14707c0b2d6c8891ad8c6531c0e1408eabde6c5",
+      "source_sha256": "b29443bb1a694c65708e83deb14707c0b2d6c8891ad8c6531c0e1408eabde6c5"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T1/trajectory.json",
+      "bytes": 24732064,
+      "sha256": "3057da126328e323d682f6efc9746e7d5ee27fac9b0076ad50c0e8aa132cbe42",
+      "source_sha256": "3057da126328e323d682f6efc9746e7d5ee27fac9b0076ad50c0e8aa132cbe42"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T3/0000.png",
+      "bytes": 1669131,
+      "sha256": "c10795967124a8ce4246b757c755e70945edd63b3a5c4b92c32d6b2318078d61",
+      "source_sha256": "c10795967124a8ce4246b757c755e70945edd63b3a5c4b92c32d6b2318078d61"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T3/0001.png",
+      "bytes": 220497,
+      "sha256": "3f3eee7460cad5ed8469bf3b9767da3f9ebb699444182e3937310f71a1e00af5",
+      "source_sha256": "3f3eee7460cad5ed8469bf3b9767da3f9ebb699444182e3937310f71a1e00af5"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T3/0002.png",
+      "bytes": 682260,
+      "sha256": "66bd66a876153207828b0791764fcbb67de19d92f96860842b779a7b5b9b877e",
+      "source_sha256": "66bd66a876153207828b0791764fcbb67de19d92f96860842b779a7b5b9b877e"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T3/0003.png",
+      "bytes": 696570,
+      "sha256": "067362d3fe3f01e28027c91b78d26e1549e59a57bb3eb1d25be7fe2a14723c41",
+      "source_sha256": "067362d3fe3f01e28027c91b78d26e1549e59a57bb3eb1d25be7fe2a14723c41"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T3/0004.png",
+      "bytes": 696379,
+      "sha256": "950549a5d0648d61db463e516cd6eb565f22bed1c42d3f5f91af03a190cf8706",
+      "source_sha256": "950549a5d0648d61db463e516cd6eb565f22bed1c42d3f5f91af03a190cf8706"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T3/0005.png",
+      "bytes": 685288,
+      "sha256": "8931d73b92cbd7fad440e2d525c17fd1f6d5fd71991f3a8425639f6aa3bef127",
+      "source_sha256": "8931d73b92cbd7fad440e2d525c17fd1f6d5fd71991f3a8425639f6aa3bef127"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T3/0006.png",
+      "bytes": 674329,
+      "sha256": "780e0d8232ddba0332b5680ab4858f31c69d056247e9269b714f1694c8e08cb9",
+      "source_sha256": "780e0d8232ddba0332b5680ab4858f31c69d056247e9269b714f1694c8e08cb9"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T3/0007.png",
+      "bytes": 683813,
+      "sha256": "735b3a0eb34e4c46fbf8108176ed955c72b9e32bb470335e9adee44de38096a2",
+      "source_sha256": "735b3a0eb34e4c46fbf8108176ed955c72b9e32bb470335e9adee44de38096a2"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T3/0008.png",
+      "bytes": 491963,
+      "sha256": "aace69e18f5e4f4c1088714b7361bf333cf9883ede6d1370261545766fc3527d",
+      "source_sha256": "aace69e18f5e4f4c1088714b7361bf333cf9883ede6d1370261545766fc3527d"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T3/0009.png",
+      "bytes": 525889,
+      "sha256": "df0476c479661a1766650817941e61fa81e6bc6f69e6b3dcf434a41d781da093",
+      "source_sha256": "df0476c479661a1766650817941e61fa81e6bc6f69e6b3dcf434a41d781da093"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T3/0010.png",
+      "bytes": 508430,
+      "sha256": "4fbc4ce915144257d3ea05cb9693907b4d48c7d81774db280222a46d1eb044be",
+      "source_sha256": "4fbc4ce915144257d3ea05cb9693907b4d48c7d81774db280222a46d1eb044be"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T3/0011.png",
+      "bytes": 494878,
+      "sha256": "369176b3aaa5c394dca71c754822bc3ad1b4e1bf0df197949e43e46e7357b7a5",
+      "source_sha256": "369176b3aaa5c394dca71c754822bc3ad1b4e1bf0df197949e43e46e7357b7a5"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T3/0012.png",
+      "bytes": 441799,
+      "sha256": "494a55788b7b9cf5c2098c88d03c675403797ab3ce2e79c41290e0d71640969b",
+      "source_sha256": "494a55788b7b9cf5c2098c88d03c675403797ab3ce2e79c41290e0d71640969b"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T3/0013.png",
+      "bytes": 414890,
+      "sha256": "57e4ce841f0739815df2922e2a8e5ff3eb05fef69e079fcdc19ff833fa8b8cdf",
+      "source_sha256": "57e4ce841f0739815df2922e2a8e5ff3eb05fef69e079fcdc19ff833fa8b8cdf"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T3/0014.png",
+      "bytes": 433788,
+      "sha256": "4dec5b7f9253b185ca07fe4203a2f33fa3bd6caacb806bb983e54f46a5406626",
+      "source_sha256": "4dec5b7f9253b185ca07fe4203a2f33fa3bd6caacb806bb983e54f46a5406626"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T3/0015.png",
+      "bytes": 413862,
+      "sha256": "dd7d67d60da0fefae8cbc8f63e7ba1ee26a4d211e5440526b3e316aa3d3f5e93",
+      "source_sha256": "dd7d67d60da0fefae8cbc8f63e7ba1ee26a4d211e5440526b3e316aa3d3f5e93"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T3/0016.png",
+      "bytes": 434102,
+      "sha256": "f93bbc9d2e4f882b482ded9018574679157ee2e561625ccedaaf6e04ccb10564",
+      "source_sha256": "f93bbc9d2e4f882b482ded9018574679157ee2e561625ccedaaf6e04ccb10564"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T3/0017.png",
+      "bytes": 414609,
+      "sha256": "bc61fbbe2bcec11a053d6264700e03ee99bcac14b2c88bb63e208c9b2564db5f",
+      "source_sha256": "bc61fbbe2bcec11a053d6264700e03ee99bcac14b2c88bb63e208c9b2564db5f"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T3/0018.png",
+      "bytes": 414609,
+      "sha256": "bc61fbbe2bcec11a053d6264700e03ee99bcac14b2c88bb63e208c9b2564db5f",
+      "source_sha256": "bc61fbbe2bcec11a053d6264700e03ee99bcac14b2c88bb63e208c9b2564db5f"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T3/actions.jsonl",
+      "bytes": 7029,
+      "sha256": "f78f117325f903ced539a7ccf0937edfb83bec455b36af77dce97cb9a7ba9aa5",
+      "source_sha256": "f78f117325f903ced539a7ccf0937edfb83bec455b36af77dce97cb9a7ba9aa5"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T3/agent_policy.json",
+      "bytes": 893,
+      "sha256": "a1e2f938db95adacdc15a1fa76d2034c84abbc06be3226aff6c8f610a0e2e500",
+      "source_sha256": "a1e2f938db95adacdc15a1fa76d2034c84abbc06be3226aff6c8f610a0e2e500"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T3/api_requests.jsonl",
+      "bytes": 15834,
+      "sha256": "e70efc3e0f6cb597437e0d0d0acce08ec69d1d1cbe0fb399120e7ce673cbf50d",
+      "source_sha256": "e70efc3e0f6cb597437e0d0d0acce08ec69d1d1cbe0fb399120e7ce673cbf50d"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T3/grading_components.json",
+      "bytes": 243,
+      "sha256": "99ff5616dcc5b8671f747d05f882eb33bb831e16d7934248890301acb9f74833",
+      "source_sha256": "99ff5616dcc5b8671f747d05f882eb33bb831e16d7934248890301acb9f74833"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T3/result.txt",
+      "bytes": 3,
+      "sha256": "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7",
+      "source_sha256": "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T3/summary.json",
+      "bytes": 1282,
+      "sha256": "877e46cfbb13e11a8c26dd0867bc5a7e7f91666357bc096b1597735cbfcf853d",
+      "source_sha256": "877e46cfbb13e11a8c26dd0867bc5a7e7f91666357bc096b1597735cbfcf853d"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T3/trajectory.json",
+      "bytes": 14941104,
+      "sha256": "c055a26d87e77eb0bd9587a59fc58d9491f5c42c686a02912aba456e27941fc0",
+      "source_sha256": "c055a26d87e77eb0bd9587a59fc58d9491f5c42c686a02912aba456e27941fc0"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T4/0000.png",
+      "bytes": 1666633,
+      "sha256": "2c7ccece59484af176bb3f8f36c0a798740344964d7c8647f74d80a5f35df945",
+      "source_sha256": "2c7ccece59484af176bb3f8f36c0a798740344964d7c8647f74d80a5f35df945"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T4/0001.png",
+      "bytes": 502953,
+      "sha256": "2ea88f2b1d336fa1efebf4e27d6b34999859acaaa0ea814ca3139889d630104b",
+      "source_sha256": "2ea88f2b1d336fa1efebf4e27d6b34999859acaaa0ea814ca3139889d630104b"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T4/0002.png",
+      "bytes": 563427,
+      "sha256": "04a17a06e9aaee4617f8113b923a7879d60f72386693c15e0471f9ca62147644",
+      "source_sha256": "04a17a06e9aaee4617f8113b923a7879d60f72386693c15e0471f9ca62147644"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T4/0003.png",
+      "bytes": 592852,
+      "sha256": "eb60f53c2da941d5c5a0b20c84c29154791c3b705e0d8976269d983014d66b52",
+      "source_sha256": "eb60f53c2da941d5c5a0b20c84c29154791c3b705e0d8976269d983014d66b52"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T4/0004.png",
+      "bytes": 592614,
+      "sha256": "f43ea257c1f7a3eebe5e62388be1886f1c513ed53bd863a00c9d866ce6d8d9fa",
+      "source_sha256": "f43ea257c1f7a3eebe5e62388be1886f1c513ed53bd863a00c9d866ce6d8d9fa"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T4/0005.png",
+      "bytes": 592648,
+      "sha256": "4ec20e75c3bada838fcb103f3154bd138f9e49c4fbc3b5c1279ebabe563b7e20",
+      "source_sha256": "4ec20e75c3bada838fcb103f3154bd138f9e49c4fbc3b5c1279ebabe563b7e20"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T4/0006.png",
+      "bytes": 605696,
+      "sha256": "6d4674e762c197560e0d3de7c20148172a58da24cce6e71439f0aaa7d0ef7989",
+      "source_sha256": "6d4674e762c197560e0d3de7c20148172a58da24cce6e71439f0aaa7d0ef7989"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T4/0007.png",
+      "bytes": 563061,
+      "sha256": "5b539259b8091039981c65a12c8803f286c937cb49348436bf18e5d07a4146c5",
+      "source_sha256": "5b539259b8091039981c65a12c8803f286c937cb49348436bf18e5d07a4146c5"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T4/0008.png",
+      "bytes": 567544,
+      "sha256": "42b0dcdab42ff5367430d52713209b133800b7869fccfb9e604f24e2c1db48fe",
+      "source_sha256": "42b0dcdab42ff5367430d52713209b133800b7869fccfb9e604f24e2c1db48fe"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T4/0009.png",
+      "bytes": 345204,
+      "sha256": "1c85f06ca7893b76423348e3e44fced406c9f7b14e73856c73e3813015970fe4",
+      "source_sha256": "1c85f06ca7893b76423348e3e44fced406c9f7b14e73856c73e3813015970fe4"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T4/0010.png",
+      "bytes": 344902,
+      "sha256": "1f2d539122ef0e85c72f03c6b72540f60ebc670ac538cfc4bb6c985a725a5177",
+      "source_sha256": "1f2d539122ef0e85c72f03c6b72540f60ebc670ac538cfc4bb6c985a725a5177"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T4/0011.png",
+      "bytes": 343049,
+      "sha256": "8dca6f4780c24aa2f39d08c1dbe05308faa029fd3e8afb026ebfe901b0f03877",
+      "source_sha256": "8dca6f4780c24aa2f39d08c1dbe05308faa029fd3e8afb026ebfe901b0f03877"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T4/0012.png",
+      "bytes": 380164,
+      "sha256": "25bdd76c48066ecc0587b7038d594cc52ad7692fbad562d162e3fffe8b75c185",
+      "source_sha256": "25bdd76c48066ecc0587b7038d594cc52ad7692fbad562d162e3fffe8b75c185"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T4/0013.png",
+      "bytes": 561988,
+      "sha256": "35ee1ccdf0a4398ae045e74e892597dd095e8e44331af54fe2d453f5a36f7d1f",
+      "source_sha256": "35ee1ccdf0a4398ae045e74e892597dd095e8e44331af54fe2d453f5a36f7d1f"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T4/0014.png",
+      "bytes": 561479,
+      "sha256": "60074587d18fbe25bd467bdf9b67bf213863f82d4fa60baeb109a01401030b4a",
+      "source_sha256": "60074587d18fbe25bd467bdf9b67bf213863f82d4fa60baeb109a01401030b4a"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T4/actions.jsonl",
+      "bytes": 4853,
+      "sha256": "ea866b4689a8f2464a6f359ff90e2aaa6aabf398db53db2c2daad17c4162f288",
+      "source_sha256": "ea866b4689a8f2464a6f359ff90e2aaa6aabf398db53db2c2daad17c4162f288"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T4/agent_policy.json",
+      "bytes": 893,
+      "sha256": "a1e2f938db95adacdc15a1fa76d2034c84abbc06be3226aff6c8f610a0e2e500",
+      "source_sha256": "a1e2f938db95adacdc15a1fa76d2034c84abbc06be3226aff6c8f610a0e2e500"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T4/api_requests.jsonl",
+      "bytes": 12755,
+      "sha256": "27eedd24f6d5d61e6a539cb81d7399ba06ee0715345908ca74f7fdce662bd8dc",
+      "source_sha256": "27eedd24f6d5d61e6a539cb81d7399ba06ee0715345908ca74f7fdce662bd8dc"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T4/grading_components.json",
+      "bytes": 147,
+      "sha256": "c618188b3eb3bf9821f26689864ae89bfaea4afaebd765734059d12e9ea8ad2e",
+      "source_sha256": "c618188b3eb3bf9821f26689864ae89bfaea4afaebd765734059d12e9ea8ad2e"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T4/result.txt",
+      "bytes": 3,
+      "sha256": "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7",
+      "source_sha256": "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T4/summary.json",
+      "bytes": 1246,
+      "sha256": "90059bad490603b3630f8d75d9b3c8e7045ab6f4813b366c011d2ead7ab3f93a",
+      "source_sha256": "90059bad490603b3630f8d75d9b3c8e7045ab6f4813b366c011d2ead7ab3f93a"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/gimp/gimp_T4/trajectory.json",
+      "bytes": 11891245,
+      "sha256": "b464bf790cdacd969eb573d64ac2845967c60eb810315d2b33ae4dabe3028b6b",
+      "source_sha256": "b464bf790cdacd969eb573d64ac2845967c60eb810315d2b33ae4dabe3028b6b"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_calc/libreoffice_calc_T1/0000.png",
+      "bytes": 76211,
+      "sha256": "7efe5b40214a2bf3df94e9c56feb966fc02e7492953abd6d82f54279122371c3",
+      "source_sha256": "7efe5b40214a2bf3df94e9c56feb966fc02e7492953abd6d82f54279122371c3"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_calc/libreoffice_calc_T1/0001.png",
+      "bytes": 223320,
+      "sha256": "b5a870e0234b8a715fc3a09eeea05b1ecb1fd84c7d522cc043f9ef27457aa530",
+      "source_sha256": "b5a870e0234b8a715fc3a09eeea05b1ecb1fd84c7d522cc043f9ef27457aa530"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_calc/libreoffice_calc_T1/0002.png",
+      "bytes": 239298,
+      "sha256": "c003eed192182e814169d06cb9a09e4ea5913efe7e1c2c9ccdef2ea9e8ccbcfc",
+      "source_sha256": "c003eed192182e814169d06cb9a09e4ea5913efe7e1c2c9ccdef2ea9e8ccbcfc"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_calc/libreoffice_calc_T1/0003.png",
+      "bytes": 248539,
+      "sha256": "2c64aa5196047ac206e7322014bc829185a21517c6296cdc2e4f7068da2d390e",
+      "source_sha256": "2c64aa5196047ac206e7322014bc829185a21517c6296cdc2e4f7068da2d390e"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_calc/libreoffice_calc_T1/0004.png",
+      "bytes": 187255,
+      "sha256": "78165b2e1c235e372645f6cd833390ff8f643fe0e18195837fb640d240954736",
+      "source_sha256": "78165b2e1c235e372645f6cd833390ff8f643fe0e18195837fb640d240954736"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_calc/libreoffice_calc_T1/0005.png",
+      "bytes": 196364,
+      "sha256": "10e54e4dc3185724454052fb1ada6236fc2246914a8d1eaac3895463a2fd6029",
+      "source_sha256": "10e54e4dc3185724454052fb1ada6236fc2246914a8d1eaac3895463a2fd6029"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_calc/libreoffice_calc_T1/0006.png",
+      "bytes": 208969,
+      "sha256": "fa82c3f428170ecb92bc0e9c89867c948c104ad330db669aa51bd728f1feaf7a",
+      "source_sha256": "fa82c3f428170ecb92bc0e9c89867c948c104ad330db669aa51bd728f1feaf7a"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_calc/libreoffice_calc_T1/0007.png",
+      "bytes": 257689,
+      "sha256": "725ff6bed6c2049de95b54742a5f727699e3247425a063bb6113297a4d4bdc70",
+      "source_sha256": "725ff6bed6c2049de95b54742a5f727699e3247425a063bb6113297a4d4bdc70"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_calc/libreoffice_calc_T1/0008.png",
+      "bytes": 207252,
+      "sha256": "27ccd105f381498566762a0c6ef0730d73518a4d17d3cf093d515a2dea97788d",
+      "source_sha256": "27ccd105f381498566762a0c6ef0730d73518a4d17d3cf093d515a2dea97788d"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_calc/libreoffice_calc_T1/0009.png",
+      "bytes": 206340,
+      "sha256": "3fac293cde6b3b2bc404fe3b5f90c4ebadd9d6ba2bca42da2ea93aca90c2238d",
+      "source_sha256": "3fac293cde6b3b2bc404fe3b5f90c4ebadd9d6ba2bca42da2ea93aca90c2238d"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_calc/libreoffice_calc_T1/0010.png",
+      "bytes": 205725,
+      "sha256": "e2c5ceacda5a55ba9e71f7604adb4dd76274a226b1623bee657da2ab2ef4a65c",
+      "source_sha256": "e2c5ceacda5a55ba9e71f7604adb4dd76274a226b1623bee657da2ab2ef4a65c"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_calc/libreoffice_calc_T1/0011.png",
+      "bytes": 205725,
+      "sha256": "e2c5ceacda5a55ba9e71f7604adb4dd76274a226b1623bee657da2ab2ef4a65c",
+      "source_sha256": "e2c5ceacda5a55ba9e71f7604adb4dd76274a226b1623bee657da2ab2ef4a65c"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_calc/libreoffice_calc_T1/0012.png",
+      "bytes": 205976,
+      "sha256": "8b9551c3a652675a798f7a41bf0a2c358fa4d16e89b6798a6091237d45733658",
+      "source_sha256": "8b9551c3a652675a798f7a41bf0a2c358fa4d16e89b6798a6091237d45733658"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_calc/libreoffice_calc_T1/actions.jsonl",
+      "bytes": 5985,
+      "sha256": "b82af95609e90f30bd8a541ad45caf20bb1a534eefd4f32ec01ca44fb0444b27",
+      "source_sha256": "b82af95609e90f30bd8a541ad45caf20bb1a534eefd4f32ec01ca44fb0444b27"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_calc/libreoffice_calc_T1/agent_policy.json",
+      "bytes": 893,
+      "sha256": "a1e2f938db95adacdc15a1fa76d2034c84abbc06be3226aff6c8f610a0e2e500",
+      "source_sha256": "a1e2f938db95adacdc15a1fa76d2034c84abbc06be3226aff6c8f610a0e2e500"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_calc/libreoffice_calc_T1/api_requests.jsonl",
+      "bytes": 10606,
+      "sha256": "957c7d5e84a98a3879074d135e34b5ab63f464a192f5fafa7161cd21bbe4c903",
+      "source_sha256": "957c7d5e84a98a3879074d135e34b5ab63f464a192f5fafa7161cd21bbe4c903"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_calc/libreoffice_calc_T1/grading_components.json",
+      "bytes": 61,
+      "sha256": "e3e5a01b4167790153fe7c1eaec1635fa02568d8c0582a64f1601c610afcb9ed",
+      "source_sha256": "e3e5a01b4167790153fe7c1eaec1635fa02568d8c0582a64f1601c610afcb9ed"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_calc/libreoffice_calc_T1/result.txt",
+      "bytes": 3,
+      "sha256": "d0ff5974b6aa52cf562bea5921840c032a860a91a3512f7fe8f768f6bbe005f6",
+      "source_sha256": "d0ff5974b6aa52cf562bea5921840c032a860a91a3512f7fe8f768f6bbe005f6"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_calc/libreoffice_calc_T1/summary.json",
+      "bytes": 1296,
+      "sha256": "81fc21f2090544f44568d83c405243aa45c2afb9aca2b19f5636324bf6c6f241",
+      "source_sha256": "81fc21f2090544f44568d83c405243aa45c2afb9aca2b19f5636324bf6c6f241"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_calc/libreoffice_calc_T1/trajectory.json",
+      "bytes": 3734217,
+      "sha256": "3061cfa0243a57d87f77830013958cb84e85bbe1555be53981e4f2f9596e9897",
+      "source_sha256": "3061cfa0243a57d87f77830013958cb84e85bbe1555be53981e4f2f9596e9897"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T5/0000.png",
+      "bytes": 72833,
+      "sha256": "240e4aac7790b0c6cc0be100627bf80d8a388a3ab2eda882009e25fa5e85d9e0",
+      "source_sha256": "240e4aac7790b0c6cc0be100627bf80d8a388a3ab2eda882009e25fa5e85d9e0"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T5/0001.png",
+      "bytes": 175618,
+      "sha256": "2699cf5d85f52b1c164bc0d88c856c022b84dc6790277c29c823025e99b29ab1",
+      "source_sha256": "2699cf5d85f52b1c164bc0d88c856c022b84dc6790277c29c823025e99b29ab1"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T5/0002.png",
+      "bytes": 164109,
+      "sha256": "579542eb7d274e3b43eaa1b9f3a919700dc6a75f59c599c9ab4016599b412883",
+      "source_sha256": "579542eb7d274e3b43eaa1b9f3a919700dc6a75f59c599c9ab4016599b412883"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T5/0003.png",
+      "bytes": 164103,
+      "sha256": "09e671838a785757f4c7e85b3d5dd3321ecd9fd13cd2773fcaa0bbc61978fd7a",
+      "source_sha256": "09e671838a785757f4c7e85b3d5dd3321ecd9fd13cd2773fcaa0bbc61978fd7a"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T5/0004.png",
+      "bytes": 179170,
+      "sha256": "0cf9846d4d844ef83f4c56b088daf4566a77de01f10b39a1addc1de1ffd1d6c5",
+      "source_sha256": "0cf9846d4d844ef83f4c56b088daf4566a77de01f10b39a1addc1de1ffd1d6c5"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T5/0005.png",
+      "bytes": 172925,
+      "sha256": "33cc238a4f8e20b681530d4b7dcf97adb944ae426ebc8f9111d35c349effaff1",
+      "source_sha256": "33cc238a4f8e20b681530d4b7dcf97adb944ae426ebc8f9111d35c349effaff1"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T5/0006.png",
+      "bytes": 172728,
+      "sha256": "dde65d5e36f804ba01ef7f765169ea4266eceacf7bcc7dca140ce9e58bf4a42c",
+      "source_sha256": "dde65d5e36f804ba01ef7f765169ea4266eceacf7bcc7dca140ce9e58bf4a42c"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T5/0007.png",
+      "bytes": 172386,
+      "sha256": "bb595e8ccce931a399e9a0a88fe77638c2861a1a6d6311df3c05f15cd24f900d",
+      "source_sha256": "bb595e8ccce931a399e9a0a88fe77638c2861a1a6d6311df3c05f15cd24f900d"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T5/0008.png",
+      "bytes": 171336,
+      "sha256": "01bfaabdbae3f71aacf7eaac945fe5b2d193bd82733cb4a39e14a45844573704",
+      "source_sha256": "01bfaabdbae3f71aacf7eaac945fe5b2d193bd82733cb4a39e14a45844573704"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T5/0009.png",
+      "bytes": 256397,
+      "sha256": "bfc6fc25848eb23b4de5bab4c760f03e5cef3c85c8ad6d7b3b7914a493a66376",
+      "source_sha256": "bfc6fc25848eb23b4de5bab4c760f03e5cef3c85c8ad6d7b3b7914a493a66376"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T5/0010.png",
+      "bytes": 241351,
+      "sha256": "54593e8f9ef3032549fcc440caaa558b84f2f1679fe2fa2cb8e3432e8849630f",
+      "source_sha256": "54593e8f9ef3032549fcc440caaa558b84f2f1679fe2fa2cb8e3432e8849630f"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T5/0011.png",
+      "bytes": 259208,
+      "sha256": "d0fbff50bbb49e2dd6e347918ec663db88823e45cbaafa8541289df25a11d50f",
+      "source_sha256": "d0fbff50bbb49e2dd6e347918ec663db88823e45cbaafa8541289df25a11d50f"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T5/0012.png",
+      "bytes": 275502,
+      "sha256": "bf235e9ce104ed85eb3d687d7c7e4287cc758b9a5618eed2ca37f3b7eb973180",
+      "source_sha256": "bf235e9ce104ed85eb3d687d7c7e4287cc758b9a5618eed2ca37f3b7eb973180"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T5/0013.png",
+      "bytes": 273837,
+      "sha256": "739cca1dca2773b827935fe2d7d245e9bf7fe349f1b2bcf862516b1daeed7640",
+      "source_sha256": "739cca1dca2773b827935fe2d7d245e9bf7fe349f1b2bcf862516b1daeed7640"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T5/0014.png",
+      "bytes": 272339,
+      "sha256": "614013a93b08181923dc26d6e46fcb4f271eed582566020754ef94bb121bbaa4",
+      "source_sha256": "614013a93b08181923dc26d6e46fcb4f271eed582566020754ef94bb121bbaa4"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T5/0015.png",
+      "bytes": 263235,
+      "sha256": "1020632396eef5d7a06e7c853ac8a03b5d7f01486d474efe46875e886ef03c37",
+      "source_sha256": "1020632396eef5d7a06e7c853ac8a03b5d7f01486d474efe46875e886ef03c37"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T5/0016.png",
+      "bytes": 273879,
+      "sha256": "95be9bd9e59e2910b92837066c4eaa184527f69595a67c3dec539a6823cac058",
+      "source_sha256": "95be9bd9e59e2910b92837066c4eaa184527f69595a67c3dec539a6823cac058"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T5/0017.png",
+      "bytes": 242390,
+      "sha256": "6509b021bac9ed3c177354458b45825e45e588019a30383cb38011d4437b96d5",
+      "source_sha256": "6509b021bac9ed3c177354458b45825e45e588019a30383cb38011d4437b96d5"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T5/0018.png",
+      "bytes": 277505,
+      "sha256": "155ea042c96efe09d366eded2f19d08e11fbcf97d080e921a2bd51d034bb7291",
+      "source_sha256": "155ea042c96efe09d366eded2f19d08e11fbcf97d080e921a2bd51d034bb7291"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T5/0019.png",
+      "bytes": 257654,
+      "sha256": "6aa9f3b996bff6789f60c83234d449d6523d440022e35e6be907e56121276616",
+      "source_sha256": "6aa9f3b996bff6789f60c83234d449d6523d440022e35e6be907e56121276616"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T5/0020.png",
+      "bytes": 248672,
+      "sha256": "6be5dffd7f9d70faa234f70fdc85190d2d54d29a5a1642f8ef9b688ad82f5242",
+      "source_sha256": "6be5dffd7f9d70faa234f70fdc85190d2d54d29a5a1642f8ef9b688ad82f5242"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T5/0021.png",
+      "bytes": 241065,
+      "sha256": "b699b857b1bd7d139e3786ac52a8b5f29543edfac9a022772380fc647fef55bf",
+      "source_sha256": "b699b857b1bd7d139e3786ac52a8b5f29543edfac9a022772380fc647fef55bf"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T5/0022.png",
+      "bytes": 235887,
+      "sha256": "1e2f6728e8ce5bfdd3a926c86225efa72e188632d9018b903f3f0cacedb1e801",
+      "source_sha256": "1e2f6728e8ce5bfdd3a926c86225efa72e188632d9018b903f3f0cacedb1e801"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T5/0023.png",
+      "bytes": 240668,
+      "sha256": "e85a369feb0964d670f9cf2b4f3d21a18282ec8498599e149c0da7a1b829c2f4",
+      "source_sha256": "e85a369feb0964d670f9cf2b4f3d21a18282ec8498599e149c0da7a1b829c2f4"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T5/0024.png",
+      "bytes": 260748,
+      "sha256": "4ac54591701603838ead33f624691185c3d339adc0effd91135d11a184f18151",
+      "source_sha256": "4ac54591701603838ead33f624691185c3d339adc0effd91135d11a184f18151"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T5/0025.png",
+      "bytes": 240774,
+      "sha256": "e3d06a15fb045917e9dbc741b5944c8ac4f0871bfb54923543311f64ee023a3e",
+      "source_sha256": "e3d06a15fb045917e9dbc741b5944c8ac4f0871bfb54923543311f64ee023a3e"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T5/0026.png",
+      "bytes": 170122,
+      "sha256": "a223653e0aaf5b50d691eb6ac8f9ae9b89a03b4c8b9c22a78bae9ff33911344d",
+      "source_sha256": "a223653e0aaf5b50d691eb6ac8f9ae9b89a03b4c8b9c22a78bae9ff33911344d"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T5/0027.png",
+      "bytes": 170177,
+      "sha256": "0d6f69689dfdae3f69c96ece4cfaa926fe250794600d6baccd0b7d6c7bd3f47f",
+      "source_sha256": "0d6f69689dfdae3f69c96ece4cfaa926fe250794600d6baccd0b7d6c7bd3f47f"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T5/actions.jsonl",
+      "bytes": 10431,
+      "sha256": "00d9fc8e1aaf4a678837ba851c56693406e878818e83eb0e3fb9b627b90003a9",
+      "source_sha256": "00d9fc8e1aaf4a678837ba851c56693406e878818e83eb0e3fb9b627b90003a9"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T5/agent_policy.json",
+      "bytes": 893,
+      "sha256": "a1e2f938db95adacdc15a1fa76d2034c84abbc06be3226aff6c8f610a0e2e500",
+      "source_sha256": "a1e2f938db95adacdc15a1fa76d2034c84abbc06be3226aff6c8f610a0e2e500"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T5/api_requests.jsonl",
+      "bytes": 24700,
+      "sha256": "9233fad33515b7b9ec1710f6f7484cac6e4fbb4e197c82620313b752711c0f3c",
+      "source_sha256": "9233fad33515b7b9ec1710f6f7484cac6e4fbb4e197c82620313b752711c0f3c"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T5/grading_components.json",
+      "bytes": 66,
+      "sha256": "f282ee30dfa8d0c0d2ea98af84dc76fc008403f0fb830beebd749a0d8c9e8be6",
+      "source_sha256": "f282ee30dfa8d0c0d2ea98af84dc76fc008403f0fb830beebd749a0d8c9e8be6"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T5/result.txt",
+      "bytes": 3,
+      "sha256": "d0ff5974b6aa52cf562bea5921840c032a860a91a3512f7fe8f768f6bbe005f6",
+      "source_sha256": "d0ff5974b6aa52cf562bea5921840c032a860a91a3512f7fe8f768f6bbe005f6"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T5/summary.json",
+      "bytes": 1345,
+      "sha256": "34b16e0fd136217ab462ba59adabdb69032619c8cef4b60e028ea807742b610c",
+      "source_sha256": "34b16e0fd136217ab462ba59adabdb69032619c8cef4b60e028ea807742b610c"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T5/trajectory.json",
+      "bytes": 8443490,
+      "sha256": "656b802143970b1b97686f41ab6375921f6c6ebc8da7e721cf4de3ba76f58479",
+      "source_sha256": "656b802143970b1b97686f41ab6375921f6c6ebc8da7e721cf4de3ba76f58479"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/0000.png",
+      "bytes": 252821,
+      "sha256": "2283c4459712e2864246c9c2bbf2fc216113d72e353f3f0c3ef3b744fd7381fd",
+      "source_sha256": "2283c4459712e2864246c9c2bbf2fc216113d72e353f3f0c3ef3b744fd7381fd"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/0001.png",
+      "bytes": 254035,
+      "sha256": "114dfc078baf5a0aeecdf9bbc59c06bd8b4ac451e2092178f9d71b9e457b00d0",
+      "source_sha256": "114dfc078baf5a0aeecdf9bbc59c06bd8b4ac451e2092178f9d71b9e457b00d0"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/0002.png",
+      "bytes": 262235,
+      "sha256": "cdb00678bd2413c6892ddc79db8c9d2923918c0eb3338bbb9acea0c0c084e435",
+      "source_sha256": "cdb00678bd2413c6892ddc79db8c9d2923918c0eb3338bbb9acea0c0c084e435"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/0003.png",
+      "bytes": 246314,
+      "sha256": "b7d0fa7ecef821de7376ae223b925267758a321bdcf07aa2fb9be3500baddf3c",
+      "source_sha256": "b7d0fa7ecef821de7376ae223b925267758a321bdcf07aa2fb9be3500baddf3c"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/0004.png",
+      "bytes": 204557,
+      "sha256": "a73ee42735a3898fb634b5cc27ad5f976e63dc823e4c8c32056e0f24ccb59f2d",
+      "source_sha256": "a73ee42735a3898fb634b5cc27ad5f976e63dc823e4c8c32056e0f24ccb59f2d"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/0005.png",
+      "bytes": 197100,
+      "sha256": "bdb345258e585edeb8f6abeb02a0cee47a76dfe3e1996769f7bbec60b9c9c5ad",
+      "source_sha256": "bdb345258e585edeb8f6abeb02a0cee47a76dfe3e1996769f7bbec60b9c9c5ad"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/0006.png",
+      "bytes": 192007,
+      "sha256": "059f9232f72ff4623148009b50e5e9d668f92548cdbe0f373b5f2df5323bcff5",
+      "source_sha256": "059f9232f72ff4623148009b50e5e9d668f92548cdbe0f373b5f2df5323bcff5"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/0007.png",
+      "bytes": 236877,
+      "sha256": "f7d73f4903eed63cd629f979a25593d959bacbd3e7750582719e692908ed936e",
+      "source_sha256": "f7d73f4903eed63cd629f979a25593d959bacbd3e7750582719e692908ed936e"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/0008.png",
+      "bytes": 224499,
+      "sha256": "c7014e7bdfd90efddd5d3ea9eda0b1854901864c5430ff20bda6b830c93d7655",
+      "source_sha256": "c7014e7bdfd90efddd5d3ea9eda0b1854901864c5430ff20bda6b830c93d7655"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/0009.png",
+      "bytes": 245294,
+      "sha256": "8b6e41a3943f426cca6e6d13c2c464a71c5fe232c5503b2e98dee9ea357149e4",
+      "source_sha256": "8b6e41a3943f426cca6e6d13c2c464a71c5fe232c5503b2e98dee9ea357149e4"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/0010.png",
+      "bytes": 265299,
+      "sha256": "fd5b2398222db9aaec1fdb6adbf0e48fc877bef4f092a5e1e95f112d8112c5ab",
+      "source_sha256": "fd5b2398222db9aaec1fdb6adbf0e48fc877bef4f092a5e1e95f112d8112c5ab"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/0011.png",
+      "bytes": 255278,
+      "sha256": "b2428131a75158a22a21133779b40d0017fcc2987f10438a1a07433e57f448af",
+      "source_sha256": "b2428131a75158a22a21133779b40d0017fcc2987f10438a1a07433e57f448af"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/0012.png",
+      "bytes": 254103,
+      "sha256": "d668cdb46ba94bdd56cc5d18602492153de0654eaa4a60ea01be29530bc4eaab",
+      "source_sha256": "d668cdb46ba94bdd56cc5d18602492153de0654eaa4a60ea01be29530bc4eaab"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/0013.png",
+      "bytes": 243471,
+      "sha256": "7d92c5208a564a075bb993766af35b826b9cabbe8b3ec8fdd7c230d65be72d35",
+      "source_sha256": "7d92c5208a564a075bb993766af35b826b9cabbe8b3ec8fdd7c230d65be72d35"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/0014.png",
+      "bytes": 255021,
+      "sha256": "1ab8c996f5a19b915b3120b645e021c25f3b7cc9a3b3e62c0ac57d9913f474bc",
+      "source_sha256": "1ab8c996f5a19b915b3120b645e021c25f3b7cc9a3b3e62c0ac57d9913f474bc"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/0015.png",
+      "bytes": 224982,
+      "sha256": "c99bef30f207226e00afb832de42af81c964180d50bf5eefc848985ef904cec3",
+      "source_sha256": "c99bef30f207226e00afb832de42af81c964180d50bf5eefc848985ef904cec3"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/0016.png",
+      "bytes": 225026,
+      "sha256": "754835a465976aaf132ea09bbe4871ea05f3a09ff2ccc3536348642c96c48d5f",
+      "source_sha256": "754835a465976aaf132ea09bbe4871ea05f3a09ff2ccc3536348642c96c48d5f"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/0017.png",
+      "bytes": 248573,
+      "sha256": "3061af36d1292c46758189a93bef7f1ff5ffe0ea7d7aa07a6d8f340edec2b359",
+      "source_sha256": "3061af36d1292c46758189a93bef7f1ff5ffe0ea7d7aa07a6d8f340edec2b359"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/0018.png",
+      "bytes": 246851,
+      "sha256": "d9d114f48686a07177029864707449192342edef8a86e69d897ff1a70ff0ef2e",
+      "source_sha256": "d9d114f48686a07177029864707449192342edef8a86e69d897ff1a70ff0ef2e"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/0019.png",
+      "bytes": 248635,
+      "sha256": "feaeba5ab960d0447926f650dc08097a73c9b56fd597fc26731734c29ede6c3d",
+      "source_sha256": "feaeba5ab960d0447926f650dc08097a73c9b56fd597fc26731734c29ede6c3d"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/0020.png",
+      "bytes": 225065,
+      "sha256": "47f9379cfca0fa3a80dfeb301a697556f52d1f96bcfda505271a8e2256ecc614",
+      "source_sha256": "47f9379cfca0fa3a80dfeb301a697556f52d1f96bcfda505271a8e2256ecc614"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/0021.png",
+      "bytes": 231192,
+      "sha256": "00650034fe6274ce5ddb9c054724ba9c38383a089f6a4e37f46f0db3423a01f7",
+      "source_sha256": "00650034fe6274ce5ddb9c054724ba9c38383a089f6a4e37f46f0db3423a01f7"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/0022.png",
+      "bytes": 224491,
+      "sha256": "eea37dcbee4c93a3c1fc793a0489782ba2346531f39be0849b6bede43017bbee",
+      "source_sha256": "eea37dcbee4c93a3c1fc793a0489782ba2346531f39be0849b6bede43017bbee"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/0023.png",
+      "bytes": 231691,
+      "sha256": "033c9a4122fa50867009835a638705abb8bc4fcceaa341b148a8bfde98c5d0d1",
+      "source_sha256": "033c9a4122fa50867009835a638705abb8bc4fcceaa341b148a8bfde98c5d0d1"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/0024.png",
+      "bytes": 255107,
+      "sha256": "f4079363852c3dae22e6a4eb228c7687eff702fb7ca28e44b3fdbd127a0c233b",
+      "source_sha256": "f4079363852c3dae22e6a4eb228c7687eff702fb7ca28e44b3fdbd127a0c233b"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/0025.png",
+      "bytes": 243498,
+      "sha256": "5286a4dc3e2d9df36b365d7c37fdd3f1f0e8afa89bec2bbd1bb635f9de61e78a",
+      "source_sha256": "5286a4dc3e2d9df36b365d7c37fdd3f1f0e8afa89bec2bbd1bb635f9de61e78a"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/0026.png",
+      "bytes": 253353,
+      "sha256": "936f0243f7730b969ead824b8d96199ee28fa481b6804d2594eefbcfb9c5ce7b",
+      "source_sha256": "936f0243f7730b969ead824b8d96199ee28fa481b6804d2594eefbcfb9c5ce7b"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/0027.png",
+      "bytes": 234912,
+      "sha256": "3c3a49da1ecd0598ebeff665a3ab45f6816e5adc148821f87db648cf2f8b8d68",
+      "source_sha256": "3c3a49da1ecd0598ebeff665a3ab45f6816e5adc148821f87db648cf2f8b8d68"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/0028.png",
+      "bytes": 195003,
+      "sha256": "c91d98be636a4d88d559c2a95d2787e21123e2d8539548a3225d85aadb71696b",
+      "source_sha256": "c91d98be636a4d88d559c2a95d2787e21123e2d8539548a3225d85aadb71696b"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/0029.png",
+      "bytes": 220589,
+      "sha256": "7de7887f3dc4f9b8eed52eaf029c84cb8eaf62cd5afe2971b15327640e3a16b1",
+      "source_sha256": "7de7887f3dc4f9b8eed52eaf029c84cb8eaf62cd5afe2971b15327640e3a16b1"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/0030.png",
+      "bytes": 194816,
+      "sha256": "04430e53af11ccfaa26e0857d5212aff0d55dd835d8580760e0079eb159fa69a",
+      "source_sha256": "04430e53af11ccfaa26e0857d5212aff0d55dd835d8580760e0079eb159fa69a"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/0031.png",
+      "bytes": 194992,
+      "sha256": "78766582ad5ecf408dffa70f82c0cec577100c4bbf8cf57618b9925c4569bcf1",
+      "source_sha256": "78766582ad5ecf408dffa70f82c0cec577100c4bbf8cf57618b9925c4569bcf1"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/actions.jsonl",
+      "bytes": 13254,
+      "sha256": "343d7fc6ce1186b8988583e0ed83b440cd44e93143e675e255ac184342425c7d",
+      "source_sha256": "343d7fc6ce1186b8988583e0ed83b440cd44e93143e675e255ac184342425c7d"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/agent_policy.json",
+      "bytes": 893,
+      "sha256": "a1e2f938db95adacdc15a1fa76d2034c84abbc06be3226aff6c8f610a0e2e500",
+      "source_sha256": "a1e2f938db95adacdc15a1fa76d2034c84abbc06be3226aff6c8f610a0e2e500"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/api_requests.jsonl",
+      "bytes": 26304,
+      "sha256": "96a2f72f4eae53f06a2264fab7f49ec9e3961efb3f87a2ecbbe9b2359855ef20",
+      "source_sha256": "96a2f72f4eae53f06a2264fab7f49ec9e3961efb3f87a2ecbbe9b2359855ef20"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/grading_components.json",
+      "bytes": 66,
+      "sha256": "f8d648e18d7f6bdfb19534fc7893665003e17db16cd0b237ee55da457295dbc6",
+      "source_sha256": "f8d648e18d7f6bdfb19534fc7893665003e17db16cd0b237ee55da457295dbc6"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/result.txt",
+      "bytes": 3,
+      "sha256": "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7",
+      "source_sha256": "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/summary.json",
+      "bytes": 1611,
+      "sha256": "edc6cd19a29cdc49ccabea90fc621f34d464725635aae488b1a66c61018cadc5",
+      "source_sha256": "edc6cd19a29cdc49ccabea90fc621f34d464725635aae488b1a66c61018cadc5"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_impress/libreoffice_impress_T6/trajectory.json",
+      "bytes": 10529033,
+      "sha256": "85d4c533642288f4165a590de91529b6d5b8abdc0358a529c447117680cefd9b",
+      "source_sha256": "85d4c533642288f4165a590de91529b6d5b8abdc0358a529c447117680cefd9b"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T2/0000.png",
+      "bytes": 1673569,
+      "sha256": "4cc89b4f4d306f45883a38a2ddb1249452863f3121975eaeab0d57c90cbfff66",
+      "source_sha256": "4cc89b4f4d306f45883a38a2ddb1249452863f3121975eaeab0d57c90cbfff66"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T2/0001.png",
+      "bytes": 189487,
+      "sha256": "ec2a0c31dc3593eabf35fc453263b9de1d10d12f610f82611c762b123305369a",
+      "source_sha256": "ec2a0c31dc3593eabf35fc453263b9de1d10d12f610f82611c762b123305369a"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T2/0002.png",
+      "bytes": 247153,
+      "sha256": "fa26495d1094d2f602682de28c071327cf1f363d8dd06047d5ad32d8d49fd5e3",
+      "source_sha256": "fa26495d1094d2f602682de28c071327cf1f363d8dd06047d5ad32d8d49fd5e3"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T2/0003.png",
+      "bytes": 223781,
+      "sha256": "062313ca5a0f1334af7f0644a3aa98b7da8cfe925c2dd2ad8ab1b94eec96c7b6",
+      "source_sha256": "062313ca5a0f1334af7f0644a3aa98b7da8cfe925c2dd2ad8ab1b94eec96c7b6"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T2/0004.png",
+      "bytes": 160527,
+      "sha256": "bc94d2fb49822af3df0cb9e6d7c07c5b0a1a7043191b873578592321039cf05b",
+      "source_sha256": "bc94d2fb49822af3df0cb9e6d7c07c5b0a1a7043191b873578592321039cf05b"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T2/0005.png",
+      "bytes": 279618,
+      "sha256": "acbc678171d17efe2d07740d4e15f78653bbbf18263cb0fb9c53b9e0360aa01d",
+      "source_sha256": "acbc678171d17efe2d07740d4e15f78653bbbf18263cb0fb9c53b9e0360aa01d"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T2/0006.png",
+      "bytes": 282815,
+      "sha256": "df5d751585328bbcc1da9b1941b1ddef0a2e5e9543cc2ebdf53ca1fccdeb8df0",
+      "source_sha256": "df5d751585328bbcc1da9b1941b1ddef0a2e5e9543cc2ebdf53ca1fccdeb8df0"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T2/0007.png",
+      "bytes": 284263,
+      "sha256": "057143758ff3fb74fc13230c108d87e8f5c48a63e65522188b7cd05b8eca1750",
+      "source_sha256": "057143758ff3fb74fc13230c108d87e8f5c48a63e65522188b7cd05b8eca1750"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T2/0008.png",
+      "bytes": 238717,
+      "sha256": "b818673bb491808cbf561c310f2e5d51a47129714bdb5391d46561a2ad41499d",
+      "source_sha256": "b818673bb491808cbf561c310f2e5d51a47129714bdb5391d46561a2ad41499d"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T2/0009.png",
+      "bytes": 234332,
+      "sha256": "8e57736f89e63311af9e693b3543d1aa44d0209cd019307804a42b376e655627",
+      "source_sha256": "8e57736f89e63311af9e693b3543d1aa44d0209cd019307804a42b376e655627"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T2/0010.png",
+      "bytes": 235647,
+      "sha256": "590a8d8ac9cfaede867fe2c4bb91962a4257b0bdee398e9d591ab1c87e5fe663",
+      "source_sha256": "590a8d8ac9cfaede867fe2c4bb91962a4257b0bdee398e9d591ab1c87e5fe663"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T2/0011.png",
+      "bytes": 276958,
+      "sha256": "c40a75473f02d74c9281704d04f02a8545238d1e00f58f8c3b423806ee5d9533",
+      "source_sha256": "c40a75473f02d74c9281704d04f02a8545238d1e00f58f8c3b423806ee5d9533"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T2/0012.png",
+      "bytes": 235705,
+      "sha256": "f5f1e32e93f0b87060ba2672256088dcad158ca4949470c45c4a3a45c316e732",
+      "source_sha256": "f5f1e32e93f0b87060ba2672256088dcad158ca4949470c45c4a3a45c316e732"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T2/0013.png",
+      "bytes": 235317,
+      "sha256": "7738fb4f7176d49021a3c4373b17b78490853eabfd2c03aa87f7574ed2f0fb76",
+      "source_sha256": "7738fb4f7176d49021a3c4373b17b78490853eabfd2c03aa87f7574ed2f0fb76"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T2/0014.png",
+      "bytes": 170167,
+      "sha256": "d0dcafb5dae0c68cd194190c59c8930320da213645b46a8d3094ff046118ad55",
+      "source_sha256": "d0dcafb5dae0c68cd194190c59c8930320da213645b46a8d3094ff046118ad55"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T2/0015.png",
+      "bytes": 143447,
+      "sha256": "18d082206beeea49152c46e175c60eecc3e179f6faac2c6923aff399ff4165b5",
+      "source_sha256": "18d082206beeea49152c46e175c60eecc3e179f6faac2c6923aff399ff4165b5"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T2/0016.png",
+      "bytes": 144347,
+      "sha256": "4ad06d25559e9493faaac55321ef88397792e1be9162a982f879182c8ac67aa2",
+      "source_sha256": "4ad06d25559e9493faaac55321ef88397792e1be9162a982f879182c8ac67aa2"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T2/0017.png",
+      "bytes": 144521,
+      "sha256": "15afc32b45a7f58d504dd76a3c964d86ae5b908cefafa858f59d38ae1d5cbce2",
+      "source_sha256": "15afc32b45a7f58d504dd76a3c964d86ae5b908cefafa858f59d38ae1d5cbce2"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T2/0018.png",
+      "bytes": 186883,
+      "sha256": "be847c22f30845908579ec3541e5e584cf0dc6e1bee2d6b3ac392010c549daa5",
+      "source_sha256": "be847c22f30845908579ec3541e5e584cf0dc6e1bee2d6b3ac392010c549daa5"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T2/0019.png",
+      "bytes": 144947,
+      "sha256": "5b515fd683c4c4edfa4241f6575d5514b9ad453537ad205ac27aa39d1719ec5d",
+      "source_sha256": "5b515fd683c4c4edfa4241f6575d5514b9ad453537ad205ac27aa39d1719ec5d"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T2/0020.png",
+      "bytes": 144291,
+      "sha256": "14f4d30dc9954dee4f2bb8543f613563409e64d4a4ba8088657f128fcf1aa320",
+      "source_sha256": "14f4d30dc9954dee4f2bb8543f613563409e64d4a4ba8088657f128fcf1aa320"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T2/0021.png",
+      "bytes": 253377,
+      "sha256": "9f84163df2f34220235f3762e07c895423deaad760aee158dd3594b87502517d",
+      "source_sha256": "9f84163df2f34220235f3762e07c895423deaad760aee158dd3594b87502517d"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T2/0022.png",
+      "bytes": 247150,
+      "sha256": "292c6ed62241f5a7eb7937435b4970ab97f53f483034971dc376c36099ad8905",
+      "source_sha256": "292c6ed62241f5a7eb7937435b4970ab97f53f483034971dc376c36099ad8905"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T2/0023.png",
+      "bytes": 246930,
+      "sha256": "c7d27331b8d55a934392dc206549344349a78b28b6152a28d91675d4782f11ab",
+      "source_sha256": "c7d27331b8d55a934392dc206549344349a78b28b6152a28d91675d4782f11ab"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T2/0024.png",
+      "bytes": 246930,
+      "sha256": "c7d27331b8d55a934392dc206549344349a78b28b6152a28d91675d4782f11ab",
+      "source_sha256": "c7d27331b8d55a934392dc206549344349a78b28b6152a28d91675d4782f11ab"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T2/0025.png",
+      "bytes": 247130,
+      "sha256": "f898248943f59f26a7689ebbb491e617318829a8b9c022174edd5a0031dab95f",
+      "source_sha256": "f898248943f59f26a7689ebbb491e617318829a8b9c022174edd5a0031dab95f"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T2/actions.jsonl",
+      "bytes": 10763,
+      "sha256": "25aa14c07b7cb03d3290db9ff079fbed3ea3d0668ffdfd8cd05d1fb09635ca03",
+      "source_sha256": "25aa14c07b7cb03d3290db9ff079fbed3ea3d0668ffdfd8cd05d1fb09635ca03"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T2/agent_policy.json",
+      "bytes": 893,
+      "sha256": "a1e2f938db95adacdc15a1fa76d2034c84abbc06be3226aff6c8f610a0e2e500",
+      "source_sha256": "a1e2f938db95adacdc15a1fa76d2034c84abbc06be3226aff6c8f610a0e2e500"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T2/api_requests.jsonl",
+      "bytes": 21388,
+      "sha256": "7001d3c22ae8e03e23c8276d0b0b2cfa39c56d56c15db710f5d11eb6ba1e6013",
+      "source_sha256": "7001d3c22ae8e03e23c8276d0b0b2cfa39c56d56c15db710f5d11eb6ba1e6013"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T2/grading_components.json",
+      "bytes": 207,
+      "sha256": "36dfb2de5f23037b8bb91de31d879c6a00087c2a2a3e7476c6a4d0054ee230c8",
+      "source_sha256": "36dfb2de5f23037b8bb91de31d879c6a00087c2a2a3e7476c6a4d0054ee230c8"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T2/result.txt",
+      "bytes": 3,
+      "sha256": "d0ff5974b6aa52cf562bea5921840c032a860a91a3512f7fe8f768f6bbe005f6",
+      "source_sha256": "d0ff5974b6aa52cf562bea5921840c032a860a91a3512f7fe8f768f6bbe005f6"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T2/summary.json",
+      "bytes": 1370,
+      "sha256": "9c294bae05e1fe545a582c9afc032f2ae0127b2c18492256a87facf4124c6e35",
+      "source_sha256": "9c294bae05e1fe545a582c9afc032f2ae0127b2c18492256a87facf4124c6e35"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T2/trajectory.json",
+      "bytes": 9862289,
+      "sha256": "b3683772d34aafce964b8c4bb36275940ac3416675aabfc73e5c8ab2a491fc2a",
+      "source_sha256": "b3683772d34aafce964b8c4bb36275940ac3416675aabfc73e5c8ab2a491fc2a"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T3/0000.png",
+      "bytes": 1680833,
+      "sha256": "7024e60096abeb8c450547fa1d3d3357191c7c756e90f7d72fb671700274f375",
+      "source_sha256": "7024e60096abeb8c450547fa1d3d3357191c7c756e90f7d72fb671700274f375"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T3/0001.png",
+      "bytes": 249056,
+      "sha256": "e05839baf0b2f2ef1a22a6d4d6115fd00f357c3ac7c0a1002c58a7cb08238d9d",
+      "source_sha256": "e05839baf0b2f2ef1a22a6d4d6115fd00f357c3ac7c0a1002c58a7cb08238d9d"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T3/0002.png",
+      "bytes": 246912,
+      "sha256": "18075c0f0f753f7b007a184cf5acf2d9fbbf6dc7533a67e896b434b6b14a4d37",
+      "source_sha256": "18075c0f0f753f7b007a184cf5acf2d9fbbf6dc7533a67e896b434b6b14a4d37"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T3/0003.png",
+      "bytes": 247727,
+      "sha256": "8584e15f01d849aab5eb579976f911b59a899c62b6e91467891f727ee65f7e5b",
+      "source_sha256": "8584e15f01d849aab5eb579976f911b59a899c62b6e91467891f727ee65f7e5b"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T3/0004.png",
+      "bytes": 248304,
+      "sha256": "dd4fd3b7bc7d9001d8a6f3a3538183ae4bc2837d91a97316b71470049ff711c9",
+      "source_sha256": "dd4fd3b7bc7d9001d8a6f3a3538183ae4bc2837d91a97316b71470049ff711c9"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T3/0005.png",
+      "bytes": 242988,
+      "sha256": "ba6d99d15d7c3b01249e431efd485803467021039d08f255b2aa8161220aaee2",
+      "source_sha256": "ba6d99d15d7c3b01249e431efd485803467021039d08f255b2aa8161220aaee2"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T3/0006.png",
+      "bytes": 178683,
+      "sha256": "f05ad1882a64a7815adc7accce5a2358df252873aea24619d0cdb8761ec99802",
+      "source_sha256": "f05ad1882a64a7815adc7accce5a2358df252873aea24619d0cdb8761ec99802"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T3/0007.png",
+      "bytes": 212231,
+      "sha256": "4534b98c1df62a599a481231320fa5b5d4cf3b2daffa98b341095c6595b007b6",
+      "source_sha256": "4534b98c1df62a599a481231320fa5b5d4cf3b2daffa98b341095c6595b007b6"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T3/0008.png",
+      "bytes": 248894,
+      "sha256": "d033a46e1c041cb45cd4debca76e36d3a2f2c977b8a80c87fdb32f1fa865e292",
+      "source_sha256": "d033a46e1c041cb45cd4debca76e36d3a2f2c977b8a80c87fdb32f1fa865e292"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T3/0009.png",
+      "bytes": 249006,
+      "sha256": "fe8b3d22a20e5a4d4fe8561aafcbf78491169ee3e69d07d2ccc24810156afbed",
+      "source_sha256": "fe8b3d22a20e5a4d4fe8561aafcbf78491169ee3e69d07d2ccc24810156afbed"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T3/0010.png",
+      "bytes": 249079,
+      "sha256": "449bb81465cc69095cd34cff1a812499776d83352f64b87ac31a2d7e25c2d52c",
+      "source_sha256": "449bb81465cc69095cd34cff1a812499776d83352f64b87ac31a2d7e25c2d52c"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T3/0011.png",
+      "bytes": 250783,
+      "sha256": "2b9b163afbe646ace9ad236ab0bebb74aa1d9f00beaaa7f98a2d92fb9919d0fe",
+      "source_sha256": "2b9b163afbe646ace9ad236ab0bebb74aa1d9f00beaaa7f98a2d92fb9919d0fe"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T3/0012.png",
+      "bytes": 232879,
+      "sha256": "6eb7635f55f63c1f5b8257645237cbcb63eca9b160f60b3ed89fd1a33a78d815",
+      "source_sha256": "6eb7635f55f63c1f5b8257645237cbcb63eca9b160f60b3ed89fd1a33a78d815"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T3/0013.png",
+      "bytes": 140473,
+      "sha256": "3084007219c553d4536d2477872d5ccb62e59de75feac58ec4fd50299c9182da",
+      "source_sha256": "3084007219c553d4536d2477872d5ccb62e59de75feac58ec4fd50299c9182da"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T3/0014.png",
+      "bytes": 140193,
+      "sha256": "de592ebcf0d9ae01508b341b9ccc0b6311dc2793b3d09933a7a6e5e3f09032dc",
+      "source_sha256": "de592ebcf0d9ae01508b341b9ccc0b6311dc2793b3d09933a7a6e5e3f09032dc"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T3/0015.png",
+      "bytes": 127305,
+      "sha256": "309f4fe7ed065e32c87c0af948a61a17089ac177daff320c078f9a5f310bfe7c",
+      "source_sha256": "309f4fe7ed065e32c87c0af948a61a17089ac177daff320c078f9a5f310bfe7c"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T3/0016.png",
+      "bytes": 208490,
+      "sha256": "02187be0b8e4ca05f85bda61414a17c223efb92a99c47d673c46efc00bed1a37",
+      "source_sha256": "02187be0b8e4ca05f85bda61414a17c223efb92a99c47d673c46efc00bed1a37"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T3/0017.png",
+      "bytes": 208723,
+      "sha256": "6c74f84b279f0347cfe7f7a8cfd93dc3bcc2953d08fe46f9eef4e59bea277cb3",
+      "source_sha256": "6c74f84b279f0347cfe7f7a8cfd93dc3bcc2953d08fe46f9eef4e59bea277cb3"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T3/0018.png",
+      "bytes": 240352,
+      "sha256": "be64cfb09e12ca1527755de1fb0f1d2e65d850c0c11d22cb00c442731f034e84",
+      "source_sha256": "be64cfb09e12ca1527755de1fb0f1d2e65d850c0c11d22cb00c442731f034e84"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T3/actions.jsonl",
+      "bytes": 7691,
+      "sha256": "9eb71e38727f7023b18f791713b4010b075494c5305e3c4bb89ba1a3404ab455",
+      "source_sha256": "9eb71e38727f7023b18f791713b4010b075494c5305e3c4bb89ba1a3404ab455"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T3/agent_policy.json",
+      "bytes": 893,
+      "sha256": "a1e2f938db95adacdc15a1fa76d2034c84abbc06be3226aff6c8f610a0e2e500",
+      "source_sha256": "a1e2f938db95adacdc15a1fa76d2034c84abbc06be3226aff6c8f610a0e2e500"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T3/api_requests.jsonl",
+      "bytes": 14275,
+      "sha256": "f307c4b4f18d72562c1e77519f4d6386b51216b2e9632f23efe0977b7d2a9af5",
+      "source_sha256": "f307c4b4f18d72562c1e77519f4d6386b51216b2e9632f23efe0977b7d2a9af5"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T3/grading_components.json",
+      "bytes": 198,
+      "sha256": "d2c89b1de83be3fe2ac1c115b4843e40e6d77f6715f58fc866bc8e682350b694",
+      "source_sha256": "d2c89b1de83be3fe2ac1c115b4843e40e6d77f6715f58fc866bc8e682350b694"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T3/result.txt",
+      "bytes": 3,
+      "sha256": "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7",
+      "source_sha256": "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T3/summary.json",
+      "bytes": 1523,
+      "sha256": "6ec97fb6a2f31b74cfb5b7162e8ccb25b593d3943d1da39f6cc24b4ae4665890",
+      "source_sha256": "6ec97fb6a2f31b74cfb5b7162e8ccb25b593d3943d1da39f6cc24b4ae4665890"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T3/trajectory.json",
+      "bytes": 7802711,
+      "sha256": "f1baf3a395b440c44eb8e022f1a69765068a27fffa8fd00da7cf33e802d166a2",
+      "source_sha256": "f1baf3a395b440c44eb8e022f1a69765068a27fffa8fd00da7cf33e802d166a2"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T7/0000.png",
+      "bytes": 167770,
+      "sha256": "005547efb61c25f3618b254e27d4b48ec50c23dbc1fa441df5c2e3266917faee",
+      "source_sha256": "005547efb61c25f3618b254e27d4b48ec50c23dbc1fa441df5c2e3266917faee"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T7/0001.png",
+      "bytes": 227590,
+      "sha256": "4e02f7c872d3559da4cf16c620b25eefdcfe4e64a44def32288137e7cc315d87",
+      "source_sha256": "4e02f7c872d3559da4cf16c620b25eefdcfe4e64a44def32288137e7cc315d87"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T7/0002.png",
+      "bytes": 227514,
+      "sha256": "2643ce47100cff37fe9a12a6def3a7052c8a1c8b687c2a804213f7abf437d4f4",
+      "source_sha256": "2643ce47100cff37fe9a12a6def3a7052c8a1c8b687c2a804213f7abf437d4f4"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T7/0003.png",
+      "bytes": 257151,
+      "sha256": "773a752abac878b7c63004ee270aac74fc954f7d7fe3bb0a1969a9c843e3b2d9",
+      "source_sha256": "773a752abac878b7c63004ee270aac74fc954f7d7fe3bb0a1969a9c843e3b2d9"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T7/0004.png",
+      "bytes": 280776,
+      "sha256": "d0d77c83a10d377073abfd1117ef4fb672d7ed21a5881df3040ca3ad411ed0fb",
+      "source_sha256": "d0d77c83a10d377073abfd1117ef4fb672d7ed21a5881df3040ca3ad411ed0fb"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T7/0005.png",
+      "bytes": 222797,
+      "sha256": "3da79b1c9e2e8663fd83bcbf4b227a113c4c1b0674ff5b4ac1e859aeea690e22",
+      "source_sha256": "3da79b1c9e2e8663fd83bcbf4b227a113c4c1b0674ff5b4ac1e859aeea690e22"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T7/0006.png",
+      "bytes": 221757,
+      "sha256": "6b5dcfc0af938c0a028abc9d6e99b0f9270ae24e6b57396d68a8834acf85e334",
+      "source_sha256": "6b5dcfc0af938c0a028abc9d6e99b0f9270ae24e6b57396d68a8834acf85e334"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T7/0007.png",
+      "bytes": 225781,
+      "sha256": "06f5805177182f0c26190cccd2df35295f0b61adbdaf9d4681b3d3f7838996f3",
+      "source_sha256": "06f5805177182f0c26190cccd2df35295f0b61adbdaf9d4681b3d3f7838996f3"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T7/0008.png",
+      "bytes": 226544,
+      "sha256": "8cceacdfead140b0538d55286431c536e2dba48fca40420c8deb468bfb7bd2cc",
+      "source_sha256": "8cceacdfead140b0538d55286431c536e2dba48fca40420c8deb468bfb7bd2cc"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T7/0009.png",
+      "bytes": 242793,
+      "sha256": "0174385068cbcd35a9075d94d1b86c2ffab09f50b6e7dc0c1d56d3879f3dd9cc",
+      "source_sha256": "0174385068cbcd35a9075d94d1b86c2ffab09f50b6e7dc0c1d56d3879f3dd9cc"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T7/0010.png",
+      "bytes": 245854,
+      "sha256": "18b9958ae376361197334f7295e58b4502805a5ddb55fb345a5ac099889c09f9",
+      "source_sha256": "18b9958ae376361197334f7295e58b4502805a5ddb55fb345a5ac099889c09f9"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T7/0011.png",
+      "bytes": 249486,
+      "sha256": "bdff455992cacf30b26691495ca26b74e790ba031451ba92fdc55001a1c13f2c",
+      "source_sha256": "bdff455992cacf30b26691495ca26b74e790ba031451ba92fdc55001a1c13f2c"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T7/actions.jsonl",
+      "bytes": 4776,
+      "sha256": "1a3d770f425861e65220d5e2d7f24e23fe60f1a4d00e211147488a74a19aaf38",
+      "source_sha256": "1a3d770f425861e65220d5e2d7f24e23fe60f1a4d00e211147488a74a19aaf38"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T7/agent_policy.json",
+      "bytes": 893,
+      "sha256": "a1e2f938db95adacdc15a1fa76d2034c84abbc06be3226aff6c8f610a0e2e500",
+      "source_sha256": "a1e2f938db95adacdc15a1fa76d2034c84abbc06be3226aff6c8f610a0e2e500"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T7/api_requests.jsonl",
+      "bytes": 19429,
+      "sha256": "d56d0b1e57fafde85044ccd987182103a76fc0773fc21af71a0f5ea454a868de",
+      "source_sha256": "d56d0b1e57fafde85044ccd987182103a76fc0773fc21af71a0f5ea454a868de"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T7/grading_components.json",
+      "bytes": 197,
+      "sha256": "e4f7acaf3e2269725652ce3b7f41786e8d2f6bc3f3f57936aa2b6eb193a17a21",
+      "source_sha256": "e4f7acaf3e2269725652ce3b7f41786e8d2f6bc3f3f57936aa2b6eb193a17a21"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T7/result.txt",
+      "bytes": 3,
+      "sha256": "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7",
+      "source_sha256": "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T7/summary.json",
+      "bytes": 1586,
+      "sha256": "7cd547f915b4d1bb2d4490290a245ea7e56ed7eb20535c20069b592cdfba8a25",
+      "source_sha256": "7cd547f915b4d1bb2d4490290a245ea7e56ed7eb20535c20069b592cdfba8a25"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/libreoffice_writer/libreoffice_writer_T7/trajectory.json",
+      "bytes": 4446896,
+      "sha256": "ce45227049ad057e775fe718a8710e644e1ee5e44d00a3fe7a74d24c1963e275",
+      "source_sha256": "ce45227049ad057e775fe718a8710e644e1ee5e44d00a3fe7a74d24c1963e275"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/source_snapshot/desktop_eval.py",
+      "bytes": 2982,
+      "sha256": "9a17c08c11faa2a17723c84500c97508f2b9e19fe4b5f097d350937363ef47ea",
+      "source_sha256": "9a17c08c11faa2a17723c84500c97508f2b9e19fe4b5f097d350937363ef47ea"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/source_snapshot/desktop_evolve.py",
+      "bytes": 10359,
+      "sha256": "ae869a6839b6f5c84fcf06f58f86238cd896453b99949444024fa891f853ea9e",
+      "source_sha256": "ae869a6839b6f5c84fcf06f58f86238cd896453b99949444024fa891f853ea9e"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/source_snapshot/desktop_experiment.py",
+      "bytes": 14804,
+      "sha256": "31a26c72296c4d33fb5f1dfe8dd746f261022ceb5e596a5c9863bf2a050f0c6d",
+      "source_sha256": "31a26c72296c4d33fb5f1dfe8dd746f261022ceb5e596a5c9863bf2a050f0c6d"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/source_snapshot/desktop_rate_limit.py",
+      "bytes": 8544,
+      "sha256": "520828130b39df079e7cb6bc8d1fc7b93e2f7b40d99b09efa654f53ab5453df1",
+      "source_sha256": "520828130b39df079e7cb6bc8d1fc7b93e2f7b40d99b09efa654f53ab5453df1"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/source_snapshot/desktop_recovery.py",
+      "bytes": 13622,
+      "sha256": "abc48024203d15bf49b16fda48e5e82cfd267a719deb55b9ce11ebdd91bd6439",
+      "source_sha256": "abc48024203d15bf49b16fda48e5e82cfd267a719deb55b9ce11ebdd91bd6439"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/source_snapshot/osworld.py",
+      "bytes": 20999,
+      "sha256": "21a10b298077d0ac587d15ca49b665b9da706fb1fbc1f134e664c3581d4e1946",
+      "source_sha256": "21a10b298077d0ac587d15ca49b665b9da706fb1fbc1f134e664c3581d4e1946"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/task_definitions/gimp/gimp_T1.json",
+      "bytes": 2220,
+      "sha256": "4857a5c7f5842c69c8b38d6e34624b87951b38e2e241cf39ce0de28d0440ab6c",
+      "source_sha256": "4857a5c7f5842c69c8b38d6e34624b87951b38e2e241cf39ce0de28d0440ab6c"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/task_definitions/gimp/gimp_T3.json",
+      "bytes": 3628,
+      "sha256": "7f695bf81f8e873e864ffde6cd493bc0f5c187e8e58a65275f311c43f9a612be",
+      "source_sha256": "7f695bf81f8e873e864ffde6cd493bc0f5c187e8e58a65275f311c43f9a612be"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/task_definitions/gimp/gimp_T4.json",
+      "bytes": 2170,
+      "sha256": "93f0e57ca5334662976f7418b98035307317d685c0d82bd8418b1864a880f040",
+      "source_sha256": "93f0e57ca5334662976f7418b98035307317d685c0d82bd8418b1864a880f040"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/task_definitions/libreoffice_calc/libreoffice_calc_T1.json",
+      "bytes": 2608,
+      "sha256": "d46de2f1d823e798db432a744df1876ced7b3eceea567792439051a897b62ad1",
+      "source_sha256": "d46de2f1d823e798db432a744df1876ced7b3eceea567792439051a897b62ad1"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/task_definitions/libreoffice_impress/libreoffice_impress_T5.json",
+      "bytes": 2296,
+      "sha256": "a9a90b19b45084a89346f50e823d816424098669a6f06fc0ba8852008897b276",
+      "source_sha256": "a9a90b19b45084a89346f50e823d816424098669a6f06fc0ba8852008897b276"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/task_definitions/libreoffice_impress/libreoffice_impress_T6.json",
+      "bytes": 3082,
+      "sha256": "6f0cf22ade1de99912f75371b8f39ace62cc3a3e1f768989b2ca37ac1602db33",
+      "source_sha256": "6f0cf22ade1de99912f75371b8f39ace62cc3a3e1f768989b2ca37ac1602db33"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/task_definitions/libreoffice_writer/libreoffice_writer_T2.json",
+      "bytes": 2772,
+      "sha256": "dbb7b3246a5062df40c6a97e3cb35b21c42eecb7d93e56e17056d82a75e69eea",
+      "source_sha256": "dbb7b3246a5062df40c6a97e3cb35b21c42eecb7d93e56e17056d82a75e69eea"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/task_definitions/libreoffice_writer/libreoffice_writer_T3.json",
+      "bytes": 2878,
+      "sha256": "0363a15bca8b3bc8def00a452902a98a3a51dac18a7c7d035b2da7550317083a",
+      "source_sha256": "0363a15bca8b3bc8def00a452902a98a3a51dac18a7c7d035b2da7550317083a"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2/task_definitions/libreoffice_writer/libreoffice_writer_T7.json",
+      "bytes": 3406,
+      "sha256": "3fde501a513d40a416ad79c53259ac6d2487b1234f67e7c51b443be74c3826a3",
+      "source_sha256": "3fde501a513d40a416ad79c53259ac6d2487b1234f67e7c51b443be74c3826a3"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2.log",
+      "bytes": 130803,
+      "sha256": "2c0c7a6ef2506cf38fed231a6b74c797a76d02c18f80dbe0153f468fc8b6373b",
+      "source_sha256": "2c0c7a6ef2506cf38fed231a6b74c797a76d02c18f80dbe0153f468fc8b6373b"
+    },
+    {
+      "path": "runs/osexpert-infra-recovery-baseline-v2.job.json",
+      "bytes": 1476,
+      "sha256": "aef69b4c24936990aceb1be8ee7a5f616683ddc293a5bc65fad6483eb79d1872",
+      "source_sha256": "aef69b4c24936990aceb1be8ee7a5f616683ddc293a5bc65fad6483eb79d1872"
+    }
+  ]
+}

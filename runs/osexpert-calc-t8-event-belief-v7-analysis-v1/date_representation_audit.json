@@ -1,0 +1,7 @@
+{
+  "available": true,
+  "after_inference_only": true,
+  "original_date_cells_inspected": 188,
+  "date_representation_changes": [],
+  "method": "Compare original date cells, display formats, decoded values and underlying XLSX XML values separately"
+}

@@ -1,0 +1,34 @@
+{
+  "task": "libreoffice_calc/libreoffice_calc_T2",
+  "instruction": "Work out the monthly total sales in a new row called \u201cTotal\u201d and then create a line chart to show the results (x-axis be Months). At the same time, format the newly calculated \u201cTotal\u201d values to 2 decimal places in the original value cells without adding a thousands separator. And highlight the highest calculated result with green (#00ff00) font.",
+  "score": 0.0,
+  "setup_seconds": 21.4242,
+  "prediction": "Error: Unable to get response from the server.",
+  "steps": 17,
+  "usage": {
+    "total": {
+      "prompt_tokens": 661790,
+      "completion_tokens": 5758,
+      "total_tokens": 667548,
+      "prompt_tokens_details": {
+        "cached_tokens": 597504
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4281
+      },
+      "cached_tokens": 597504
+    }
+  },
+  "agent_error": "Task rollout time budget exhausted",
+  "api": {
+    "requests": 22,
+    "attempts": 47,
+    "seconds": 860.8904,
+    "http_seconds": 599.5894,
+    "retry_wait_seconds": 261.301
+  },
+  "desktop_seconds": 68.9704,
+  "status": "budget_exhausted",
+  "grading_seconds": 1.9117,
+  "seconds": 953.6
+}

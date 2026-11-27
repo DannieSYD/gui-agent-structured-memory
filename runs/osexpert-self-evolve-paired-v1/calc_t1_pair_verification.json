@@ -1,0 +1,658 @@
+{
+  "generated_at": "2026-10-23T18:50:54.770510+00:00",
+  "task": "libreoffice_calc/libreoffice_calc_T1",
+  "pair_complete": true,
+  "scope": "Saved files only; original native rules reproduced individually. Formula sums independently checked against saved source cells. No score, scope, model prompt or running episode is changed.",
+  "arms": {
+    "evolved": {
+      "task": "evolved/libreoffice_calc/libreoffice_calc_T1",
+      "score": 1.0,
+      "status": "completed",
+      "seconds": 836.91,
+      "steps": 14,
+      "api": {
+        "requests": 19,
+        "attempts": 19,
+        "seconds": 751.199,
+        "http_seconds": 751.1035,
+        "retry_wait_seconds": 0.0955
+      },
+      "desktop_seconds": 62.9697,
+      "usage": {
+        "total": {
+          "prompt_tokens": 677048,
+          "completion_tokens": 13996,
+          "total_tokens": 691044,
+          "completion_tokens_details": {
+            "reasoning_tokens": 11600
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 603648
+          },
+          "cached_tokens": 603648
+        }
+      },
+      "paths": {
+        "input": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/cache/evolved/osexpert_libreoffice_calc_libreoffice_calc_T1/a56b8ba4-5f85-50ab-a52e-06504bca08e7_Quarterly_Product_Sales_by_Zone.xlsx",
+        "result": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/cache/evolved/osexpert_libreoffice_calc_libreoffice_calc_T1/Quarterly_Product_Sales_by_Zone.xlsx",
+        "gold": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/cache/evolved/osexpert_libreoffice_calc_libreoffice_calc_T1/Quarterly_Product_Sales_by_Zone_gold.xlsx"
+      },
+      "sha256": {
+        "input": "5d9a9c34481ff340a0193311f7c4d0997a7f9cc76e679134086a23e559a376f8",
+        "result": "8f98be5524b2f90eaff87cb351e9fd08a4436b2f079522b84ac6c45be0bfc589",
+        "gold": "14bfa146f541d07809894ee19c02d192d4c5c2092a41397e47b580be47091031"
+      },
+      "native_rules": [
+        {
+          "rule": {
+            "type": "zoom",
+            "sheet_idx": 0,
+            "method": "lt",
+            "ref": 260
+          },
+          "score": 1.0
+        },
+        {
+          "rule": {
+            "type": "sheet_data",
+            "sheet_idx0": 0,
+            "sheet_idx1": "EI0"
+          },
+          "score": 1.0
+        }
+      ],
+      "zoom": {
+        "input": 260,
+        "result": 100,
+        "gold": null
+      },
+      "added_cells": [
+        {
+          "cell": "F3",
+          "input": null,
+          "result_formula": "=SUM(B3:E3)",
+          "result_value": 14451,
+          "gold_formula": "=SUM(B3:E3)",
+          "gold_value": 14451,
+          "independent_sum": 14451,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "F4",
+          "input": null,
+          "result_formula": "=SUM(B4:E4)",
+          "result_value": 10781,
+          "gold_formula": "=SUM(B4:E4)",
+          "gold_value": 10781,
+          "independent_sum": 10781,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "F5",
+          "input": null,
+          "result_formula": "=SUM(B5:E5)",
+          "result_value": 11091,
+          "gold_formula": "=SUM(B5:E5)",
+          "gold_value": 11091,
+          "independent_sum": 11091,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "B6",
+          "input": null,
+          "result_formula": "=SUM(B3:B5)",
+          "result_value": 10063,
+          "gold_formula": "=SUM(B3:B5)",
+          "gold_value": 10063,
+          "independent_sum": 10063,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "C6",
+          "input": null,
+          "result_formula": "=SUM(C3:C5)",
+          "result_value": 8224,
+          "gold_formula": "=SUM(C3:C5)",
+          "gold_value": 8224,
+          "independent_sum": 8224,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "D6",
+          "input": null,
+          "result_formula": "=SUM(D3:D5)",
+          "result_value": 10265,
+          "gold_formula": "=SUM(D3:D5)",
+          "gold_value": 10265,
+          "independent_sum": 10265,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "E6",
+          "input": null,
+          "result_formula": "=SUM(E3:E5)",
+          "result_value": 7771,
+          "gold_formula": "=SUM(E3:E5)",
+          "gold_value": 7771,
+          "independent_sum": 7771,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "F6",
+          "input": null,
+          "result_formula": "=SUM(F3:F5)",
+          "result_value": 36323,
+          "gold_formula": "=SUM(B6:E6)",
+          "gold_value": 36323,
+          "independent_sum": 36323,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "F10",
+          "input": null,
+          "result_formula": "=SUM(B10:E10)",
+          "result_value": 13363,
+          "gold_formula": "=SUM(B10:E10)",
+          "gold_value": 13363,
+          "independent_sum": 13363,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "F11",
+          "input": null,
+          "result_formula": "=SUM(B11:E11)",
+          "result_value": 9960,
+          "gold_formula": "=SUM(B11:E11)",
+          "gold_value": 9960,
+          "independent_sum": 9960,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "F12",
+          "input": null,
+          "result_formula": "=SUM(B12:E12)",
+          "result_value": 13296,
+          "gold_formula": "=SUM(B12:E12)",
+          "gold_value": 13296,
+          "independent_sum": 13296,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "B13",
+          "input": null,
+          "result_formula": "=SUM(B10:B12)",
+          "result_value": 10816,
+          "gold_formula": "=SUM(B10:B12)",
+          "gold_value": 10816,
+          "independent_sum": 10816,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "C13",
+          "input": null,
+          "result_formula": "=SUM(C10:C12)",
+          "result_value": 11448,
+          "gold_formula": "=SUM(C10:C12)",
+          "gold_value": 11448,
+          "independent_sum": 11448,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "D13",
+          "input": null,
+          "result_formula": "=SUM(D10:D12)",
+          "result_value": 7087,
+          "gold_formula": "=SUM(D10:D12)",
+          "gold_value": 7087,
+          "independent_sum": 7087,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "E13",
+          "input": null,
+          "result_formula": "=SUM(E10:E12)",
+          "result_value": 7268,
+          "gold_formula": "=SUM(E10:E12)",
+          "gold_value": 7268,
+          "independent_sum": 7268,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "F13",
+          "input": null,
+          "result_formula": "=SUM(F10:F12)",
+          "result_value": 36619,
+          "gold_formula": "=SUM(B13:E13)",
+          "gold_value": 36619,
+          "independent_sum": 36619,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "F17",
+          "input": null,
+          "result_formula": "=SUM(B17:E17)",
+          "result_value": 11175,
+          "gold_formula": "=SUM(B17:E17)",
+          "gold_value": 11175,
+          "independent_sum": 11175,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "F18",
+          "input": null,
+          "result_formula": "=SUM(B18:E18)",
+          "result_value": 16530,
+          "gold_formula": "=SUM(B18:E18)",
+          "gold_value": 16530,
+          "independent_sum": 16530,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "F19",
+          "input": null,
+          "result_formula": "=SUM(B19:E19)",
+          "result_value": 15261,
+          "gold_formula": "=SUM(B19:E19)",
+          "gold_value": 15261,
+          "independent_sum": 15261,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "B20",
+          "input": null,
+          "result_formula": "=SUM(B17:B19)",
+          "result_value": 9791,
+          "gold_formula": "=SUM(B17:B19)",
+          "gold_value": 9791,
+          "independent_sum": 9791,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "C20",
+          "input": null,
+          "result_formula": "=SUM(C17:C19)",
+          "result_value": 9836,
+          "gold_formula": "=SUM(C17:C19)",
+          "gold_value": 9836,
+          "independent_sum": 9836,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "D20",
+          "input": null,
+          "result_formula": "=SUM(D17:D19)",
+          "result_value": 12509,
+          "gold_formula": "=SUM(D17:D19)",
+          "gold_value": 12509,
+          "independent_sum": 12509,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "E20",
+          "input": null,
+          "result_formula": "=SUM(E17:E19)",
+          "result_value": 10830,
+          "gold_formula": "=SUM(E17:E19)",
+          "gold_value": 10830,
+          "independent_sum": 10830,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "F20",
+          "input": null,
+          "result_formula": "=SUM(F17:F19)",
+          "result_value": 42966,
+          "gold_formula": "=SUM(B20:E20)",
+          "gold_value": 42966,
+          "independent_sum": 42966,
+          "formula_sum_matches_cached_value": true
+        }
+      ],
+      "modified_existing_cells": [],
+      "value_mismatches_to_gold": [],
+      "all_added_sum_formulae_verified": true,
+      "literal_done_called": true,
+      "literal_fail_called": false,
+      "failed_tool_calls": [
+        {
+          "ok": false,
+          "tool_name": "Zoom_In_Tool",
+          "tool_call_id": "call_000000006adba967a57d",
+          "result": null,
+          "error": {
+            "code": "tool_execution_error",
+            "message": "padding must be at least 50"
+          },
+          "meta": {}
+        }
+      ],
+      "http_status_counts": {
+        "200": 19
+      },
+      "length_responses_without_action": 0
+    },
+    "control": {
+      "task": "control/libreoffice_calc/libreoffice_calc_T1",
+      "score": 1.0,
+      "status": "completed",
+      "seconds": 651.77,
+      "steps": 12,
+      "api": {
+        "requests": 14,
+        "attempts": 14,
+        "seconds": 564.5069,
+        "http_seconds": 564.4421,
+        "retry_wait_seconds": 0.0649
+      },
+      "desktop_seconds": 62.8529,
+      "usage": {
+        "total": {
+          "prompt_tokens": 404768,
+          "completion_tokens": 13554,
+          "total_tokens": 418322,
+          "completion_tokens_details": {
+            "reasoning_tokens": 11686
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 361472
+          },
+          "cached_tokens": 361472
+        }
+      },
+      "paths": {
+        "input": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/cache/control/osexpert_libreoffice_calc_libreoffice_calc_T1/a56b8ba4-5f85-50ab-a52e-06504bca08e7_Quarterly_Product_Sales_by_Zone.xlsx",
+        "result": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/cache/control/osexpert_libreoffice_calc_libreoffice_calc_T1/Quarterly_Product_Sales_by_Zone.xlsx",
+        "gold": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-self-evolve-paired-v1/cache/control/osexpert_libreoffice_calc_libreoffice_calc_T1/Quarterly_Product_Sales_by_Zone_gold.xlsx"
+      },
+      "sha256": {
+        "input": "5d9a9c34481ff340a0193311f7c4d0997a7f9cc76e679134086a23e559a376f8",
+        "result": "10e396bf06666fe15d77f42bee44e01923e66d507e319489734f94727a1ec1f5",
+        "gold": "14bfa146f541d07809894ee19c02d192d4c5c2092a41397e47b580be47091031"
+      },
+      "native_rules": [
+        {
+          "rule": {
+            "type": "zoom",
+            "sheet_idx": 0,
+            "method": "lt",
+            "ref": 260
+          },
+          "score": 1.0
+        },
+        {
+          "rule": {
+            "type": "sheet_data",
+            "sheet_idx0": 0,
+            "sheet_idx1": "EI0"
+          },
+          "score": 1.0
+        }
+      ],
+      "zoom": {
+        "input": 260,
+        "result": 180,
+        "gold": null
+      },
+      "added_cells": [
+        {
+          "cell": "F3",
+          "input": null,
+          "result_formula": "=SUM(B3:E3)",
+          "result_value": 14451,
+          "gold_formula": "=SUM(B3:E3)",
+          "gold_value": 14451,
+          "independent_sum": 14451,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "F4",
+          "input": null,
+          "result_formula": "=SUM(B4:E4)",
+          "result_value": 10781,
+          "gold_formula": "=SUM(B4:E4)",
+          "gold_value": 10781,
+          "independent_sum": 10781,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "F5",
+          "input": null,
+          "result_formula": "=SUM(B5:E5)",
+          "result_value": 11091,
+          "gold_formula": "=SUM(B5:E5)",
+          "gold_value": 11091,
+          "independent_sum": 11091,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "B6",
+          "input": null,
+          "result_formula": "=SUM(B3:B5)",
+          "result_value": 10063,
+          "gold_formula": "=SUM(B3:B5)",
+          "gold_value": 10063,
+          "independent_sum": 10063,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "C6",
+          "input": null,
+          "result_formula": "=SUM(C3:C5)",
+          "result_value": 8224,
+          "gold_formula": "=SUM(C3:C5)",
+          "gold_value": 8224,
+          "independent_sum": 8224,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "D6",
+          "input": null,
+          "result_formula": "=SUM(D3:D5)",
+          "result_value": 10265,
+          "gold_formula": "=SUM(D3:D5)",
+          "gold_value": 10265,
+          "independent_sum": 10265,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "E6",
+          "input": null,
+          "result_formula": "=SUM(E3:E5)",
+          "result_value": 7771,
+          "gold_formula": "=SUM(E3:E5)",
+          "gold_value": 7771,
+          "independent_sum": 7771,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "F6",
+          "input": null,
+          "result_formula": "=SUM(F3:F5)",
+          "result_value": 36323,
+          "gold_formula": "=SUM(B6:E6)",
+          "gold_value": 36323,
+          "independent_sum": 36323,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "F10",
+          "input": null,
+          "result_formula": "=SUM(B10:E10)",
+          "result_value": 13363,
+          "gold_formula": "=SUM(B10:E10)",
+          "gold_value": 13363,
+          "independent_sum": 13363,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "F11",
+          "input": null,
+          "result_formula": "=SUM(B11:E11)",
+          "result_value": 9960,
+          "gold_formula": "=SUM(B11:E11)",
+          "gold_value": 9960,
+          "independent_sum": 9960,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "F12",
+          "input": null,
+          "result_formula": "=SUM(B12:E12)",
+          "result_value": 13296,
+          "gold_formula": "=SUM(B12:E12)",
+          "gold_value": 13296,
+          "independent_sum": 13296,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "B13",
+          "input": null,
+          "result_formula": "=SUM(B10:B12)",
+          "result_value": 10816,
+          "gold_formula": "=SUM(B10:B12)",
+          "gold_value": 10816,
+          "independent_sum": 10816,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "C13",
+          "input": null,
+          "result_formula": "=SUM(C10:C12)",
+          "result_value": 11448,
+          "gold_formula": "=SUM(C10:C12)",
+          "gold_value": 11448,
+          "independent_sum": 11448,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "D13",
+          "input": null,
+          "result_formula": "=SUM(D10:D12)",
+          "result_value": 7087,
+          "gold_formula": "=SUM(D10:D12)",
+          "gold_value": 7087,
+          "independent_sum": 7087,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "E13",
+          "input": null,
+          "result_formula": "=SUM(E10:E12)",
+          "result_value": 7268,
+          "gold_formula": "=SUM(E10:E12)",
+          "gold_value": 7268,
+          "independent_sum": 7268,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "F13",
+          "input": null,
+          "result_formula": "=SUM(F10:F12)",
+          "result_value": 36619,
+          "gold_formula": "=SUM(B13:E13)",
+          "gold_value": 36619,
+          "independent_sum": 36619,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "F17",
+          "input": null,
+          "result_formula": "=SUM(B17:E17)",
+          "result_value": 11175,
+          "gold_formula": "=SUM(B17:E17)",
+          "gold_value": 11175,
+          "independent_sum": 11175,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "F18",
+          "input": null,
+          "result_formula": "=SUM(B18:E18)",
+          "result_value": 16530,
+          "gold_formula": "=SUM(B18:E18)",
+          "gold_value": 16530,
+          "independent_sum": 16530,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "F19",
+          "input": null,
+          "result_formula": "=SUM(B19:E19)",
+          "result_value": 15261,
+          "gold_formula": "=SUM(B19:E19)",
+          "gold_value": 15261,
+          "independent_sum": 15261,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "B20",
+          "input": null,
+          "result_formula": "=SUM(B17:B19)",
+          "result_value": 9791,
+          "gold_formula": "=SUM(B17:B19)",
+          "gold_value": 9791,
+          "independent_sum": 9791,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "C20",
+          "input": null,
+          "result_formula": "=SUM(C17:C19)",
+          "result_value": 9836,
+          "gold_formula": "=SUM(C17:C19)",
+          "gold_value": 9836,
+          "independent_sum": 9836,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "D20",
+          "input": null,
+          "result_formula": "=SUM(D17:D19)",
+          "result_value": 12509,
+          "gold_formula": "=SUM(D17:D19)",
+          "gold_value": 12509,
+          "independent_sum": 12509,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "E20",
+          "input": null,
+          "result_formula": "=SUM(E17:E19)",
+          "result_value": 10830,
+          "gold_formula": "=SUM(E17:E19)",
+          "gold_value": 10830,
+          "independent_sum": 10830,
+          "formula_sum_matches_cached_value": true
+        },
+        {
+          "cell": "F20",
+          "input": null,
+          "result_formula": "=SUM(F17:F19)",
+          "result_value": 42966,
+          "gold_formula": "=SUM(B20:E20)",
+          "gold_value": 42966,
+          "independent_sum": 42966,
+          "formula_sum_matches_cached_value": true
+        }
+      ],
+      "modified_existing_cells": [],
+      "value_mismatches_to_gold": [],
+      "all_added_sum_formulae_verified": true,
+      "literal_done_called": true,
+      "literal_fail_called": false,
+      "failed_tool_calls": [],
+      "http_status_counts": {
+        "200": 14
+      },
+      "length_responses_without_action": 0
+    }
+  },
+  "pair": {
+    "both_valid": true,
+    "control_score": 1.0,
+    "evolved_score": 1.0,
+    "new_pass": false,
+    "regression": false,
+    "evolved_minus_control_seconds": 185.14
+  }
+}

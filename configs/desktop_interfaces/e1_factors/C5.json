@@ -1,0 +1,9 @@
+{
+  "name": "C5",
+  "structure": "summary",
+  "summary_rows": 65,
+  "actions": "coordinates",
+  "capture_order": "structure_then_pixels",
+  "pixel_scale": 1.0,
+  "repair_geometry": false
+}

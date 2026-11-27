@@ -1,0 +1,548 @@
+{
+  "task": "libreoffice_writer/libreoffice_writer_T4",
+  "fold": "transfer",
+  "primary_native_outcome": "regression: control 1, evolved 0",
+  "arms": {
+    "control": {
+      "summary": {
+        "status": "completed",
+        "score": 1.0,
+        "seconds": 694.08,
+        "steps": 19,
+        "api": {
+          "requests": 22,
+          "attempts": 22,
+          "seconds": 560.2656,
+          "http_seconds": 560.1669,
+          "retry_wait_seconds": 0.0986
+        },
+        "usage": {
+          "total": {
+            "prompt_tokens": 860667,
+            "completion_tokens": 12299,
+            "total_tokens": 872966,
+            "completion_tokens_details": {
+              "reasoning_tokens": 10558
+            },
+            "prompt_tokens_details": {
+              "cached_tokens": 790528
+            },
+            "cached_tokens": 790528
+          }
+        },
+        "lesson_ids": []
+      },
+      "native_components": [
+        {
+          "function": "check_tabstops",
+          "score": 1.0
+        },
+        {
+          "function": "compare_docx_tables",
+          "score": 1.0
+        }
+      ],
+      "result_file_sha256": "53f11c97c54dece14507452111de88e9852bc2335044d265768e1e166e8385cb",
+      "paragraphs": [
+        {
+          "index": 0,
+          "text": "Please find the\tE-book purchase option for your reference:  ",
+          "prefix_words_before_tab": 3,
+          "tab_stop_definitions": [
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "clear",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "720"
+            },
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "right",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "9360",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}leader": "none"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "text": "How to use\tBLCUP eBook for PC ",
+          "prefix_words_before_tab": 3,
+          "tab_stop_definitions": [
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "clear",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "720"
+            },
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "right",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "9360",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}leader": "none"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "Make payment for\tthis eBook online. ",
+          "prefix_words_before_tab": 3,
+          "tab_stop_definitions": [
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "clear",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "720"
+            },
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "right",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "9360",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}leader": "none"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "text": "Enter User center\t(Your BLCUP ID. ",
+          "prefix_words_before_tab": 3,
+          "tab_stop_definitions": [
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "clear",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "720"
+            },
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "right",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "9360",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}leader": "none"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "text": "Download and install\tWindows eBook Reader (flipviewer) on your PC.",
+          "prefix_words_before_tab": 3,
+          "tab_stop_definitions": [
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "clear",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "720"
+            },
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "right",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "9360",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}leader": "none"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "text": "Enter User center\t(Your BLCUP ID.",
+          "prefix_words_before_tab": 3,
+          "tab_stop_definitions": [
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "clear",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "720"
+            },
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "right",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "9360",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}leader": "none"
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "text": "Download eBook and\tinput Subscription ID online to open the OPZ file.",
+          "prefix_words_before_tab": 3,
+          "tab_stop_definitions": [
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "clear",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "720"
+            },
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "right",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "9360",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}leader": "none"
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "text": "Support Contact: service\tblcup.com",
+          "prefix_words_before_tab": 3,
+          "tab_stop_definitions": [
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "clear",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "720"
+            },
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "right",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "9360",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}leader": "none"
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "text": "This product is\tprotected by copyright. ",
+          "prefix_words_before_tab": 3,
+          "tab_stop_definitions": [
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "clear",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "720"
+            },
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "right",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "9360",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}leader": "none"
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "text": "Use only on\tpaying PC.",
+          "prefix_words_before_tab": 3,
+          "tab_stop_definitions": [
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "clear",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "720"
+            },
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "right",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "9360",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}leader": "none"
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "rows": 5,
+          "cells": 35
+        }
+      ],
+      "http_status_counts": {
+        "200": 22
+      },
+      "token_limit_responses_without_tool_call": [],
+      "failed_tool_calls": 1,
+      "failed_tool_turns": 1,
+      "tool_errors": [
+        {
+          "turn": 8,
+          "error": {
+            "code": "invalid_tool_arguments",
+            "message": "Use only pyautogui calls with literal arguments and time.sleep"
+          }
+        }
+      ],
+      "done_called": true
+    },
+    "evolved": {
+      "summary": {
+        "status": "budget_exhausted",
+        "score": 0.0,
+        "seconds": 934.66,
+        "steps": 14,
+        "api": {
+          "requests": 19,
+          "attempts": 22,
+          "seconds": 845.5822,
+          "http_seconds": 831.932,
+          "retry_wait_seconds": 13.6503
+        },
+        "usage": {
+          "total": {
+            "prompt_tokens": 464091,
+            "completion_tokens": 15930,
+            "total_tokens": 480021,
+            "prompt_tokens_details": {
+              "cached_tokens": 403456
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 13883
+            },
+            "cached_tokens": 403456
+          }
+        },
+        "lesson_ids": [
+          "pyautogui_method_limits",
+          "writer_regex_find_all",
+          "writer_autocorrect_off",
+          "save_finish_zoom_once"
+        ]
+      },
+      "native_components": [
+        {
+          "function": "check_tabstops",
+          "score": 0.0
+        },
+        {
+          "function": "compare_docx_tables",
+          "score": 1.0
+        }
+      ],
+      "result_file_sha256": "518af4a63811b6620d1c08b3b5bf9d240ba5e8ae4cadea840e094b4871f51a0a",
+      "paragraphs": [
+        {
+          "index": 0,
+          "text": "Please find the \tE-book purchase option for your reference:  ",
+          "prefix_words_before_tab": 3,
+          "tab_stop_definitions": [
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "clear",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "720"
+            },
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "right",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "9360",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}leader": "none"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "text": "How to use \tBLCUP eBook for PC ",
+          "prefix_words_before_tab": 3,
+          "tab_stop_definitions": [
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "clear",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "720"
+            },
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "right",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "9360",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}leader": "none"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "Make payment for \tthis eBook online. ",
+          "prefix_words_before_tab": 3,
+          "tab_stop_definitions": [
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "clear",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "720"
+            },
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "right",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "9360",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}leader": "none"
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "text": "Enter User center \t(Your BLCUP ID. ",
+          "prefix_words_before_tab": 3,
+          "tab_stop_definitions": [
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "clear",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "720"
+            },
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "right",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "9360",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}leader": "none"
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "text": "Download and install \tWindows eBook Reader (flipviewer) on your PC.",
+          "prefix_words_before_tab": 3,
+          "tab_stop_definitions": [
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "clear",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "720"
+            },
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "right",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "9360",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}leader": "none"
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "text": "Enter User center \t(Your BLCUP ID.",
+          "prefix_words_before_tab": 3,
+          "tab_stop_definitions": [
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "clear",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "720"
+            },
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "right",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "9360",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}leader": "none"
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "text": "Download eBook and \tinput Subscription ID online to open the OPZ file.",
+          "prefix_words_before_tab": 3,
+          "tab_stop_definitions": [
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "clear",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "720"
+            },
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "right",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "9360",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}leader": "none"
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "text": "Support Contact: \tservice blcup.com",
+          "prefix_words_before_tab": 2,
+          "tab_stop_definitions": [
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "clear",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "720"
+            },
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "right",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "9360",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}leader": "none"
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "text": "This product is \tprotected by copyright. ",
+          "prefix_words_before_tab": 3,
+          "tab_stop_definitions": [
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "clear",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "720"
+            },
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "right",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "9360",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}leader": "none"
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "text": "Use only on \tpaying PC.",
+          "prefix_words_before_tab": 3,
+          "tab_stop_definitions": [
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "clear",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "720"
+            },
+            {
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "right",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "9360",
+              "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}leader": "none"
+            }
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "rows": 5,
+          "cells": 35
+        }
+      ],
+      "http_status_counts": {
+        "200": 18,
+        "503": 3,
+        "transport_error": 1
+      },
+      "token_limit_responses_without_tool_call": [
+        {
+          "event": "model_response",
+          "request": 6,
+          "finish_reason": "length",
+          "content_characters": 0,
+          "tool_calls": 0,
+          "usage": {
+            "prompt_tokens": 14790,
+            "completion_tokens": 4096,
+            "total_tokens": 18886,
+            "completion_tokens_details": {
+              "reasoning_tokens": 4096
+            }
+          }
+        }
+      ],
+      "failed_tool_calls": 3,
+      "failed_tool_turns": 2,
+      "tool_errors": [
+        {
+          "turn": 1,
+          "error": {
+            "code": "invalid_tool_arguments",
+            "message": "Use only pyautogui calls with literal arguments and time.sleep"
+          }
+        },
+        {
+          "turn": 3,
+          "error": {
+            "code": "multiple_tool_calls_not_allowed",
+            "message": "Multiple tool calls in one assistant message are not allowed. Call at most one tool per turn.",
+            "details": {
+              "phase": "main",
+              "turn": 3,
+              "tool_call_count": 2,
+              "tool_call_index": 1,
+              "tool_names": [
+                "Zoom_In_Tool",
+                "Desktop_Action"
+              ]
+            }
+          }
+        },
+        {
+          "turn": 3,
+          "error": {
+            "code": "multiple_tool_calls_not_allowed",
+            "message": "Multiple tool calls in one assistant message are not allowed. Call at most one tool per turn.",
+            "details": {
+              "phase": "main",
+              "turn": 3,
+              "tool_call_count": 2,
+              "tool_call_index": 2,
+              "tool_names": [
+                "Zoom_In_Tool",
+                "Desktop_Action"
+              ]
+            }
+          }
+        }
+      ],
+      "done_called": false
+    }
+  },
+  "evolved_wrong_prefixes": [
+    {
+      "index": 7,
+      "text": "Support Contact: \tservice blcup.com",
+      "prefix_words_before_tab": 2,
+      "tab_stop_definitions": [
+        {
+          "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "clear",
+          "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "720"
+        },
+        {
+          "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}val": "right",
+          "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}pos": "9360",
+          "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}leader": "none"
+        }
+      ]
+    }
+  ],
+  "evolved_action_evidence": {
+    "steps": [
+      8,
+      9
+    ],
+    "method": "Three Ctrl+Right movements then Tab, repeated per paragraph. This places the tab after only Support Contact: on paragraph 8 (index 7)."
+  },
+  "interpretation": [
+    "Preserve this primary transfer regression and all predefined exclusions.",
+    "Both 7-column/5-row tables pass native comparison and both right tab stops are set at 9360 twips.",
+    "Control has three whitespace-delimited words before the tab in all ten nonempty body paragraphs; evolved has two words in one paragraph.",
+    "This is an actual task error, not merely a strict serialization mismatch.",
+    "One evolved API request uses 4096 reasoning tokens with finish_reason length and no tool call, taking 203.1046 seconds; model/API total is 845.5822 seconds versus control 560.2656.",
+    "Truncation and service waits consume budget but do not alone explain the punctuation-related placement error or establish that the lesson caused it.",
+    "A single pair does not prove an overall policy regression."
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "task": "gimp/gimp_T2",
+  "status": "completed",
+  "score": 1.0,
+  "model": "gpt-6.1-sol",
+  "native_grader_changed": false,
+  "settings": {
+    "model": "gpt-6.1-sol",
+    "max_iterations": 75,
+    "max_output_tokens": 4096,
+    "request_timeout": 180,
+    "additional_retries": 10,
+    "reasoning_effort": "medium",
+    "service_tier": "default",
+    "task_wall_deadline": null,
+    "desktop_step_limit": null,
+    "maximum_parallel_tasks": 1,
+    "experience_library": null
+  },
+  "inference_status": "completed",
+  "agent_error": null,
+  "model_requests": 24,
+  "physical_attempts": 24,
+  "desktop_batches": 6,
+  "fatal_api_error": null,
+  "prediction": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+  "model_verification": {
+    "status": "bounded_checks_passed",
+    "requirements": [
+      {
+        "node_id": "task",
+        "requirement_id": "square",
+        "proposition": "Provided XCF is open and has a newly added layer named Square; edits saved.",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "vignette",
+        "proposition": "Vignette filter window is open for the provided image.",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "square",
+        "requirement_id": "goal",
+        "proposition": "Open provided XCF and save new Square layer",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "vignette",
+        "requirement_id": "goal",
+        "proposition": "Open Vignette filter for provided image",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "search_repair",
+        "requirement_id": "goal",
+        "proposition": "Open Vignette using a supported search shortcut",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      }
+    ],
+    "unverified_requirements": [],
+    "unresolved_reviews": [],
+    "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+    "external_verification": false,
+    "open_repair_nodes": [],
+    "pending_goal_review_nodes": [],
+    "environment_restoration_claimed": false
+  },
+  "terminal_executed": true,
+  "finish_receipt": {
+    "summary": "Opened dog_with_background.xcf, added and saved the Square layer, and opened the Vignette filter window for the image. Both requested outcomes are visually verified.",
+    "state_version": 5,
+    "facts_digest": "cab4f212b08a89717eac72ddd9d565cd810ae91c4b8e30a6981770cf07eb5fa0",
+    "status": "bounded_checks_passed",
+    "requirements": [
+      {
+        "node_id": "task",
+        "requirement_id": "square",
+        "proposition": "Provided XCF is open and has a newly added layer named Square; edits saved.",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "vignette",
+        "proposition": "Vignette filter window is open for the provided image.",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "square",
+        "requirement_id": "goal",
+        "proposition": "Open provided XCF and save new Square layer",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "vignette",
+        "requirement_id": "goal",
+        "proposition": "Open Vignette filter for provided image",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "search_repair",
+        "requirement_id": "goal",
+        "proposition": "Open Vignette using a supported search shortcut",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      }
+    ],
+    "unverified_requirements": [],
+    "unresolved_reviews": [],
+    "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+    "external_verification": false,
+    "open_repair_nodes": [],
+    "pending_goal_review_nodes": [],
+    "environment_restoration_claimed": false,
+    "meaning": "ending does not certify unresolved requirements"
+  },
+  "claim_assurance_counts": {
+    "M": 5,
+    "P": 0
+  },
+  "wall_seconds": 145.287,
+  "budget_delta": {
+    "physical_attempts": 24,
+    "known_usage_cost_upper_usd": 0.43307,
+    "unknown_usage_attempts": 0,
+    "inflight_reservations": 0,
+    "cost_exposure_upper_usd": 0.43307,
+    "input_tokens_known": 242576,
+    "output_tokens_known": 3201
+  }
+}

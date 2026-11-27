@@ -1,0 +1,543 @@
+{
+  "state": "stopped",
+  "stop_reason": "diagnostic_drain_for_calc_content_observer",
+  "processed": 3,
+  "planned": 12,
+  "active": [],
+  "queued": 9,
+  "budget": {
+    "limit_usd": 23.2217531,
+    "physical_attempts": 184,
+    "known_usage_cost_upper_usd": 2.6266259,
+    "exact_priced_attempts": 184,
+    "unknown_usage_attempts": 0,
+    "inflight_reservations": 0,
+    "cost_exposure_upper_usd": 2.6266259,
+    "unreserved_remaining_usd": 20.5951272,
+    "input_tokens_known": 1794859,
+    "output_tokens_known": 22234,
+    "pricing_note": "Default Standard, explicit 30m caching; missing cache writes are conservatively priced. Unknown usage retains a full-context reservation."
+  },
+  "time": 1794356751.891039,
+  "diagnostic_only": true,
+  "description": "All dispatched episodes ended normally; no further episodes were dispatched after SIGINT.",
+  "results": [
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T3",
+      "status": "completed",
+      "score": 1.0,
+      "model": "gpt-6.1-sol",
+      "native_grader_changed": false,
+      "settings": {
+        "model": "gpt-6.1-sol",
+        "max_iterations": 75,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "additional_retries": 10,
+        "reasoning_effort": "medium",
+        "service_tier": "default",
+        "task_wall_deadline": null,
+        "desktop_step_limit": null,
+        "maximum_parallel_tasks": 2,
+        "experience_library": null
+      },
+      "inference_status": "completed",
+      "agent_error": null,
+      "model_requests": 73,
+      "physical_attempts": 73,
+      "desktop_batches": 47,
+      "fatal_api_error": null,
+      "prediction": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Create revenue by promotion pivot on Sheet2 [Context anchor is absent in this captured view; observe the intended view again, not every original required view has sufficient evidence]; copy: Sheet3 is a copy of Sheet1 immediately following Sheet1. [unassessed or invalidated requirement]; pivot: Sheet2 contains a pivot table summing Revenue with Promotion in columns for the full source data. [proof invalidated: desktop action: *, workbook.copy]\nUnresolved goal review/dependencies: [{\"node_id\": \"task\", \"issues\": [\"child requirements remain unconfirmed\", \"root original-goal review is missing or incomplete\"]}]",
+      "model_verification": {
+        "status": "ended_with_unverified_requirements",
+        "requirements": [
+          {
+            "node_id": "copy",
+            "requirement_id": "goal",
+            "proposition": "Duplicate Sheet1 as Sheet3 immediately after Sheet1",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "pivot",
+            "requirement_id": "goal",
+            "proposition": "Create revenue by promotion pivot on Sheet2",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "Context anchor is absent in this captured view; observe the intended view again",
+              "not every original required view has sufficient evidence"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "copy",
+            "proposition": "Sheet3 is a copy of Sheet1 immediately following Sheet1.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "pivot",
+            "proposition": "Sheet2 contains a pivot table summing Revenue with Promotion in columns for the full source data.",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, workbook.copy"
+            ]
+          }
+        ],
+        "unverified_requirements": [
+          {
+            "node_id": "pivot",
+            "requirement_id": "goal",
+            "proposition": "Create revenue by promotion pivot on Sheet2",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "Context anchor is absent in this captured view; observe the intended view again",
+              "not every original required view has sufficient evidence"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "copy",
+            "proposition": "Sheet3 is a copy of Sheet1 immediately following Sheet1.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "pivot",
+            "proposition": "Sheet2 contains a pivot table summing Revenue with Promotion in columns for the full source data.",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, workbook.copy"
+            ]
+          }
+        ],
+        "unresolved_reviews": [
+          {
+            "node_id": "task",
+            "issues": [
+              "child requirements remain unconfirmed",
+              "root original-goal review is missing or incomplete"
+            ]
+          }
+        ],
+        "user_visible_text": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Create revenue by promotion pivot on Sheet2 [Context anchor is absent in this captured view; observe the intended view again, not every original required view has sufficient evidence]; copy: Sheet3 is a copy of Sheet1 immediately following Sheet1. [unassessed or invalidated requirement]; pivot: Sheet2 contains a pivot table summing Revenue with Promotion in columns for the full source data. [proof invalidated: desktop action: *, workbook.copy]\nUnresolved goal review/dependencies: [{\"node_id\": \"task\", \"issues\": [\"child requirements remain unconfirmed\", \"root original-goal review is missing or incomplete\"]}]",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false
+      },
+      "terminal_executed": true,
+      "finish_receipt": {
+        "summary": "Saved workbook with promotion revenue pivot on Sheet2 and copied Sheet3 immediately after Sheet1. Copy verification supported; final pivot and root verification remain incomplete due to evidence tracking and turn budget.",
+        "state_version": 37,
+        "facts_digest": "4a9de8b0013c0b5fc3aff5f4c536ebb43e98072a52b73745d77aaf60c92c7f4d",
+        "status": "ended_with_unverified_requirements",
+        "requirements": [
+          {
+            "node_id": "copy",
+            "requirement_id": "goal",
+            "proposition": "Duplicate Sheet1 as Sheet3 immediately after Sheet1",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "pivot",
+            "requirement_id": "goal",
+            "proposition": "Create revenue by promotion pivot on Sheet2",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "Context anchor is absent in this captured view; observe the intended view again",
+              "not every original required view has sufficient evidence"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "copy",
+            "proposition": "Sheet3 is a copy of Sheet1 immediately following Sheet1.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "pivot",
+            "proposition": "Sheet2 contains a pivot table summing Revenue with Promotion in columns for the full source data.",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, workbook.copy"
+            ]
+          }
+        ],
+        "unverified_requirements": [
+          {
+            "node_id": "pivot",
+            "requirement_id": "goal",
+            "proposition": "Create revenue by promotion pivot on Sheet2",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "Context anchor is absent in this captured view; observe the intended view again",
+              "not every original required view has sufficient evidence"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "copy",
+            "proposition": "Sheet3 is a copy of Sheet1 immediately following Sheet1.",
+            "verified": false,
+            "level": null,
+            "issues": [
+              "unassessed or invalidated requirement"
+            ]
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "pivot",
+            "proposition": "Sheet2 contains a pivot table summing Revenue with Promotion in columns for the full source data.",
+            "verified": false,
+            "level": "M",
+            "issues": [
+              "proof invalidated: desktop action: *, workbook.copy"
+            ]
+          }
+        ],
+        "unresolved_reviews": [
+          {
+            "node_id": "task",
+            "issues": [
+              "child requirements remain unconfirmed",
+              "root original-goal review is missing or incomplete"
+            ]
+          }
+        ],
+        "user_visible_text": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: goal: Create revenue by promotion pivot on Sheet2 [Context anchor is absent in this captured view; observe the intended view again, not every original required view has sufficient evidence]; copy: Sheet3 is a copy of Sheet1 immediately following Sheet1. [unassessed or invalidated requirement]; pivot: Sheet2 contains a pivot table summing Revenue with Promotion in columns for the full source data. [proof invalidated: desktop action: *, workbook.copy]\nUnresolved goal review/dependencies: [{\"node_id\": \"task\", \"issues\": [\"child requirements remain unconfirmed\", \"root original-goal review is missing or incomplete\"]}]",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false,
+        "meaning": "ending does not certify unresolved requirements"
+      },
+      "claim_assurance_counts": {
+        "M": 1,
+        "P": 0
+      },
+      "model_stop_reason": "budget_limit",
+      "terminal_control": "DONE",
+      "wall_seconds": 495.84,
+      "budget_delta": {
+        "physical_attempts": 73,
+        "known_usage_cost_upper_usd": 0.9371984,
+        "unknown_usage_attempts": 0,
+        "inflight_reservations": 0,
+        "cost_exposure_upper_usd": 0.9371984,
+        "input_tokens_known": 680223,
+        "output_tokens_known": 8612
+      },
+      "arm": "new",
+      "repeat": 3,
+      "memory_version": "v7.2-compact-repair",
+      "experience_version": "desktop-precision-v2",
+      "task_memory_turns": 17
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T3",
+      "status": "completed",
+      "score": 1.0,
+      "model": "gpt-6.1-sol",
+      "native_grader_changed": false,
+      "settings": {
+        "model": "gpt-6.1-sol",
+        "max_iterations": 75,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "additional_retries": 10,
+        "reasoning_effort": "medium",
+        "service_tier": "default",
+        "task_wall_deadline": null,
+        "desktop_step_limit": null,
+        "maximum_parallel_tasks": 2,
+        "experience_library": null
+      },
+      "inference_status": "completed",
+      "agent_error": null,
+      "model_requests": 72,
+      "physical_attempts": 72,
+      "desktop_batches": 41,
+      "fatal_api_error": null,
+      "prediction": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "model_verification": {
+        "status": "bounded_checks_passed",
+        "requirements": [
+          {
+            "node_id": "copy",
+            "requirement_id": "goal",
+            "proposition": "Copy Sheet1 as Sheet3 immediately after Sheet1",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "pivot",
+            "requirement_id": "goal",
+            "proposition": "Create promotion revenue pivot in Sheet2",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "copy",
+            "proposition": "Sheet3 is a copy of Sheet1 and immediately follows it.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "pivot",
+            "proposition": "Sheet2 contains a pivot table summing Revenue by Promotion across columns.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          }
+        ],
+        "unverified_requirements": [],
+        "unresolved_reviews": [],
+        "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false
+      },
+      "terminal_executed": true,
+      "finish_receipt": {
+        "summary": "Saved the workbook. Verified Sheet2's promotion-column Revenue pivot and Sheet3's copied data and placement immediately after Sheet1. Verification is visual; exhaustive cell-by-cell identity of the copied sheet was not independently checked.",
+        "state_version": 32,
+        "facts_digest": "9529d77bb425f756ce2bf585e5c97546141d386eefdcab05b8f98987197ae0f7",
+        "status": "bounded_checks_passed",
+        "requirements": [
+          {
+            "node_id": "copy",
+            "requirement_id": "goal",
+            "proposition": "Copy Sheet1 as Sheet3 immediately after Sheet1",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "pivot",
+            "requirement_id": "goal",
+            "proposition": "Create promotion revenue pivot in Sheet2",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "copy",
+            "proposition": "Sheet3 is a copy of Sheet1 and immediately follows it.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "pivot",
+            "proposition": "Sheet2 contains a pivot table summing Revenue by Promotion across columns.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          }
+        ],
+        "unverified_requirements": [],
+        "unresolved_reviews": [],
+        "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false,
+        "meaning": "ending does not certify unresolved requirements"
+      },
+      "claim_assurance_counts": {
+        "M": 4,
+        "P": 0
+      },
+      "model_stop_reason": "evidence_limit",
+      "terminal_control": "DONE",
+      "wall_seconds": 512.046,
+      "budget_delta": {
+        "physical_attempts": 72,
+        "known_usage_cost_upper_usd": 1.0132453,
+        "unknown_usage_attempts": 0,
+        "inflight_reservations": 0,
+        "cost_exposure_upper_usd": 1.0132453,
+        "input_tokens_known": 701297,
+        "output_tokens_known": 8621
+      },
+      "arm": "new",
+      "repeat": 1,
+      "memory_version": "v7.2-compact-repair",
+      "experience_version": "desktop-precision-v2",
+      "task_memory_turns": 23
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T3",
+      "status": "completed",
+      "score": 1.0,
+      "model": "gpt-6.1-sol",
+      "native_grader_changed": false,
+      "settings": {
+        "model": "gpt-6.1-sol",
+        "max_iterations": 75,
+        "max_output_tokens": 4096,
+        "request_timeout": 180,
+        "additional_retries": 10,
+        "reasoning_effort": "medium",
+        "service_tier": "default",
+        "task_wall_deadline": null,
+        "desktop_step_limit": null,
+        "maximum_parallel_tasks": 2,
+        "experience_library": null
+      },
+      "inference_status": "completed",
+      "agent_error": null,
+      "model_requests": 39,
+      "physical_attempts": 39,
+      "desktop_batches": 24,
+      "fatal_api_error": null,
+      "prediction": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "model_verification": {
+        "status": "bounded_checks_passed",
+        "requirements": [
+          {
+            "node_id": "copy",
+            "requirement_id": "goal",
+            "proposition": "Copy Sheet1 to Sheet3 immediately after Sheet1",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "pivot",
+            "requirement_id": "goal",
+            "proposition": "Create revenue Pivot Table on Sheet2",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "copy",
+            "proposition": "Sheet3 is a copy of Sheet1 and immediately follows it.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "pivot",
+            "proposition": "Sheet2 contains a Pivot Table summing revenue with promotion types across columns.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          }
+        ],
+        "unverified_requirements": [],
+        "unresolved_reviews": [],
+        "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false
+      },
+      "terminal_executed": true,
+      "finish_receipt": {
+        "summary": "Created and verified the promotion revenue Pivot Table on Sheet2; copied Sheet1 as Sheet3 and positioned it immediately after Sheet1. Saved the workbook.",
+        "state_version": 14,
+        "facts_digest": "1a699c670b66e33d16f09b46b040461292d13bc7043888505a3462cf3b3d852b",
+        "status": "bounded_checks_passed",
+        "requirements": [
+          {
+            "node_id": "copy",
+            "requirement_id": "goal",
+            "proposition": "Copy Sheet1 to Sheet3 immediately after Sheet1",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "pivot",
+            "requirement_id": "goal",
+            "proposition": "Create revenue Pivot Table on Sheet2",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "copy",
+            "proposition": "Sheet3 is a copy of Sheet1 and immediately follows it.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          },
+          {
+            "node_id": "task",
+            "requirement_id": "pivot",
+            "proposition": "Sheet2 contains a Pivot Table summing revenue with promotion types across columns.",
+            "verified": true,
+            "level": "M",
+            "issues": []
+          }
+        ],
+        "unverified_requirements": [],
+        "unresolved_reviews": [],
+        "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+        "external_verification": false,
+        "open_repair_nodes": [],
+        "pending_goal_review_nodes": [],
+        "environment_restoration_claimed": false,
+        "meaning": "ending does not certify unresolved requirements"
+      },
+      "claim_assurance_counts": {
+        "M": 4,
+        "P": 0
+      },
+      "model_stop_reason": "complete",
+      "terminal_control": "DONE",
+      "wall_seconds": 345.575,
+      "budget_delta": {
+        "physical_attempts": 39,
+        "known_usage_cost_upper_usd": 0.6761822,
+        "unknown_usage_attempts": 0,
+        "inflight_reservations": 0,
+        "cost_exposure_upper_usd": 0.6761822,
+        "input_tokens_known": 413339,
+        "output_tokens_known": 5001
+      },
+      "arm": "old",
+      "repeat": 1,
+      "memory_version": "v7.2-evidence-views",
+      "experience_version": "baseline",
+      "task_memory_turns": 12
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "calc_t3_memory_operations": {
+    "old": {
+      "decompose": 4,
+      "verify": 22,
+      "add_tracking_anchors": 5,
+      "inspect": 2,
+      "finish_review": 3,
+      "recall": 1,
+      "recover": 1
+    },
+    "new": {
+      "decompose": 5,
+      "recall": 14,
+      "verify": 33,
+      "add_tracking_anchors": 8,
+      "recover": 3,
+      "inspect": 8,
+      "finish_review": 4
+    }
+  },
+  "calc_t3_failed_memory_calls": {
+    "old": {
+      "verify": 5,
+      "add_tracking_anchors": 2,
+      "finish_review": 2,
+      "decompose": 1
+    },
+    "new": {
+      "verify": 10,
+      "finish_review": 4,
+      "decompose": 2,
+      "add_tracking_anchors": 1
+    }
+  },
+  "writer_t4_observed_failures": [
+    {
+      "repeat": 2,
+      "turn": 67,
+      "typed_position": "16 cm",
+      "saved_tab_position_inches": 6.299305555555556,
+      "usable_text_width_inches": 6.5,
+      "issue": "estimated position was inside the text right margin"
+    },
+    {
+      "repeat": 3,
+      "turn": 34,
+      "source": "Support Contact: service blcup.com",
+      "typed_replacement": "Support Contact: service.blcup.com",
+      "issue": "source punctuation changed and required tab missing"
+    }
+  ],
+  "repair_scope": [
+    "Expose actual supported child claims and their exact evidence in compact context",
+    "Keep verification proof details in compact tool results and expose root coverage review needed",
+    "Teach in-place text formatting and literal source preservation",
+    "Use actual GUI page dimensions and margins when setting right tab stops"
+  ],
+  "limitations": [
+    "The observed extra memory calls have multiple causes; the experiment tests the combined repaired harness",
+    "Both tasks are development retests after inspecting their prior trajectories"
+  ]
+}

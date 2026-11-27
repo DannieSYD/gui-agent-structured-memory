@@ -1,0 +1,1456 @@
+{
+  "complete": true,
+  "run": "osexpert-calc-t8-structured-memory-v2",
+  "settings": {
+    "max_iterations": 75,
+    "max_tokens": 4096,
+    "api_retries": 10,
+    "request_timeout": 180,
+    "task_timeout": null,
+    "max_steps": null,
+    "pause": 2,
+    "strict_turn_limit": true,
+    "minimum_request_start_interval_seconds": 20
+  },
+  "changes_from_v1": [
+    "generic original-requirement provenance and outcome/preservation criteria",
+    "model-declared alternative interpretations and final-state comparison",
+    "per-claim evidence/object/region/version coverage, explicit unknowns and deduplicated observations",
+    "retryable protocol errors separate from uncertain execution; recovery children optional",
+    "scope/version proof invalidation and independent immutable image capture identities",
+    "model views omit prior proof histories; exact views and hashes saved"
+  ],
+  "protocol": "goal-claim-evidence-v2",
+  "rate_queue_policy": null,
+  "refinement_from_first_v2": null,
+  "prior_attempt_integrity_after": null,
+  "v1_integrity_verified_files": 196,
+  "native_grader_unchanged": true,
+  "executed_sources_and_input_hashes_verified": true,
+  "cases": {
+    "memory": {
+      "arm": "memory",
+      "task": "libreoffice_calc/libreoffice_calc_T8",
+      "score": 0.0,
+      "status": "inference_error",
+      "settings": {
+        "max_iterations": 75,
+        "max_tokens": 4096,
+        "api_retries": 10,
+        "request_timeout": 180,
+        "task_timeout": null,
+        "max_steps": null,
+        "pause": 2,
+        "strict_turn_limit": true,
+        "minimum_request_start_interval_seconds": 20
+      },
+      "fresh_inference": true,
+      "native_grader_changed": false,
+      "prediction": "Error: Unable to get response from the server.",
+      "agent_error": "RATE_LIMIT_CIRCUIT_OPEN: 429 persisted after 10 additional retries; Model request failed: 429 rate limit exceeded: project prj_01M4S8JZDDQAAD431JRYSB8G2Y's limit on requests per minute",
+      "steps": 0,
+      "api": {
+        "requests": 4,
+        "attempts": 20,
+        "seconds": 501.5329,
+        "http_seconds": 174.122,
+        "retry_wait_seconds": 327.4109,
+        "client_wait_seconds": 327.3063,
+        "http429": 17,
+        "non_http_time_includes": "project pacing, retry backoff and minor client overhead"
+      },
+      "system_prompt_sha256": "d230dba717909772949dae1b0efea6cd6d99a53e812aecd77865a4e0efec5169",
+      "usage": {
+        "total": {
+          "prompt_tokens": 25102,
+          "completion_tokens": 3974,
+          "total_tokens": 29076,
+          "completion_tokens_details": {
+            "reasoning_tokens": 2866
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 15360
+          },
+          "cached_tokens": 15360
+        }
+      },
+      "memory_evidence": {
+        "snapshots": 5,
+        "records": 5,
+        "model_requests_with_memory_input": 4,
+        "reference_read_operations": 0,
+        "reference_kinds_actually_read": [],
+        "crop_files": 0,
+        "actual_reference_usage_verified": false,
+        "subtask_completion_is_model_verified": true,
+        "logical_parallelism_only": true,
+        "desktop_operations_serial": true
+      },
+      "seconds": 525.27,
+      "directory": "runs/osexpert-calc-t8-structured-memory-v2/memory/libreoffice_calc/libreoffice_calc_T8",
+      "actual_api_parameters": {
+        "model": "kimi-k3",
+        "max_tokens": 4096,
+        "tool_choice": "auto"
+      },
+      "native_rule_scores": [
+        {
+          "rule": {
+            "type": "sheet_data",
+            "sheet_idx0": 0,
+            "sheet_idx1": "EI0"
+          },
+          "score": 1.0
+        },
+        {
+          "rule": {
+            "type": "row_props",
+            "sheet_idx0": 0,
+            "sheet_idx1": "EI0",
+            "props": [
+              "hidden"
+            ]
+          },
+          "score": 0.0
+        },
+        {
+          "rule": {
+            "type": "sheet_data",
+            "sheet_idx0": "RNSheet2",
+            "sheet_idx1": "ENSheet2"
+          },
+          "score": 1.0
+        },
+        {
+          "rule": {
+            "type": "style",
+            "sheet_idx0": "RNSheet2",
+            "sheet_idx1": "ENSheet2",
+            "props": [
+              "bgcolor"
+            ]
+          },
+          "score": 0.0
+        }
+      ],
+      "artifact_audit": {
+        "available": true,
+        "source_sha256": "a7620492c4de46012c92a06ea59ac1d6df4a2c49cb474cdb70dbae46f0675866",
+        "result_sha256": "a5f296cb6a20531a53d83c2fc47bba865db5c3fcec3e23226eebc1c83acc1840",
+        "cache_directory": "runs/osexpert-calc-t8-structured-memory-v2/cache/memory/osexpert_libreoffice_calc_libreoffice_calc_T8",
+        "value_or_formula_changes": 0,
+        "changes": [],
+        "NA_cells": [
+          {
+            "cell": "D3",
+            "formula_retained": true,
+            "formula": "=NA()",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": false
+          },
+          {
+            "cell": "E3",
+            "formula_retained": true,
+            "formula": "=D3-C3",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": false
+          },
+          {
+            "cell": "D6",
+            "formula_retained": true,
+            "formula": "=NA()",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": false
+          },
+          {
+            "cell": "E6",
+            "formula_retained": true,
+            "formula": "=D6-C6",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": false
+          },
+          {
+            "cell": "D8",
+            "formula_retained": true,
+            "formula": "=NA()",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": false
+          },
+          {
+            "cell": "E8",
+            "formula_retained": true,
+            "formula": "=D8-C8",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": false
+          },
+          {
+            "cell": "D9",
+            "formula_retained": true,
+            "formula": "=NA()",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": false
+          },
+          {
+            "cell": "E9",
+            "formula_retained": true,
+            "formula": "=D9-C9",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": false
+          },
+          {
+            "cell": "D12",
+            "formula_retained": true,
+            "formula": "=NA()",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": false
+          },
+          {
+            "cell": "E12",
+            "formula_retained": true,
+            "formula": "=D12-C12",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": false
+          },
+          {
+            "cell": "D14",
+            "formula_retained": true,
+            "formula": "=NA()",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": false
+          },
+          {
+            "cell": "E14",
+            "formula_retained": true,
+            "formula": "=D14-C14",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": false
+          },
+          {
+            "cell": "D18",
+            "formula_retained": true,
+            "formula": "=NA()",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": false
+          },
+          {
+            "cell": "E18",
+            "formula_retained": true,
+            "formula": "=D18-C18",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": false
+          },
+          {
+            "cell": "D19",
+            "formula_retained": true,
+            "formula": "=NA()",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": false
+          },
+          {
+            "cell": "E19",
+            "formula_retained": true,
+            "formula": "=D19-C19",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": false
+          },
+          {
+            "cell": "D20",
+            "formula_retained": true,
+            "formula": "=NA()",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": false
+          },
+          {
+            "cell": "E20",
+            "formula_retained": true,
+            "formula": "=D20-C20",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": false
+          },
+          {
+            "cell": "D24",
+            "formula_retained": true,
+            "formula": "=NA()",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": false
+          },
+          {
+            "cell": "E24",
+            "formula_retained": true,
+            "formula": "=D24-C24",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": false
+          },
+          {
+            "cell": "D27",
+            "formula_retained": true,
+            "formula": "=NA()",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": false
+          },
+          {
+            "cell": "E27",
+            "formula_retained": true,
+            "formula": "=D27-C27",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": false
+          },
+          {
+            "cell": "D32",
+            "formula_retained": true,
+            "formula": "=NA()",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": false
+          },
+          {
+            "cell": "E32",
+            "formula_retained": true,
+            "formula": "=D32-C32",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": false
+          },
+          {
+            "cell": "D33",
+            "formula_retained": true,
+            "formula": "=NA()",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": false
+          },
+          {
+            "cell": "E33",
+            "formula_retained": true,
+            "formula": "=D33-C33",
+            "cached_output": "#N/A",
+            "number_format": "General",
+            "font_color": "FF374151",
+            "row_hidden": false
+          }
+        ],
+        "NA_white_font_count": 0,
+        "hidden_rows": {
+          "Sheet1": [],
+          "Sheet2": []
+        },
+        "autofilter": {
+          "Sheet1": null,
+          "Sheet2": null
+        }
+      },
+      "HTTP": {
+        "429": 17,
+        "200": 3
+      },
+      "model_responses": 3,
+      "reasoning_only_length_truncations": 0,
+      "maximum_attempts": 11,
+      "minimum_actual_HTTP_start_interval_seconds": 19.99819850921631,
+      "non_background_style_difference_count": 302,
+      "native_style_scope": "Native style rule plus direct fills/conditional rules; blank regions are included by the unchanged native metric.",
+      "effective_strategy_score": null,
+      "strategy_outcome_defined": false,
+      "memory_audit": {
+        "records": 5,
+        "snapshots": 5,
+        "model_request_view_receipts": 4,
+        "accepted_model_requests_with_view": 3,
+        "receipt_scope": "Client payload preparation/observed snapshot markers; only successful model_response requests count as accepted model inputs. Does not measure internal attention.",
+        "all_snapshot_and_view_hashes_verified": true,
+        "native_grade_not_returned_to_model": true,
+        "all_protocol_errors_preserved_task_facts": true,
+        "protocol_error_count": 2,
+        "protocol_errors_by_tool": {
+          "Task_Memory": 2
+        },
+        "uncertain_execution_errors": 0,
+        "node_count": 1,
+        "max_depth": 0,
+        "reference_operations": 0,
+        "unique_evidence_count": 0,
+        "reference_kinds": {},
+        "crop_checks": [],
+        "claim_verifications": 0,
+        "current_supported_proof_events": 0,
+        "incomplete_proof_events": 0,
+        "proof_issue_counts": {},
+        "invalidation_events": 0,
+        "final_root": {
+          "id": "task",
+          "parent": null,
+          "label": "Complete the original request",
+          "status": "error",
+          "verified": false,
+          "error_unresolved": true,
+          "depends_on": [],
+          "execution": "serial",
+          "requirements": [],
+          "effects": [
+            "*"
+          ],
+          "ambiguities": [],
+          "verification_history": [],
+          "native_verification": {
+            "score": 0.0,
+            "after_inference_only": true
+          }
+        },
+        "final_nodes": {
+          "task": {
+            "id": "task",
+            "parent": null,
+            "label": "Complete the original request",
+            "status": "error",
+            "verified": false,
+            "error_unresolved": true,
+            "depends_on": [],
+            "execution": "serial",
+            "requirements": [],
+            "effects": [
+              "*"
+            ],
+            "ambiguities": [],
+            "verification_history": [],
+            "native_verification": {
+              "score": 0.0,
+              "after_inference_only": true
+            }
+          }
+        },
+        "semantic_limit": "No runtime semantic oracle. ROI containment/scope/version consistency checked, observation relevance and effect boundaries remain model judgments."
+      },
+      "turn_analysis": {
+        "recorded_turns": 3,
+        "memory_calls": 3,
+        "memory_operations": {
+          "decompose": 2,
+          "inspect": 1
+        },
+        "memory_call_API_seconds": 290.4386,
+        "failed_memory_calls": 2,
+        "failed_memory_call_API_seconds": 201.3633,
+        "longest_consecutive_memory_block": {
+          "first_turn": 1,
+          "last_turn": 3,
+          "calls": 3,
+          "failed_calls": 2,
+          "API_seconds": 290.4386
+        },
+        "memory_blocks_with_protocol_errors": [
+          {
+            "first_turn": 1,
+            "last_turn": 3,
+            "calls": 3,
+            "failed_calls": 2,
+            "API_seconds": 290.4386
+          }
+        ],
+        "interpretation": "Failed protocol calls provide a lower bound on bookkeeping cost. Other memory calls may be useful; memory-only streaks are not automatically pure overhead."
+      }
+    }
+  },
+  "v1_memory": {
+    "arm": "memory",
+    "task": "libreoffice_calc/libreoffice_calc_T8",
+    "score": 0.0,
+    "status": "completed",
+    "settings": {
+      "max_iterations": 75,
+      "max_tokens": 4096,
+      "api_retries": 10,
+      "request_timeout": 180,
+      "task_timeout": null,
+      "max_steps": null,
+      "pause": 2,
+      "strict_turn_limit": true,
+      "minimum_request_start_interval_seconds": 20
+    },
+    "fresh_inference": true,
+    "native_grader_changed": false,
+    "prediction": "Done",
+    "agent_error": null,
+    "steps": 26,
+    "api": {
+      "requests": 61,
+      "attempts": 62,
+      "seconds": 2107.9259,
+      "http_seconds": 1925.5692,
+      "retry_wait_seconds": 182.3567,
+      "client_wait_seconds": 181.7464,
+      "http429": 0,
+      "non_http_time_includes": "project pacing, retry backoff and minor client overhead"
+    },
+    "system_prompt_sha256": "f6873cb78ae012624ed1e96d3bcca8ac5d14bf8770c775222c98d470e13063d0",
+    "usage": {
+      "total": {
+        "prompt_tokens": 6876095,
+        "completion_tokens": 37729,
+        "total_tokens": 6913824,
+        "completion_tokens_details": {
+          "reasoning_tokens": 29150
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 6624768
+        },
+        "cached_tokens": 6624768
+      }
+    },
+    "memory_evidence": {
+      "snapshots": 59,
+      "records": 59,
+      "model_requests_with_memory_input": 61,
+      "reference_read_operations": 4,
+      "reference_kinds_actually_read": [
+        "image",
+        "mermaid",
+        "text"
+      ],
+      "crop_files": 4,
+      "actual_reference_usage_verified": true,
+      "subtask_completion_is_model_verified": true,
+      "logical_parallelism_only": true,
+      "desktop_operations_serial": true
+    },
+    "seconds": 2263.04,
+    "directory": "runs/osexpert-calc-t8-structured-memory-v1/memory/libreoffice_calc/libreoffice_calc_T8",
+    "actual_api_parameters": {
+      "model": "kimi-k3",
+      "max_tokens": 4096,
+      "tool_choice": "auto"
+    },
+    "native_rule_scores": [
+      {
+        "rule": {
+          "type": "sheet_data",
+          "sheet_idx0": 0,
+          "sheet_idx1": "EI0"
+        },
+        "score": 1.0
+      },
+      {
+        "rule": {
+          "type": "row_props",
+          "sheet_idx0": 0,
+          "sheet_idx1": "EI0",
+          "props": [
+            "hidden"
+          ]
+        },
+        "score": 0.0
+      },
+      {
+        "rule": {
+          "type": "sheet_data",
+          "sheet_idx0": "RNSheet2",
+          "sheet_idx1": "ENSheet2"
+        },
+        "score": 1.0
+      },
+      {
+        "rule": {
+          "type": "style",
+          "sheet_idx0": "RNSheet2",
+          "sheet_idx1": "ENSheet2",
+          "props": [
+            "bgcolor"
+          ]
+        },
+        "score": 1.0
+      }
+    ],
+    "artifact_audit": {
+      "available": true,
+      "source_sha256": "a7620492c4de46012c92a06ea59ac1d6df4a2c49cb474cdb70dbae46f0675866",
+      "result_sha256": "dd87776f0e521ff11147a877b70e0dc4a18e611001f7224744f92864db3d5540",
+      "cache_directory": "runs/osexpert-calc-t8-structured-memory-v1/cache/memory/osexpert_libreoffice_calc_libreoffice_calc_T8",
+      "value_or_formula_changes": 0,
+      "changes": [],
+      "NA_cells": [
+        {
+          "cell": "D3",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "E3",
+          "formula_retained": true,
+          "formula": "=D3-C3",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "D6",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "E6",
+          "formula_retained": true,
+          "formula": "=D6-C6",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "D8",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "E8",
+          "formula_retained": true,
+          "formula": "=D8-C8",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "D9",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "E9",
+          "formula_retained": true,
+          "formula": "=D9-C9",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "D12",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "E12",
+          "formula_retained": true,
+          "formula": "=D12-C12",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "D14",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "E14",
+          "formula_retained": true,
+          "formula": "=D14-C14",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "D18",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "E18",
+          "formula_retained": true,
+          "formula": "=D18-C18",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "D19",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "E19",
+          "formula_retained": true,
+          "formula": "=D19-C19",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "D20",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "E20",
+          "formula_retained": true,
+          "formula": "=D20-C20",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "D24",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "E24",
+          "formula_retained": true,
+          "formula": "=D24-C24",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "D27",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "E27",
+          "formula_retained": true,
+          "formula": "=D27-C27",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "D32",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "E32",
+          "formula_retained": true,
+          "formula": "=D32-C32",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "D33",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        },
+        {
+          "cell": "E33",
+          "formula_retained": true,
+          "formula": "=D33-C33",
+          "cached_output": "#N/A",
+          "number_format": ";;;",
+          "font_color": "FFFFFFFF",
+          "row_hidden": false
+        }
+      ],
+      "NA_white_font_count": 26,
+      "hidden_rows": {
+        "Sheet1": [],
+        "Sheet2": []
+      },
+      "autofilter": {
+        "Sheet1": null,
+        "Sheet2": null
+      }
+    },
+    "HTTP": {
+      "200": 61,
+      "503": 1
+    },
+    "model_responses": 61,
+    "reasoning_only_length_truncations": 3,
+    "maximum_attempts": 2,
+    "minimum_actual_HTTP_start_interval_seconds": 19.998806715011597,
+    "non_background_style_difference_count": 302,
+    "native_style_scope": "Native style rule plus direct fills/conditional rules; blank regions are included by the unchanged native metric.",
+    "effective_strategy_score": 0.0,
+    "strategy_outcome_defined": true,
+    "memory_audit": {
+      "record_count": 59,
+      "snapshot_count": 59,
+      "actual_model_input_receipts": 61,
+      "tool_record_counts": {
+        "initial": 1,
+        "Task_Memory": 29,
+        "Desktop_Action": 28,
+        "Native_Grader_after_inference": 1
+      },
+      "all_receipt_hashes_verified": true,
+      "native_grade_not_sent_back_to_agent": true,
+      "reference_kinds": {
+        "text": 1,
+        "mermaid": 1,
+        "image": 4
+      },
+      "explicit_reference_read_operations": 4,
+      "crop_pixel_proof": [
+        {
+          "ref": {
+            "kind": "image",
+            "source_image_id": "input_image_1",
+            "coords": [
+              80,
+              200,
+              660,
+              960
+            ],
+            "padding": 10
+          },
+          "crop_file": "runs/osexpert-calc-t8-structured-memory-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/ref-0000.png",
+          "source_file": "runs/osexpert-calc-t8-structured-memory-v1/memory/libreoffice_calc/libreoffice_calc_T8/0000.png",
+          "crop_box_pixels": [
+            70,
+            190,
+            670,
+            970
+          ],
+          "pixel_identical": true,
+          "sha256": "a1cb67cfb128fbb3114912439f2532101058b56eaf583517e312f4eeb84692a9"
+        },
+        {
+          "ref": {
+            "kind": "image",
+            "source_image_id": "tool_generated_image_15",
+            "coords": [
+              420,
+              290,
+              640,
+              960
+            ],
+            "padding": 10
+          },
+          "crop_file": "runs/osexpert-calc-t8-structured-memory-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/ref-0001.png",
+          "source_file": "runs/osexpert-calc-t8-structured-memory-v1/memory/libreoffice_calc/libreoffice_calc_T8/0014.png",
+          "crop_box_pixels": [
+            410,
+            280,
+            650,
+            970
+          ],
+          "pixel_identical": true,
+          "sha256": "d6f3fdedd675ed4376cc409a254a8822d3b35363054300ce5fccca1cf9888e17"
+        },
+        {
+          "ref": {
+            "kind": "image",
+            "source_image_id": "tool_generated_image_26",
+            "coords": [
+              190,
+              320,
+              660,
+              880
+            ],
+            "padding": 10
+          },
+          "crop_file": "runs/osexpert-calc-t8-structured-memory-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/ref-0002.png",
+          "source_file": "runs/osexpert-calc-t8-structured-memory-v1/memory/libreoffice_calc/libreoffice_calc_T8/0024.png",
+          "crop_box_pixels": [
+            180,
+            310,
+            670,
+            890
+          ],
+          "pixel_identical": true,
+          "sha256": "645d3d0bdd5961ba7d5242f7e59e83084641c59b255b9c7e6656391bb40b164d"
+        },
+        {
+          "ref": {
+            "kind": "image",
+            "source_image_id": "tool_generated_image_28",
+            "coords": [
+              420,
+              300,
+              660,
+              960
+            ],
+            "padding": 10
+          },
+          "crop_file": "runs/osexpert-calc-t8-structured-memory-v1/memory/libreoffice_calc/libreoffice_calc_T8/memory/ref-0003.png",
+          "source_file": "runs/osexpert-calc-t8-structured-memory-v1/memory/libreoffice_calc/libreoffice_calc_T8/0025.png",
+          "crop_box_pixels": [
+            410,
+            290,
+            670,
+            970
+          ],
+          "pixel_identical": true,
+          "sha256": "9aefa71298b66ba27072b283f0f9950f524cc0e980d6b4599c1bcc416c507596"
+        }
+      ],
+      "memory_operation_counts": {
+        "decompose": 4,
+        "recall": 4,
+        "focus": 6,
+        "verify": 10,
+        "recover": 5
+      },
+      "protocol_error_count": 6,
+      "protocol_error_messages": {
+        "{\"code\": \"invalid_tool_arguments\", \"message\": \"Use only pyautogui calls with literal arguments and time.sleep\"}": 1,
+        "Expand and focus a recovery child before resuming a failed node.": 1,
+        "Recall a current post-action screenshot crop before verifying": 1,
+        "Recover requires verified recovery children": 1,
+        "Unresolved error; expand and verify a recovery child, then recover": 1,
+        "Recover requires evidence and an explanation": 1
+      },
+      "max_subtask_depth": 4,
+      "node_count": 7,
+      "final_snapshot": "snapshot_0059",
+      "final_root": {
+        "id": "task",
+        "parent": null,
+        "label": "Complete the requested task",
+        "status": "unconfirmed",
+        "depends_on": [],
+        "execution": "serial",
+        "verified": false,
+        "error_unresolved": false,
+        "last_record": "record_0002",
+        "verification": {
+          "text": "Task complete: (1) Sheet1 #N/A cells (cols D/E, 13 rows) are hidden via white font without deleting any cell content and no filtering; (2) Sheet2 all Saturday/Sunday dates for Jun-Oct 2022 have #FF0000 red backgrounds, nothing else touched; (3) workbook saved. All children verified with screenshot evidence.",
+          "refs": [
+            {
+              "kind": "image",
+              "source_image_id": "tool_generated_image_28",
+              "coords": [
+                420,
+                300,
+                660,
+                960
+              ],
+              "padding": 10
+            },
+            {
+              "kind": "image",
+              "source_image_id": "tool_generated_image_26",
+              "coords": [
+                190,
+                320,
+                660,
+                880
+              ],
+              "padding": 10
+            }
+          ],
+          "kind": "model_visual"
+        },
+        "native_verification": {
+          "score": 0.0,
+          "after_inference_only": true
+        }
+      },
+      "completion_scope": "Model visual verification during inference; native root reconciliation afterwards. No independent subtask oracle.",
+      "explicit_text_reference_fields": [
+        "input.text"
+      ]
+    },
+    "turn_analysis": {
+      "recorded_turns": 61,
+      "memory_calls": 29,
+      "memory_operations": {
+        "decompose": 4,
+        "recall": 4,
+        "focus": 6,
+        "verify": 10,
+        "recover": 5
+      },
+      "memory_call_API_seconds": 741.6189,
+      "failed_memory_calls": 4,
+      "failed_memory_call_API_seconds": 108.704,
+      "longest_consecutive_memory_block": {
+        "first_turn": 25,
+        "last_turn": 42,
+        "calls": 18,
+        "failed_calls": 4,
+        "API_seconds": 431.4171
+      },
+      "memory_blocks_with_protocol_errors": [
+        {
+          "first_turn": 25,
+          "last_turn": 42,
+          "calls": 18,
+          "failed_calls": 4,
+          "API_seconds": 431.4171
+        }
+      ],
+      "interpretation": "Failed protocol calls provide a lower bound on bookkeeping cost. Other memory calls may be useful; memory-only streaks are not automatically pure overhead."
+    }
+  },
+  "v1_control": {
+    "arm": "control",
+    "task": "libreoffice_calc/libreoffice_calc_T8",
+    "score": 0.0,
+    "status": "inference_error",
+    "settings": {
+      "max_iterations": 75,
+      "max_tokens": 4096,
+      "api_retries": 10,
+      "request_timeout": 180,
+      "task_timeout": null,
+      "max_steps": null,
+      "pause": 2,
+      "strict_turn_limit": true,
+      "minimum_request_start_interval_seconds": 20
+    },
+    "fresh_inference": true,
+    "native_grader_changed": false,
+    "prediction": "Error: Unable to get response from the server.",
+    "agent_error": "RATE_LIMIT_CIRCUIT_OPEN: 429 persisted after 10 additional retries; Model request failed: 429 rate limit exceeded: project prj_01M4S8JZDDQAAD431JRYSB8G2Y's limit on requests per minute",
+    "steps": 2,
+    "api": {
+      "requests": 6,
+      "attempts": 17,
+      "seconds": 587.2379,
+      "http_seconds": 369.6173,
+      "retry_wait_seconds": 217.6206,
+      "client_wait_seconds": 217.5251,
+      "http429": 11,
+      "non_http_time_includes": "project pacing, retry backoff and minor client overhead"
+    },
+    "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+    "usage": {
+      "total": {
+        "prompt_tokens": 35163,
+        "completion_tokens": 9413,
+        "total_tokens": 44576,
+        "completion_tokens_details": {
+          "reasoning_tokens": 8671
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 23552
+        },
+        "cached_tokens": 23552
+      }
+    },
+    "seconds": 623.6,
+    "directory": "runs/osexpert-calc-t8-structured-memory-v1/control/libreoffice_calc/libreoffice_calc_T8",
+    "actual_api_parameters": {
+      "model": "kimi-k3",
+      "max_tokens": 4096,
+      "tool_choice": "auto"
+    },
+    "native_rule_scores": [
+      {
+        "rule": {
+          "type": "sheet_data",
+          "sheet_idx0": 0,
+          "sheet_idx1": "EI0"
+        },
+        "score": 1.0
+      },
+      {
+        "rule": {
+          "type": "row_props",
+          "sheet_idx0": 0,
+          "sheet_idx1": "EI0",
+          "props": [
+            "hidden"
+          ]
+        },
+        "score": 0.0
+      },
+      {
+        "rule": {
+          "type": "sheet_data",
+          "sheet_idx0": "RNSheet2",
+          "sheet_idx1": "ENSheet2"
+        },
+        "score": 1.0
+      },
+      {
+        "rule": {
+          "type": "style",
+          "sheet_idx0": "RNSheet2",
+          "sheet_idx1": "ENSheet2",
+          "props": [
+            "bgcolor"
+          ]
+        },
+        "score": 0.0
+      }
+    ],
+    "artifact_audit": {
+      "available": true,
+      "source_sha256": "a7620492c4de46012c92a06ea59ac1d6df4a2c49cb474cdb70dbae46f0675866",
+      "result_sha256": "c581921efccaf37617e10778af7866aeb0a60e70bb2e5ff335486e59e31dad7a",
+      "cache_directory": "runs/osexpert-calc-t8-structured-memory-v1/cache/control/osexpert_libreoffice_calc_libreoffice_calc_T8",
+      "value_or_formula_changes": 0,
+      "changes": [],
+      "NA_cells": [
+        {
+          "cell": "D3",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E3",
+          "formula_retained": true,
+          "formula": "=D3-C3",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "D6",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E6",
+          "formula_retained": true,
+          "formula": "=D6-C6",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "D8",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E8",
+          "formula_retained": true,
+          "formula": "=D8-C8",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "D9",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E9",
+          "formula_retained": true,
+          "formula": "=D9-C9",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "D12",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E12",
+          "formula_retained": true,
+          "formula": "=D12-C12",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "D14",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E14",
+          "formula_retained": true,
+          "formula": "=D14-C14",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "D18",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E18",
+          "formula_retained": true,
+          "formula": "=D18-C18",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "D19",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E19",
+          "formula_retained": true,
+          "formula": "=D19-C19",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "D20",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E20",
+          "formula_retained": true,
+          "formula": "=D20-C20",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "D24",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E24",
+          "formula_retained": true,
+          "formula": "=D24-C24",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "D27",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E27",
+          "formula_retained": true,
+          "formula": "=D27-C27",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "D32",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E32",
+          "formula_retained": true,
+          "formula": "=D32-C32",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "D33",
+          "formula_retained": true,
+          "formula": "=NA()",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        },
+        {
+          "cell": "E33",
+          "formula_retained": true,
+          "formula": "=D33-C33",
+          "cached_output": "#N/A",
+          "number_format": "General",
+          "font_color": "FF374151",
+          "row_hidden": false
+        }
+      ],
+      "NA_white_font_count": 0,
+      "hidden_rows": {
+        "Sheet1": [],
+        "Sheet2": []
+      },
+      "autofilter": {
+        "Sheet1": null,
+        "Sheet2": null
+      }
+    },
+    "HTTP": {
+      "200": 5,
+      "503": 1,
+      "429": 11
+    },
+    "model_responses": 5,
+    "reasoning_only_length_truncations": 1,
+    "maximum_attempts": 11,
+    "minimum_actual_HTTP_start_interval_seconds": 19.999271392822266,
+    "non_background_style_difference_count": 302,
+    "native_style_scope": "Native style rule plus direct fills/conditional rules; blank regions are included by the unchanged native metric.",
+    "effective_strategy_score": null,
+    "strategy_outcome_defined": false
+  },
+  "valid_v2_paired_comparison": false,
+  "wall_seconds": 532.51,
+  "limits": [
+    "semantic relevance and effect boundaries are model judgments",
+    "natural-language ambiguity may persist",
+    "model checkmarks are not external verification",
+    "one rollout per arm",
+    "memory prompt/schema/verification/view policy changed together",
+    "no task-specific correctness detector",
+    "API-interrupted controls are not strategy failures"
+  ]
+}

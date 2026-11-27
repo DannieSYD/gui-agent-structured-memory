@@ -1,0 +1,7 @@
+{
+  "name": "H_scaf",
+  "structure": "full_visible",
+  "summary_rows": 65,
+  "actions": "ids_and_coordinates",
+  "capture_order": "structure_then_pixels"
+}

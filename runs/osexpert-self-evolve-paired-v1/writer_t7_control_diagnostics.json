@@ -1,0 +1,174 @@
+{
+  "task": "control/libreoffice_writer/libreoffice_writer_T7",
+  "status": "budget_exhausted",
+  "score": 0.0,
+  "grading_components": [
+    {
+      "function": "compare_docx_files",
+      "score": 0.0
+    },
+    {
+      "function": "compare_docx_tables",
+      "score": 1.0
+    },
+    {
+      "function": "compare_line_spacing",
+      "score": 0.0
+    }
+  ],
+  "candidate": {
+    "path": "runs/osexpert-self-evolve-paired-v1/cache/control/osexpert_libreoffice_writer_libreoffice_writer_T7/presentation_instruction_2023_Feb.docx",
+    "sha256": "8a6b5e7fe4d9bcec29e779a6dbf3f26538b0fe4b85a8071ec395133ebfdc534a",
+    "table_count": 1,
+    "paragraphs": [
+      {
+        "index": 0,
+        "text": "Presentation Instruction",
+        "line": "480",
+        "line_rule": "auto"
+      },
+      {
+        "index": 1,
+        "text": "CHIN9505",
+        "line": "480",
+        "line_rule": "auto"
+      },
+      {
+        "index": 2,
+        "text": "",
+        "line": "480",
+        "line_rule": "auto"
+      },
+      {
+        "index": 3,
+        "text": "Describe some customs in China which are different from yours. Such as: gift-giving culture, food culture, etc. What do you usually do if you have to face different customs and cultures? Please give us an example.",
+        "line": "480",
+        "line_rule": "auto"
+      },
+      {
+        "index": 4,
+        "text": "Do you agree that “disciples are not necessarily inferior to their teachers, while teachers are not necessarily wiser than their disciples”? Do you agree? Why or why not?",
+        "line": "480",
+        "line_rule": "auto"
+      },
+      {
+        "index": 5,
+        "text": "Talk about one of your family members / teachers / friends / pets / plants.",
+        "line": "480",
+        "line_rule": "auto"
+      },
+      {
+        "index": 6,
+        "text": "",
+        "line": "480",
+        "line_rule": "auto"
+      },
+      {
+        "index": 7,
+        "text": "prepare a presentation about 2-3 minutes before your presentation date. you need to talk in the front of the classroom. you can use powerpoint, but max 10 chinese characters in each page. marks will be deducted if you read a script from the beginning to the end.",
+        "line": "480",
+        "line_rule": "auto"
+      },
+      {
+        "index": 8,
+        "text": "Please pay attention to the grammar, the pronunciations and tones and the fluency.",
+        "line": "276",
+        "line_rule": "auto"
+      },
+      {
+        "index": 9,
+        "text": "",
+        "line": "276",
+        "line_rule": "auto"
+      },
+      {
+        "index": 10,
+        "text": "",
+        "line": "276",
+        "line_rule": "auto"
+      }
+    ]
+  },
+  "reference": {
+    "path": "runs/osexpert-self-evolve-paired-v1/cache/control/osexpert_libreoffice_writer_libreoffice_writer_T7/libreoffice_writerT7.docx",
+    "sha256": "1487ce2152485baac42da2479ff1d61c0aad4bafccd9034da029bb9f29237507",
+    "table_count": 1,
+    "paragraphs": [
+      {
+        "index": 0,
+        "text": "presentation instruction",
+        "line": "480",
+        "line_rule": "auto"
+      },
+      {
+        "index": 1,
+        "text": "chin9505",
+        "line": "480",
+        "line_rule": "auto"
+      },
+      {
+        "index": 2,
+        "text": "",
+        "line": "480",
+        "line_rule": "auto"
+      },
+      {
+        "index": 3,
+        "text": "describe some customs in china which are different from yours. such as: gift-giving culture, food culture, etc. what do you usually do if you have to face different customs and cultures? please give us an example.",
+        "line": "480",
+        "line_rule": "auto"
+      },
+      {
+        "index": 4,
+        "text": "do you agree that “disciples are not necessarily inferior to their teachers, while teachers are not necessarily wiser than their disciples”? do you agree? why or why not?",
+        "line": "480",
+        "line_rule": "auto"
+      },
+      {
+        "index": 5,
+        "text": "talk about one of your family members / teachers / friends / pets / plants.",
+        "line": "480",
+        "line_rule": "auto"
+      },
+      {
+        "index": 6,
+        "text": "",
+        "line": "480",
+        "line_rule": "auto"
+      },
+      {
+        "index": 7,
+        "text": "prepare a presentation about 2-3 minutes before your presentation date. you need to talk in the front of the classroom. you can use powerpoint, but max 10 chinese characters in each page. marks will be deducted if you read a script from the beginning to the end.",
+        "line": "480",
+        "line_rule": "auto"
+      },
+      {
+        "index": 8,
+        "text": "please pay attention to the grammar, the pronunciations and tones and the fluency.",
+        "line": "480",
+        "line_rule": "auto"
+      },
+      {
+        "index": 9,
+        "text": "",
+        "line": "276",
+        "line_rule": "auto"
+      },
+      {
+        "index": 10,
+        "text": "",
+        "line": "276",
+        "line_rule": "auto"
+      }
+    ]
+  },
+  "setup_path_fix_verified": true,
+  "done_called": false,
+  "interpretation": [
+    "Native table comparison passes.",
+    "Candidate retains CHIN9505 uppercase and leaves the last nonempty body paragraph at line=276 (1.15), while reference uses lowercase and line=480 (double).",
+    "Native line-spacing metric first gates on compare_docx_files; its zero is not independent evidence of spacing failure. XML independently confirms an unmodified nonempty body paragraph.",
+    "Reference lowercases mixed-case paragraphs as well as uppercase text; do not infer that every case difference violates the natural-language instruction. CHIN9505 remains an unconverted uppercase string.",
+    "No score or predefined exclusion is changed; the evolved episode is still running."
+  ]
+}

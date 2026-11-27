@@ -1,0 +1,9 @@
+{
+  "name": "C2",
+  "structure": "none",
+  "summary_rows": 65,
+  "actions": "coordinates",
+  "capture_order": "pixels_then_structure",
+  "pixel_scale": 1.0,
+  "repair_geometry": false
+}

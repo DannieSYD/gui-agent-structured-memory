@@ -1,0 +1,91 @@
+{
+  "status": "finished",
+  "task": "libreoffice_calc/libreoffice_calc_T8",
+  "protocol": "goal-claim-evidence-v2.2",
+  "native_score": 1.0,
+  "native_component_scores": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "logical_requests": 66,
+  "max_logical_requests": 75,
+  "desktop_records_including_DONE": 31,
+  "wall_seconds": 4969.39,
+  "case_seconds": 4962.25,
+  "http": {
+    "200": 67,
+    "503": 2,
+    "429": 1
+  },
+  "native_grader_unchanged": true,
+  "executed_sources_verified": true,
+  "v1_preserved_files": 196,
+  "offline_validation": {
+    "checked_epoch": 1793149479.8377564,
+    "offline_tests": 44,
+    "v2_2_synthetic_tests": 10,
+    "native_leaf_root_loop_test": {
+      "model_requests": 7,
+      "desktop_steps": 2,
+      "network_requests": 0,
+      "passed": true
+    },
+    "test_source_sha256": "a8a4a0233791a57fdfdd24039b229a5e65e9612d3e6a4171ecbb96ed9550aac2",
+    "ruff_passed": true,
+    "native_table_metric_matches_repository_HEAD": true,
+    "native_metric_sha256": "f41cf46df90a764705bb85727b3a0a612e9ff7bfa2629cdf40d6feab76d6e5fe",
+    "native_commit": "b138d348256078fa634fc3b73567a7337c793e6b",
+    "no_local_GPU": true
+  },
+  "browser_qa": {
+    "checks": [
+      "Report initialized",
+      "66 immutable snapshots",
+      "66 real tool I/O records",
+      "Final recursive graph contains four nodes",
+      "Native pass is displayed separately from model self-check",
+      "Ten real provenance-labelled crops",
+      "All embedded images decoded offline",
+      "Snapshot selector changes real graph",
+      "Protocol failures remain visible",
+      "Concrete semantic limitations remain visible",
+      "All three protocol errors retained",
+      "Native grading clearly follows inference",
+      "Embedded Chinese font loaded offline",
+      "Mobile layout has no horizontal overflow",
+      "No browser execution errors"
+    ],
+    "errors": [],
+    "passed": true
+  },
+  "independent_control_available": false,
+  "scope": "One development case; visual claims and effect scope remain model judgments. Post-inference semantic issues are retained in post_inference_review.json. Public baseline results are separate.",
+  "files": {
+    "report.json": {
+      "bytes": 137494,
+      "sha256": "34ba8cb6fbe1045ddf88c0c46303ceae29783d835a8e531962c0ad71cfcac1a3"
+    },
+    "report.md": {
+      "bytes": 8738,
+      "sha256": "0f2067b0c3c45947d4c10aa82319b81e8182d2b6a7f88910af1a27d6edce6206"
+    },
+    "report.html": {
+      "bytes": 1677168,
+      "sha256": "ef433396623927397c40f7a40d6e1e1b066d36d1574445b00c33c02dd69a8fcb"
+    },
+    "post_inference_review.json": {
+      "bytes": 2891,
+      "sha256": "840ed541093c488a07dc614af70ce9c43fedf2115020cd6d5c9a8ebe442bc34d"
+    },
+    "validation.json": {
+      "bytes": 579,
+      "sha256": "43d605955d3dbd4e50f3ee546e5e4bc3ec48b2a3ce2e67902021aaa284b7c1e7"
+    },
+    "qa.json": {
+      "bytes": 694,
+      "sha256": "7904afa7cb357c076d7592814c3b90d343e2128ab4c73418caf42be7604099cc"
+    }
+  }
+}

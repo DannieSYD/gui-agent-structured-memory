@@ -1,0 +1,71 @@
+{
+  "after_inference_only": true,
+  "checks": [
+    {
+      "cell": "D24",
+      "original_python_type": "datetime",
+      "output_python_type": "int",
+      "original_value": "2022-08-22 00:00:00",
+      "output_value": 44795,
+      "original_number_format": "m/d/yyyy",
+      "output_number_format": "General",
+      "original_raw_xml_value": "44795",
+      "output_raw_xml_value": "44795",
+      "underlying_serial_unchanged": true,
+      "output_matches_original_excel_date_serial": true
+    },
+    {
+      "cell": "D25",
+      "original_python_type": "datetime",
+      "output_python_type": "int",
+      "original_value": "2022-08-23 00:00:00",
+      "output_value": 44796,
+      "original_number_format": "m/d/yyyy",
+      "output_number_format": "General",
+      "original_raw_xml_value": "44796",
+      "output_raw_xml_value": "44796",
+      "underlying_serial_unchanged": true,
+      "output_matches_original_excel_date_serial": true
+    },
+    {
+      "cell": "C30",
+      "original_python_type": "datetime",
+      "output_python_type": "int",
+      "original_value": "2022-07-28 00:00:00",
+      "output_value": 44770,
+      "original_number_format": "m/d/yyyy",
+      "output_number_format": "General",
+      "original_raw_xml_value": "44770",
+      "output_raw_xml_value": "44770",
+      "underlying_serial_unchanged": true,
+      "output_matches_original_excel_date_serial": true
+    },
+    {
+      "cell": "E30",
+      "original_python_type": "datetime",
+      "output_python_type": "int",
+      "original_value": "2022-09-28 00:00:00",
+      "output_value": 44832,
+      "original_number_format": "m/d/yyyy",
+      "output_number_format": "General",
+      "original_raw_xml_value": "44832",
+      "output_raw_xml_value": "44832",
+      "underlying_serial_unchanged": true,
+      "output_matches_original_excel_date_serial": true
+    },
+    {
+      "cell": "C31",
+      "original_python_type": "datetime",
+      "output_python_type": "int",
+      "original_value": "2022-07-29 00:00:00",
+      "output_value": 44771,
+      "original_number_format": "m/d/yyyy",
+      "output_number_format": "General",
+      "original_raw_xml_value": "44771",
+      "output_raw_xml_value": "44771",
+      "underlying_serial_unchanged": true,
+      "output_matches_original_excel_date_serial": true
+    }
+  ],
+  "interpretation": "Native date/data comparison fails because date number formats changed. All five raw numeric serials are unchanged; do not misreport this as deleted/replaced underlying date values."
+}

@@ -1,0 +1,133 @@
+{
+  "all_released": {
+    "defined_tasks": 30,
+    "eligible_tasks": 28,
+    "control": {
+      "processed": 30,
+      "valid": 25,
+      "passed": 11,
+      "success_rate": 0.44,
+      "wall_seconds": 20103.98,
+      "infrastructure_errors": 3
+    },
+    "evolved": {
+      "processed": 30,
+      "valid": 28,
+      "passed": 13,
+      "success_rate": 0.4642857142857143,
+      "wall_seconds": 21574.08,
+      "infrastructure_errors": 0
+    },
+    "paired": {
+      "valid_pairs": 25,
+      "wins": [
+        "libreoffice_calc/libreoffice_calc_T4",
+        "libreoffice_writer/libreoffice_writer_T1"
+      ],
+      "regressions": [
+        "libreoffice_impress/libreoffice_impress_T4",
+        "libreoffice_writer/libreoffice_writer_T4"
+      ],
+      "net_successes": 0,
+      "control_passed": 11,
+      "evolved_passed": 11
+    }
+  },
+  "audited": {
+    "defined_tasks": 25,
+    "eligible_tasks": 23,
+    "control": {
+      "processed": 25,
+      "valid": 21,
+      "passed": 11,
+      "success_rate": 0.5238095238095238,
+      "wall_seconds": 16178.55,
+      "infrastructure_errors": 2
+    },
+    "evolved": {
+      "processed": 25,
+      "valid": 23,
+      "passed": 13,
+      "success_rate": 0.5652173913043478,
+      "wall_seconds": 17709.58,
+      "infrastructure_errors": 0
+    },
+    "paired": {
+      "valid_pairs": 21,
+      "wins": [
+        "libreoffice_calc/libreoffice_calc_T4",
+        "libreoffice_writer/libreoffice_writer_T1"
+      ],
+      "regressions": [
+        "libreoffice_impress/libreoffice_impress_T4",
+        "libreoffice_writer/libreoffice_writer_T4"
+      ],
+      "net_successes": 0,
+      "control_passed": 11,
+      "evolved_passed": 11
+    }
+  },
+  "development": {
+    "defined_tasks": 7,
+    "eligible_tasks": 7,
+    "control": {
+      "processed": 7,
+      "valid": 7,
+      "passed": 4,
+      "success_rate": 0.5714285714285714,
+      "wall_seconds": 5159.57,
+      "infrastructure_errors": 0
+    },
+    "evolved": {
+      "processed": 7,
+      "valid": 7,
+      "passed": 5,
+      "success_rate": 0.7142857142857143,
+      "wall_seconds": 4953.78,
+      "infrastructure_errors": 0
+    },
+    "paired": {
+      "valid_pairs": 7,
+      "wins": [
+        "libreoffice_calc/libreoffice_calc_T4",
+        "libreoffice_writer/libreoffice_writer_T1"
+      ],
+      "regressions": [
+        "libreoffice_impress/libreoffice_impress_T4"
+      ],
+      "net_successes": 1,
+      "control_passed": 4,
+      "evolved_passed": 5
+    }
+  },
+  "transfer": {
+    "defined_tasks": 18,
+    "eligible_tasks": 16,
+    "control": {
+      "processed": 18,
+      "valid": 14,
+      "passed": 7,
+      "success_rate": 0.5,
+      "wall_seconds": 11018.98,
+      "infrastructure_errors": 2
+    },
+    "evolved": {
+      "processed": 18,
+      "valid": 16,
+      "passed": 8,
+      "success_rate": 0.5,
+      "wall_seconds": 12755.8,
+      "infrastructure_errors": 0
+    },
+    "paired": {
+      "valid_pairs": 14,
+      "wins": [],
+      "regressions": [
+        "libreoffice_writer/libreoffice_writer_T4"
+      ],
+      "net_successes": -1,
+      "control_passed": 7,
+      "evolved_passed": 6
+    }
+  }
+}

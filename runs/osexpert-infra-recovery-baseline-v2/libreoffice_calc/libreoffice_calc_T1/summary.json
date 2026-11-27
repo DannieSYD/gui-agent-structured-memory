@@ -1,0 +1,43 @@
+{
+  "task": "libreoffice_calc/libreoffice_calc_T1",
+  "original_task": "libreoffice_calc/libreoffice_calc_T1",
+  "variant": "baseline_recovery",
+  "fold": "transfer",
+  "audit_exclusion": null,
+  "instruction": "Compute and fill the missing totals for the rows and columns. Also zoom out slightly—the cells are too large and it’s hard to click the correct one.",
+  "score": 1.0,
+  "setup_seconds": 28.7057,
+  "lesson_ids": [],
+  "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+  "prediction": "Done",
+  "steps": 12,
+  "usage": {
+    "total": {
+      "prompt_tokens": 340132,
+      "completion_tokens": 8938,
+      "total_tokens": 349070,
+      "prompt_tokens_details": {
+        "cached_tokens": 298496
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7389
+      },
+      "cached_tokens": 298496
+    }
+  },
+  "agent_error": null,
+  "api": {
+    "requests": 14,
+    "attempts": 16,
+    "seconds": 341.8829,
+    "http_seconds": 235.4946,
+    "retry_wait_seconds": 106.3883,
+    "client_wait_seconds": 106.2802,
+    "http429": 2,
+    "non_http_time_includes": "project pacing, retry backoff and minor client overhead"
+  },
+  "desktop_seconds": 43.58,
+  "status": "completed",
+  "grading_seconds": 1.6738,
+  "seconds": 416.12
+}

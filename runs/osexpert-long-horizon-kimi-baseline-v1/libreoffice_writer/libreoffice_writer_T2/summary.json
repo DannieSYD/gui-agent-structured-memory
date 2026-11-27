@@ -1,0 +1,34 @@
+{
+  "task": "libreoffice_writer/libreoffice_writer_T2",
+  "instruction": "Can you help me edit this document in LibreOffice Writer? Please add page numbers to every page in the bottom-left footer, change the entire document's font to Times New Roman, and center-align the main heading.",
+  "score": null,
+  "setup_seconds": 24.4408,
+  "prediction": "Error: Unable to get response from the server.",
+  "steps": 22,
+  "usage": {
+    "total": {
+      "prompt_tokens": 1452633,
+      "completion_tokens": 17245,
+      "total_tokens": 1469878,
+      "prompt_tokens_details": {
+        "cached_tokens": 1374208
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 15291
+      },
+      "cached_tokens": 1374208
+    }
+  },
+  "agent_error": "Task rollout time budget exhausted",
+  "api": {
+    "requests": 31,
+    "attempts": 31,
+    "seconds": 809.9299,
+    "http_seconds": 806.7734,
+    "retry_wait_seconds": 3.1565
+  },
+  "desktop_seconds": 92.3997,
+  "status": "setup_or_evaluation_error",
+  "error": "TypeError: 'NoneType' object is not callable",
+  "seconds": 929.31
+}

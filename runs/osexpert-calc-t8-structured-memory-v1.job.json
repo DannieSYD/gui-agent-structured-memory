@@ -1,0 +1,31 @@
+{
+  "pid": 2930294,
+  "launched_at": 1793137921.9478798,
+  "command": [
+    "/xuanwu-tank/center/dannie/projects/26summer/projects/self-evolving-agents/harness-repro/benchmarks/OSWorld/.venv/bin/python",
+    "-u",
+    "-m",
+    "examples.desktop_memory_eval",
+    "--prepared",
+    "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon",
+    "--osworld-repo",
+    "/xuanwu-tank/center/dannie/projects/26summer/projects/self-evolving-agents/harness-repro/benchmarks/OSWorld",
+    "--vm",
+    "/xuanwu-tank/center/dannie/projects/26summer/projects/self-evolving-agents/harness-repro/benchmarks/OSWorld/docker_vm_data/Ubuntu.qcow2",
+    "--output-dir",
+    "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-structured-memory-v1",
+    "--wait-run",
+    "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-turns75-retry10-p4-v1",
+    "--with-control"
+  ],
+  "output_dir": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-structured-memory-v1",
+  "log": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-structured-memory-v1.log",
+  "uses_local_gpu": false,
+  "api_key_source": "user-provided key via hidden stdin, child environment only",
+  "maximum_parallel_tasks": 1,
+  "order": [
+    "memory",
+    "fresh_control_if_infrastructure_usable"
+  ],
+  "waits_for_existing_batch_before_desktop_or_model_requests": true
+}

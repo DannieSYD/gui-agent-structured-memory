@@ -1,0 +1,401 @@
+{
+  "source_directory": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error",
+  "files": [
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/budget.json",
+      "bytes": 91,
+      "sha256": "1fbf1aae3221d45c88d70e92921cb1fcf6edba42d37d93141d1dce5f601b1664",
+      "source_sha256": "1fbf1aae3221d45c88d70e92921cb1fcf6edba42d37d93141d1dce5f601b1664"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/budget.lock",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/environment.log",
+      "bytes": 3010,
+      "sha256": "5491474960851ddcb6b790e4e7df4ac9f700cb94866caa6678feece5d20aeaae",
+      "source_sha256": "5491474960851ddcb6b790e4e7df4ac9f700cb94866caa6678feece5d20aeaae"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/manifest.json",
+      "bytes": 6622,
+      "sha256": "8a29c015f623230a37046a3188feb75eac7ed081d9e2e7a80a2ee02bf88d0570",
+      "source_sha256": "8a29c015f623230a37046a3188feb75eac7ed081d9e2e7a80a2ee02bf88d0570"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/progress.json",
+      "bytes": 857,
+      "sha256": "d332f5aa6d42ed2445b33814f53ff1e7fdc5199d0e5890c16cc5f194d8a4fa5c",
+      "source_sha256": "d332f5aa6d42ed2445b33814f53ff1e7fdc5199d0e5890c16cc5f194d8a4fa5c"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/summary.json",
+      "bytes": 8602,
+      "sha256": "674b341128a2f178d9fb462d4ad0fc2a502ad7fa9de837b2a1d80c6a33d9cbc4",
+      "source_sha256": "674b341128a2f178d9fb462d4ad0fc2a502ad7fa9de837b2a1d80c6a33d9cbc4"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/cache/osexpert_libreoffice_writer_libreoffice_writer_T2/ba728a03-7def-537f-acc1-25b15552a3a0_Constitution_Template_With_Guidelines.docx",
+      "bytes": 15990,
+      "sha256": "29c478b49fbc9f460ad4a9c4d1b23b71513167c118f0ed5fec3de98c28ba5251",
+      "source_sha256": "29c478b49fbc9f460ad4a9c4d1b23b71513167c118f0ed5fec3de98c28ba5251"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/cases/libreoffice_writer/libreoffice_writer_T2/0000.png",
+      "bytes": 1673505,
+      "sha256": "aab706e745701c6b800d86787b5b465702d34296c8c9846a0c242ce4014fe512",
+      "source_sha256": "aab706e745701c6b800d86787b5b465702d34296c8c9846a0c242ce4014fe512"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/cases/libreoffice_writer/libreoffice_writer_T2/summary.json",
+      "bytes": 1016,
+      "sha256": "7eed9829b7b732b8071f77425ae89621d176828f0b6fca1ce4c97652cf240900",
+      "source_sha256": "7eed9829b7b732b8071f77425ae89621d176828f0b6fca1ce4c97652cf240900"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/cases/libreoffice_writer/libreoffice_writer_T2/task.json",
+      "bytes": 2772,
+      "sha256": "dbb7b3246a5062df40c6a97e3cb35b21c42eecb7d93e56e17056d82a75e69eea",
+      "source_sha256": "dbb7b3246a5062df40c6a97e3cb35b21c42eecb7d93e56e17056d82a75e69eea"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/prepared_tasks/libreoffice_writer/libreoffice_writer_T2.json",
+      "bytes": 3181,
+      "sha256": "4fdcc01a8bc045f719621d7adf82956f6e874b1349ccaf109827001ba4636e1d",
+      "source_sha256": "4fdcc01a8bc045f719621d7adf82956f6e874b1349ccaf109827001ba4636e1d"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/core_agent.py",
+      "bytes": 14118,
+      "sha256": "9390d026ac70b992d6118b1803f3cc675d674a2ae21049d7f582aa6b477119c0",
+      "source_sha256": "9390d026ac70b992d6118b1803f3cc675d674a2ae21049d7f582aa6b477119c0"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/core_models.py",
+      "bytes": 44877,
+      "sha256": "244308b263f2da873f3ecc4910b49b579f6b66654c9b41962fc42ff9d480a5f5",
+      "source_sha256": "244308b263f2da873f3ecc4910b49b579f6b66654c9b41962fc42ff9d480a5f5"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_actions.py",
+      "bytes": 6251,
+      "sha256": "8a1c4317e19a3ccd486de5eb7b1b9e4398cf244819ed44d06c7647b49f0d6107",
+      "source_sha256": "8a1c4317e19a3ccd486de5eb7b1b9e4398cf244819ed44d06c7647b49f0d6107"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_analysis.py",
+      "bytes": 5949,
+      "sha256": "8631ce572e2d52e1ec43565f9e2ff4c4caea446819c0c378f69a933199ad6622",
+      "source_sha256": "8631ce572e2d52e1ec43565f9e2ff4c4caea446819c0c378f69a933199ad6622"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_color_compat.py",
+      "bytes": 4797,
+      "sha256": "183e0c294cf6e758ca9bd680d52de89a735d299ce873dd80f70fe1e3c8935976",
+      "source_sha256": "183e0c294cf6e758ca9bd680d52de89a735d299ce873dd80f70fe1e3c8935976"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_compare.py",
+      "bytes": 11720,
+      "sha256": "12efce2c8235c1b4d2c5dbfc0c59370d6f8d0fa6246338c4efb9edc6069ab41b",
+      "source_sha256": "12efce2c8235c1b4d2c5dbfc0c59370d6f8d0fa6246338c4efb9edc6069ab41b"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_context_eval.py",
+      "bytes": 10192,
+      "sha256": "46056cd82237154157cdcf119456f4f93187dfaa1148bcc73e758af090b5d377",
+      "source_sha256": "46056cd82237154157cdcf119456f4f93187dfaa1148bcc73e758af090b5d377"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_eval.py",
+      "bytes": 3832,
+      "sha256": "dc3ae46d11f08d1e9375b0ebd4d4d57c9fad62b9238c685b4b80876f3f1b3905",
+      "source_sha256": "dc3ae46d11f08d1e9375b0ebd4d4d57c9fad62b9238c685b4b80876f3f1b3905"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_event_log.py",
+      "bytes": 9117,
+      "sha256": "5aa39d4144cf4b396747898690325f8256c58da6abe196b365a976f10bd67c44",
+      "source_sha256": "5aa39d4144cf4b396747898690325f8256c58da6abe196b365a976f10bd67c44"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_evidence_recovery.py",
+      "bytes": 7577,
+      "sha256": "eb5c85218ffaac445ef3e6b596a35777eef5d95554017a64ce4df336d289cc11",
+      "source_sha256": "eb5c85218ffaac445ef3e6b596a35777eef5d95554017a64ce4df336d289cc11"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_evolve.py",
+      "bytes": 10359,
+      "sha256": "ae869a6839b6f5c84fcf06f58f86238cd896453b99949444024fa891f853ea9e",
+      "source_sha256": "ae869a6839b6f5c84fcf06f58f86238cd896453b99949444024fa891f853ea9e"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_experiment.py",
+      "bytes": 16362,
+      "sha256": "48ac85b85603d7e72576a58182d2edeaff31e5772f1995308f8ace22477ce833",
+      "source_sha256": "48ac85b85603d7e72576a58182d2edeaff31e5772f1995308f8ace22477ce833"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_grading_repairs.py",
+      "bytes": 8375,
+      "sha256": "6f41a56cd65e075edf605d018bc4da2ba7e03125c0ae5e58404777d09c91af06",
+      "source_sha256": "6f41a56cd65e075edf605d018bc4da2ba7e03125c0ae5e58404777d09c91af06"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_graph_context.py",
+      "bytes": 6978,
+      "sha256": "92804b1ed835ba3662a1658ce5d36688141a9f4120e3042a326e6d44c05aa595",
+      "source_sha256": "92804b1ed835ba3662a1658ce5d36688141a9f4120e3042a326e6d44c05aa595"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_graph_context_v6.py",
+      "bytes": 1496,
+      "sha256": "c9b589884f5609ddaead96ff1ce75c0b6fedaeedf0be3d87c38d00ff0898b05c",
+      "source_sha256": "c9b589884f5609ddaead96ff1ce75c0b6fedaeedf0be3d87c38d00ff0898b05c"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_graph_eval.py",
+      "bytes": 8017,
+      "sha256": "1882e4ad0a2d0fe05a85392146e16147a1749a091e6cfe4009ad07863d239c4b",
+      "source_sha256": "1882e4ad0a2d0fe05a85392146e16147a1749a091e6cfe4009ad07863d239c4b"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_graph_v6_eval.py",
+      "bytes": 8875,
+      "sha256": "8023f8e67effe7bb4de21d0e942425efe74975b6a499cfe3ecf2eba07d0ac110",
+      "source_sha256": "8023f8e67effe7bb4de21d0e942425efe74975b6a499cfe3ecf2eba07d0ac110"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_graph_v7_1_context.py",
+      "bytes": 783,
+      "sha256": "f00980f5bd47e9d65e2c9532ba4cd034bc5e7969aefbfba8d4138ab6e97d2bb5",
+      "source_sha256": "f00980f5bd47e9d65e2c9532ba4cd034bc5e7969aefbfba8d4138ab6e97d2bb5"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_graph_v7_context.py",
+      "bytes": 5368,
+      "sha256": "d60ea498ff2543911bb9d446eb06d29ebceac93bdd51bbf42f5df55ba3557167",
+      "source_sha256": "d60ea498ff2543911bb9d446eb06d29ebceac93bdd51bbf42f5df55ba3557167"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_graph_v7_eval.py",
+      "bytes": 7684,
+      "sha256": "76c9ef01ea2f975aac74f9de6576c8b84d12322b7d75618e23c5da91be926c20",
+      "source_sha256": "76c9ef01ea2f975aac74f9de6576c8b84d12322b7d75618e23c5da91be926c20"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_memory_eval.py",
+      "bytes": 17442,
+      "sha256": "adf67616d9c63d47fcca68ee20cbacc95ebe5a1cfd15c030167c1aad93f34971",
+      "source_sha256": "adf67616d9c63d47fcca68ee20cbacc95ebe5a1cfd15c030167c1aad93f34971"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_memory_eval_v2.py",
+      "bytes": 12880,
+      "sha256": "d9bff62d025f76c9712c6818d949411217525e4061101a73898d8a3b0cbd1a1c",
+      "source_sha256": "d9bff62d025f76c9712c6818d949411217525e4061101a73898d8a3b0cbd1a1c"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_missing_graders.py",
+      "bytes": 8601,
+      "sha256": "b55b21911405d94e47dec59d5a68bccd7e602cda3ba60085822a0ee8b2f17f2a",
+      "source_sha256": "b55b21911405d94e47dec59d5a68bccd7e602cda3ba60085822a0ee8b2f17f2a"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_monitor.py",
+      "bytes": 10350,
+      "sha256": "8b21cc3a9bf931fc2d156fd4291d66d5508eb2f348e0381df05b527650fdd807",
+      "source_sha256": "8b21cc3a9bf931fc2d156fd4291d66d5508eb2f348e0381df05b527650fdd807"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_openai_budget.py",
+      "bytes": 6387,
+      "sha256": "a6d842071fd7a31b2702db7a1bc506454fb180f120a9200b0d2b6ba0a7b2e8a6",
+      "source_sha256": "a6d842071fd7a31b2702db7a1bc506454fb180f120a9200b0d2b6ba0a7b2e8a6"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_parallel_recovery.py",
+      "bytes": 13335,
+      "sha256": "0aec903d1629d6a035ef9baa74a7d0a92186fa5f146c830e735ff63fb2ea82b9",
+      "source_sha256": "0aec903d1629d6a035ef9baa74a7d0a92186fa5f146c830e735ff63fb2ea82b9"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_payload_audit.py",
+      "bytes": 11692,
+      "sha256": "cd954752c99d395e9d26676061788a5646b64d074499ad4b0bf9fa026efdd577",
+      "source_sha256": "cd954752c99d395e9d26676061788a5646b64d074499ad4b0bf9fa026efdd577"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_photopea_export.py",
+      "bytes": 2645,
+      "sha256": "3eb7e672ade0b60dfb2e72c5f394ba994706139935f6a197eda60ac3545c8ba7",
+      "source_sha256": "3eb7e672ade0b60dfb2e72c5f394ba994706139935f6a197eda60ac3545c8ba7"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_quota_queue.py",
+      "bytes": 1801,
+      "sha256": "76add1f4ea5fad17e06e7724d3effe8d8c58687c9072ad36eac0612b5cf6fea7",
+      "source_sha256": "76add1f4ea5fad17e06e7724d3effe8d8c58687c9072ad36eac0612b5cf6fea7"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_rate_limit.py",
+      "bytes": 8544,
+      "sha256": "520828130b39df079e7cb6bc8d1fc7b93e2f7b40d99b09efa654f53ab5453df1",
+      "source_sha256": "520828130b39df079e7cb6bc8d1fc7b93e2f7b40d99b09efa654f53ab5453df1"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_recovery.py",
+      "bytes": 15533,
+      "sha256": "991328f8a51f7871662264b6016c7f6aa5b6401e2942ca250f8a3d5398d53370",
+      "source_sha256": "991328f8a51f7871662264b6016c7f6aa5b6401e2942ca250f8a3d5398d53370"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_regrade.py",
+      "bytes": 3585,
+      "sha256": "0fa8f8b837fb048fb37cba7c2439e62945fbf0687db9109acc362495c3fe278f",
+      "source_sha256": "0fa8f8b837fb048fb37cba7c2439e62945fbf0687db9109acc362495c3fe278f"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_report.py",
+      "bytes": 4056,
+      "sha256": "a374b8a0bc552ceb73dc60825cce1b9e9b77603a0b8370def4e7bf7c318ec7c2",
+      "source_sha256": "a374b8a0bc552ceb73dc60825cce1b9e9b77603a0b8370def4e7bf7c318ec7c2"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_sol_computer.py",
+      "bytes": 8133,
+      "sha256": "b6b005cabb5d73261754cc9b65d2b23ae40ae6ee690f1ad874a21df3de1dcc21",
+      "source_sha256": "b6b005cabb5d73261754cc9b65d2b23ae40ae6ee690f1ad874a21df3de1dcc21"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_sol_full_eval.py",
+      "bytes": 14101,
+      "sha256": "a75dcac354ca88a67b28010dcb5396937599acb4eeb7294ac5bbb0c7dcf80c4d",
+      "source_sha256": "a75dcac354ca88a67b28010dcb5396937599acb4eeb7294ac5bbb0c7dcf80c4d"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_sol_pilot.py",
+      "bytes": 20168,
+      "sha256": "f2a7ad4bb7c2369ba9a23eec8b4265b99f8cb9570155192d188f40e4f69aba01",
+      "source_sha256": "f2a7ad4bb7c2369ba9a23eec8b4265b99f8cb9570155192d188f40e4f69aba01"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_sol_responses.py",
+      "bytes": 11357,
+      "sha256": "fc3aa556da44d7419dab909795dbd6c586233474db36eaa25c5a7fd6936e5c41",
+      "source_sha256": "fc3aa556da44d7419dab909795dbd6c586233474db36eaa25c5a7fd6936e5c41"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_structured_memory.py",
+      "bytes": 21803,
+      "sha256": "6beb1472a02da3f7157adf95fc0d410caa01ff76f305b3e93f813d5d6a8f95fa",
+      "source_sha256": "6beb1472a02da3f7157adf95fc0d410caa01ff76f305b3e93f813d5d6a8f95fa"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_structured_memory_v2.py",
+      "bytes": 34894,
+      "sha256": "da876f61e3836229836833df7c91c717c2d1668bcb2271f4f69e8ed3eb4f7270",
+      "source_sha256": "da876f61e3836229836833df7c91c717c2d1668bcb2271f4f69e8ed3eb4f7270"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_structured_memory_v2_1.py",
+      "bytes": 1748,
+      "sha256": "c2a9cd769e8e1f44ce3c129f4c0bca5d5075d06998ae0f14025c8bd32ce2d39d",
+      "source_sha256": "c2a9cd769e8e1f44ce3c129f4c0bca5d5075d06998ae0f14025c8bd32ce2d39d"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_structured_memory_v2_2.py",
+      "bytes": 10832,
+      "sha256": "d63a3834d6692f7ec4f60b7cfb1c4ec0b9cdd7678a8035947584651a77b8035a",
+      "source_sha256": "d63a3834d6692f7ec4f60b7cfb1c4ec0b9cdd7678a8035947584651a77b8035a"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_structured_memory_v3.py",
+      "bytes": 23049,
+      "sha256": "7f2551b2b82634061de4b73526d84e573147754661569969ef95b432d9474924",
+      "source_sha256": "7f2551b2b82634061de4b73526d84e573147754661569969ef95b432d9474924"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_structured_memory_v4.py",
+      "bytes": 38261,
+      "sha256": "f171f2d86d06373c168eb8c3617204f86078bd03be2b2e1dce272de0ea023fdb",
+      "source_sha256": "f171f2d86d06373c168eb8c3617204f86078bd03be2b2e1dce272de0ea023fdb"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_task_graph.py",
+      "bytes": 27985,
+      "sha256": "5573add22ff70d5300b7d4303f0838007ed527d2b324836726aa6797eaa02448",
+      "source_sha256": "5573add22ff70d5300b7d4303f0838007ed527d2b324836726aa6797eaa02448"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_task_graph_v6.py",
+      "bytes": 45678,
+      "sha256": "cadbd8e5959b141777f2b54309b7b864507833224bcc13d07c16c833c00cf57b",
+      "source_sha256": "cadbd8e5959b141777f2b54309b7b864507833224bcc13d07c16c833c00cf57b"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_task_graph_v7.py",
+      "bytes": 32208,
+      "sha256": "80170f721e9e9f94575a3d915528372eb876fd29b7c512618054978fb73de331",
+      "source_sha256": "80170f721e9e9f94575a3d915528372eb876fd29b7c512618054978fb73de331"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_task_graph_v7_1.py",
+      "bytes": 8904,
+      "sha256": "07f291a5ec78863b847ecc717e6c686577f22c050bb43e6f8f55e7bf6da985f2",
+      "source_sha256": "07f291a5ec78863b847ecc717e6c686577f22c050bb43e6f8f55e7bf6da985f2"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_task_graph_v7_2.py",
+      "bytes": 5099,
+      "sha256": "35704cc52bb84ebf77f597318d6b27a93e29181845d9b60a5e704b7c2bec3d3e",
+      "source_sha256": "35704cc52bb84ebf77f597318d6b27a93e29181845d9b60a5e704b7c2bec3d3e"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_task_graph_v7_2_nav.py",
+      "bytes": 4571,
+      "sha256": "920621f04b8fd5c44b85202fbc2e70c0d470394dc9f7c47d0453a20941baa473",
+      "source_sha256": "920621f04b8fd5c44b85202fbc2e70c0d470394dc9f7c47d0453a20941baa473"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/desktop_working_context.py",
+      "bytes": 16302,
+      "sha256": "89f090925b8a11ccab2635ea8b8b5caad46cef309c614967f839b3983d3ab1c2",
+      "source_sha256": "89f090925b8a11ccab2635ea8b8b5caad46cef309c614967f839b3983d3ab1c2"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/model_registry.yaml",
+      "bytes": 4507,
+      "sha256": "a7fdd8f2edbf5c90a58d9a15afe57f322ba81b695e5b9986ba4799ce74ca548a",
+      "source_sha256": "a7fdd8f2edbf5c90a58d9a15afe57f322ba81b695e5b9986ba4799ce74ca548a"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/osexpert.py",
+      "bytes": 7036,
+      "sha256": "309085fb622b47fc6e48d7f8a16c833d09ea1070072bd82863a18b8ff764b567",
+      "source_sha256": "309085fb622b47fc6e48d7f8a16c833d09ea1070072bd82863a18b8ff764b567"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error/source_snapshot/osworld.py",
+      "bytes": 23130,
+      "sha256": "92104a65064cde5f9d711f6443a69b3133bcb391df519b066fabc51d2a628752",
+      "source_sha256": "92104a65064cde5f9d711f6443a69b3133bcb391df519b066fabc51d2a628752"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-nav-writer-t2-v1.initialization-error.job.json",
+      "bytes": 1144,
+      "sha256": "9b2f95c3bb6b9783f17616cc8341aee9e06f33395f189b3d8407e3cb630915f5",
+      "source_sha256": "9b2f95c3bb6b9783f17616cc8341aee9e06f33395f189b3d8407e3cb630915f5"
+    }
+  ]
+}

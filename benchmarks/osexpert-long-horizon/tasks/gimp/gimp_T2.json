@@ -1,0 +1,118 @@
+{
+  "type": [
+    "long_horizon"
+  ],
+  "State_Init_INST": [],
+  "State_Init_actions": [],
+  "instruction": "I’m working in GIMP on a couple of setup steps. First, open the provided .xcf file and add a new layer named \"Square\". Then open the Vignette filter window for the provided image.",
+  "initialization": [],
+  "config": [
+    {
+      "type": "launch",
+      "parameters": {
+        "command": [
+          "bash",
+          "-c",
+          "rm -rf /home/user/Downloads/*  && rm -rf /home/user/Desktop/*"
+        ]
+      }
+    },
+    {
+      "type": "download",
+      "parameters": {
+        "files": [
+          {
+            "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/gimp_raw_data/dog_with_background.xcf",
+            "path": "/home/user/Desktop/dog_with_background.xcf"
+          }
+        ]
+      }
+    },
+    {
+      "type": "launch",
+      "parameters": {
+        "command": [
+          "gimp",
+          "/home/user/Desktop/dog_with_background.xcf"
+        ]
+      }
+    }
+  ],
+  "evaluator": {
+    "postconfig": [
+      {
+        "type": "execute",
+        "parameters": {
+          "command": [
+            "python3",
+            "-c",
+            "import time; import pyautogui; pyautogui.press([\"esc\"]);time.sleep(1);pyautogui.hotkey([\"ctrl\", \"q\"]);time.sleep(1);"
+          ]
+        }
+      },
+      {
+        "type": "execute",
+        "parameters": {
+          "command": [
+            "python3",
+            "-c",
+            "import time; import pyautogui; pyautogui.press([\"right\"]);time.sleep(1);pyautogui.press([\"enter\"])"
+          ]
+        }
+      },
+      {
+        "type": "sleep",
+        "parameters": {
+          "seconds": 0.5
+        }
+      }
+    ],
+    "postconfig_INST": [],
+    "postconfig_actions": [],
+    "func": [
+      "check_config_status",
+      "check_include_exclude"
+    ],
+    "conj": "and",
+    "result": [
+      {
+        "type": "gimp_config_file",
+        "file_name": "gimprc",
+        "dest": "gimprc"
+      },
+      {
+        "type": "vm_command_line",
+        "command": "cat /home/user/.config/GIMP/2.10/action-history",
+        "shell": true
+      }
+    ],
+    "expected": [
+      {
+        "type": "rule",
+        "rules": {
+          "type:": "key-value",
+          "key": "layer-new-name",
+          "value": "\"Square\""
+        }
+      },
+      {
+        "type": "rule",
+        "rules": {
+          "include": [
+            "filters-vignette"
+          ],
+          "exclude": [
+            "error",
+            "failed",
+            "not found"
+          ]
+        }
+      }
+    ]
+  },
+  "Human_Speed": [
+    22
+  ],
+  "id": "osexpert_gimp_gimp_T2",
+  "_preflight_errors": []
+}

@@ -1,0 +1,10 @@
+{
+  "desktop_env/evaluators/metrics/table.py": {
+    "sha256": "f41cf46df90a764705bb85727b3a0a612e9ff7bfa2629cdf40d6feab76d6e5fe",
+    "matches_native_HEAD": true
+  },
+  "desktop_env/evaluators/metrics/utils.py": {
+    "sha256": "45aa2e44248a549d1c0462179f9ae0d0429d5077900c7dc1fa447aa0b136c577",
+    "matches_native_HEAD": true
+  }
+}

@@ -1,0 +1,497 @@
+{
+  "settings": {
+    "model": "gpt-6.1-sol",
+    "max_iterations": 75,
+    "max_output_tokens": 4096,
+    "request_timeout": 180,
+    "additional_retries": 10,
+    "reasoning_effort": "medium",
+    "service_tier": "default",
+    "task_wall_deadline": null,
+    "desktop_step_limit": null,
+    "maximum_parallel_tasks": 2,
+    "experience_library": null
+  },
+  "context_bounds": {
+    "max_text_tokens": 24000,
+    "max_text_bytes": 120000,
+    "max_images": 4,
+    "max_recent_groups": 2
+  },
+  "tasks": {
+    "libreoffice_calc/libreoffice_calc_T3": {
+      "type": [
+        "long_horizon"
+      ],
+      "State_Init_INST": [],
+      "State_Init_actions": [],
+      "instruction": "Could you summarize the total revenue for each promotion type in a new sheet (Sheet2) with the promotion names as the column headers using the Pivot Table feature? Then, please make a copy of Sheet1 and rename the copied sheet to Sheet3, and move Sheet3 so it is positioned immediately after Sheet1.",
+      "initialization": [],
+      "config": [
+        {
+          "type": "execute",
+          "parameters": {
+            "command": [
+              "bash",
+              "-c",
+              "rm -rf /home/user/Downloads/*  && rm -rf /home/user/Desktop/*"
+            ]
+          }
+        },
+        {
+          "type": "download",
+          "parameters": {
+            "files": [
+              {
+                "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_calc/1de60575-bb6e-4c3d-9e6a-2fa699f9f197/EntireSummerSales.xlsx",
+                "path": "/home/user/EntireSummerSales.xlsx"
+              }
+            ]
+          }
+        },
+        {
+          "type": "open",
+          "parameters": {
+            "path": "/home/user/EntireSummerSales.xlsx"
+          }
+        }
+      ],
+      "evaluator": {
+        "postconfig": [
+          {
+            "type": "activate_window",
+            "parameters": {
+              "window_name": "EntireSummerSales.xlsx - LibreOffice Calc",
+              "strict": true
+            }
+          },
+          {
+            "type": "sleep",
+            "parameters": {
+              "seconds": 0.5
+            }
+          },
+          {
+            "type": "execute",
+            "parameters": {
+              "command": [
+                "python",
+                "-c",
+                "import pyautogui; pyautogui.hotkey(\"ctrl\", \"s\");"
+              ]
+            }
+          },
+          {
+            "type": "sleep",
+            "parameters": {
+              "seconds": 3.0
+            }
+          }
+        ],
+        "postconfig_INST": [],
+        "postconfig_actions": [],
+        "func": "compare_table",
+        "expected": {
+          "type": "cloud_file",
+          "path": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_gold_gt/libreoffice_calcT3.xlsx",
+          "dest": "libreoffice_calcT3.xlsx"
+        },
+        "result": {
+          "type": "vm_file",
+          "path": "/home/user/EntireSummerSales.xlsx",
+          "dest": "EntireSummerSales.xlsx"
+        },
+        "options": {
+          "rules": [
+            {
+              "type": "pivot_table",
+              "sheet_idx0": "RNSheet2",
+              "sheet_idx1": "ENSheet2",
+              "pivot_props": [
+                "col_fields",
+                "filter",
+                "row_fields",
+                "data_fields"
+              ]
+            },
+            {
+              "type": "sheet_data",
+              "sheet_idx0": "RNSheet1",
+              "sheet_idx1": "RNSheet3",
+              "precision": 4
+            }
+          ]
+        }
+      },
+      "Human_Speed": [
+        21
+      ],
+      "id": "osexpert_libreoffice_calc_libreoffice_calc_T3",
+      "_preflight_errors": []
+    },
+    "libreoffice_writer/libreoffice_writer_T4": {
+      "type": [
+        "long_horizon"
+      ],
+      "State_Init_INST": [],
+      "State_Init_actions": [],
+      "instruction": "I'm formatting a document in LibreOffice Writer and need help with two changes. For each sentence, I want the first three words to stay left-aligned and the rest of the sentence to be right-aligned, leaving blank space in the middle for inserting photos (you can assume every sentence has at least three words). Could you set this up using tab stops, and then insert an empty 7-column * 5-row table at the end of the document after all the text?",
+      "initialization": [],
+      "config": [
+        {
+          "type": "execute",
+          "parameters": {
+            "command": [
+              "bash",
+              "-c",
+              "rm -rf /home/user/Downloads/*  && rm -rf /home/user/Desktop/*"
+            ]
+          }
+        },
+        {
+          "type": "download",
+          "parameters": {
+            "files": [
+              {
+                "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/0a0faba3-5580-44df-965d-f562a99b291c/04%20CHIN9505%20EBook%20Purchasing%20info%202021%20Jan.docx",
+                "path": "/home/user/Desktop/04 CHIN9505 EBook Purchasing info 2021 Jan.docx"
+              }
+            ]
+          }
+        },
+        {
+          "type": "open",
+          "parameters": {
+            "path": "/home/user/Desktop/04 CHIN9505 EBook Purchasing info 2021 Jan.docx"
+          }
+        }
+      ],
+      "evaluator": {
+        "postconfig": [
+          {
+            "type": "activate_window",
+            "parameters": {
+              "window_name": "04 CHIN9505 EBook Purchasing info 2021 Jan.docx - LibreOffice Writer",
+              "strict": true
+            }
+          },
+          {
+            "type": "sleep",
+            "parameters": {
+              "seconds": 0.5
+            }
+          },
+          {
+            "type": "execute",
+            "parameters": {
+              "command": [
+                "python",
+                "-c",
+                "import pyautogui; import time; pyautogui.hotkey('ctrl', 's'); time.sleep(0.5); "
+              ]
+            }
+          }
+        ],
+        "postconfig_INST": [],
+        "postconfig_actions": [],
+        "func": [
+          "check_tabstops",
+          "compare_docx_tables"
+        ],
+        "conj": "and",
+        "result": [
+          {
+            "type": "vm_file",
+            "path": "/home/user/Desktop/04 CHIN9505 EBook Purchasing info 2021 Jan.docx",
+            "dest": "04 CHIN9505 EBook Purchasing info 2021 Jan.docx"
+          },
+          {
+            "type": "vm_file",
+            "path": "/home/user/Desktop/04 CHIN9505 EBook Purchasing info 2021 Jan.docx",
+            "dest": "04 CHIN9505 EBook Purchasing info 2021 Jan.docx"
+          }
+        ],
+        "expected": [
+          {
+            "type": "cloud_file",
+            "path": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_writer_gold_gt/libreoffice_writerT4.docx",
+            "dest": "libreoffice_writerT4.docx"
+          },
+          {
+            "type": "cloud_file",
+            "path": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_writer_gold_gt/libreoffice_writerT4.docx",
+            "dest": "libreoffice_writerT4.docx"
+          }
+        ],
+        "options": [
+          {
+            "word_number_split_by_tabstop": 3,
+            "index": 0
+          },
+          {}
+        ]
+      },
+      "Human_Speed": [
+        35
+      ],
+      "id": "osexpert_libreoffice_writer_libreoffice_writer_T4",
+      "_preflight_errors": []
+    }
+  },
+  "setup_repairs": {
+    "libreoffice_calc/libreoffice_calc_T3": [
+      {
+        "field": "config[0].type",
+        "before": "launch",
+        "after": "execute",
+        "reason": "wait for cleanup before uploading task inputs"
+      }
+    ],
+    "libreoffice_writer/libreoffice_writer_T4": [
+      {
+        "field": "config[0].type",
+        "before": "launch",
+        "after": "execute",
+        "reason": "wait for cleanup before uploading task inputs"
+      }
+    ]
+  },
+  "input_assets": [
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T3",
+      "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_calc/1de60575-bb6e-4c3d-9e6a-2fa699f9f197/EntireSummerSales.xlsx",
+      "cache_name": "3da395f2-f495-5934-ad4d-ebbb9d960fbd_EntireSummerSales.xlsx",
+      "role": "input",
+      "sha256": "af5da0ac14d0ef8044becabba3392d1a06cb3f64cfba347ed84f862f44d0a93f"
+    },
+    {
+      "task": "libreoffice_calc/libreoffice_calc_T3",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_calc_gold_gt/libreoffice_calcT3.xlsx",
+      "cache_name": "libreoffice_calcT3.xlsx",
+      "role": "reference",
+      "sha256": "f44867a919f409b91be6d2996eb8b4df181554767b597f53a120264aef0fc9d7"
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T4",
+      "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/0a0faba3-5580-44df-965d-f562a99b291c/04%20CHIN9505%20EBook%20Purchasing%20info%202021%20Jan.docx",
+      "cache_name": "84737a5f-8863-59df-abd2-29430b657ef2_04 CHIN9505 EBook Purchasing info 2021 Jan.docx",
+      "role": "input",
+      "sha256": "efe354c69b84d33e87696922afb7b397a18167d19dbe8fabc64ff6931693f101"
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T4",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_writer_gold_gt/libreoffice_writerT4.docx",
+      "cache_name": "libreoffice_writerT4.docx",
+      "role": "reference",
+      "sha256": "97627302fc34eb1097e9203078740f2768ab07232880955bf840e2e13f0cd765"
+    },
+    {
+      "task": "libreoffice_writer/libreoffice_writer_T4",
+      "url": "https://huggingface.co/datasets/Rushi2002/Expert/resolve/main/long_horizon/libreoffice_writer_gold_gt/libreoffice_writerT4.docx",
+      "cache_name": "libreoffice_writerT4.docx",
+      "role": "reference",
+      "sha256": "97627302fc34eb1097e9203078740f2768ab07232880955bf840e2e13f0cd765"
+    }
+  ],
+  "schedule": [
+    [
+      "old",
+      1,
+      "libreoffice_calc/libreoffice_calc_T3"
+    ],
+    [
+      "new",
+      1,
+      "libreoffice_calc/libreoffice_calc_T3"
+    ],
+    [
+      "new",
+      3,
+      "libreoffice_calc/libreoffice_calc_T3"
+    ],
+    [
+      "old",
+      3,
+      "libreoffice_calc/libreoffice_calc_T3"
+    ],
+    [
+      "old",
+      3,
+      "libreoffice_writer/libreoffice_writer_T4"
+    ],
+    [
+      "new",
+      3,
+      "libreoffice_writer/libreoffice_writer_T4"
+    ],
+    [
+      "new",
+      2,
+      "libreoffice_writer/libreoffice_writer_T4"
+    ],
+    [
+      "old",
+      2,
+      "libreoffice_writer/libreoffice_writer_T4"
+    ],
+    [
+      "old",
+      1,
+      "libreoffice_writer/libreoffice_writer_T4"
+    ],
+    [
+      "new",
+      1,
+      "libreoffice_writer/libreoffice_writer_T4"
+    ],
+    [
+      "old",
+      2,
+      "libreoffice_calc/libreoffice_calc_T3"
+    ],
+    [
+      "new",
+      2,
+      "libreoffice_calc/libreoffice_calc_T3"
+    ]
+  ],
+  "arms": {
+    "old": [
+      "v7.2-evidence-views",
+      "baseline"
+    ],
+    "new": [
+      "v7.2-compact-repair",
+      "desktop-precision-v2"
+    ]
+  },
+  "experience": {
+    "prompt": "\nWriter operating rules, when the task calls for page numbers in a footer:\n- Scroll to the physical bottom of the page. Click in the footer and confirm its\n  label and caret are visible. Enable the relevant page-style footer if needed.\n- With the caret confirmed in the footer, use Insert > Field > Page Number to\n  insert the field. If it appears in the heading or body, undo that insertion\n  and establish footer focus before retrying.\n- Check each page's footer separately for field value and requested alignment;\n  zoom out or scroll as needed. Save the edited document and check the result.\n\nWhen editing text layout, preserve the original words, punctuation and paragraph\nboundaries. Prefer inserting separators and changing formatting in place. If\nretyping is necessary, check the original pixels and preserve every source token;\ndo not normalize addresses or invent punctuation during a formatting task.\nFor right-aligned tab stops, inspect the actual page width and margins in the GUI,\nderive the usable text width, enter explicit units and confirm the ruler position\nat the right text margin. A roughly estimated tab position is insufficient.\n",
+    "source_turns": {
+      "osexpert-sol-v7_2-evidence-views-writer-t2-v1": [
+        11,
+        12,
+        23,
+        25,
+        26,
+        35,
+        36,
+        37,
+        40,
+        65,
+        66
+      ],
+      "osexpert-sol-v7_2-evidence-compact-writer-t2-v1": [
+        18,
+        21,
+        68,
+        73
+      ],
+      "harness-reliability-v1/new/writer-T4/repeat-2": [
+        47,
+        67
+      ],
+      "harness-reliability-v1/new/writer-T4/repeat-3": [
+        34
+      ],
+      "harness-reliability-v1/new/calc-T3/repeat-1": [
+        44,
+        45,
+        46,
+        48,
+        49,
+        50,
+        51,
+        52,
+        61,
+        64,
+        66
+      ]
+    }
+  },
+  "development_retest": true,
+  "experience_source_exclusions": [
+    "gimp/gimp_T1",
+    "gimp/gimp_T2",
+    "libreoffice_calc/libreoffice_calc_T3",
+    "libreoffice_calc/libreoffice_calc_T4",
+    "libreoffice_calc/libreoffice_calc_T8",
+    "libreoffice_impress/libreoffice_impress_T2",
+    "libreoffice_impress/libreoffice_impress_T4",
+    "libreoffice_writer/libreoffice_writer_T1",
+    "libreoffice_writer/libreoffice_writer_T2",
+    "libreoffice_writer/libreoffice_writer_T4",
+    "libreoffice_writer/libreoffice_writer_T5"
+  ],
+  "selection": "explicit development retest",
+  "transfer_not_untouched_external_test": true,
+  "repeats": 3,
+  "prior_exposure_usd": 76.7782469,
+  "budget_limit_usd": 23.2217531,
+  "reliability_criteria": "Compare paired native passes, regressions and costs across all three tasks; no selection from these outcomes",
+  "local_gpu": false,
+  "source_sha256": {
+    "desktop_harness_reliability_report.py": "95ddb5e5b4b0c98472d326c5ed340d8dcec5c6b2c8168dda02d42b32c4f94f8d",
+    "desktop_transfer_audit.py": "05736e24495336a2579c6fcf3e5dc32f3a38817341a2ed29b186ed896eaf1acf",
+    "desktop_context_eval.py": "46056cd82237154157cdcf119456f4f93187dfaa1148bcc73e758af090b5d377",
+    "desktop_graph_v7_1_context.py": "f00980f5bd47e9d65e2c9532ba4cd034bc5e7969aefbfba8d4138ab6e97d2bb5",
+    "desktop_graph_v7_compact_context.py": "768e5e20ece75cebfbaf36380485b765b8bd659ba9be4806763e17b0de271c82",
+    "desktop_sol_full_eval.py": "a75dcac354ca88a67b28010dcb5396937599acb4eeb7294ac5bbb0c7dcf80c4d",
+    "desktop_quota_queue.py": "76add1f4ea5fad17e06e7724d3effe8d8c58687c9072ad36eac0612b5cf6fea7",
+    "desktop_harness_reliability.py": "3ee26cab71ea1c9126f15dd11368f4774462db815c51e737bee6e0208ee11abf",
+    "desktop_rate_limit.py": "520828130b39df079e7cb6bc8d1fc7b93e2f7b40d99b09efa654f53ab5453df1",
+    "desktop_graph_eval.py": "1882e4ad0a2d0fe05a85392146e16147a1749a091e6cfe4009ad07863d239c4b",
+    "desktop_report.py": "a374b8a0bc552ceb73dc60825cce1b9e9b77603a0b8370def4e7bf7c318ec7c2",
+    "desktop_task_graph_v7_2_nav.py": "1e77c74cef76efe0c5e8be947cfd2b34182613b4590de1f3f44271a6b9478c14",
+    "desktop_evolve.py": "ae869a6839b6f5c84fcf06f58f86238cd896453b99949444024fa891f853ea9e",
+    "desktop_compare.py": "12efce2c8235c1b4d2c5dbfc0c59370d6f8d0fa6246338c4efb9edc6069ab41b",
+    "desktop_sol_computer.py": "b6b005cabb5d73261754cc9b65d2b23ae40ae6ee690f1ad874a21df3de1dcc21",
+    "desktop_task_graph_v7.py": "a883b3ef24fc28253e9e411807e905d01a6273b66e773b307a838460306c9e8e",
+    "desktop_gui_policies.py": "2aa8cc87476d6d91fa9f882985b81a81fdfe6d4349a86131e50d8f1ec3c078f7",
+    "desktop_task_graph_v7_2_evidence_views.py": "64a1943592fcd984bca4f309f104b7d8805a42be6b0e1465621023faddd16654",
+    "desktop_memory_eval.py": "adf67616d9c63d47fcca68ee20cbacc95ebe5a1cfd15c030167c1aad93f34971",
+    "desktop_docx_audit.py": "6d55e0eafa3eae38189be66fecbc6a7c287d22a4770c0b7cc0a34c4888f04bc8",
+    "desktop_task_graph_v6.py": "cadbd8e5959b141777f2b54309b7b864507833224bcc13d07c16c833c00cf57b",
+    "desktop_sol_responses.py": "fc3aa556da44d7419dab909795dbd6c586233474db36eaa25c5a7fd6936e5c41",
+    "desktop_task_graph_v7_2_compact_repair.py": "cd56e3158d24987b42412bd8e30c06279d1c78ce9c61ba0e391d7dd5d7a76580",
+    "desktop_task_graph.py": "5573add22ff70d5300b7d4303f0838007ed527d2b324836726aa6797eaa02448",
+    "desktop_structured_memory_v4.py": "f171f2d86d06373c168eb8c3617204f86078bd03be2b2e1dce272de0ea023fdb",
+    "desktop_graph_v7_context.py": "d60ea498ff2543911bb9d446eb06d29ebceac93bdd51bbf42f5df55ba3557167",
+    "desktop_structured_memory.py": "6beb1472a02da3f7157adf95fc0d410caa01ff76f305b3e93f813d5d6a8f95fa",
+    "desktop_task_graph_v7_2_evidence.py": "d974e1d70ec3c47b1b7d528e7b36c351c81ea02bde74f46a810a249ddb8c9bd4",
+    "desktop_photopea_export.py": "3eb7e672ade0b60dfb2e72c5f394ba994706139935f6a197eda60ac3545c8ba7",
+    "desktop_graph_v6_eval.py": "8023f8e67effe7bb4de21d0e942425efe74975b6a499cfe3ecf2eba07d0ac110",
+    "desktop_structured_memory_v2_1.py": "c2a9cd769e8e1f44ce3c129f4c0bca5d5075d06998ae0f14025c8bd32ce2d39d",
+    "desktop_openai_budget.py": "a6d842071fd7a31b2702db7a1bc506454fb180f120a9200b0d2b6ba0a7b2e8a6",
+    "desktop_experiment.py": "48ac85b85603d7e72576a58182d2edeaff31e5772f1995308f8ace22477ce833",
+    "desktop_regrade.py": "0fa8f8b837fb048fb37cba7c2439e62945fbf0687db9109acc362495c3fe278f",
+    "desktop_task_graph_v7_2.py": "35704cc52bb84ebf77f597318d6b27a93e29181845d9b60a5e704b7c2bec3d3e",
+    "desktop_payload_audit.py": "cd954752c99d395e9d26676061788a5646b64d074499ad4b0bf9fa026efdd577",
+    "desktop_missing_graders.py": "b55b21911405d94e47dec59d5a68bccd7e602cda3ba60085822a0ee8b2f17f2a",
+    "desktop_analysis.py": "8631ce572e2d52e1ec43565f9e2ff4c4caea446819c0c378f69a933199ad6622",
+    "desktop_memory_eval_v2.py": "d9bff62d025f76c9712c6818d949411217525e4061101a73898d8a3b0cbd1a1c",
+    "desktop_parallel_recovery.py": "0aec903d1629d6a035ef9baa74a7d0a92186fa5f146c830e735ff63fb2ea82b9",
+    "desktop_monitor.py": "8b21cc3a9bf931fc2d156fd4291d66d5508eb2f348e0381df05b527650fdd807",
+    "desktop_working_context.py": "971d22c49438e5a871df9dac5dbb921d2fa0f61396f7838604ddd8143c1ca3cb",
+    "desktop_task_graph_v7_1.py": "6658ae9d6f9e996d24c49dcc4861ea589b12236161db70d42293f1b7c3d29028",
+    "desktop_structured_memory_v2_2.py": "d63a3834d6692f7ec4f60b7cfb1c4ec0b9cdd7678a8035947584651a77b8035a",
+    "osworld.py": "92104a65064cde5f9d711f6443a69b3133bcb391df519b066fabc51d2a628752",
+    "desktop_actions.py": "8a1c4317e19a3ccd486de5eb7b1b9e4398cf244819ed44d06c7647b49f0d6107",
+    "desktop_structured_memory_v2.py": "da876f61e3836229836833df7c91c717c2d1668bcb2271f4f69e8ed3eb4f7270",
+    "desktop_color_compat.py": "183e0c294cf6e758ca9bd680d52de89a735d299ce873dd80f70fe1e3c8935976",
+    "desktop_structured_memory_v3.py": "7f2551b2b82634061de4b73526d84e573147754661569969ef95b432d9474924",
+    "desktop_sol_pilot.py": "34c7d746b9300be8f21babe8599d15dc379459c10054c5556aabe577168d8e15",
+    "desktop_graph_context_v6.py": "c9b589884f5609ddaead96ff1ce75c0b6fedaeedf0be3d87c38d00ff0898b05c",
+    "osexpert.py": "309085fb622b47fc6e48d7f8a16c833d09ea1070072bd82863a18b8ff764b567",
+    "agent.py": "9390d026ac70b992d6118b1803f3cc675d674a2ae21049d7f582aa6b477119c0",
+    "desktop_recovery.py": "991328f8a51f7871662264b6016c7f6aa5b6401e2942ca250f8a3d5398d53370",
+    "desktop_task_graph_v7_2_evidence_compact.py": "2cd2dd6f72343cc24718e45ed6881111a6bc2c9b728177a0c8404e56ff530298",
+    "desktop_graph_context.py": "92804b1ed835ba3662a1658ce5d36688141a9f4120e3042a326e6d44c05aa595",
+    "desktop_event_log.py": "5aa39d4144cf4b396747898690325f8256c58da6abe196b365a976f10bd67c44",
+    "desktop_eval.py": "dc3ae46d11f08d1e9375b0ebd4d4d57c9fad62b9238c685b4b80876f3f1b3905",
+    "desktop_evidence_recovery.py": "eb5c85218ffaac445ef3e6b596a35777eef5d95554017a64ce4df336d289cc11",
+    "desktop_grading_repairs.py": "6f41a56cd65e075edf605d018bc4da2ba7e03125c0ae5e58404777d09c91af06",
+    "desktop_graph_v7_eval.py": "76c9ef01ea2f975aac74f9de6576c8b84d12322b7d75618e23c5da91be926c20"
+  },
+  "started_at_epoch": 1794355815.131739
+}

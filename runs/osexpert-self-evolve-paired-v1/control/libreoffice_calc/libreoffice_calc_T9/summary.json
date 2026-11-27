@@ -1,0 +1,40 @@
+{
+  "task": "control/libreoffice_calc/libreoffice_calc_T9",
+  "original_task": "libreoffice_calc/libreoffice_calc_T9",
+  "variant": "control",
+  "fold": "transfer",
+  "audit_exclusion": "sheet_print requires absent CSV artifacts",
+  "instruction": "In Sheet1, add a new column named “Profit” right next to the “COGS” column and calculate the profit for each week by subtracting “COGS” from “Sales” in that column. Then in Sheet2, I need to display a cell’s numeric value inside a text string, and while I can set the original cell to 2 decimal places, I don’t know how to ensure the value shows 2 decimals in the text as well, please help me fix this. Finish the work and don’t touch irrelevant regions, even if they are blank.",
+  "score": 0.0,
+  "setup_seconds": 24.7732,
+  "lesson_ids": [],
+  "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+  "prediction": "Done",
+  "steps": 11,
+  "usage": {
+    "total": {
+      "prompt_tokens": 299395,
+      "completion_tokens": 7954,
+      "total_tokens": 307349,
+      "completion_tokens_details": {
+        "reasoning_tokens": 6970
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 257024
+      },
+      "cached_tokens": 257024
+    }
+  },
+  "agent_error": null,
+  "api": {
+    "requests": 13,
+    "attempts": 15,
+    "seconds": 459.8053,
+    "http_seconds": 452.6849,
+    "retry_wait_seconds": 7.1203
+  },
+  "desktop_seconds": 48.9095,
+  "status": "completed",
+  "grading_seconds": 1.6387,
+  "seconds": 535.38
+}

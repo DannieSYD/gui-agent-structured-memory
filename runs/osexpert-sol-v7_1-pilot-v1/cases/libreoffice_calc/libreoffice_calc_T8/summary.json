@@ -1,0 +1,714 @@
+{
+  "task": "libreoffice_calc/libreoffice_calc_T8",
+  "status": "completed",
+  "score": 0.0,
+  "model": "gpt-6.1-sol",
+  "native_grader_changed": false,
+  "settings": {
+    "model": "gpt-6.1-sol",
+    "max_iterations": 75,
+    "max_output_tokens": 4096,
+    "request_timeout": 180,
+    "additional_retries": 10,
+    "reasoning_effort": "medium",
+    "service_tier": "default",
+    "task_wall_deadline": null,
+    "desktop_step_limit": null,
+    "maximum_parallel_tasks": 1,
+    "experience_library": null
+  },
+  "inference_status": "completed",
+  "agent_error": null,
+  "model_requests": 72,
+  "physical_attempts": 72,
+  "desktop_batches": 35,
+  "fatal_api_error": null,
+  "prediction": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: hide: N/A entries in Sheet1 visually hidden but retained [unassessed or invalidated requirement]; preserve: Save workbook with changes restricted to requested cells [unassessed or invalidated requirement]; retain: Retain cells and data without filtering [unassessed or invalidated requirement]; weekends: Only populated Saturday and Sunday calendar cells have red background [unassessed or invalidated requirement]; goal: Save requested workbook edits [unassessed or invalidated requirement]; goal: Hide N/A placeholders without removing data [Context anchor is absent in this captured view; observe the intended view again, not every original required view has sufficient evidence]; goal: Color populated calendar weekend cells red [unassessed or invalidated requirement]; goal: Restore accidentally changed Date header [proof invalidated: desktop action: Sheet2.weekends, workbook.other, workbook.saved, proof invalidated: desktop action: workbook.other, workbook.saved]; goal: Select weekend cells without invalid range syntax [unassessed or invalidated requirement]; goal: Apply red using exact individual weekend ranges [unassessed or invalidated requirement]; goal: Correct red fills to actual weekend date rows [unassessed or invalidated requirement]; goal: Correct July eighth fill and complete remaining weekends [unassessed or invalidated requirement]; goal: Correct August weekday fills and finish September October weekends [bind_target is required for fixed view main, not every original required view has sufficient evidence, proof invalidated: desktop action: workbook.other, workbook.saved, proof invalidated: desktop action: Sheet2.weekends, workbook.other, workbook.saved]; goal: Remove weekday August15 fill and color remaining calendar weekends [proof invalidated: desktop action: workbook.other, workbook.saved, proof invalidated: desktop action: Sheet2.weekends, workbook.other, workbook.saved]\nUnresolved goal review/dependencies: [{\"node_id\": \"sheet1\", \"issues\": [\"child requirements remain unconfirmed\"]}, {\"node_id\": \"repair_august\", \"issues\": [\"child requirements remain unconfirmed\"]}]\nOpen graph repair/review nodes: {\"repairs\": [\"repair_header\", \"repair_weekend_selection\", \"repair_exact_ranges\", \"repair_date_alignment\", \"repair_july_rows\", \"repair_august\", \"repair_missing_aug14\"], \"reviews\": []}",
+  "model_verification": {
+    "status": "ended_with_unverified_requirements",
+    "requirements": [
+      {
+        "node_id": "task",
+        "requirement_id": "hide",
+        "proposition": "N/A entries in Sheet1 visually hidden but retained",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "preserve",
+        "proposition": "Save workbook with changes restricted to requested cells",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "retain",
+        "proposition": "Retain cells and data without filtering",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "weekends",
+        "proposition": "Only populated Saturday and Sunday calendar cells have red background",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "save",
+        "requirement_id": "goal",
+        "proposition": "Save requested workbook edits",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "sheet1",
+        "requirement_id": "goal",
+        "proposition": "Hide N/A placeholders without removing data",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "Context anchor is absent in this captured view; observe the intended view again",
+          "not every original required view has sufficient evidence"
+        ]
+      },
+      {
+        "node_id": "sheet2",
+        "requirement_id": "goal",
+        "proposition": "Color populated calendar weekend cells red",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "repair_focus",
+        "requirement_id": "goal",
+        "proposition": "Restore spreadsheet view after unexpected application focus",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "repair_header",
+        "requirement_id": "goal",
+        "proposition": "Restore accidentally changed Date header",
+        "verified": false,
+        "level": "M",
+        "issues": [
+          "proof invalidated: desktop action: Sheet2.weekends, workbook.other, workbook.saved",
+          "proof invalidated: desktop action: workbook.other, workbook.saved"
+        ]
+      },
+      {
+        "node_id": "repair_weekend_selection",
+        "requirement_id": "goal",
+        "proposition": "Select weekend cells without invalid range syntax",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "repair_exact_ranges",
+        "requirement_id": "goal",
+        "proposition": "Apply red using exact individual weekend ranges",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "repair_date_alignment",
+        "requirement_id": "goal",
+        "proposition": "Correct red fills to actual weekend date rows",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "repair_july_rows",
+        "requirement_id": "goal",
+        "proposition": "Correct July eighth fill and complete remaining weekends",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "repair_august",
+        "requirement_id": "goal",
+        "proposition": "Correct August weekday fills and finish September October weekends",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "bind_target is required for fixed view main",
+          "not every original required view has sufficient evidence",
+          "proof invalidated: desktop action: workbook.other, workbook.saved",
+          "proof invalidated: desktop action: Sheet2.weekends, workbook.other, workbook.saved"
+        ]
+      },
+      {
+        "node_id": "repair_missing_aug14",
+        "requirement_id": "goal",
+        "proposition": "Remove weekday August15 fill and color remaining calendar weekends",
+        "verified": false,
+        "level": "M",
+        "issues": [
+          "proof invalidated: desktop action: workbook.other, workbook.saved",
+          "proof invalidated: desktop action: Sheet2.weekends, workbook.other, workbook.saved"
+        ]
+      }
+    ],
+    "unverified_requirements": [
+      {
+        "node_id": "task",
+        "requirement_id": "hide",
+        "proposition": "N/A entries in Sheet1 visually hidden but retained",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "preserve",
+        "proposition": "Save workbook with changes restricted to requested cells",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "retain",
+        "proposition": "Retain cells and data without filtering",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "weekends",
+        "proposition": "Only populated Saturday and Sunday calendar cells have red background",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "save",
+        "requirement_id": "goal",
+        "proposition": "Save requested workbook edits",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "sheet1",
+        "requirement_id": "goal",
+        "proposition": "Hide N/A placeholders without removing data",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "Context anchor is absent in this captured view; observe the intended view again",
+          "not every original required view has sufficient evidence"
+        ]
+      },
+      {
+        "node_id": "sheet2",
+        "requirement_id": "goal",
+        "proposition": "Color populated calendar weekend cells red",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "repair_header",
+        "requirement_id": "goal",
+        "proposition": "Restore accidentally changed Date header",
+        "verified": false,
+        "level": "M",
+        "issues": [
+          "proof invalidated: desktop action: Sheet2.weekends, workbook.other, workbook.saved",
+          "proof invalidated: desktop action: workbook.other, workbook.saved"
+        ]
+      },
+      {
+        "node_id": "repair_weekend_selection",
+        "requirement_id": "goal",
+        "proposition": "Select weekend cells without invalid range syntax",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "repair_exact_ranges",
+        "requirement_id": "goal",
+        "proposition": "Apply red using exact individual weekend ranges",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "repair_date_alignment",
+        "requirement_id": "goal",
+        "proposition": "Correct red fills to actual weekend date rows",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "repair_july_rows",
+        "requirement_id": "goal",
+        "proposition": "Correct July eighth fill and complete remaining weekends",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "repair_august",
+        "requirement_id": "goal",
+        "proposition": "Correct August weekday fills and finish September October weekends",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "bind_target is required for fixed view main",
+          "not every original required view has sufficient evidence",
+          "proof invalidated: desktop action: workbook.other, workbook.saved",
+          "proof invalidated: desktop action: Sheet2.weekends, workbook.other, workbook.saved"
+        ]
+      },
+      {
+        "node_id": "repair_missing_aug14",
+        "requirement_id": "goal",
+        "proposition": "Remove weekday August15 fill and color remaining calendar weekends",
+        "verified": false,
+        "level": "M",
+        "issues": [
+          "proof invalidated: desktop action: workbook.other, workbook.saved",
+          "proof invalidated: desktop action: Sheet2.weekends, workbook.other, workbook.saved"
+        ]
+      }
+    ],
+    "unresolved_reviews": [
+      {
+        "node_id": "sheet1",
+        "issues": [
+          "child requirements remain unconfirmed"
+        ]
+      },
+      {
+        "node_id": "repair_august",
+        "issues": [
+          "child requirements remain unconfirmed"
+        ]
+      }
+    ],
+    "user_visible_text": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: hide: N/A entries in Sheet1 visually hidden but retained [unassessed or invalidated requirement]; preserve: Save workbook with changes restricted to requested cells [unassessed or invalidated requirement]; retain: Retain cells and data without filtering [unassessed or invalidated requirement]; weekends: Only populated Saturday and Sunday calendar cells have red background [unassessed or invalidated requirement]; goal: Save requested workbook edits [unassessed or invalidated requirement]; goal: Hide N/A placeholders without removing data [Context anchor is absent in this captured view; observe the intended view again, not every original required view has sufficient evidence]; goal: Color populated calendar weekend cells red [unassessed or invalidated requirement]; goal: Restore accidentally changed Date header [proof invalidated: desktop action: Sheet2.weekends, workbook.other, workbook.saved, proof invalidated: desktop action: workbook.other, workbook.saved]; goal: Select weekend cells without invalid range syntax [unassessed or invalidated requirement]; goal: Apply red using exact individual weekend ranges [unassessed or invalidated requirement]; goal: Correct red fills to actual weekend date rows [unassessed or invalidated requirement]; goal: Correct July eighth fill and complete remaining weekends [unassessed or invalidated requirement]; goal: Correct August weekday fills and finish September October weekends [bind_target is required for fixed view main, not every original required view has sufficient evidence, proof invalidated: desktop action: workbook.other, workbook.saved, proof invalidated: desktop action: Sheet2.weekends, workbook.other, workbook.saved]; goal: Remove weekday August15 fill and color remaining calendar weekends [proof invalidated: desktop action: workbook.other, workbook.saved, proof invalidated: desktop action: Sheet2.weekends, workbook.other, workbook.saved]\nUnresolved goal review/dependencies: [{\"node_id\": \"sheet1\", \"issues\": [\"child requirements remain unconfirmed\"]}, {\"node_id\": \"repair_august\", \"issues\": [\"child requirements remain unconfirmed\"]}]\nOpen graph repair/review nodes: {\"repairs\": [\"repair_header\", \"repair_weekend_selection\", \"repair_exact_ranges\", \"repair_date_alignment\", \"repair_july_rows\", \"repair_august\", \"repair_missing_aug14\"], \"reviews\": []}",
+    "external_verification": false,
+    "open_repair_nodes": [
+      "repair_header",
+      "repair_weekend_selection",
+      "repair_exact_ranges",
+      "repair_date_alignment",
+      "repair_july_rows",
+      "repair_august",
+      "repair_missing_aug14"
+    ],
+    "pending_goal_review_nodes": [],
+    "environment_restoration_claimed": false
+  },
+  "terminal_executed": true,
+  "finish_receipt": {
+    "summary": "Workbook edits were saved. Sheet1 missing entries are visually hidden with the selected D3 retaining its =NA() formula, and Sheet2 weekend fills were applied. Full fixed-scope verification of all weekend cells, retained data, and untouched irrelevant regions remains unconfirmed within the available budget.",
+    "state_version": 34,
+    "facts_digest": "6a0900e0b6b406f0b6fb14241fa24d77d9b917f4746ae0e267fd3b68b507c3de",
+    "status": "ended_with_unverified_requirements",
+    "requirements": [
+      {
+        "node_id": "task",
+        "requirement_id": "hide",
+        "proposition": "N/A entries in Sheet1 visually hidden but retained",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "preserve",
+        "proposition": "Save workbook with changes restricted to requested cells",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "retain",
+        "proposition": "Retain cells and data without filtering",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "weekends",
+        "proposition": "Only populated Saturday and Sunday calendar cells have red background",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "save",
+        "requirement_id": "goal",
+        "proposition": "Save requested workbook edits",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "sheet1",
+        "requirement_id": "goal",
+        "proposition": "Hide N/A placeholders without removing data",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "Context anchor is absent in this captured view; observe the intended view again",
+          "not every original required view has sufficient evidence"
+        ]
+      },
+      {
+        "node_id": "sheet2",
+        "requirement_id": "goal",
+        "proposition": "Color populated calendar weekend cells red",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "repair_focus",
+        "requirement_id": "goal",
+        "proposition": "Restore spreadsheet view after unexpected application focus",
+        "verified": true,
+        "level": "M",
+        "issues": []
+      },
+      {
+        "node_id": "repair_header",
+        "requirement_id": "goal",
+        "proposition": "Restore accidentally changed Date header",
+        "verified": false,
+        "level": "M",
+        "issues": [
+          "proof invalidated: desktop action: Sheet2.weekends, workbook.other, workbook.saved",
+          "proof invalidated: desktop action: workbook.other, workbook.saved"
+        ]
+      },
+      {
+        "node_id": "repair_weekend_selection",
+        "requirement_id": "goal",
+        "proposition": "Select weekend cells without invalid range syntax",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "repair_exact_ranges",
+        "requirement_id": "goal",
+        "proposition": "Apply red using exact individual weekend ranges",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "repair_date_alignment",
+        "requirement_id": "goal",
+        "proposition": "Correct red fills to actual weekend date rows",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "repair_july_rows",
+        "requirement_id": "goal",
+        "proposition": "Correct July eighth fill and complete remaining weekends",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "repair_august",
+        "requirement_id": "goal",
+        "proposition": "Correct August weekday fills and finish September October weekends",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "bind_target is required for fixed view main",
+          "not every original required view has sufficient evidence",
+          "proof invalidated: desktop action: workbook.other, workbook.saved",
+          "proof invalidated: desktop action: Sheet2.weekends, workbook.other, workbook.saved"
+        ]
+      },
+      {
+        "node_id": "repair_missing_aug14",
+        "requirement_id": "goal",
+        "proposition": "Remove weekday August15 fill and color remaining calendar weekends",
+        "verified": false,
+        "level": "M",
+        "issues": [
+          "proof invalidated: desktop action: workbook.other, workbook.saved",
+          "proof invalidated: desktop action: Sheet2.weekends, workbook.other, workbook.saved"
+        ]
+      }
+    ],
+    "unverified_requirements": [
+      {
+        "node_id": "task",
+        "requirement_id": "hide",
+        "proposition": "N/A entries in Sheet1 visually hidden but retained",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "preserve",
+        "proposition": "Save workbook with changes restricted to requested cells",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "retain",
+        "proposition": "Retain cells and data without filtering",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "task",
+        "requirement_id": "weekends",
+        "proposition": "Only populated Saturday and Sunday calendar cells have red background",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "save",
+        "requirement_id": "goal",
+        "proposition": "Save requested workbook edits",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "sheet1",
+        "requirement_id": "goal",
+        "proposition": "Hide N/A placeholders without removing data",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "Context anchor is absent in this captured view; observe the intended view again",
+          "not every original required view has sufficient evidence"
+        ]
+      },
+      {
+        "node_id": "sheet2",
+        "requirement_id": "goal",
+        "proposition": "Color populated calendar weekend cells red",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "repair_header",
+        "requirement_id": "goal",
+        "proposition": "Restore accidentally changed Date header",
+        "verified": false,
+        "level": "M",
+        "issues": [
+          "proof invalidated: desktop action: Sheet2.weekends, workbook.other, workbook.saved",
+          "proof invalidated: desktop action: workbook.other, workbook.saved"
+        ]
+      },
+      {
+        "node_id": "repair_weekend_selection",
+        "requirement_id": "goal",
+        "proposition": "Select weekend cells without invalid range syntax",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "repair_exact_ranges",
+        "requirement_id": "goal",
+        "proposition": "Apply red using exact individual weekend ranges",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "repair_date_alignment",
+        "requirement_id": "goal",
+        "proposition": "Correct red fills to actual weekend date rows",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "repair_july_rows",
+        "requirement_id": "goal",
+        "proposition": "Correct July eighth fill and complete remaining weekends",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "unassessed or invalidated requirement"
+        ]
+      },
+      {
+        "node_id": "repair_august",
+        "requirement_id": "goal",
+        "proposition": "Correct August weekday fills and finish September October weekends",
+        "verified": false,
+        "level": null,
+        "issues": [
+          "bind_target is required for fixed view main",
+          "not every original required view has sufficient evidence",
+          "proof invalidated: desktop action: workbook.other, workbook.saved",
+          "proof invalidated: desktop action: Sheet2.weekends, workbook.other, workbook.saved"
+        ]
+      },
+      {
+        "node_id": "repair_missing_aug14",
+        "requirement_id": "goal",
+        "proposition": "Remove weekday August15 fill and color remaining calendar weekends",
+        "verified": false,
+        "level": "M",
+        "issues": [
+          "proof invalidated: desktop action: workbook.other, workbook.saved",
+          "proof invalidated: desktop action: Sheet2.weekends, workbook.other, workbook.saved"
+        ]
+      }
+    ],
+    "unresolved_reviews": [
+      {
+        "node_id": "sheet1",
+        "issues": [
+          "child requirements remain unconfirmed"
+        ]
+      },
+      {
+        "node_id": "repair_august",
+        "issues": [
+          "child requirements remain unconfirmed"
+        ]
+      }
+    ],
+    "user_visible_text": "Work ended with unverified/unfinished requirements. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.\nRemaining unverified: hide: N/A entries in Sheet1 visually hidden but retained [unassessed or invalidated requirement]; preserve: Save workbook with changes restricted to requested cells [unassessed or invalidated requirement]; retain: Retain cells and data without filtering [unassessed or invalidated requirement]; weekends: Only populated Saturday and Sunday calendar cells have red background [unassessed or invalidated requirement]; goal: Save requested workbook edits [unassessed or invalidated requirement]; goal: Hide N/A placeholders without removing data [Context anchor is absent in this captured view; observe the intended view again, not every original required view has sufficient evidence]; goal: Color populated calendar weekend cells red [unassessed or invalidated requirement]; goal: Restore accidentally changed Date header [proof invalidated: desktop action: Sheet2.weekends, workbook.other, workbook.saved, proof invalidated: desktop action: workbook.other, workbook.saved]; goal: Select weekend cells without invalid range syntax [unassessed or invalidated requirement]; goal: Apply red using exact individual weekend ranges [unassessed or invalidated requirement]; goal: Correct red fills to actual weekend date rows [unassessed or invalidated requirement]; goal: Correct July eighth fill and complete remaining weekends [unassessed or invalidated requirement]; goal: Correct August weekday fills and finish September October weekends [bind_target is required for fixed view main, not every original required view has sufficient evidence, proof invalidated: desktop action: workbook.other, workbook.saved, proof invalidated: desktop action: Sheet2.weekends, workbook.other, workbook.saved]; goal: Remove weekday August15 fill and color remaining calendar weekends [proof invalidated: desktop action: workbook.other, workbook.saved, proof invalidated: desktop action: Sheet2.weekends, workbook.other, workbook.saved]\nUnresolved goal review/dependencies: [{\"node_id\": \"sheet1\", \"issues\": [\"child requirements remain unconfirmed\"]}, {\"node_id\": \"repair_august\", \"issues\": [\"child requirements remain unconfirmed\"]}]\nOpen graph repair/review nodes: {\"repairs\": [\"repair_header\", \"repair_weekend_selection\", \"repair_exact_ranges\", \"repair_date_alignment\", \"repair_july_rows\", \"repair_august\", \"repair_missing_aug14\"], \"reviews\": []}",
+    "external_verification": false,
+    "open_repair_nodes": [
+      "repair_header",
+      "repair_weekend_selection",
+      "repair_exact_ranges",
+      "repair_date_alignment",
+      "repair_july_rows",
+      "repair_august",
+      "repair_missing_aug14"
+    ],
+    "pending_goal_review_nodes": [],
+    "environment_restoration_claimed": false,
+    "meaning": "ending does not certify unresolved requirements"
+  },
+  "claim_assurance_counts": {
+    "M": 1,
+    "P": 0
+  },
+  "wall_seconds": 556.899,
+  "budget_delta": {
+    "physical_attempts": 72,
+    "known_usage_cost_upper_usd": 2.2504560000000002,
+    "unknown_usage_attempts": 0,
+    "inflight_reservations": 0,
+    "cost_exposure_upper_usd": 2.2504560000000002,
+    "input_tokens_known": 1085796,
+    "output_tokens_known": 17889
+  }
+}

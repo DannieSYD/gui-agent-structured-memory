@@ -1,0 +1,397 @@
+{
+  "reference": [
+    {
+      "shape_name": "PlaceHolder 1",
+      "paragraphs": [
+        {
+          "text_hash": "639e033b7626",
+          "text_length": 109,
+          "runs": [
+            {
+              "text_length": 109,
+              "text_hash": "639e033b7626",
+              "bold": false,
+              "italic": null,
+              "underline": true,
+              "font_name": "Cambria",
+              "font_size": 254000,
+              "rgb": "740604",
+              "xml_attributes": {
+                "b": "0",
+                "lang": "en-US",
+                "sz": "2000",
+                "spc": "140",
+                "strike": "noStrike",
+                "u": "sng"
+              }
+            }
+          ],
+          "paragraph_xml_attributes": {}
+        },
+        {
+          "text_hash": "b888ae06daec",
+          "text_length": 96,
+          "runs": [
+            {
+              "text_length": 96,
+              "text_hash": "b888ae06daec",
+              "bold": false,
+              "italic": null,
+              "underline": true,
+              "font_name": "Cambria",
+              "font_size": 254000,
+              "rgb": "740604",
+              "xml_attributes": {
+                "b": "0",
+                "lang": "en-US",
+                "sz": "2000",
+                "spc": "140",
+                "strike": "noStrike",
+                "u": "sng"
+              }
+            }
+          ],
+          "paragraph_xml_attributes": {}
+        },
+        {
+          "text_hash": "21b808c70c44",
+          "text_length": 69,
+          "runs": [
+            {
+              "text_length": 69,
+              "text_hash": "21b808c70c44",
+              "bold": false,
+              "italic": null,
+              "underline": true,
+              "font_name": "Cambria",
+              "font_size": 254000,
+              "rgb": "740604",
+              "xml_attributes": {
+                "b": "0",
+                "lang": "en-US",
+                "sz": "2000",
+                "spc": "140",
+                "strike": "noStrike",
+                "u": "sng"
+              }
+            }
+          ],
+          "paragraph_xml_attributes": {}
+        },
+        {
+          "text_hash": "0c295e49be4f",
+          "text_length": 64,
+          "runs": [
+            {
+              "text_length": 64,
+              "text_hash": "0c295e49be4f",
+              "bold": false,
+              "italic": null,
+              "underline": true,
+              "font_name": "Cambria",
+              "font_size": 254000,
+              "rgb": "740604",
+              "xml_attributes": {
+                "b": "0",
+                "lang": "en-US",
+                "sz": "2000",
+                "spc": "140",
+                "strike": "noStrike",
+                "u": "sng"
+              }
+            }
+          ],
+          "paragraph_xml_attributes": {}
+        },
+        {
+          "text_hash": "3849daa999f7",
+          "text_length": 93,
+          "runs": [
+            {
+              "text_length": 93,
+              "text_hash": "3849daa999f7",
+              "bold": false,
+              "italic": null,
+              "underline": true,
+              "font_name": "Cambria",
+              "font_size": 254000,
+              "rgb": "740604",
+              "xml_attributes": {
+                "b": "0",
+                "lang": "en-US",
+                "sz": "2000",
+                "spc": "140",
+                "strike": "noStrike",
+                "u": "sng"
+              }
+            }
+          ],
+          "paragraph_xml_attributes": {}
+        },
+        {
+          "text_hash": "0b8c228aedfc",
+          "text_length": 101,
+          "runs": [
+            {
+              "text_length": 101,
+              "text_hash": "0b8c228aedfc",
+              "bold": false,
+              "italic": null,
+              "underline": true,
+              "font_name": "Cambria",
+              "font_size": 254000,
+              "rgb": "740604",
+              "xml_attributes": {
+                "b": "0",
+                "lang": "en-US",
+                "sz": "2000",
+                "spc": "140",
+                "strike": "noStrike",
+                "u": "sng"
+              }
+            }
+          ],
+          "paragraph_xml_attributes": {}
+        }
+      ]
+    },
+    {
+      "shape_name": "PlaceHolder 2",
+      "paragraphs": [
+        {
+          "text_hash": "e8824d7ebdf3",
+          "text_length": 29,
+          "runs": [
+            {
+              "text_length": 27,
+              "text_hash": "7e7434d7e08a",
+              "bold": false,
+              "italic": null,
+              "underline": true,
+              "font_name": "Calibri",
+              "font_size": 406400,
+              "rgb": "740604",
+              "xml_attributes": {
+                "b": "0",
+                "lang": "en-US",
+                "sz": "3200",
+                "spc": "191",
+                "strike": "noStrike",
+                "u": "sng",
+                "cap": "all"
+              }
+            },
+            {
+              "text_length": 2,
+              "text_hash": "6c179f21e6f6",
+              "bold": false,
+              "italic": null,
+              "underline": true,
+              "font_name": "Calibri",
+              "font_size": 406400,
+              "rgb": "FFFFFF",
+              "xml_attributes": {
+                "b": "0",
+                "lang": "en-US",
+                "sz": "3200",
+                "spc": "191",
+                "strike": "noStrike",
+                "u": "sng",
+                "cap": "all"
+              }
+            }
+          ],
+          "paragraph_xml_attributes": {}
+        }
+      ]
+    }
+  ],
+  "evolved": [
+    {
+      "shape_name": "PlaceHolder 1",
+      "paragraphs": [
+        {
+          "text_hash": "639e033b7626",
+          "text_length": 109,
+          "runs": [
+            {
+              "text_length": 109,
+              "text_hash": "639e033b7626",
+              "bold": false,
+              "italic": null,
+              "underline": true,
+              "font_name": "Cambria",
+              "font_size": 254000,
+              "rgb": "740604",
+              "xml_attributes": {
+                "b": "0",
+                "lang": "en-US",
+                "sz": "2000",
+                "spc": "148",
+                "strike": "noStrike",
+                "u": "sng"
+              }
+            }
+          ],
+          "paragraph_xml_attributes": {}
+        },
+        {
+          "text_hash": "b888ae06daec",
+          "text_length": 96,
+          "runs": [
+            {
+              "text_length": 96,
+              "text_hash": "b888ae06daec",
+              "bold": false,
+              "italic": null,
+              "underline": true,
+              "font_name": "Cambria",
+              "font_size": 254000,
+              "rgb": "740604",
+              "xml_attributes": {
+                "b": "0",
+                "lang": "en-US",
+                "sz": "2000",
+                "spc": "148",
+                "strike": "noStrike",
+                "u": "sng"
+              }
+            }
+          ],
+          "paragraph_xml_attributes": {}
+        },
+        {
+          "text_hash": "21b808c70c44",
+          "text_length": 69,
+          "runs": [
+            {
+              "text_length": 69,
+              "text_hash": "21b808c70c44",
+              "bold": false,
+              "italic": null,
+              "underline": true,
+              "font_name": "Cambria",
+              "font_size": 254000,
+              "rgb": "740604",
+              "xml_attributes": {
+                "b": "0",
+                "lang": "en-US",
+                "sz": "2000",
+                "spc": "148",
+                "strike": "noStrike",
+                "u": "sng"
+              }
+            }
+          ],
+          "paragraph_xml_attributes": {}
+        },
+        {
+          "text_hash": "0c295e49be4f",
+          "text_length": 64,
+          "runs": [
+            {
+              "text_length": 64,
+              "text_hash": "0c295e49be4f",
+              "bold": false,
+              "italic": null,
+              "underline": true,
+              "font_name": "Cambria",
+              "font_size": 254000,
+              "rgb": "740604",
+              "xml_attributes": {
+                "b": "0",
+                "lang": "en-US",
+                "sz": "2000",
+                "spc": "148",
+                "strike": "noStrike",
+                "u": "sng"
+              }
+            }
+          ],
+          "paragraph_xml_attributes": {}
+        },
+        {
+          "text_hash": "3849daa999f7",
+          "text_length": 93,
+          "runs": [
+            {
+              "text_length": 93,
+              "text_hash": "3849daa999f7",
+              "bold": false,
+              "italic": null,
+              "underline": true,
+              "font_name": "Cambria",
+              "font_size": 254000,
+              "rgb": "740604",
+              "xml_attributes": {
+                "b": "0",
+                "lang": "en-US",
+                "sz": "2000",
+                "spc": "148",
+                "strike": "noStrike",
+                "u": "sng"
+              }
+            }
+          ],
+          "paragraph_xml_attributes": {}
+        },
+        {
+          "text_hash": "0b8c228aedfc",
+          "text_length": 101,
+          "runs": [
+            {
+              "text_length": 101,
+              "text_hash": "0b8c228aedfc",
+              "bold": false,
+              "italic": null,
+              "underline": true,
+              "font_name": "Cambria",
+              "font_size": 254000,
+              "rgb": "740604",
+              "xml_attributes": {
+                "b": "0",
+                "lang": "en-US",
+                "sz": "2000",
+                "spc": "148",
+                "strike": "noStrike",
+                "u": "sng"
+              }
+            }
+          ],
+          "paragraph_xml_attributes": {}
+        }
+      ]
+    },
+    {
+      "shape_name": "PlaceHolder 2",
+      "paragraphs": [
+        {
+          "text_hash": "e8824d7ebdf3",
+          "text_length": 29,
+          "runs": [
+            {
+              "text_length": 29,
+              "text_hash": "e8824d7ebdf3",
+              "bold": false,
+              "italic": null,
+              "underline": true,
+              "font_name": "Calibri",
+              "font_size": 406400,
+              "rgb": "740604",
+              "xml_attributes": {
+                "b": "0",
+                "lang": "en-US",
+                "sz": "3200",
+                "spc": "199",
+                "strike": "noStrike",
+                "u": "sng",
+                "cap": "all"
+              }
+            }
+          ],
+          "paragraph_xml_attributes": {}
+        }
+      ]
+    }
+  ]
+}

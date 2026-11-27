@@ -1,0 +1,50 @@
+{
+  "old_B": {
+    "settings": {
+      "max_iterations": 75,
+      "max_tokens": 4096,
+      "api_retries": 10,
+      "request_timeout": 180,
+      "task_timeout": null,
+      "max_steps": null,
+      "pause": 2,
+      "strict_turn_limit": true,
+      "minimum_request_start_interval_seconds": 60
+    }
+  },
+  "new_B": {
+    "settings": {
+      "max_iterations": 75,
+      "max_tokens": 4096,
+      "api_retries": 10,
+      "request_timeout": 180,
+      "task_timeout": null,
+      "max_steps": null,
+      "pause": 2,
+      "strict_turn_limit": true,
+      "minimum_request_start_interval_seconds": 60
+    },
+    "budgets": {
+      "max_text_tokens": 24000,
+      "max_text_bytes": 120000,
+      "max_images": 4,
+      "max_recent_groups": 2
+    }
+  },
+  "deliberate_changes": [
+    "Mandatory graph goal review and plan before each same-named underlying tool",
+    "Generic optional runtime hooks pin public observations, guard premature finals and end from the graph",
+    "Original goal ownership, recursive required repair children, parent/dependency invalidation",
+    "Fresh post-edit fixed-scope M/P verification required to resolve a repair; tool ok is execution only",
+    "Active graph projection persists unclosed observations after recent-history eviction",
+    "Recall missing information and returned evidence attach to the active goal; no parallel issue manager",
+    "No environment checkpoint/restore capability or semantic/grader oracle added"
+  ],
+  "limitations": [
+    "One repeated development case; no generalization or single-cause efficacy claim",
+    "Prompt, planning/schema and termination policy change together: not pure context compression ablation",
+    "Model judgments still supply semantic observation/goal correspondence; M/P guarantees stay bounded",
+    "Same remote project is shared; provider load and stochastic generation remain confounds"
+  ],
+  "old_B_diagnostic_data_was_never_supplied_to_new_model": true
+}

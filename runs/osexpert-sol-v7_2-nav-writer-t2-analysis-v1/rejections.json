@@ -1,0 +1,973 @@
+{
+  "source_case": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-full-v1/v7.2/cases/libreoffice_writer/libreoffice_writer_T2",
+  "classification_counts": {
+    "model_tool_arguments": 2,
+    "harness_navigation_gate": 22
+  },
+  "blocking_fields": {
+    "arguments": 1,
+    "write_scope": 12,
+    "graph.focus": 10,
+    "steps[1].key(s)": 1
+  },
+  "separate_executed_error": {
+    "request": 12,
+    "observation": "Insert > Page Number inserted the field in the heading, not a footer. The agent undid it at request 15."
+  },
+  "qualification": "Screens and tool arguments identify the intended navigation on the historical run; the rejected actions did not execute.",
+  "rows": [
+    {
+      "request": 1,
+      "tool": "Task_Memory",
+      "code": "graph_consistency_rejected",
+      "message": "Unknown requirement ref: font",
+      "field": "arguments",
+      "environment_action_executed": false,
+      "environment_unchanged": true,
+      "task_facts_unchanged": true,
+      "graph_committed": false,
+      "audit_observations_retained": true,
+      "classification": "model_tool_arguments",
+      "observed_intent": "Child source_requirements used font/heading/numbers without task/ prefix",
+      "screenshot_before_rejection": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-full-v1/v7.2/cases/libreoffice_writer/libreoffice_writer_T2/0000.png",
+      "calls": [
+        {
+          "name": "Task_Memory",
+          "args": {
+            "expect": "Record the three requested document changes and saving obligation before editing.",
+            "graph": {
+              "nodes": [
+                {
+                  "goal": "Apply Times New Roman throughout and center the main heading",
+                  "id": "typography",
+                  "parent": "task",
+                  "scope": [
+                    "document.font",
+                    "document.heading"
+                  ],
+                  "source_requirements": [
+                    "font",
+                    "heading"
+                  ]
+                },
+                {
+                  "goal": "Add left-aligned page number fields to every footer",
+                  "id": "pagination",
+                  "parent": "task",
+                  "scope": [
+                    "document.footers"
+                  ],
+                  "source_requirements": [
+                    "numbers"
+                  ]
+                }
+              ]
+            },
+            "node": "task",
+            "nodes": [
+              {
+                "id": "task",
+                "requirements": [
+                  {
+                    "expectation": "Every document page has a left-aligned page-number field in its footer.",
+                    "id": "numbers",
+                    "kind": "outcome",
+                    "quote": "Please add page numbers to every page in the bottom-left footer",
+                    "scope": [
+                      "document.footers"
+                    ],
+                    "source": {
+                      "field": "input.text",
+                      "kind": "text",
+                      "record_id": "record_0000"
+                    },
+                    "verification_mode": "visual"
+                  },
+                  {
+                    "expectation": "All document text uses Times New Roman.",
+                    "id": "font",
+                    "kind": "outcome",
+                    "quote": "change the entire document's font to Times New Roman",
+                    "scope": [
+                      "document.font"
+                    ],
+                    "source": {
+                      "field": "input.text",
+                      "kind": "text",
+                      "record_id": "record_0000"
+                    },
+                    "verification_mode": "visual"
+                  },
+                  {
+                    "expectation": "The main heading paragraph is centered.",
+                    "id": "heading",
+                    "kind": "outcome",
+                    "quote": "center-align the main heading",
+                    "scope": [
+                      "document.heading"
+                    ],
+                    "source": {
+                      "field": "input.text",
+                      "kind": "text",
+                      "record_id": "record_0000"
+                    },
+                    "verification_mode": "visual"
+                  }
+                ]
+              }
+            ],
+            "op": "decompose"
+          }
+        }
+      ]
+    },
+    {
+      "request": 3,
+      "tool": "Desktop_Action",
+      "code": "invalid_tool_arguments",
+      "message": "write_scope: a potentially mutating gesture requires declared scopes or ['*']",
+      "field": "write_scope",
+      "environment_action_executed": false,
+      "environment_unchanged": true,
+      "task_facts_unchanged": true,
+      "graph_committed": false,
+      "audit_observations_retained": true,
+      "classification": "harness_navigation_gate",
+      "observed_intent": "Activate Writer from its dock icon",
+      "screenshot_before_rejection": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-full-v1/v7.2/cases/libreoffice_writer/libreoffice_writer_T2/0000.png",
+      "calls": [
+        {
+          "name": "Desktop_Action",
+          "args": {
+            "expect": "The existing Writer document becomes visible.",
+            "graph": {
+              "nodes": [
+                {
+                  "goal": "Apply requested document typography",
+                  "id": "typography",
+                  "parent": "task",
+                  "scope": [
+                    "document.font",
+                    "document.heading"
+                  ],
+                  "source_requirements": [
+                    "task/font",
+                    "task/heading"
+                  ]
+                },
+                {
+                  "goal": "Add bottom-left page numbering throughout",
+                  "id": "pagination",
+                  "parent": "task",
+                  "scope": [
+                    "document.footers"
+                  ],
+                  "source_requirements": [
+                    "task/numbers"
+                  ]
+                }
+              ]
+            },
+            "node": "task",
+            "steps": [
+              {
+                "op": "click",
+                "x": 36,
+                "y": 339
+              },
+              {
+                "op": "wait",
+                "seconds": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "request": 4,
+      "tool": "Desktop_Action",
+      "code": "graph_consistency_rejected",
+      "message": "graph.focus: choose a ready leaf; blocked by {'own_requirements': [{'requirement_id': 'numbers', 'expectation': 'Every document page has a left-aligned page-number field in its footer.', 'scope': ['document.footers'], 'reason': ['unassessed requirement']}, {'requirement_id': 'font', 'expectation': 'All document text uses Times New Roman.', 'scope': ['document.font'], 'reason': ['unassessed requirement']}, {'requirement_id': 'heading', 'expectation': 'The main heading paragraph is centered.', 'scope': ['document.heading'], 'reason': ['unassessed requirement']}], 'unconfirmed_children': ['typography', 'pagination'], 'unconfirmed_dependencies': [], 'root_coverage_review_needed': True, 'execution_uncertainty': False, 'already_supported_requirements': []}",
+      "field": "graph.focus",
+      "environment_action_executed": false,
+      "environment_unchanged": true,
+      "task_facts_unchanged": true,
+      "graph_committed": false,
+      "audit_observations_retained": true,
+      "classification": "harness_navigation_gate",
+      "observed_intent": "Activate Writer from its dock icon",
+      "screenshot_before_rejection": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-full-v1/v7.2/cases/libreoffice_writer/libreoffice_writer_T2/0000.png",
+      "calls": [
+        {
+          "name": "Desktop_Action",
+          "args": {
+            "expect": "Writer's open document is brought to the foreground.",
+            "graph": {
+              "nodes": [
+                {
+                  "goal": "Apply requested document typography",
+                  "id": "typography",
+                  "parent": "task",
+                  "scope": [
+                    "document.font",
+                    "document.heading"
+                  ],
+                  "source_requirements": [
+                    "task/font",
+                    "task/heading"
+                  ]
+                },
+                {
+                  "goal": "Add bottom-left page numbering throughout",
+                  "id": "pagination",
+                  "parent": "task",
+                  "scope": [
+                    "document.footers"
+                  ],
+                  "source_requirements": [
+                    "task/numbers"
+                  ]
+                }
+              ]
+            },
+            "node": "task",
+            "steps": [
+              {
+                "op": "click",
+                "x": 36,
+                "y": 339
+              },
+              {
+                "op": "wait",
+                "seconds": 1
+              }
+            ],
+            "write_scope": [
+              "*"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "request": 7,
+      "tool": "Desktop_Action",
+      "code": "invalid_tool_arguments",
+      "message": "write_scope: a potentially mutating gesture requires declared scopes or ['*']",
+      "field": "write_scope",
+      "environment_action_executed": false,
+      "environment_unchanged": true,
+      "task_facts_unchanged": true,
+      "graph_committed": false,
+      "audit_observations_retained": true,
+      "classification": "harness_navigation_gate",
+      "observed_intent": "Move the caret to the document start",
+      "screenshot_before_rejection": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-full-v1/v7.2/cases/libreoffice_writer/libreoffice_writer_T2/0002.png",
+      "calls": [
+        {
+          "name": "Desktop_Action",
+          "args": {
+            "expect": "The document start shows the main heading with selection collapsed, retaining Times New Roman.",
+            "node": "typography",
+            "steps": [
+              {
+                "keys": [
+                  "ctrl",
+                  "home"
+                ],
+                "op": "hotkey"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "request": 10,
+      "tool": "Desktop_Action",
+      "code": "invalid_tool_arguments",
+      "message": "write_scope: a potentially mutating gesture requires declared scopes or ['*']",
+      "field": "write_scope",
+      "environment_action_executed": false,
+      "environment_unchanged": true,
+      "task_facts_unchanged": true,
+      "graph_committed": false,
+      "audit_observations_retained": true,
+      "classification": "harness_navigation_gate",
+      "observed_intent": "Open Insert menu",
+      "screenshot_before_rejection": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-full-v1/v7.2/cases/libreoffice_writer/libreoffice_writer_T2/0004.png",
+      "calls": [
+        {
+          "name": "Desktop_Action",
+          "args": {
+            "expect": "Insert menu opens with page-number and header/footer insertion commands.",
+            "node": "pagination",
+            "steps": [
+              {
+                "op": "click",
+                "x": 228,
+                "y": 76
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "request": 26,
+      "tool": "Desktop_Action",
+      "code": "graph_consistency_rejected",
+      "message": "graph.focus: choose a ready leaf; blocked by {'own_requirements': [{'requirement_id': 'goal', 'expectation': 'Add bottom-left page numbering throughout', 'scope': ['document.footers'], 'reason': ['unassessed requirement']}], 'unconfirmed_children': ['repair-number'], 'unconfirmed_dependencies': [], 'root_coverage_review_needed': False, 'execution_uncertainty': False, 'already_supported_requirements': []}",
+      "field": "graph.focus",
+      "environment_action_executed": false,
+      "environment_unchanged": true,
+      "task_facts_unchanged": true,
+      "graph_committed": false,
+      "audit_observations_retained": true,
+      "classification": "harness_navigation_gate",
+      "observed_intent": "Hover over Header and Footer submenu",
+      "screenshot_before_rejection": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-full-v1/v7.2/cases/libreoffice_writer/libreoffice_writer_T2/0011.png",
+      "calls": [
+        {
+          "name": "Desktop_Action",
+          "args": {
+            "expect": "Header and Footer submenu displays Header and Footer choices.",
+            "node": "pagination",
+            "steps": [
+              {
+                "op": "move",
+                "x": 377,
+                "y": 709
+              },
+              {
+                "op": "wait",
+                "seconds": 0.5
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "request": 32,
+      "tool": "Desktop_Action",
+      "code": "invalid_tool_arguments",
+      "message": "steps[1].key(s): unsupported key 'mousewheel'; use exact key names",
+      "field": "steps[1].key(s)",
+      "environment_action_executed": false,
+      "environment_unchanged": true,
+      "task_facts_unchanged": true,
+      "graph_committed": false,
+      "audit_observations_retained": true,
+      "classification": "model_tool_arguments",
+      "observed_intent": "An unsupported mousewheel pseudo-key was supplied in hotkey; scroll is a distinct gesture",
+      "screenshot_before_rejection": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-full-v1/v7.2/cases/libreoffice_writer/libreoffice_writer_T2/0013.png",
+      "calls": [
+        {
+          "name": "Desktop_Action",
+          "args": {
+            "expect": "Menus close and reduced zoom exposes page-one footer and more of the two-page document.",
+            "node": "pagination",
+            "steps": [
+              {
+                "key": "esc",
+                "op": "press",
+                "presses": 3
+              },
+              {
+                "keys": [
+                  "ctrl",
+                  "mousewheel"
+                ],
+                "op": "hotkey"
+              }
+            ],
+            "write_scope": [
+              "document.footers"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "request": 33,
+      "tool": "Desktop_Action",
+      "code": "invalid_tool_arguments",
+      "message": "write_scope: a potentially mutating gesture requires declared scopes or ['*']",
+      "field": "write_scope",
+      "environment_action_executed": false,
+      "environment_unchanged": true,
+      "task_facts_unchanged": true,
+      "graph_committed": false,
+      "audit_observations_retained": true,
+      "classification": "harness_navigation_gate",
+      "observed_intent": "Dismiss the menu and adjust the zoom slider",
+      "screenshot_before_rejection": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-full-v1/v7.2/cases/libreoffice_writer/libreoffice_writer_T2/0013.png",
+      "calls": [
+        {
+          "name": "Desktop_Action",
+          "args": {
+            "expect": "Menus close and reduced zoom shows the first page footer.",
+            "node": "pagination",
+            "steps": [
+              {
+                "key": "esc",
+                "op": "press",
+                "presses": 3
+              },
+              {
+                "op": "click",
+                "x": 1765,
+                "y": 1068
+              },
+              {
+                "op": "click",
+                "x": 1765,
+                "y": 1068
+              },
+              {
+                "op": "click",
+                "x": 1765,
+                "y": 1068
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "request": 35,
+      "tool": "Desktop_Action",
+      "code": "graph_consistency_rejected",
+      "message": "graph.focus: choose a ready leaf; blocked by {'own_requirements': [{'requirement_id': 'goal', 'expectation': 'Add bottom-left page numbering throughout', 'scope': ['document.footers'], 'reason': ['unassessed requirement']}], 'unconfirmed_children': ['repair-number'], 'unconfirmed_dependencies': [], 'root_coverage_review_needed': False, 'execution_uncertainty': False, 'already_supported_requirements': []}",
+      "field": "graph.focus",
+      "environment_action_executed": false,
+      "environment_unchanged": true,
+      "task_facts_unchanged": true,
+      "graph_committed": false,
+      "audit_observations_retained": true,
+      "classification": "harness_navigation_gate",
+      "observed_intent": "Open Format menu",
+      "screenshot_before_rejection": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-full-v1/v7.2/cases/libreoffice_writer/libreoffice_writer_T2/0014.png",
+      "calls": [
+        {
+          "name": "Desktop_Action",
+          "args": {
+            "expect": "Format menu displays Page Style to configure footer on the current First Page style.",
+            "node": "pagination",
+            "steps": [
+              {
+                "op": "click",
+                "x": 289,
+                "y": 75
+              }
+            ],
+            "write_scope": [
+              "document.footers"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "request": 36,
+      "tool": "Desktop_Action",
+      "code": "invalid_tool_arguments",
+      "message": "write_scope: a potentially mutating gesture requires declared scopes or ['*']",
+      "field": "write_scope",
+      "environment_action_executed": false,
+      "environment_unchanged": true,
+      "task_facts_unchanged": true,
+      "graph_committed": false,
+      "audit_observations_retained": true,
+      "classification": "harness_navigation_gate",
+      "observed_intent": "Open zoom dialog",
+      "screenshot_before_rejection": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-full-v1/v7.2/cases/libreoffice_writer/libreoffice_writer_T2/0014.png",
+      "calls": [
+        {
+          "name": "Desktop_Action",
+          "args": {
+            "expect": "Zoom dialog permits restoring the first-page heading to its prior inspection scale.",
+            "node": "repair-number",
+            "steps": [
+              {
+                "op": "click",
+                "x": 1890,
+                "y": 1068
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "request": 39,
+      "tool": "Desktop_Action",
+      "code": "invalid_tool_arguments",
+      "message": "write_scope: a potentially mutating gesture requires declared scopes or ['*']",
+      "field": "write_scope",
+      "environment_action_executed": false,
+      "environment_unchanged": true,
+      "task_facts_unchanged": true,
+      "graph_committed": false,
+      "audit_observations_retained": true,
+      "classification": "harness_navigation_gate",
+      "observed_intent": "Open Format menu",
+      "screenshot_before_rejection": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-full-v1/v7.2/cases/libreoffice_writer/libreoffice_writer_T2/0016.png",
+      "calls": [
+        {
+          "name": "Desktop_Action",
+          "args": {
+            "expect": "Format menu displays the Page Style command for configuring footer on the current First Page style.",
+            "node": "pagination",
+            "steps": [
+              {
+                "op": "click",
+                "x": 290,
+                "y": 75
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "request": 40,
+      "tool": "Desktop_Action",
+      "code": "graph_consistency_rejected",
+      "message": "graph.focus: choose a ready leaf; blocked by {'own_requirements': [{'requirement_id': 'goal', 'expectation': 'Add bottom-left page numbering throughout', 'scope': ['document.footers'], 'reason': ['unassessed requirement']}], 'unconfirmed_children': ['repair-number'], 'unconfirmed_dependencies': [], 'root_coverage_review_needed': False, 'execution_uncertainty': False, 'already_supported_requirements': []}",
+      "field": "graph.focus",
+      "environment_action_executed": false,
+      "environment_unchanged": true,
+      "task_facts_unchanged": true,
+      "graph_committed": false,
+      "audit_observations_retained": true,
+      "classification": "harness_navigation_gate",
+      "observed_intent": "Open Format menu",
+      "screenshot_before_rejection": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-full-v1/v7.2/cases/libreoffice_writer/libreoffice_writer_T2/0016.png",
+      "calls": [
+        {
+          "name": "Desktop_Action",
+          "args": {
+            "expect": "The Format menu opens with a Page Style option.",
+            "node": "pagination",
+            "steps": [
+              {
+                "op": "click",
+                "x": 290,
+                "y": 75
+              }
+            ],
+            "write_scope": [
+              "document.footers"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "request": 43,
+      "tool": "Desktop_Action",
+      "code": "invalid_tool_arguments",
+      "message": "write_scope: a potentially mutating gesture requires declared scopes or ['*']",
+      "field": "write_scope",
+      "environment_action_executed": false,
+      "environment_unchanged": true,
+      "task_facts_unchanged": true,
+      "graph_committed": false,
+      "audit_observations_retained": true,
+      "classification": "harness_navigation_gate",
+      "observed_intent": "Open Format menu",
+      "screenshot_before_rejection": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-full-v1/v7.2/cases/libreoffice_writer/libreoffice_writer_T2/0016.png",
+      "calls": [
+        {
+          "name": "Desktop_Action",
+          "args": {
+            "expect": "Format menu offers page style settings to enable the first-page footer.",
+            "node": "pagination",
+            "steps": [
+              {
+                "op": "click",
+                "x": 290,
+                "y": 76
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "request": 45,
+      "tool": "Desktop_Action",
+      "code": "graph_consistency_rejected",
+      "message": "graph.focus: choose a ready leaf; blocked by {'own_requirements': [{'requirement_id': 'goal', 'expectation': 'Add bottom-left page numbering throughout', 'scope': ['document.footers'], 'reason': ['unassessed requirement']}], 'unconfirmed_children': ['repair-number'], 'unconfirmed_dependencies': [], 'root_coverage_review_needed': False, 'execution_uncertainty': False, 'already_supported_requirements': []}",
+      "field": "graph.focus",
+      "environment_action_executed": false,
+      "environment_unchanged": true,
+      "task_facts_unchanged": true,
+      "graph_committed": false,
+      "audit_observations_retained": true,
+      "classification": "harness_navigation_gate",
+      "observed_intent": "Open Page Style dialog",
+      "screenshot_before_rejection": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-full-v1/v7.2/cases/libreoffice_writer/libreoffice_writer_T2/0017.png",
+      "calls": [
+        {
+          "name": "Desktop_Action",
+          "args": {
+            "expect": "Page Style dialog opens with Footer tab available.",
+            "node": "pagination",
+            "steps": [
+              {
+                "op": "click",
+                "x": 330,
+                "y": 330
+              }
+            ],
+            "write_scope": [
+              "document.footers"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "request": 49,
+      "tool": "Desktop_Action",
+      "code": "graph_consistency_rejected",
+      "message": "graph.focus: choose a ready leaf; blocked by {'own_requirements': [{'requirement_id': 'goal', 'expectation': 'Add bottom-left page numbering throughout', 'scope': ['document.footers'], 'reason': ['unassessed requirement']}], 'unconfirmed_children': ['repair-number'], 'unconfirmed_dependencies': [], 'root_coverage_review_needed': False, 'execution_uncertainty': False, 'already_supported_requirements': []}",
+      "field": "graph.focus",
+      "environment_action_executed": false,
+      "environment_unchanged": true,
+      "task_facts_unchanged": true,
+      "graph_committed": false,
+      "audit_observations_retained": true,
+      "classification": "harness_navigation_gate",
+      "observed_intent": "Switch to Footer tab",
+      "screenshot_before_rejection": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-full-v1/v7.2/cases/libreoffice_writer/libreoffice_writer_T2/0018.png",
+      "calls": [
+        {
+          "name": "Desktop_Action",
+          "args": {
+            "expect": "Footer settings for First Page show whether the footer is enabled.",
+            "node": "pagination",
+            "steps": [
+              {
+                "op": "click",
+                "x": 1047,
+                "y": 296
+              }
+            ],
+            "write_scope": [
+              "document.footers"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "request": 50,
+      "tool": "Desktop_Action",
+      "code": "invalid_tool_arguments",
+      "message": "write_scope: a potentially mutating gesture requires declared scopes or ['*']",
+      "field": "write_scope",
+      "environment_action_executed": false,
+      "environment_unchanged": true,
+      "task_facts_unchanged": true,
+      "graph_committed": false,
+      "audit_observations_retained": true,
+      "classification": "harness_navigation_gate",
+      "observed_intent": "Cancel Page Style dialog",
+      "screenshot_before_rejection": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-full-v1/v7.2/cases/libreoffice_writer/libreoffice_writer_T2/0018.png",
+      "calls": [
+        {
+          "name": "Desktop_Action",
+          "args": {
+            "expect": "Dialog closes and the full restored main heading is visible without a prefixed page number.",
+            "node": "repair-number",
+            "steps": [
+              {
+                "op": "click",
+                "x": 1286,
+                "y": 849
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "request": 53,
+      "tool": "Desktop_Action",
+      "code": "invalid_tool_arguments",
+      "message": "write_scope: a potentially mutating gesture requires declared scopes or ['*']",
+      "field": "write_scope",
+      "environment_action_executed": false,
+      "environment_unchanged": true,
+      "task_facts_unchanged": true,
+      "graph_committed": false,
+      "audit_observations_retained": true,
+      "classification": "harness_navigation_gate",
+      "observed_intent": "Open Format menu",
+      "screenshot_before_rejection": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-full-v1/v7.2/cases/libreoffice_writer/libreoffice_writer_T2/0019.png",
+      "calls": [
+        {
+          "name": "Desktop_Action",
+          "args": {
+            "expect": "Format menu provides the Page Style command for configuring a footer.",
+            "node": "pagination",
+            "steps": [
+              {
+                "op": "click",
+                "x": 290,
+                "y": 76
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "request": 54,
+      "tool": "Desktop_Action",
+      "code": "graph_consistency_rejected",
+      "message": "graph.focus: choose a ready leaf; blocked by {'own_requirements': [{'requirement_id': 'goal', 'expectation': 'Add bottom-left page numbering throughout', 'scope': ['document.footers'], 'reason': ['unassessed requirement']}], 'unconfirmed_children': ['repair-number'], 'unconfirmed_dependencies': [], 'root_coverage_review_needed': False, 'execution_uncertainty': False, 'already_supported_requirements': []}",
+      "field": "graph.focus",
+      "environment_action_executed": false,
+      "environment_unchanged": true,
+      "task_facts_unchanged": true,
+      "graph_committed": false,
+      "audit_observations_retained": true,
+      "classification": "harness_navigation_gate",
+      "observed_intent": "Open Format menu",
+      "screenshot_before_rejection": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-full-v1/v7.2/cases/libreoffice_writer/libreoffice_writer_T2/0019.png",
+      "calls": [
+        {
+          "name": "Desktop_Action",
+          "args": {
+            "expect": "The Format menu opens with Page Style available.",
+            "node": "pagination",
+            "steps": [
+              {
+                "op": "click",
+                "x": 290,
+                "y": 76
+              }
+            ],
+            "write_scope": [
+              "document.footers"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "request": 57,
+      "tool": "Desktop_Action",
+      "code": "invalid_tool_arguments",
+      "message": "write_scope: a potentially mutating gesture requires declared scopes or ['*']",
+      "field": "write_scope",
+      "environment_action_executed": false,
+      "environment_unchanged": true,
+      "task_facts_unchanged": true,
+      "graph_committed": false,
+      "audit_observations_retained": true,
+      "classification": "harness_navigation_gate",
+      "observed_intent": "Open Format menu",
+      "screenshot_before_rejection": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-full-v1/v7.2/cases/libreoffice_writer/libreoffice_writer_T2/0019.png",
+      "calls": [
+        {
+          "name": "Desktop_Action",
+          "args": {
+            "expect": "Format menu displays Page Style for enabling the first-page footer.",
+            "node": "pagination",
+            "steps": [
+              {
+                "op": "click",
+                "x": 290,
+                "y": 76
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "request": 59,
+      "tool": "Desktop_Action",
+      "code": "graph_consistency_rejected",
+      "message": "graph.focus: choose a ready leaf; blocked by {'own_requirements': [{'requirement_id': 'goal', 'expectation': 'Add bottom-left page numbering throughout', 'scope': ['document.footers'], 'reason': ['unassessed requirement']}], 'unconfirmed_children': ['repair-number'], 'unconfirmed_dependencies': [], 'root_coverage_review_needed': False, 'execution_uncertainty': False, 'already_supported_requirements': []}",
+      "field": "graph.focus",
+      "environment_action_executed": false,
+      "environment_unchanged": true,
+      "task_facts_unchanged": true,
+      "graph_committed": false,
+      "audit_observations_retained": true,
+      "classification": "harness_navigation_gate",
+      "observed_intent": "Open Page Style dialog",
+      "screenshot_before_rejection": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-full-v1/v7.2/cases/libreoffice_writer/libreoffice_writer_T2/0020.png",
+      "calls": [
+        {
+          "name": "Desktop_Action",
+          "args": {
+            "expect": "The page-style dialog is open with its Footer tab available.",
+            "node": "pagination",
+            "steps": [
+              {
+                "op": "click",
+                "x": 330,
+                "y": 330
+              }
+            ],
+            "write_scope": [
+              "document.footers"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "request": 63,
+      "tool": "Desktop_Action",
+      "code": "invalid_tool_arguments",
+      "message": "write_scope: a potentially mutating gesture requires declared scopes or ['*']",
+      "field": "write_scope",
+      "environment_action_executed": false,
+      "environment_unchanged": true,
+      "task_facts_unchanged": true,
+      "graph_committed": false,
+      "audit_observations_retained": true,
+      "classification": "harness_navigation_gate",
+      "observed_intent": "Switch to Footer tab",
+      "screenshot_before_rejection": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-full-v1/v7.2/cases/libreoffice_writer/libreoffice_writer_T2/0021.png",
+      "calls": [
+        {
+          "name": "Desktop_Action",
+          "args": {
+            "expect": "Footer settings for First Page show whether footer is enabled.",
+            "node": "pagination",
+            "steps": [
+              {
+                "op": "click",
+                "x": 1047,
+                "y": 295
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "request": 64,
+      "tool": "Desktop_Action",
+      "code": "graph_consistency_rejected",
+      "message": "graph.focus: choose a ready leaf; blocked by {'own_requirements': [{'requirement_id': 'goal', 'expectation': 'Add bottom-left page numbering throughout', 'scope': ['document.footers'], 'reason': ['unassessed requirement']}], 'unconfirmed_children': ['repair-number'], 'unconfirmed_dependencies': [], 'root_coverage_review_needed': False, 'execution_uncertainty': False, 'already_supported_requirements': []}",
+      "field": "graph.focus",
+      "environment_action_executed": false,
+      "environment_unchanged": true,
+      "task_facts_unchanged": true,
+      "graph_committed": false,
+      "audit_observations_retained": true,
+      "classification": "harness_navigation_gate",
+      "observed_intent": "Switch to Footer tab",
+      "screenshot_before_rejection": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-full-v1/v7.2/cases/libreoffice_writer/libreoffice_writer_T2/0021.png",
+      "calls": [
+        {
+          "name": "Desktop_Action",
+          "args": {
+            "expect": "First Page footer settings are displayed including the enable checkbox.",
+            "node": "pagination",
+            "steps": [
+              {
+                "op": "click",
+                "x": 1047,
+                "y": 295
+              }
+            ],
+            "write_scope": [
+              "document.footers"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "request": 67,
+      "tool": "Desktop_Action",
+      "code": "invalid_tool_arguments",
+      "message": "write_scope: a potentially mutating gesture requires declared scopes or ['*']",
+      "field": "write_scope",
+      "environment_action_executed": false,
+      "environment_unchanged": true,
+      "task_facts_unchanged": true,
+      "graph_committed": false,
+      "audit_observations_retained": true,
+      "classification": "harness_navigation_gate",
+      "observed_intent": "Open Insert and inspect Header and Footer entry",
+      "screenshot_before_rejection": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-full-v1/v7.2/cases/libreoffice_writer/libreoffice_writer_T2/0023.png",
+      "calls": [
+        {
+          "name": "Desktop_Action",
+          "args": {
+            "expect": "Insert menu displays its Header and Footer entry for footer activation.",
+            "node": "pagination",
+            "steps": [
+              {
+                "op": "click",
+                "x": 230,
+                "y": 75
+              },
+              {
+                "op": "move",
+                "x": 293,
+                "y": 405
+              },
+              {
+                "op": "wait",
+                "seconds": 0.3
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "request": 68,
+      "tool": "Desktop_Action",
+      "code": "graph_consistency_rejected",
+      "message": "graph.focus: choose a ready leaf; blocked by {'own_requirements': [{'requirement_id': 'goal', 'expectation': 'Add bottom-left page numbering throughout', 'scope': ['document.footers'], 'reason': ['unassessed requirement']}], 'unconfirmed_children': ['repair-number'], 'unconfirmed_dependencies': [], 'root_coverage_review_needed': False, 'execution_uncertainty': False, 'already_supported_requirements': []}",
+      "field": "graph.focus",
+      "environment_action_executed": false,
+      "environment_unchanged": true,
+      "task_facts_unchanged": true,
+      "graph_committed": false,
+      "audit_observations_retained": true,
+      "classification": "harness_navigation_gate",
+      "observed_intent": "Open Insert menu",
+      "screenshot_before_rejection": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-full-v1/v7.2/cases/libreoffice_writer/libreoffice_writer_T2/0023.png",
+      "calls": [
+        {
+          "name": "Desktop_Action",
+          "args": {
+            "expect": "The Insert dropdown is visible so its footer command can be located.",
+            "node": "pagination",
+            "steps": [
+              {
+                "op": "click",
+                "x": 230,
+                "y": 75
+              },
+              {
+                "op": "wait",
+                "seconds": 0.3
+              }
+            ],
+            "write_scope": [
+              "document.footers"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

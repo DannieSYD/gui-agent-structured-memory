@@ -1,0 +1,24 @@
+{
+  "state": "stopped",
+  "stop_reason": "diagnostic_drain_for_calc_content_observer",
+  "processed": 3,
+  "planned": 12,
+  "active": [],
+  "queued": 9,
+  "budget": {
+    "limit_usd": 23.2217531,
+    "physical_attempts": 184,
+    "known_usage_cost_upper_usd": 2.6266259,
+    "exact_priced_attempts": 184,
+    "unknown_usage_attempts": 0,
+    "inflight_reservations": 0,
+    "cost_exposure_upper_usd": 2.6266259,
+    "unreserved_remaining_usd": 20.5951272,
+    "input_tokens_known": 1794859,
+    "output_tokens_known": 22234,
+    "pricing_note": "Default Standard, explicit 30m caching; missing cache writes are conservatively priced. Unknown usage retains a full-context reservation."
+  },
+  "time": 1794356751.891039,
+  "diagnostic_only": true,
+  "description": "All dispatched episodes ended normally; no further episodes were dispatched after SIGINT."
+}

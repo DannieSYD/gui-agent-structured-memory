@@ -1,0 +1,70 @@
+{
+  "state": "complete",
+  "new_run": "osexpert-calc-t8-graph-usability-b-v2",
+  "interrupted_attempt": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-graph-usability-b-v1",
+  "interrupted_native_score": null,
+  "interrupted_model_responses": 13,
+  "old_results_preserved": true,
+  "native_artifact_score": 0.0,
+  "agent_status": "budget_exhausted",
+  "workflow_correctly_ended": false,
+  "valid_responses": 75,
+  "http_attempts": 78,
+  "HTTP": {
+    "200": 75,
+    "429": 3
+  },
+  "unknown_usage_attempts": 3,
+  "known_formal_tokens": 1217740,
+  "known_all_attempts_tokens": 1398070,
+  "interrupted_attempt_included": true,
+  "monitor_stopped": true,
+  "monitor_stop_reason": "Foreground recovery ended after daemon watcher interruption",
+  "offline_browser_checks": 12,
+  "offline_tests": "172 passed, 60 subtests passed",
+  "old_results_unchanged": true,
+  "stage_source_files_verified": 22,
+  "files_scanned_for_key_prefix": 1072,
+  "raw_integrity_checks": [
+    {
+      "root": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-context-ab-analysis-v1",
+      "files_verified": 29,
+      "all_unchanged": true
+    },
+    {
+      "root": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-context-ab-v1",
+      "files_verified": 1560,
+      "all_unchanged": true
+    },
+    {
+      "root": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-graph-authority-analysis-v1",
+      "files_verified": 38,
+      "all_unchanged": true
+    },
+    {
+      "root": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-graph-authority-b-v1",
+      "files_verified": 959,
+      "all_unchanged": true
+    },
+    {
+      "root": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-graph-usability-b-v1",
+      "files_verified": 196,
+      "all_unchanged": true
+    },
+    {
+      "root": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-structured-memory-analysis-v4-sufficiency-v1",
+      "files_verified": 25,
+      "all_unchanged": true
+    },
+    {
+      "root": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-structured-memory-v4-sufficiency-v1",
+      "files_verified": 207,
+      "all_unchanged": true
+    },
+    {
+      "root": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-calc-t8-graph-usability-b-v2",
+      "files_verified": 786,
+      "all_unchanged": true
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "task": "evolved/gimp/gimp_T2",
+  "original_task": "gimp/gimp_T2",
+  "variant": "evolved",
+  "fold": "development",
+  "audit_exclusion": null,
+  "instruction": "I’m working in GIMP on a couple of setup steps. First, open the provided .xcf file and add a new layer named \"Square\". Then open the Vignette filter window for the provided image.",
+  "score": 1.0,
+  "setup_seconds": 19.4285,
+  "lesson_ids": [
+    "pyautogui_method_limits",
+    "save_finish_zoom_once"
+  ],
+  "system_prompt_sha256": "abc16b5862616dfea14b0e532f340fb094dbe2aed355a4034b39fe6426a9169a",
+  "prediction": "Done",
+  "steps": 12,
+  "usage": {
+    "total": {
+      "prompt_tokens": 299120,
+      "completion_tokens": 3968,
+      "total_tokens": 303088,
+      "prompt_tokens_details": {
+        "cached_tokens": 259072
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 3184
+      },
+      "cached_tokens": 259072
+    }
+  },
+  "agent_error": null,
+  "api": {
+    "requests": 13,
+    "attempts": 18,
+    "seconds": 293.6959,
+    "http_seconds": 268.599,
+    "retry_wait_seconds": 25.0969
+  },
+  "desktop_seconds": 47.0166,
+  "status": "completed",
+  "grading_seconds": 4.9753,
+  "seconds": 365.56
+}

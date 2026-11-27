@@ -1,0 +1,17 @@
+{
+  "source_directory": "runs/osexpert-sol-v7_2-calc-t4-analysis-v1",
+  "files": [
+    {
+      "path": "runs/osexpert-sol-v7_2-calc-t4-analysis-v1/preflight.json",
+      "bytes": 5031,
+      "sha256": "828d61327301d7557049462fedefe75e514fc6bc97074bd7d7d752d974822ff2",
+      "source_sha256": "828d61327301d7557049462fedefe75e514fc6bc97074bd7d7d752d974822ff2"
+    },
+    {
+      "path": "runs/osexpert-sol-v7_2-calc-t4-analysis-v1/reference.integrity-before.json",
+      "bytes": 597980,
+      "sha256": "4f9db1c2f50304e36d03b64b04d781fccbbfa5352e226e8e5629f84cb6e49283",
+      "source_sha256": "4f9db1c2f50304e36d03b64b04d781fccbbfa5352e226e8e5629f84cb6e49283"
+    }
+  ]
+}

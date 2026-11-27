@@ -1,0 +1,91 @@
+{
+  "evolved": {
+    "status": "budget_exhausted",
+    "score": 1.0,
+    "seconds": 927.1,
+    "steps": 18,
+    "api": {
+      "requests": 26,
+      "attempts": 26,
+      "seconds": 833.5022,
+      "http_seconds": 829.2813,
+      "retry_wait_seconds": 4.221
+    },
+    "usage": {
+      "total": {
+        "prompt_tokens": 1107840,
+        "completion_tokens": 15944,
+        "total_tokens": 1123784,
+        "completion_tokens_details": {
+          "reasoning_tokens": 14283
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 1035264
+        },
+        "cached_tokens": 1035264
+      }
+    },
+    "lesson_ids": [
+      "pyautogui_method_limits",
+      "writer_regex_find_all",
+      "writer_autocorrect_off",
+      "save_finish_zoom_once"
+    ],
+    "grading_components": [
+      {
+        "function": "has_page_numbers_in_footers",
+        "score": 1.0
+      },
+      {
+        "function": "compare_font_names",
+        "score": 1.0
+      },
+      {
+        "function": "is_first_line_centered",
+        "score": 1.0
+      }
+    ]
+  },
+  "control": {
+    "status": "budget_exhausted",
+    "score": 1.0,
+    "seconds": 928.14,
+    "steps": 21,
+    "api": {
+      "requests": 27,
+      "attempts": 27,
+      "seconds": 791.845,
+      "http_seconds": 788.44,
+      "retry_wait_seconds": 3.405
+    },
+    "usage": {
+      "total": {
+        "prompt_tokens": 1198510,
+        "completion_tokens": 16169,
+        "total_tokens": 1214679,
+        "completion_tokens_details": {
+          "reasoning_tokens": 14606
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 1122304
+        },
+        "cached_tokens": 1122304
+      }
+    },
+    "lesson_ids": [],
+    "grading_components": [
+      {
+        "function": "has_page_numbers_in_footers",
+        "score": 1.0
+      },
+      {
+        "function": "compare_font_names",
+        "score": 1.0
+      },
+      {
+        "function": "is_first_line_centered",
+        "score": 1.0
+      }
+    ]
+  }
+}

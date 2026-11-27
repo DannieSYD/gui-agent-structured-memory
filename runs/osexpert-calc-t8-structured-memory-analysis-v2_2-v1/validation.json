@@ -1,0 +1,17 @@
+{
+  "checked_epoch": 1793149479.8377564,
+  "offline_tests": 44,
+  "v2_2_synthetic_tests": 10,
+  "native_leaf_root_loop_test": {
+    "model_requests": 7,
+    "desktop_steps": 2,
+    "network_requests": 0,
+    "passed": true
+  },
+  "test_source_sha256": "a8a4a0233791a57fdfdd24039b229a5e65e9612d3e6a4171ecbb96ed9550aac2",
+  "ruff_passed": true,
+  "native_table_metric_matches_repository_HEAD": true,
+  "native_metric_sha256": "f41cf46df90a764705bb85727b3a0a612e9ff7bfa2629cdf40d6feab76d6e5fe",
+  "native_commit": "b138d348256078fa634fc3b73567a7337c793e6b",
+  "no_local_GPU": true
+}

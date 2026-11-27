@@ -1,0 +1,489 @@
+[
+  {
+    "task": "libreoffice_writer/libreoffice_writer_T4",
+    "status": "completed",
+    "score": 1.0,
+    "model": "gpt-6.1-sol",
+    "native_grader_changed": false,
+    "settings": {
+      "model": "gpt-6.1-sol",
+      "max_iterations": 75,
+      "max_output_tokens": 4096,
+      "request_timeout": 180,
+      "additional_retries": 10,
+      "reasoning_effort": "medium",
+      "service_tier": "default",
+      "task_wall_deadline": null,
+      "desktop_step_limit": null,
+      "maximum_parallel_tasks": 1,
+      "experience_library": null
+    },
+    "inference_status": "completed",
+    "agent_error": null,
+    "model_requests": 72,
+    "physical_attempts": 72,
+    "desktop_batches": 43,
+    "fatal_api_error": null,
+    "prediction": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+    "model_verification": {
+      "status": "bounded_checks_passed",
+      "requirements": [
+        {
+          "node_id": "layout",
+          "requirement_id": "goal",
+          "proposition": "Preserve text and apply three-word separation using right tab stops",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "table",
+          "requirement_id": "goal",
+          "proposition": "Append an empty seven-column five-row table after all text",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "layout",
+          "proposition": "Original text preserved with tabs after three words and explicit right-aligned tab stops at the text right margin.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "table",
+          "proposition": "An empty seven column five row table follows all document text.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "geometry-repair",
+          "requirement_id": "goal",
+          "proposition": "Inspect page geometry despite inactive mouse tab selection",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "zoom-repair",
+          "requirement_id": "goal",
+          "proposition": "Recover viewport zoom after refused navigation gesture",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "table-dialog",
+          "requirement_id": "goal",
+          "proposition": "Open table insertion dialog after refused shortcut batch",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        }
+      ],
+      "unverified_requirements": [],
+      "unresolved_reviews": [],
+      "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "external_verification": false,
+      "open_repair_nodes": [],
+      "pending_goal_review_nodes": [],
+      "environment_restoration_claimed": false
+    },
+    "terminal_executed": true,
+    "finish_receipt": {
+      "summary": "Formatted all ten text paragraphs with the first three words left-aligned and the remaining text right-aligned using tabs, leaving central space. Added and visually verified an empty 7-column by 5-row table after the text, and saved the document. Both original requirements have supported root and child verification; ending at the interaction budget.",
+      "state_version": 9,
+      "facts_digest": "d8148b48bb3d977a96df36fdf39c093f3f589e514e84ad91f610767470f7009a",
+      "status": "bounded_checks_passed",
+      "requirements": [
+        {
+          "node_id": "layout",
+          "requirement_id": "goal",
+          "proposition": "Preserve text and apply three-word separation using right tab stops",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "table",
+          "requirement_id": "goal",
+          "proposition": "Append an empty seven-column five-row table after all text",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "layout",
+          "proposition": "Original text preserved with tabs after three words and explicit right-aligned tab stops at the text right margin.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "table",
+          "proposition": "An empty seven column five row table follows all document text.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "geometry-repair",
+          "requirement_id": "goal",
+          "proposition": "Inspect page geometry despite inactive mouse tab selection",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "zoom-repair",
+          "requirement_id": "goal",
+          "proposition": "Recover viewport zoom after refused navigation gesture",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "table-dialog",
+          "requirement_id": "goal",
+          "proposition": "Open table insertion dialog after refused shortcut batch",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        }
+      ],
+      "unverified_requirements": [],
+      "unresolved_reviews": [],
+      "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "external_verification": false,
+      "open_repair_nodes": [],
+      "pending_goal_review_nodes": [],
+      "environment_restoration_claimed": false,
+      "meaning": "ending does not certify unresolved requirements"
+    },
+    "claim_assurance_counts": {
+      "M": 7,
+      "P": 0
+    },
+    "model_stop_reason": "budget_limit",
+    "terminal_control": "DONE",
+    "wall_seconds": 524.699,
+    "budget_delta": {
+      "physical_attempts": 72,
+      "known_usage_cost_upper_usd": 0.9893871,
+      "unknown_usage_attempts": 0,
+      "inflight_reservations": 0,
+      "cost_exposure_upper_usd": 0.9893871,
+      "input_tokens_known": 718015,
+      "output_tokens_known": 9860
+    },
+    "arm": "new",
+    "repeat": 1,
+    "memory_version": "v7.2-compact-repair-writer",
+    "experience_version": "writer-regex-v4",
+    "task_memory_turns": 22
+  },
+  {
+    "task": "libreoffice_writer/libreoffice_writer_T4",
+    "status": "completed",
+    "score": 1.0,
+    "model": "gpt-6.1-sol",
+    "native_grader_changed": false,
+    "settings": {
+      "model": "gpt-6.1-sol",
+      "max_iterations": 75,
+      "max_output_tokens": 4096,
+      "request_timeout": 180,
+      "additional_retries": 10,
+      "reasoning_effort": "medium",
+      "service_tier": "default",
+      "task_wall_deadline": null,
+      "desktop_step_limit": null,
+      "maximum_parallel_tasks": 1,
+      "experience_library": null
+    },
+    "inference_status": "completed",
+    "agent_error": null,
+    "model_requests": 60,
+    "physical_attempts": 60,
+    "desktop_batches": 30,
+    "fatal_api_error": null,
+    "prediction": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+    "model_verification": {
+      "status": "bounded_checks_passed",
+      "requirements": [
+        {
+          "node_id": "layout",
+          "requirement_id": "goal",
+          "proposition": "Apply source-preserving three-word split with right tab stops",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "table",
+          "requirement_id": "goal",
+          "proposition": "Insert empty seven-column five-row table after all text and save",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "layout",
+          "proposition": "Preserve original text and paragraph boundaries, replace separator after first three words with tab, and set right-aligned tab at right text margin for all sentences.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "table",
+          "proposition": "Empty seven-column five-row table follows all original text; edited document saved.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "page-inspection-repair",
+          "requirement_id": "goal",
+          "proposition": "Recover page geometry inspection after Page tab did not activate",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        }
+      ],
+      "unverified_requirements": [],
+      "unresolved_reviews": [],
+      "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "external_verification": false,
+      "open_repair_nodes": [],
+      "pending_goal_review_nodes": [],
+      "environment_restoration_claimed": false
+    },
+    "terminal_executed": true,
+    "finish_receipt": {
+      "summary": "Formatted all ten sentences using tabs: first three words left-aligned and the remainder right-aligned. Verified the empty 7-column by 5-row table after the text and saved the document.",
+      "state_version": 7,
+      "facts_digest": "ece83289222355abf127440d87faf295feeb4203670c3ab83a420c7bc53d93c6",
+      "status": "bounded_checks_passed",
+      "requirements": [
+        {
+          "node_id": "layout",
+          "requirement_id": "goal",
+          "proposition": "Apply source-preserving three-word split with right tab stops",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "table",
+          "requirement_id": "goal",
+          "proposition": "Insert empty seven-column five-row table after all text and save",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "layout",
+          "proposition": "Preserve original text and paragraph boundaries, replace separator after first three words with tab, and set right-aligned tab at right text margin for all sentences.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "table",
+          "proposition": "Empty seven-column five-row table follows all original text; edited document saved.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "page-inspection-repair",
+          "requirement_id": "goal",
+          "proposition": "Recover page geometry inspection after Page tab did not activate",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        }
+      ],
+      "unverified_requirements": [],
+      "unresolved_reviews": [],
+      "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "external_verification": false,
+      "open_repair_nodes": [],
+      "pending_goal_review_nodes": [],
+      "environment_restoration_claimed": false,
+      "meaning": "ending does not certify unresolved requirements"
+    },
+    "claim_assurance_counts": {
+      "M": 5,
+      "P": 0
+    },
+    "model_stop_reason": "complete",
+    "terminal_control": "DONE",
+    "wall_seconds": 423.337,
+    "budget_delta": {
+      "physical_attempts": 60,
+      "known_usage_cost_upper_usd": 0.8742585,
+      "unknown_usage_attempts": 0,
+      "inflight_reservations": 0,
+      "cost_exposure_upper_usd": 0.8742585,
+      "input_tokens_known": 621133,
+      "output_tokens_known": 8558
+    },
+    "arm": "new",
+    "repeat": 2,
+    "memory_version": "v7.2-compact-repair-writer",
+    "experience_version": "writer-regex-v4",
+    "task_memory_turns": 21
+  },
+  {
+    "task": "libreoffice_writer/libreoffice_writer_T4",
+    "status": "completed",
+    "score": 1.0,
+    "model": "gpt-6.1-sol",
+    "native_grader_changed": false,
+    "settings": {
+      "model": "gpt-6.1-sol",
+      "max_iterations": 75,
+      "max_output_tokens": 4096,
+      "request_timeout": 180,
+      "additional_retries": 10,
+      "reasoning_effort": "medium",
+      "service_tier": "default",
+      "task_wall_deadline": null,
+      "desktop_step_limit": null,
+      "maximum_parallel_tasks": 1,
+      "experience_library": null
+    },
+    "inference_status": "completed",
+    "agent_error": null,
+    "model_requests": 50,
+    "physical_attempts": 50,
+    "desktop_batches": 26,
+    "fatal_api_error": null,
+    "prediction": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+    "model_verification": {
+      "status": "bounded_checks_passed",
+      "requirements": [
+        {
+          "node_id": "layout",
+          "requirement_id": "goal",
+          "proposition": "Split sentences and configure right tab stops",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "table",
+          "requirement_id": "goal",
+          "proposition": "Append empty seven by five table",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "layout",
+          "proposition": "Every source paragraph has a tab after its first three words and a right tab stop at the right text margin while preserving original text.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "table",
+          "proposition": "An empty seven-column five-row table follows all existing text.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        }
+      ],
+      "unverified_requirements": [],
+      "unresolved_reviews": [],
+      "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "external_verification": false,
+      "open_repair_nodes": [],
+      "pending_goal_review_nodes": [],
+      "environment_restoration_claimed": false
+    },
+    "terminal_executed": true,
+    "finish_receipt": {
+      "summary": "Verified all ten text paragraphs have their first three words left-aligned and the remainder right-aligned using tabs, and verified the empty seven-column, five-row table follows all text. The document is saved.",
+      "state_version": 4,
+      "facts_digest": "a46effc8ea399b62bbe78f10d74332da0b5a3d7bb22c5b5e0ef360cef4c9bd96",
+      "status": "bounded_checks_passed",
+      "requirements": [
+        {
+          "node_id": "layout",
+          "requirement_id": "goal",
+          "proposition": "Split sentences and configure right tab stops",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "table",
+          "requirement_id": "goal",
+          "proposition": "Append empty seven by five table",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "layout",
+          "proposition": "Every source paragraph has a tab after its first three words and a right tab stop at the right text margin while preserving original text.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        },
+        {
+          "node_id": "task",
+          "requirement_id": "table",
+          "proposition": "An empty seven-column five-row table follows all existing text.",
+          "verified": true,
+          "level": "M",
+          "issues": []
+        }
+      ],
+      "unverified_requirements": [],
+      "unresolved_reviews": [],
+      "user_visible_text": "Requested bounded checks passed at their stated M/P assurance levels. M is model visual judgment, P is a bounded pixel check; neither is native external scoring.",
+      "external_verification": false,
+      "open_repair_nodes": [],
+      "pending_goal_review_nodes": [],
+      "environment_restoration_claimed": false,
+      "meaning": "ending does not certify unresolved requirements"
+    },
+    "claim_assurance_counts": {
+      "M": 4,
+      "P": 0
+    },
+    "model_stop_reason": "complete",
+    "terminal_control": "DONE",
+    "wall_seconds": 334.907,
+    "budget_delta": {
+      "physical_attempts": 50,
+      "known_usage_cost_upper_usd": 0.668975,
+      "unknown_usage_attempts": 0,
+      "inflight_reservations": 0,
+      "cost_exposure_upper_usd": 0.668975,
+      "input_tokens_known": 493708,
+      "output_tokens_known": 7150
+    },
+    "arm": "new",
+    "repeat": 3,
+    "memory_version": "v7.2-compact-repair-writer",
+    "experience_version": "writer-regex-v4",
+    "task_memory_turns": 18
+  }
+]

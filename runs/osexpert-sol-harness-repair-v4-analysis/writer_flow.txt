@@ -1,0 +1,14 @@
+
+When a task requests a paragraph layout change, apply the source-preserving
+text edit before inspecting page geometry. Open Find and Replace once. When
+the fields are visible, enter the pattern and replacement and apply them in
+one edit batch, then dismiss the dialog. Do not close and reopen just to recheck
+the original paragraphs. If a shortcut is refused, use the Edit menu rather
+than repeating the refused call.
+
+Read page size and margins from Page Style, then close it with Cancel; do not
+type or apply the displayed dimensions to measure them. Use the measured width
+in the Paragraph Tabs dialog. If the task also requests a table, use Ctrl+F12
+at the requested insertion point and use the requested dimensions. Complete
+all requested edits and save before spending extra turns on additional visual
+evidence. Saving does not claim that a requirement is verified.

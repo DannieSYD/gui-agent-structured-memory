@@ -1,0 +1,205 @@
+{
+  "task": "evolved/libreoffice_calc/libreoffice_calc_T6",
+  "scope": "Unchanged native rules evaluated individually plus saved workbook/OOXML properties; raw whole score and frozen exclusion unchanged.",
+  "raw_whole_score": 0.0,
+  "excluded_before_evaluation": "gold chart is discarded by native openpyxl reader",
+  "paths": {
+    "result": "runs/osexpert-self-evolve-paired-v1/cache/evolved/osexpert_libreoffice_calc_libreoffice_calc_T6/BoomerangSales.xlsx",
+    "gold": "runs/osexpert-self-evolve-paired-v1/cache/evolved/osexpert_libreoffice_calc_libreoffice_calc_T6/libreoffice_calcT6.xlsx"
+  },
+  "sha256": {
+    "result": "361bb1ead665c026740b37f561095f03882d3902f57056e32bbe0e0e90799845",
+    "gold": "3cdb09a93b577ad4c175bdea7cf9b71c04e71f977113ecebf0151bdd20e7ddd1",
+    "native_table_source": "f41cf46df90a764705bb85727b3a0a612e9ff7bfa2629cdf40d6feab76d6e5fe"
+  },
+  "native_rules": [
+    {
+      "rule": {
+        "type": "sheet_data",
+        "sheet_idx0": 0,
+        "sheet_idx1": "EI0"
+      },
+      "score": 1.0
+    },
+    {
+      "rule": {
+        "type": "chart",
+        "sheet_idx0": 0,
+        "sheet_idx1": "EI0",
+        "chart_props": [
+          "type"
+        ]
+      },
+      "score": 0.0
+    },
+    {
+      "rule": {
+        "type": "check_cell",
+        "sheet_idx": "RNSheet2",
+        "coordinate": "A1",
+        "props": {
+          "value": {
+            "method": "eq",
+            "ref": "Investment Summary"
+          }
+        }
+      },
+      "score": 1.0
+    },
+    {
+      "rule": {
+        "type": "check_cell",
+        "sheet_idx": "RNSheet2",
+        "coordinate": "B1",
+        "props": {
+          "merge": {
+            "method": "eq",
+            "ref": true
+          }
+        }
+      },
+      "score": 1.0
+    },
+    {
+      "rule": {
+        "type": "check_cell",
+        "sheet_idx": "RNSheet2",
+        "coordinate": "C1",
+        "props": {
+          "merge": {
+            "method": "eq",
+            "ref": true
+          }
+        }
+      },
+      "score": 1.0
+    },
+    {
+      "rule": {
+        "type": "check_cell",
+        "sheet_idx": "RNSheet2",
+        "coordinate": "D1",
+        "props": {
+          "merge": {
+            "method": "eq",
+            "ref": false
+          }
+        }
+      },
+      "score": 1.0
+    },
+    {
+      "rule": {
+        "type": "check_cell",
+        "sheet_idx": "RNSheet2",
+        "coordinate": "A2",
+        "props": {
+          "value": {
+            "method": "eq",
+            "ref": "High Interest Rate"
+          }
+        }
+      },
+      "score": 1.0
+    },
+    {
+      "rule": {
+        "type": "check_cell",
+        "sheet_idx": "RNSheet2",
+        "coordinate": "B2",
+        "props": {
+          "merge": {
+            "method": "eq",
+            "ref": true
+          }
+        }
+      },
+      "score": 1.0
+    },
+    {
+      "rule": {
+        "type": "check_cell",
+        "sheet_idx": "RNSheet2",
+        "coordinate": "C2",
+        "props": {
+          "value": {
+            "method": "eq",
+            "ref": "Low Interest Rate"
+          }
+        }
+      },
+      "score": 1.0
+    },
+    {
+      "rule": {
+        "type": "check_cell",
+        "sheet_idx": "RNSheet2",
+        "coordinate": "D2",
+        "props": {
+          "merge": {
+            "method": "eq",
+            "ref": true
+          }
+        }
+      },
+      "score": 1.0
+    },
+    {
+      "rule": {
+        "type": "check_cell",
+        "sheet_idx": "RNSheet2",
+        "coordinate": "E2",
+        "props": {
+          "merge": {
+            "method": "eq",
+            "ref": false
+          }
+        }
+      },
+      "score": 1.0
+    }
+  ],
+  "all_non_chart_rules_pass": true,
+  "chart_counts_read_by_openpyxl": {
+    "result": 1,
+    "gold": 0
+  },
+  "chart_xml": [
+    {
+      "member": "xl/charts/chart3.xml",
+      "has_line_chart": true,
+      "category_formulae": [
+        "Sheet1!$A$2:$A$36"
+      ],
+      "value_formulae": [
+        "Sheet1!$E$2:$E$36"
+      ],
+      "titles": []
+    }
+  ],
+  "sheet1_headers": [
+    "Date Time",
+    "Web Site",
+    "Product",
+    "Type",
+    "Quantity",
+    "Discount"
+  ],
+  "sheet1_column_a_ascending": true,
+  "sheet1_nonempty_data_rows": 35,
+  "sheet2_merges": [
+    "A1:C1",
+    "A2:B2",
+    "C2:D2"
+  ],
+  "sheet2_headers": {
+    "A1": "Investment Summary",
+    "A2": "High Interest Rate",
+    "C2": "Low Interest Rate"
+  },
+  "warnings": [
+    "Unable to read chart rId1 from xl/drawings/drawing1.xml expected <class 'float'>",
+    "unclosed file <_io.BufferedReader name='runs/osexpert-self-evolve-paired-v1/cache/evolved/osexpert_libreoffice_calc_libreoffice_calc_T6/BoomerangSales.xlsx'>",
+    "unclosed file <_io.BufferedReader name='runs/osexpert-self-evolve-paired-v1/cache/evolved/osexpert_libreoffice_calc_libreoffice_calc_T6/libreoffice_calcT6.xlsx'>"
+  ]
+}

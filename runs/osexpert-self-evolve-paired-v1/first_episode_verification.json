@@ -1,0 +1,28 @@
+{
+  "scope": "first completed evolved episode; full experiment still pending",
+  "task": "evolved/libreoffice_writer/libreoffice_writer_T1",
+  "native_components": [
+    {
+      "function": "compare_docx_files",
+      "score": 1.0
+    },
+    {
+      "function": "compare_subscript_contains",
+      "score": 1.0
+    },
+    {
+      "function": "compare_docx_images",
+      "score": 1.0
+    },
+    {
+      "function": "compare_line_spacing",
+      "score": 1.0
+    }
+  ],
+  "model_request_events_match": true,
+  "http_attempt_events_match": true,
+  "policy_hash_matches": true,
+  "lesson_retrieval_matches": true,
+  "steps_match": true,
+  "final_prediction": "Done"
+}

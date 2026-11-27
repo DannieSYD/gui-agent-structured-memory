@@ -1,0 +1,27 @@
+{
+  "task": "libreoffice_writer/libreoffice_writer_T2",
+  "original_task": "libreoffice_writer/libreoffice_writer_T2",
+  "variant": "baseline_recovery",
+  "fold": "transfer",
+  "audit_exclusion": null,
+  "instruction": "Can you help me edit this document in LibreOffice Writer? Please add page numbers to every page in the bottom-left footer, change the entire document's font to Times New Roman, and center-align the main heading.",
+  "score": 0.0,
+  "setup_seconds": 35.2394,
+  "lesson_ids": [],
+  "system_prompt_sha256": "70e01116851e69ef140dec4d566a7582817eb63b801f9e75daf1f8fb3f0c19fb",
+  "prediction": "Error: Unable to get response from the server.",
+  "steps": 0,
+  "usage": {},
+  "agent_error": "Model request failed: 429 rate limit exceeded: project prj_01M4S8JZDDQAAD431JRYSB8G2Y's limit on input tokens per minute",
+  "api": {
+    "requests": 1,
+    "attempts": 6,
+    "seconds": 110.8519,
+    "http_seconds": 6.9993,
+    "retry_wait_seconds": 103.8526
+  },
+  "desktop_seconds": 0,
+  "status": "inference_error",
+  "grading_seconds": 1.6413,
+  "seconds": 147.88
+}

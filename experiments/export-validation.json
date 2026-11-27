@@ -1,0 +1,26 @@
+{
+  "python": "3.12.3",
+  "tests": {
+    "passed": 521,
+    "skipped": 9,
+    "subtests_passed": 339,
+    "offline": true
+  },
+  "ruff": "passed E9,F63,F7,F82",
+  "wheel": {
+    "name": "gui_agent_structured_memory-0.1.0-py3-none-any.whl",
+    "sha256": "7e64f1ef0ca4b8f6cae6c710a12ed43cd0ee23c9187783a2882320bb69d3cf4c",
+    "installed_outside_source": true
+  },
+  "runner_help": [
+    "desktop_memory_eval",
+    "desktop_graph_v7_eval",
+    "desktop_sol_pilot"
+  ],
+  "imported_files": 943,
+  "experiment_archives": 56,
+  "archived_files": 55220,
+  "archived_content_matches_original_hashes": true,
+  "local_documentation_links": "passed",
+  "credential_redactions": 0
+}

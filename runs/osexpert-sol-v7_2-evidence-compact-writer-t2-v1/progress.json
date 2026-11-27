@@ -1,0 +1,29 @@
+{
+  "state": "finished",
+  "metrics": {
+    "processed": 1,
+    "planned": 1,
+    "valid_native_tasks": 1,
+    "passed": 0,
+    "success_rate": 0.0,
+    "infrastructure_or_api_errors": 0,
+    "api_error_tasks": 0,
+    "unprocessed": 0,
+    "cost_truncated": 0
+  },
+  "budget": {
+    "limit_usd": 47.3857209,
+    "physical_attempts": 73,
+    "known_usage_cost_upper_usd": 0.8779497,
+    "exact_priced_attempts": 73,
+    "unknown_usage_attempts": 0,
+    "inflight_reservations": 0,
+    "cost_exposure_upper_usd": 0.8779497,
+    "unreserved_remaining_usd": 46.5077712,
+    "input_tokens_known": 520748,
+    "output_tokens_known": 7489,
+    "pricing_note": "Default Standard, explicit 30m caching; missing cache writes are conservatively priced. Unknown usage retains a full-context reservation."
+  },
+  "wall_seconds": 458.0252230289625,
+  "stop_reason": "planned_tasks_finished"
+}

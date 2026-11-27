@@ -1,0 +1,30 @@
+{
+  "pid": 1101494,
+  "launched_at": 1793041352.7144794,
+  "command": [
+    "/xuanwu-tank/center/dannie/projects/26summer/projects/self-evolving-agents/harness-repro/benchmarks/OSWorld/.venv/bin/python",
+    "-u",
+    "-m",
+    "examples.desktop_recovery",
+    "--baseline",
+    "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-long-horizon-kimi-baseline-v1",
+    "--prepared",
+    "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon",
+    "--osworld-repo",
+    "/xuanwu-tank/center/dannie/projects/26summer/projects/self-evolving-agents/harness-repro/benchmarks/OSWorld",
+    "--vm",
+    "/xuanwu-tank/center/dannie/projects/26summer/projects/self-evolving-agents/harness-repro/benchmarks/OSWorld/docker_vm_data/Ubuntu.qcow2",
+    "--output-dir",
+    "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-infra-recovery-baseline-v2",
+    "--runnable-only",
+    "--min-request-interval",
+    "20.0",
+    "--readiness-report",
+    "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/kimi-rate-limit-policy-validation-v1/readiness.json"
+  ],
+  "cwd": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/OpenVLHarness",
+  "output_dir": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-infra-recovery-baseline-v2",
+  "log": "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-infra-recovery-baseline-v2.log",
+  "api_key_source": "hidden stdin; child environment only",
+  "uses_local_gpu": false
+}

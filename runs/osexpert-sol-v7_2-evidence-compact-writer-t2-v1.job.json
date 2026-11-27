@@ -1,0 +1,29 @@
+{
+  "pid": 688350,
+  "launched_at": 1794211121.4613476,
+  "command": [
+    "/xuanwu-tank/center/dannie/projects/26summer/projects/self-evolving-agents/harness-repro/benchmarks/OSWorld/.venv/bin/python",
+    "-u",
+    "-m",
+    "examples.desktop_sol_pilot",
+    "--prepared",
+    "/xuanwu-tank/center/dannie/projects/vlm-flywheel/benchmarks/osexpert-long-horizon",
+    "--osworld-repo",
+    "/xuanwu-tank/center/dannie/projects/26summer/projects/self-evolving-agents/harness-repro/benchmarks/OSWorld",
+    "--vm",
+    "/xuanwu-tank/center/dannie/projects/26summer/projects/self-evolving-agents/harness-repro/benchmarks/OSWorld/docker_vm_data/Ubuntu.qcow2",
+    "--output-dir",
+    "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-compact-writer-t2-v1",
+    "--analysis-dir",
+    "/xuanwu-tank/center/dannie/projects/vlm-flywheel/runs/osexpert-sol-v7_2-evidence-compact-writer-t2-analysis-v1",
+    "--task",
+    "libreoffice_writer/libreoffice_writer_T2",
+    "--memory-version",
+    "v7.2-evidence-compact",
+    "--max-cost-usd",
+    "47.3857209"
+  ],
+  "uses_local_gpu": false,
+  "prior_exposure_usd": 52.6142791,
+  "combined_budget_limit_usd": 100
+}

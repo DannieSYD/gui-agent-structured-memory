@@ -1,0 +1,161 @@
+{
+  "source_directory": "runs/osexpert-calc-t8-context-ab-analysis-v1",
+  "files": [
+    {
+      "path": "runs/osexpert-calc-t8-context-ab-analysis-v1/A-full-post-inference-audit.json",
+      "bytes": 117308,
+      "sha256": "38537e440436f790af93dc4a39439e83c94613bd6f27272b6a7ce83e43771785",
+      "source_sha256": "38537e440436f790af93dc4a39439e83c94613bd6f27272b6a7ce83e43771785"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-context-ab-analysis-v1/B-bounded-post-inference-audit.json",
+      "bytes": 127104,
+      "sha256": "0d1f0de58b437fd4c9b65a0be9ff6e74c77109e304c3afb0b08c534566e6497c",
+      "source_sha256": "0d1f0de58b437fd4c9b65a0be9ff6e74c77109e304c3afb0b08c534566e6497c"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-context-ab-analysis-v1/B-midrun-actual-payload-check.json",
+      "bytes": 303,
+      "sha256": "51597fe8e0aa1aaf83b128bcc2afa714f1e1a0bef03d5ff4dea3b456e5e3fa30",
+      "source_sha256": "51597fe8e0aa1aaf83b128bcc2afa714f1e1a0bef03d5ff4dea3b456e5e3fa30"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-context-ab-analysis-v1/analyze.py",
+      "bytes": 23949,
+      "sha256": "94dfef67c59a4cd0f6097c03ebdd09c37a4abca685615cdc5016bf3b71262a2d",
+      "source_sha256": "94dfef67c59a4cd0f6097c03ebdd09c37a4abca685615cdc5016bf3b71262a2d"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-context-ab-analysis-v1/completion.json",
+      "bytes": 2053,
+      "sha256": "bd26b23ce56eae805bd95820633790bdaefe3168bfed7b56394cfbd45810ade5",
+      "source_sha256": "bd26b23ce56eae805bd95820633790bdaefe3168bfed7b56394cfbd45810ade5"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-context-ab-analysis-v1/font-validation.json",
+      "bytes": 203,
+      "sha256": "3bcabd3f1ef46e7060f57b636dc0397c39c3338e406e8780b0ce3eaa32abce6f",
+      "source_sha256": "3bcabd3f1ef46e7060f57b636dc0397c39c3338e406e8780b0ce3eaa32abce6f"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-context-ab-analysis-v1/native_grader_integrity.json",
+      "bytes": 334,
+      "sha256": "c80238ae3ac1499368041c7396e8a079e337e4a23a361ea429ab3bcff8867f9a",
+      "source_sha256": "c80238ae3ac1499368041c7396e8a079e337e4a23a361ea429ab3bcff8867f9a"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-context-ab-analysis-v1/offline_capacity_replay.json",
+      "bytes": 383,
+      "sha256": "2a94a93a2f83b2d00da40a89aec4c4be5be0a43a4a213342be71bcf8768cfa79",
+      "source_sha256": "2a94a93a2f83b2d00da40a89aec4c4be5be0a43a4a213342be71bcf8768cfa79"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-context-ab-analysis-v1/post_inference_artifact_review.json",
+      "bytes": 36651,
+      "sha256": "639a16c4a100f7861777b6a66fa760cfcaaa5b8fdf15f94754e917fb297d0bca",
+      "source_sha256": "639a16c4a100f7861777b6a66fa760cfcaaa5b8fdf15f94754e917fb297d0bca"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-context-ab-analysis-v1/progress_reports.jsonl",
+      "bytes": 1447,
+      "sha256": "26c375a4f2bebd289a0d58b42b27bba45af53b2fa7f6cc95225b37abdbd6f640",
+      "source_sha256": "26c375a4f2bebd289a0d58b42b27bba45af53b2fa7f6cc95225b37abdbd6f640"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-context-ab-analysis-v1/proof_audit.py",
+      "bytes": 4434,
+      "sha256": "3bce772a33fc1e992cc5af18f7d9760e47006ae94838772bd5d5289d4ed8fcd5",
+      "source_sha256": "3bce772a33fc1e992cc5af18f7d9760e47006ae94838772bd5d5289d4ed8fcd5"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-context-ab-analysis-v1/qa-report.png",
+      "bytes": 163374,
+      "sha256": "a91a00e868b0dea9fbe03f81da39ae0a4b5345a6ef4d96bfb8f9111e6e035bc3",
+      "source_sha256": "a91a00e868b0dea9fbe03f81da39ae0a4b5345a6ef4d96bfb8f9111e6e035bc3"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-context-ab-analysis-v1/qa.json",
+      "bytes": 437,
+      "sha256": "0c583195ef2a4e29d852d0848b209d255883b63087eca6bfcc28c617a07d1004",
+      "source_sha256": "0c583195ef2a4e29d852d0848b209d255883b63087eca6bfcc28c617a07d1004"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-context-ab-analysis-v1/raw_run_integrity_after.json",
+      "bytes": 384095,
+      "sha256": "cb1d36ba32a0b515e1854e4f5d81af3541bbda1d66a55b69dd7326e42aab70c1",
+      "source_sha256": "cb1d36ba32a0b515e1854e4f5d81af3541bbda1d66a55b69dd7326e42aab70c1"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-context-ab-analysis-v1/report-font-OFL.txt",
+      "bytes": 4388,
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+      "source_sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-context-ab-analysis-v1/report-font.otf",
+      "bytes": 150456,
+      "sha256": "33ddf4019676473dfb848f5161569dc27f1672f15382f7752e1c3c171e3d2590",
+      "source_sha256": "33ddf4019676473dfb848f5161569dc27f1672f15382f7752e1c3c171e3d2590"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-context-ab-analysis-v1/report.html",
+      "bytes": 401408,
+      "sha256": "97255132d6e2fd0cc9ceff8346c30b3ce22e53c4e1e69e7388678a8738562268",
+      "source_sha256": "97255132d6e2fd0cc9ceff8346c30b3ce22e53c4e1e69e7388678a8738562268"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-context-ab-analysis-v1/report.json",
+      "bytes": 329352,
+      "sha256": "13d2bdfd15b4713e5faa889c9358f1d39bd68d4844dcc12e1c666af86c1bc7a8",
+      "source_sha256": "13d2bdfd15b4713e5faa889c9358f1d39bd68d4844dcc12e1c666af86c1bc7a8"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-context-ab-analysis-v1/report.md",
+      "bytes": 7914,
+      "sha256": "b7c0eb1a6fdee0ede765cc59a39ae828e8d4cbca1f467f1f32b2ff423e100805",
+      "source_sha256": "b7c0eb1a6fdee0ede765cc59a39ae828e8d4cbca1f467f1f32b2ff423e100805"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-context-ab-analysis-v1/status.json",
+      "bytes": 147,
+      "sha256": "241a35f4b9bb2b54fb7f0c0aede310e0295fef08e090bf068a1411dfb560818b",
+      "source_sha256": "241a35f4b9bb2b54fb7f0c0aede310e0295fef08e090bf068a1411dfb560818b"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-context-ab-analysis-v1/validation.json",
+      "bytes": 1158,
+      "sha256": "3fa49e8758a836af1f79892f02076ea06d0a28d508d10f729818a638783b9e7f",
+      "source_sha256": "3fa49e8758a836af1f79892f02076ea06d0a28d508d10f729818a638783b9e7f"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-context-ab-analysis-v1/validation_sources/desktop_context_eval.py",
+      "bytes": 10192,
+      "sha256": "46056cd82237154157cdcf119456f4f93187dfaa1148bcc73e758af090b5d377",
+      "source_sha256": "46056cd82237154157cdcf119456f4f93187dfaa1148bcc73e758af090b5d377"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-context-ab-analysis-v1/validation_sources/desktop_payload_audit.py",
+      "bytes": 11692,
+      "sha256": "cd954752c99d395e9d26676061788a5646b64d074499ad4b0bf9fa026efdd577",
+      "source_sha256": "cd954752c99d395e9d26676061788a5646b64d074499ad4b0bf9fa026efdd577"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-context-ab-analysis-v1/validation_sources/desktop_working_context.md",
+      "bytes": 2770,
+      "sha256": "7fb4cece8612c1c5f5e46731219909e90cea1b134e1d278596fe829bb508da7c",
+      "source_sha256": "7fb4cece8612c1c5f5e46731219909e90cea1b134e1d278596fe829bb508da7c"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-context-ab-analysis-v1/validation_sources/desktop_working_context.py",
+      "bytes": 16097,
+      "sha256": "8ef1b3e6525d0960e289ef9fd95ed90629c091011b321ebe590d522beac2eabe",
+      "source_sha256": "8ef1b3e6525d0960e289ef9fd95ed90629c091011b321ebe590d522beac2eabe"
+    },
+    {
+      "path": "runs/osexpert-calc-t8-context-ab-analysis-v1/validation_sources/test_desktop_working_context.py",
+      "bytes": 12923,
+      "sha256": "2deedc539d97e6c11520e0a7ec3007b21e24cb614db5507a3fed0d2594f2ac12",
+      "source_sha256": "2deedc539d97e6c11520e0a7ec3007b21e24cb614db5507a3fed0d2594f2ac12"
+    }
+  ]
+}
