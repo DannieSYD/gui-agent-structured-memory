@@ -717,7 +717,8 @@
       "source": "OpenVLHarness/tests/test_desktop_task_graph_v7_2_evidence_compact.py",
       "path": "tests/test_desktop_task_graph_v7_2_evidence_compact.py",
       "source_sha256": "7c528cc383b88f264e264ca9337df02969fa0f026228ab28e4b86cd9db141649",
-      "sha256": "7c528cc383b88f264e264ca9337df02969fa0f026228ab28e4b86cd9db141649"
+      "sha256": "4e201232d0b5106dc2daab733d9a2ae3fd5987241a6f9fdd393a6c9cf5335e4e",
+      "export_change": "Inject the existing fixture counter into the auxiliary context so offline tests do not require a prewarmed tokenizer cache."
     },
     {
       "source": "OpenVLHarness/tests/test_desktop_task_graph_v7_2_evidence_views.py",

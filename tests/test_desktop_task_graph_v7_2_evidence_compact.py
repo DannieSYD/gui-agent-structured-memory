@@ -35,7 +35,7 @@ def test_compact_input_keeps_frame_and_pending_result_with_bounded_attempt_histo
         assert memory_call(capability, m, 'decompose', nodes=requirements()).ok
         assert edit(selected.RecordedCapability(inner.inner), m, node='task').ok
         frame = list(m.image_versions)[-1]
-        old_view = GraphWorkingContext(m, tmp_path/'old').view()
+        old_view = GraphWorkingContext(m, tmp_path/'old', counter=Counter()).view()
         projected = compact_view(old_view)
         repeated = copy.deepcopy(old_view)
         repeated['active_nodes']['task']['attempts'] = old_view['active_nodes']['task']['attempts'] * 100
